@@ -35,7 +35,7 @@ for(const slug of Object.keys(GROUP)){
  assert(d.querySelector('#site-nav button.navtoggle'),F+' shared phone menu');
  assert(d.querySelector('footer a.privacy-link[href="privacy.html"]')&&d.querySelector('footer a[href="about.html"]')&&d.querySelector('footer .related'),F+' shared footer');
  assert.equal(d.querySelectorAll('.featured-org:not(.featured-org--also)').length,1,F+' features MIF once');
- assert(d.querySelector('main > .side-help > aside.urgent')&&!d.querySelector('main').firstElementChild.classList.contains('urgent'),F+' crisis lines in the side note, not a banner');
+ assert(!d.querySelector('.side-help,.urgent')&&d.querySelector('footer a.crisis-link[href="local-help.html?category=crisis"]'),F+' no crisis box on the page; the footer links the crisis lines (owner direction 2026-11-28)');
  assert(!/undefined|null<|\[object|Veteran Home Guardians|vethomeguard\.org\/donate|paypal/i.test(html),F+' no template leaks, VHG branding or VHG donate links');
  assert.equal(d.querySelector('header .lede').textContent,landing[F].intro,F+' opening from data/landing.json');
  for(const a of d.querySelectorAll('header .hero-actions a'))assert(d.getElementById(a.getAttribute('href').slice(1)),F+' action lands on the page');
@@ -161,7 +161,7 @@ assert(doc('disability-housing.html').querySelector('#related a[href="disability
 // ---- Spanish versions (November 27, 2026). The build already stops unless each translation has the English guide's
 // sections, statements, citations, cards, phones, records, quick answers and numbers. Here the built pages are checked:
 // language and hreflang both ways, sitemap, counter, ad code, the English featured block marked as English, a Spanish menu
-// and footer, the side note, FAQ data in Spanish that matches the page, every source with the English page it was read on
+// and footer with its crisis lines link, FAQ data in Spanish that matches the page, every source with the English page it was read on
 // and its checked date (and the agency's Spanish page where listed), and links to English pages marked as English.
 const T={'vehiculos-adaptados':'accessible-vehicles','equipo-medico-gratis':'free-medical-equipment','incapacidad-seguro-social':'social-security-disability',
  'cuidador-familiar-pagado':'paid-family-caregiver','modificaciones-hogar':'home-modifications','vivienda-discapacidad':'disability-housing','empleo-discapacidad':'disability-jobs',
@@ -191,7 +191,7 @@ for(const [es,en] of Object.entries(T)){
  for(const x of Object.keys(T))assert(nav.querySelector(`a[href="${x}.html"]`),F+' menu links '+x);
  const foot=d.querySelector('footer');assert(foot.querySelector('a.privacy-link[href="privacy.html"][hreflang="en"]')&&/Privacidad/.test(foot.textContent),F+' Spanish privacy link');
  assert(foot.querySelector('a[href="about.html"][hreflang="en"]')&&!foot.querySelector('.related'),F+' Spanish footer');assert(/todavía no ha sido revisado/.test(foot.textContent)&&/no asesoría/.test(foot.textContent),F+' footer: general information, Spanish not yet reviewed');
- assert(d.querySelector('main > .side-help > aside.urgent a[href="tel:988"]'),F+' crisis lines in the side note');
+ assert(!d.querySelector('.side-help,.urgent')&&d.querySelector('footer a.crisis-link[href="espanol.html#ahora-h"]'),F+' no crisis box; the footer links the Spanish crisis lines');
  assert(!/undefined|null<|\[object|Veteran Home Guardians|vethomeguard\.org\/donate|paypal/i.test(html),F+' no template leaks or VHG donate links');
  assert.equal(d.querySelector('header .lede').textContent,landing[F].intro,F+' opening from data/landing.json');
  for(const a of d.querySelectorAll('header .hero-actions a'))assert(d.getElementById(a.getAttribute('href').slice(1)),F+' action lands on the page');

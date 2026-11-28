@@ -1,7 +1,7 @@
 // Landing pages (owner direction, November 23, 2026): every page a visitor can land on from search speaks to the person
 // most likely to arrive there. Each has its own title, description, heading and share tags, an opening written to that
-// visitor, and the actions they most likely came for first. Crisis and emergency numbers are a small side note, never a
-// banner at the top, and no page states a count of listings. The home page has an "I'm here as" chooser.
+// visitor, and the actions they most likely came for first. No page carries a crisis box or banner (owner direction,
+// November 28, 2026), and no page states a count of listings. The home page has an "I'm here as" chooser.
 const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),{JSDOM}=require('jsdom');
 const L=JSON.parse(fs.readFileSync('data/landing.json','utf8')).pages;
 // each page is parsed, checked and closed in turn, so the run stays small in memory
@@ -20,7 +20,7 @@ for(const f of [...new Set(pages)]){
  for(const s of [t,desc,lede.textContent])assert(!COUNT.test(s),f+' states no count of listings: '+s);
  const main=d.querySelector('main');
  assert(!main.firstElementChild.matches('aside.urgent,aside.emergency,.side-help,section.urgent'),f+' does not open on a crisis banner');
- const side=d.querySelector('.side-help');if(side)assert.equal(side.parentElement,main,f+' side note sits in main');
+ assert(!d.querySelector('.side-help,aside.urgent,aside.emergency'),f+' carries no crisis box');
  // in-page action links land somewhere on the page
  for(const a of d.querySelectorAll('header .hero-actions a[href^="#"], header .lede-list a[href^="#"]'))assert(d.getElementById(a.getAttribute('href').slice(1)),f+' action '+a.getAttribute('href'));
 }

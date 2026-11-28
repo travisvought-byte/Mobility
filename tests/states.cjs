@@ -33,7 +33,7 @@ for(const f of files){
  const code=d.querySelector('a.button[href*="local-help.html?state="]').getAttribute('href').split('=')[1];
  const mine=data.filter(r=>r.state===code&&r.category!=='veterans'),terr=TERR.includes(code);
  assert(terr?mine.length>=2:mine.length>=15,code+' has a substantive list');
- assert(d.querySelector('.urgent a[href="tel:988"]')&&d.querySelector('a[href="tel:711"]'),code+' urgent strip and relay note');
+ assert(!d.querySelector('.side-help,.urgent')&&d.querySelector(`footer a.crisis-link[href="../local-help.html?state=${code}&category=crisis"]`)&&d.querySelector('a[href="tel:711"]'),code+' no crisis box; footer links the state crisis lines; relay note');
  assert.equal(d.querySelectorAll('h4').length,0,code+' cards use h3 under the section h2');
  // every non-veterans record for this state is on the page, by name, and no other state's records are
  const text=d.querySelector('main').textContent;

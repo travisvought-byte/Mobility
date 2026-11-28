@@ -46,7 +46,7 @@ as "press 7 for Spanish"); the note says which.
 """
 import html,json,re
 from pathlib import Path
-from site_parts import SIDE_HELP,RELAY,ABOUT_LINK,tel,icon,ICON_PATHS
+from site_parts import RELAY,ABOUT_LINK,tel,icon,ICON_PATHS
 ROOT=Path(__file__).resolve().parents[1]
 E=lambda s:html.escape(str(s),quote=True)
 digits=lambda s:re.sub(r'\D','',str(s or ''))[-10:]
@@ -63,10 +63,6 @@ NAV_ES=[('./','Inicio (en inglés)','en'),('espanol.html','Ayuda en español',No
         ('local-help.html','Directorio de ayuda (en inglés)','en')]
 RELAY_ES=('<p class="relay"><strong>¿Es sordo, tiene dificultad para oír o una discapacidad del habla?</strong> <a href="tel:711">Marque 711</a> '
           'para hacer una llamada gratuita por el servicio de retransmisión a cualquier número de esta página.</p>')
-SIDE_ES=('<div class="side-help"><aside class="urgent" aria-labelledby="urgent-h"><h2 id="urgent-h">¿En crisis o en peligro ahora?</h2>'
-         '<p><a href="tel:988">Llame al 988</a> o <a href="sms:988">envíe un texto al 988</a>, a cualquier hora. Si es sordo o tiene dificultad para oír: '
-         'llame al 988 desde su videoteléfono, envíe un texto al 988 o marque 711 y luego 988. Si hay peligro inmediato, llame al 911.</p>'
-         '<p><a href="espanol.html#ahora-h">Líneas de crisis en español</a> · <a href="local-help.html?category=crisis" hreflang="en">Todas las líneas (en inglés)</a></p></aside></div>')
 UI={'en':{'new':'<span class="vh"> (new tab)</span>','source_n':'Source {n}: {t}','call':'Call {p}','next':'Next step:','sources_label':'Sources:',
           'on_page':'On this page','jump':'Jump to a section','quick':'Quick answers','sources':'Sources','paths':'Where to start','more':'More help on this site',
           'checked':'Sources checked {d}.','checked_one':'checked {d}','skip':'Skip to main content','in_en':'',
@@ -307,7 +303,7 @@ def build(slug):
       +f'<section id="related" aria-labelledby="related-h"><h2 id="related-h" class="cat-h">{icon("link","hic")}{U["more"]}</h2><ul class="iconlist">{related}</ul></section>'
       +f'<section id="sources" class="panel" aria-labelledby="sources-h"><h2 id="sources-h">{U["sources"]}</h2><p>{U["sources_p"].format(d=E(checked))}</p>{srcs}</section>'
       +f'<section><p>{U["missing"].format(s=E(U["corr"]+d["correction_subject"]))}</p></section>'
-      f'{SIDE_ES if lang=="es" else SIDE_HELP}</main>{foot(d["footer_note"],lang)}</body></html>\n')
+      f'</main>{foot(d["footer_note"],lang)}</body></html>\n')
     return page,out
 def outputs():return dict(build(g) for g in GUIDES+ES_GUIDES)
 if __name__=='__main__':

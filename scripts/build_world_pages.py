@@ -7,8 +7,8 @@ Country pages are written whole here (head included, like the state pages); fina
 button, the privacy link and the visit counter. Do not edit the output by hand. Run via `npm run build`.
 
 Phone numbers are printed the way each country writes them, and Call links dial the record's 'dial' digits from a phone
-in that country. The U.S. urgent strip (988 and 911) is not used on these pages; each country page leads with its own
-emergency number and crisis line instead.
+in that country. No crisis box is shown on these pages (owner direction, November 28, 2026: pages read as ordinary
+resource guides); each country's emergency number opens its crisis lines group, the last group of listings.
 """
 import html, json, re
 from pathlib import Path
@@ -136,19 +136,8 @@ def country_head(c, title, desc):
             '<body><a class="skip" href="#main">Skip to main content</a>\n')
 
 
-def emergency_box(c):
-    em = c['emergency']
-    crisis = [r for r in c['resources'] if r['section'] == 'help-now']
-    lines = ' '.join(f'{E(r["name"])}: <a href="tel:{E(r["dial"])}">{E(r["phone"])}</a>.' for r in crisis if r.get('phone'))
-    # a small side note, not a banner (owner direction, November 22, 2026, repeated November 23): pinned to the right
-    # edge on wide screens, after the listings on narrower ones; the full crisis line cards are the last group of listings
-    return (f'<div class="side-help"><aside class="emergency" aria-labelledby="emergency-h"><h2 id="emergency-h">In danger or in crisis right now?</h2>'
-            f'<p>In {E(the(c["name"]))}, call <a href="tel:{E(em["number"])}">{E(em["number"])}</a> ({E(em["label"])}).</p>'
-            f'<p>{lines} <a href="#crisis">More about these lines</a></p></aside></div>')
-
-
 # The page's opening: who it is for, then what is listed for that country, group by group, each linking to its cards.
-# Crisis lines are not in this list; they sit in the small side note and the last group (owner direction).
+# Crisis lines are not in this list; they are the last group of listings, with the emergency number (owner direction).
 LEDE_LABEL = {'start': 'First step', 'money': 'Payments', 'equipment-home': 'Equipment and getting around', 'work': 'Work', 'rights': 'If you are treated unfairly'}
 ORDER = ['start', 'money', 'equipment-home', 'work', 'rights', 'help-now']
 
@@ -207,20 +196,23 @@ def country_page(c):
     if desc == f'Disability help in {place}.':
         desc = fit_desc(f'Disability help in {place}: the emergency number, ', have, tail=' Phone numbers and official sources.')
     secs = []
-    # the groups a visitor came for first, crisis lines last (they are also in the small side note)
+    # the groups a visitor came for first, crisis lines last, opening with the country's emergency number
+    em = c['emergency']
     for k in ORDER:
         label = SECTIONS[k]
         rs = [r for r in c['resources'] if r['section'] == k]
         if not rs:
             continue
-        secs.append(f'<section id="{sid(k)}"><h2 class="cat-h">{icon_use(SEC_ICON[k], "hic", "../")}{E(label)}</h2><div class="grid">' + ''.join(card(r, c['name']) for r in rs) + '</div></section>')
+        lead = (f'<p>In {E(place)}, the emergency number is <a href="tel:{E(em["number"])}">{E(em["number"])}</a> ({E(em["label"])}).</p>'
+                if k == 'help-now' else '')
+        secs.append(f'<section id="{sid(k)}"><h2 class="cat-h">{icon_use(SEC_ICON[k], "hic", "../")}{E(label)}</h2>{lead}<div class="grid">' + ''.join(card(r, c['name']) for r in rs) + '</div></section>')
     relay = ''
     if c.get('relay'):
         relay = f'<p class="relay"><strong>Calling without your voice?</strong> {E(c["relay"])}'
         if c.get('relay_url'):
             relay += f' <a href="{E(c["relay_url"])}" rel="noopener" target="_blank">Relay service website{NEW_TAB}</a>'
         relay += '</p>'
-    # The page opens on the emergency box and the listings; the relay note for callers without a voice stays
+    # The page opens on the listings; the relay note for callers without a voice stays
     # up top; how far the listings go, how to dial and links to other countries sit in one panel after the listings (home page and country pages reordered, November 22, 2026).
     about = (f'<p>Mobility Talk began in the United States and is now adding other countries. These are the first listings for {E(place)}: '
              f'national programs and lines, each checked against its own page or an official directory (most recently on {E(checked)}). '
@@ -240,7 +232,7 @@ def country_page(c):
               'and it has a ready-made text message to send these numbers to someone.</p></section>'
             + f'<section><p>Know a national or local service in {E(place)} that should be here, or see something out of date? '
               f'<a href="mailto:{CORRECTIONS}?subject={E("Mobility Talk: " + c["name"])}">Tell us</a> and it will be checked against the program’s own page.</p></section>'
-            f'{emergency_box(c)}</main>{foot("../")}</body></html>\n')
+            f'</main>{foot("../")}</body></html>\n')
     return country_head(c, title, desc) + body
 
 
@@ -265,8 +257,7 @@ def world_page():
             '<div class="actions"><a class="button" href="states/index.html">Choose your state</a><a class="button secondary" href="local-help.html">Search the directory</a></div></section>'
             f'<section><p>Don’t see your country, or know a service that belongs here? <a href="mailto:{CORRECTIONS}?subject={E("Mobility Talk: add a country")}">Tell us</a>. '
             'Countries are added as their listings are checked against official sources.</p></section>'
-            '<div class="side-help"><aside class="emergency" aria-labelledby="emergency-h"><h2 id="emergency-h">In danger right now?</h2>'
-            '<p>Call your country’s emergency number. Each country in the list shows its number, dialed from a phone inside that country.</p></aside></div></main>'
+            '</main>'
             '<footer><p>Created and maintained by Travis Vought. <a href="mailto:travis@vethomeguard.org">Corrections</a> · <a href="./">Home</a> · ' + ABOUT_LINK + '</p>'
             '<p>Program details come from the programs’ own published pages or official directories, each with the date it was checked. This is general information, not legal or medical advice, and it does not decide eligibility. Nothing you choose here is saved or sent.</p></footer></body></html>\n')
 

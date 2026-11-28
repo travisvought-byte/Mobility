@@ -13,7 +13,7 @@ the visit counter.
 """
 import html,json,re
 from pathlib import Path
-from site_parts import URGENT,SIDE_HELP,RELAY,ABOUT_LINK,tel,icon
+from site_parts import RELAY,ABOUT_LINK,tel,icon
 ROOT=Path(__file__).resolve().parents[1]
 E=lambda s:html.escape(str(s),quote=True)
 digits=lambda s:re.sub(r'\D','',str(s or ''))[-10:]
@@ -87,7 +87,7 @@ def outputs():
       +''.join(secs)
       +f'<section id="sources" class="panel" aria-labelledby="sources-h"><h2 id="sources-h">Sources</h2><p>Sources checked {E(checked)}. Each page was read on the date shown. Programs and rules change, so check the source before you rely on it.</p>{srcs}</section>'
       +f'<section><p>Missing a program or see something out of date? <a href="mailto:travis@vethomeguard.org?subject={E("Correction: Caregiver and respite page")}">Tell us</a> and it will be checked against the official source.</p></section>'
-      f'{SIDE_HELP}</main>{FOOT}</body></html>\n')
+      f'</main>{FOOT}</body></html>\n')
     return {PAGE:page}
 if __name__=='__main__':
     for p,t in outputs().items():(ROOT/p).write_text(t)

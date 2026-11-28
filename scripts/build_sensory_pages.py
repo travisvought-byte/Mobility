@@ -10,7 +10,7 @@ social and structured-data tags, the featured organization block and the visit c
 import html,json,re
 from pathlib import Path
 from build_mobility_routes import STATES,TERRITORIES
-from site_parts import URGENT,SIDE_HELP,RELAY,ABOUT_LINK,guides,prep_html,icon,icon_use
+from site_parts import RELAY,ABOUT_LINK,guides,prep_html,icon,icon_use
 from build_state_pages import card,contact,sort_key,slug,the
 ROOT=Path(__file__).resolve().parents[1]
 E=lambda s:html.escape(str(s),quote=True)
@@ -107,7 +107,7 @@ def build(name,cfg,recs):
       f'<section class="panel" aria-labelledby="rights-h"><h2 id="rights-h">If you are turned away or refused help</h2><p>The <a href="know-your-rights.html">Know your rights</a> page says which office handles each kind of problem, the first steps and any deadline the source states.</p><ul>{rights}</ul>'
       f'<p>Also on this site: <a href="{cfg["other"]}">{E(cfg["other_label"])}</a> · <a href="service-animals.html">Service animals and your rights</a> · <a href="local-help.html?audience={cfg["aud_key"]}">Filter the full directory</a> · <a href="states/index.html">Every state’s full list</a></p></section>'
       f'<section><p>Missing a program or see something out of date? <a href="mailto:travis@vethomeguard.org?subject={E("Correction: "+cfg["h1"])}">Tell us</a> and it will be checked against the program’s own page.</p></section>'
-      f'{SIDE_HELP}</main>{FOOT}</body></html>\n')
+      f'</main>{FOOT}</body></html>\n')
     return page
 def outputs():
     recs=[r for r in DATA['records'] if r['category']!='veterans']

@@ -5,11 +5,6 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 E = lambda s: html.escape(str(s), quote=True)
 
-# Urgent help strip: the first thing on any page that lists programs
-URGENT = ('<aside class="urgent" aria-labelledby="urgent-h"><h2 id="urgent-h">In crisis or unsafe right now?</h2>'
-          '<p><a href="tel:988">Call 988</a> or <a href="sms:988">text 988</a>, any time. Deaf or hard of hearing: call 988 from your videophone, text 988, or dial 711 and then 988. In immediate danger, call 911.</p>'
-          '<p><a href="local-help.html?category=crisis">See all crisis, safety and abuse reporting lines</a></p></aside>')
-
 # Phone numbers are the main contact on this site, so say how to use them without a voice call
 RELAY = ('<p class="relay"><strong>Deaf, hard of hearing or have a speech disability?</strong> <a href="tel:711">Dial 711</a> to place a free relay call to any phone number listed here.</p>')
 
@@ -126,10 +121,6 @@ def icon_use(name, cls='ic', pre=''):
     return (f'<svg class="{cls}" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false">'
             f'<use href="{pre}assets/icons.svg#{name}"/></svg>')
 
-
-# The crisis lines as a small side note, not a banner (owner direction, November 22, 2026, repeated November 23):
-# wide screens pin it to the right edge, narrower screens show it as one quiet block after the page's own help.
-SIDE_HELP = '<div class="side-help">' + URGENT + '</div>'
 
 # Landing copy: who arrives on each root page and what the page says to them first (data/landing.json).
 LANDING = json.loads((ROOT / 'data/landing.json').read_text())['pages']
