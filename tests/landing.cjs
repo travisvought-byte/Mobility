@@ -39,7 +39,14 @@ for(const [f,c] of Object.entries(L)){
 {const d=doc('index.html'),iam=d.querySelector('header nav.iam');assert(iam,'home chooser');
  assert.match(iam.querySelector('h2').textContent,/I’m here as/);
  const links=[...iam.querySelectorAll('a')];assert.equal(links.length,L['index.html'].iam.length);
- for(const a of links){const h=a.getAttribute('href').split('?')[0];assert(fs.existsSync(h),'chooser link '+h);a.getBoundingClientRect;}
+ // a chooser link stays on this site, or goes to the sister guide made for that visitor and names it (owner direction, 2026-11-28)
+ const SISTERS={'https://guide.vethomeguard.org/':'Veteran Resource Guide','https://www.yogamomtalk.com/':'Yoga Mom Talk','https://ninas-map.com/':'Nina’s Map','https://abuseofoffice.org/':'Abuse of Office','https://the-reefer.com/':'The Reefer','https://earthrules.org/':'Earth Rules','https://www.findbingo.org/':'Find Bingo'};
+ for(const a of links){const href=a.getAttribute('href');
+  if(/^https:\/\//.test(href)){const base=Object.keys(SISTERS).find(b=>href.startsWith(b));assert(base,'chooser goes outside only to a sister guide: '+href);
+   const g=a.querySelector('.iam-guide');assert(g&&g.textContent.replace(/[()]/g,'').replace(/'/g,'’')===SISTERS[base],'chooser names the sister guide it opens: '+href);continue;}
+  const h=href.split('?')[0];assert(fs.existsSync(h),'chooser link '+h);}
+ for(const want of [['Native American','https://ninas-map.com/'],['Ohio','https://abuseofoffice.org/rights.html'],['cannabis','https://the-reefer.com/'],['bingo','https://www.findbingo.org/']])
+  assert(links.some(a=>a.textContent.includes(want[0])&&a.getAttribute('href')===want[1]),'chooser sends '+want[0]+' visitors to '+want[1]);
  for(const want of ['Wheelchair','Blind','Deaf','caregiver','Parent','Veteran','discrimination'])assert(links.some(a=>a.textContent.includes(want)),'chooser offers '+want);
  const aud=JSON.parse(fs.readFileSync('data/local-programs.json','utf8'));
  for(const a of links){const q=new URL(a.getAttribute('href'),'https://x/').searchParams;

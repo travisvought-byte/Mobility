@@ -289,6 +289,7 @@ header .lede{font-size:19px;max-width:780px}
 .iam li{margin:0;max-width:none}
 .iam a{display:inline-flex;align-items:center;min-height:44px;padding:8px 15px;border:1px solid rgba(255,255,255,.65);border-radius:999px;background:rgba(255,255,255,.08);color:#fff;font-weight:600;font-size:16px;line-height:1.25;text-decoration:none}
 .iam a:hover,.iam a:focus-visible{background:#fff;color:#183449;text-decoration:underline}
+.iam .iam-guide{font-weight:400;margin-left:.3em}
 @media(max-width:600px){.iam a{font-size:15px;padding:6px 12px}}
 .firstcalls li{margin:6px 0}
 @media print{.iam,.hero-actions{display:none}.lede-list li,.lede-list a{color:black}}

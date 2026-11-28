@@ -224,7 +224,14 @@ def state_page(code,name,recs,national):
         everywhere=f'<section class="panel"><h2>National lines</h2><p>These lines serve the whole country. Ask each one whether it serves {E(place)}.</p><ul class="statelist">{nat}</ul>'+CARE+'</section>'
     else:
         actions=(f'<div class="actions"><a class="button" href="../local-help.html?state={code}">Filter by county or need</a><a class="button secondary" href="../handout.html?state={code}">Print a help list</a><a class="button secondary" href="../mobility-rights.html?state={code}">Find your next step</a><a class="button secondary" href="../know-your-rights.html">Know your rights</a><a class="button secondary" href="../disability-advocacy.html?state={code}">Advocacy letters</a></div>'
-          f'<p class="meta">Looking for nursing-home, aging or veterans benefits help in {E(name)}? Use the <a href="https://guide.vethomeguard.org/{guide_page}">Veteran Resource Guide for {E(name)}</a>.</p>')
+          f'<p class="meta">Looking for nursing-home, aging or veterans benefits help in {E(name)}? Use the <a href="https://guide.vethomeguard.org/{guide_page}">Veteran Resource Guide for {E(name)}</a>.</p>'
+          # sister guides that have a page for every state and D.C. (owner direction, November 28, 2026: guides link to each
+          # other by how visitors identify). Find Bingo's Ohio page also lists senior centers; Abuse of Office covers Ohio only.
+          f'<p class="meta">Native American, Alaska Native or Indigenous? <a href="https://ninas-map.com/states/{p}.html">Nina’s Map for {E(name)}</a> lists Native resources and community there. '
+          +(f'Looking for a bingo game or a senior center? Try <a href="https://www.findbingo.org/{p}/">Find Bingo in {E(name)}</a>.' if code=='OH' else
+            f'Looking for a bingo game? Try <a href="https://www.findbingo.org/{p}/">Find Bingo in {E(name)}</a>.')
+          +(' Arrested, jailed or dealing with a court in Ohio? <a href="https://abuseofoffice.org/rights.html">Your rights when arrested or jailed in Ohio, from Abuse of Office</a>.' if code=='OH' else '')
+          +'</p>')
         everywhere=f'<section class="panel"><h2>Available in every state</h2><p>These national lines help wherever you live, including {E(name)}.</p><ul class="statelist">{nat}</ul>'+CARE+'</section>'
     lede=state_lede(code,name,place,wide,local)
     body=(f'<header>{NAV}<small>{E(name.upper())} · ALL AGES · ALL DISABILITIES</small><h1>Disability and mobility resources in {E(place)}</h1><p class="lede">{E(lede)}</p></header>\n'

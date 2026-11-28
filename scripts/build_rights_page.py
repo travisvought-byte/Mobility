@@ -6,7 +6,7 @@ Run via `npm run build` (from the scripts directory, like the other page builder
 """
 import html,json,re
 from pathlib import Path
-from site_parts import RELAY,ABOUT_LINK,tel,icon,ICON_PATHS
+from site_parts import RELAY,ABOUT_LINK,tel,icon,ICON_PATHS,sister
 ROOT=Path(__file__).resolve().parents[1]
 E=lambda s:html.escape(str(s),quote=True)
 NAV='<nav aria-label="Main"><a href="./">Home</a><a href="mobility-rights.html">Find your next step</a><a href="local-help.html">Local help &amp; programs</a><a href="know-your-rights.html">Know your rights</a><a href="ramps-home-access.html">Ramps &amp; home access</a><a href="disability-advocacy.html">Advocacy</a><a href="mobility-independence.html">Repair &amp; adapt</a></nav>'
@@ -37,6 +37,9 @@ def outputs():
             rs.append(recs[i])
         assert row['title'] and row['plain'] and row['who'] and row['steps'],row['id']
         for m in row.get('more',[]):assert re.match(r'^[a-z-]+\.html(\?[a-z_=&]+)?$',m['href']),m['href']
+        # sister guides made for some of the people who arrive here (owner direction, November 28, 2026: guides link to each
+        # other by how visitors identify); each item says who it is for, and the link names the guide
+        for m in row.get('elsewhere',[]):assert sister(m['href']) and sister(m['href']) in m['label'] and m['who'],m
         checked=max(r['reviewed_on'] for r in rs if r.get('reviewed_on'))
         srcs=[]
         for r in rs:
@@ -49,6 +52,8 @@ def outputs():
         dl+='<dt>Who to contact</dt><dd><ul class="plain">'+''.join(contact_li(r) for r in rs)+'</ul></dd>'
         more=''.join(f'<li><a href="{E(m["href"])}">{E(m["label"])}</a></li>' for m in row.get('more',[]))
         if more:dl+=f'<dt>On this site</dt><dd><ul>{more}</ul></dd>'
+        other=''.join(f'<li>{E(m["who"])}: <a href="{E(m["href"])}">{E(m["label"])}</a></li>' for m in row.get('elsewhere',[]))
+        if other:dl+=f'<dt>Other free guides</dt><dd><ul>{other}</ul></dd>'
         note=f'<p>{E(row["note"])}</p>' if row.get('note') else ''
         assert row['icon'] in ICON_PATHS,row['id']+' icon'
         rows.append(f'<article class="rights-row" id="{E(row["id"])}"><h3 class="cat-h">{icon(row["icon"],"hic")}{E(row["title"])}</h3><p>{E(row["plain"])}</p><dl>{dl}</dl>{note}<p class="meta">Source pages checked {E(checked)}: {src_links}</p></article>')

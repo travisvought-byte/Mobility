@@ -143,10 +143,16 @@ def crisis_link(name,t,pre):
         assert len(st)<=1,(name,st)
         href=f'{pre}local-help.html?'+(f'state={st[0]}&amp;' if st else '')+'category=crisis'
     return f' · <a class="crisis-link" href="{href}">Crisis and safety lines</a>'
+# Sister guides, every one, in the shared order (owner direction, November 28, 2026: guides link to each other by how
+# visitors identify). Abuse of Office covers Ohio only, so its link text says so on this national site.
 RELATED=('<!--related--><p class="related">More free guides: '
          '<a href="https://guide.vethomeguard.org/">Veteran Resource Guide</a> (veterans and their families) · '
-         '<a href="https://www.yogamomtalk.com/">Yoga Mom Talk</a> (help for moms and families) · '
-         '<a href="https://ninas-map.com/">Nina\'s Map</a> (Native and Indigenous communities)</p><!--/related-->')
+         '<a href="https://www.yogamomtalk.com/">Yoga Mom Talk</a> (moms, parents and families) · '
+         '<a href="https://ninas-map.com/">Nina\'s Map</a> (Native and Indigenous people) · '
+         '<a href="https://abuseofoffice.org/">Abuse of Office (Ohio)</a> (rights with police, jails and courts) · '
+         '<a href="https://the-reefer.com/">The Reefer</a> (cannabis laws and help in every state) · '
+         '<a href="https://earthrules.org/">Earth Rules</a> (everyday adult know-how) · '
+         '<a href="https://www.findbingo.org/">Find Bingo</a> (bingo games and senior centers near you)</p><!--/related-->')
 for name in ALL+['404.html']:
     p=ROOT/name;t=re.sub(r'<!--gc-->.*?<!--/gc-->','',p.read_text(),flags=re.S)
     t=re.sub(r'<!--icon-->.*?<!--/icon-->','',t,flags=re.S)
@@ -172,7 +178,7 @@ for name in ALL+['404.html']:
           else f' · <a class="privacy-link" href="{pre}privacy.html">Privacy</a>')
     t,n=re.subn(r'(<footer[^>]*>\s*<p>.*?)(</p>)',lambda m:m.group(1)+link+m.group(2),t,count=1,flags=re.S)
     assert n==1,name+' has no footer line for the privacy link'
-    # sister guides for the same visitors: veterans, moms and families, Native communities (owner direction, November 26, 2026)
+    # sister guides for the same visitors (owner direction, November 26, 2026; every guide since November 28, 2026)
     t=re.sub(r'<!--related-->.*?<!--/related-->','',t,flags=re.S)
     if name not in ES_PAGES and not name.startswith('lite/'):
         t=t.replace('</footer>',RELATED+'</footer>',1)
