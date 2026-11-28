@@ -138,8 +138,38 @@ def lede(intro, actions, plain=False):
     return '<!--lede-->' + out + '<!--/lede-->'
 
 
+# The sister guides a chooser item may send a visitor to (owner direction, November 28, 2026: guides link to each other by
+# how visitors identify). Any other outside address in the chooser stops the build.
+SISTER_GUIDES = {
+    'https://guide.vethomeguard.org/': 'Veteran Resource Guide',
+    'https://www.yogamomtalk.com/': 'Yoga Mom Talk',
+    'https://ninas-map.com/': "Nina's Map",
+    'https://abuseofoffice.org/': 'Abuse of Office',
+    'https://the-reefer.com/': 'The Reefer',
+    'https://earthrules.org/': 'Earth Rules',
+    'https://www.findbingo.org/': 'Find Bingo',
+}
+
+
+def sister(href):
+    """The sister guide an outside address belongs to, or None for an address on this site."""
+    if not href.startswith('https://'):
+        return None
+    for base, name in SISTER_GUIDES.items():
+        if href.startswith(base):
+            return name
+    raise AssertionError('not a sister guide: ' + href)
+
+
 def iam(items):
-    """The home page's "I'm here as" chooser: one link per kind of visitor, each to a page or filter that already exists."""
-    lis = ''.join(f'<li><a href="{E(x["href"])}"' + (f' lang="{E(x["lang"])}" hreflang="{E(x["lang"])}"' if x.get('lang') else '') + f'>{E(x["label"])}</a></li>' for x in items)
+    """The home page's "I'm here as" chooser: one link per kind of visitor, each to a page or filter that already exists,
+    or to the sister guide made for that visitor, named in the link (`guide`) so nobody is surprised to leave the site."""
+    def li(x):
+        g = sister(x['href'])
+        assert (g is None) == (not x.get('guide')) and (g is None or g == x['guide']), x
+        name = f' <span class="iam-guide">({E(x["guide"])})</span>' if g else ''
+        return (f'<li><a href="{E(x["href"])}"' + (f' lang="{E(x["lang"])}" hreflang="{E(x["lang"])}"' if x.get('lang') else '')
+                + f'>{E(x["label"])}{name}</a></li>')
+    lis = ''.join(li(x) for x in items)
     return ('<!--iam--><nav class="iam" aria-labelledby="iam-h"><h2 id="iam-h">I’m here as…</h2>'
             f'<ul>{lis}</ul></nav><!--/iam-->')

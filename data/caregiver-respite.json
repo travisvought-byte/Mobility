@@ -57,7 +57,8 @@
      "email": "eldercarelocator@usaging.org",
      "links": [{"label": "Eldercare Locator website", "href": "https://eldercare.acl.gov/home"}],
      "src": ["eldercare-home", "acl-aaa"]}
-   ]},
+   ],
+   "after": "<p>Looking for something social close to home? <a href=\"https://www.findbingo.org/\">Find Bingo</a> lists bingo games and senior centers near you.</p>"},
   {"id": "va", "title": "VA help for people caring for a veteran", "icon": "veterans",
    "lead": "VA’s Caregiver Support Program has two programs: the Program of General Caregiver Support Services (PGCSS) and the Program of Comprehensive Assistance for Family Caregivers (PCAFC). PCAFC has stricter rules.",
    "lead_src": ["va-csp-home"],
@@ -85,7 +86,8 @@
      "next": "Ask the veteran’s VA social worker or case manager to help complete the Application for Extended Care Benefits (VA Form 10-10EC).",
      "links": [{"label": "About VA respite care", "href": "https://www.va.gov/geriatrics/pages/Respite_Care.asp"}],
      "src": ["va-respite-gec"]}
-   ]},
+   ],
+   "after": "<p>For VA benefits, nursing homes and local help for veterans and their families in every state, see the <a href=\"https://guide.vethomeguard.org/\">Veteran Resource Guide</a>.</p>"},
   {"id": "medicaid", "title": "Medicaid home and community-based services", "icon": "benefits",
    "lead": "Medicaid can pay for care at home in many states. Each state runs its own programs, so the answer comes from your state.",
    "points": [

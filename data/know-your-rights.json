@@ -48,7 +48,8 @@
    "deadline": null,
    "records": ["us-early-intervention", "us-parent-centers"],
    "more": [{"label": "The early intervention program in your state", "href": "local-help.html?category=children"}],
-   "note": "For an eligible child, the steps from referral to a written service plan should take 45 days."
+   "note": "For an eligible child, the steps from referral to a written service plan should take 45 days.",
+   "elsewhere": [{"who": "A mom or parent", "label": "Help when a child learns or grows differently, from Yoga Mom Talk", "href": "https://www.yogamomtalk.com/help.html#kids-differently"}]
   },
   {
    "id": "school",
@@ -59,7 +60,8 @@
    "steps": ["Contact the Parent Center for your state and ask for help with the school plan and with what to do when you disagree with the school.", "To file a discrimination complaint, use the Office for Civil Rights electronic complaint form."],
    "deadline": "The Department’s complaint page does not state the deadline. File soon, and ask the office or a Parent Center how long you have.",
    "records": ["us-parent-centers", "us-ed-ocr-complaint"],
-   "more": [{"label": "Help for a child: programs in your state", "href": "local-help.html?category=children"}]
+   "more": [{"label": "Help for a child: programs in your state", "href": "local-help.html?category=children"}],
+   "elsewhere": [{"who": "A mom or parent", "label": "Help when a child learns or grows differently, from Yoga Mom Talk", "href": "https://www.yogamomtalk.com/help.html#kids-differently"}]
   },
   {
    "id": "health-care",
@@ -159,7 +161,8 @@
    "steps": ["Start with your state Protection and Advocacy agency.", "For an eviction, a benefits problem or family safety, look for a legal aid office.", "Not sure which office fits? The federal DIAL database lists disability organizations in every state and territory."],
    "deadline": null,
    "records": ["us-lsc-legal-aid", "us-dial-database"],
-   "more": [{"label": "Rights and legal help in your state", "href": "local-help.html?category=rights_legal"}, {"label": "Independent living centers", "href": "local-help.html?category=independent_living"}]
+   "more": [{"label": "Rights and legal help in your state", "href": "local-help.html?category=rights_legal"}, {"label": "Independent living centers", "href": "local-help.html?category=independent_living"}],
+   "elsewhere": [{"who": "Arrested, jailed or dealing with a court in Ohio", "label": "Your rights when arrested or jailed in Ohio, from Abuse of Office", "href": "https://abuseofoffice.org/rights.html"}, {"who": "A veteran in jail, prison or court, or their family", "label": "VA help for justice-involved veterans, from the Veteran Resource Guide", "href": "https://guide.vethomeguard.org/justice.html"}, {"who": "Native American, Alaska Native or Indigenous", "label": "Help for Native people with health, housing and legal problems, from Nina's Map", "href": "https://ninas-map.com/help.html"}]
   }
  ]
 }
