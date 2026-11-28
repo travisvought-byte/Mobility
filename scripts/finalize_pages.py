@@ -2,7 +2,7 @@
 """Add canonical and social tags and the visit counter to every page, and write sitemap.xml and robots.txt. Idempotent."""
 import html,json,re
 from pathlib import Path
-from site_parts import URGENT,icon,LANDING,lede,iam,sprite
+from site_parts import icon,LANDING,lede,iam,sprite
 import ads as ADS
 from build_topic_guides import translations
 ROOT=Path(__file__).resolve().parents[1]
@@ -79,10 +79,7 @@ for name in PAGES:
         t=t.replace(place,blk+place,1)
     if name in LUUL_SCRIPT_PAGES:
         t=t.replace('</body>','<!--luulj--><script src="assets/featured-wa.js" defer></script><!--/luulj--></body>',1)
-    # the home page is written by hand; its urgent strip is always the shared one, so the wording cannot drift
     if name=='index.html':
-        assert t.count('<aside class="urgent"')==1,name
-        t=re.sub(r'<aside class="urgent".*?</aside>',lambda m:URGENT,t,count=1,flags=re.S)
         # each need on the home grid gets the same small icon its group carries on the state pages
         t=re.sub(r'<ul class="needgrid" id="needgrid">.*?</ul>',lambda m:needgrid_icons(m.group(0)),t,count=1,flags=re.S)
     if name in ('index.html','mobility-independence.html') and 'assets/site.css' not in t:
@@ -132,6 +129,20 @@ COUNTER=('<!--gc--><script>window.goatcounter={path:function(){return "/mobility
 # Site icon for browser tabs, bookmarks and search results (the 404 page uses root paths; it is served at any depth).
 def icon(pre):return f'<!--icon--><link rel="icon" href="{pre}favicon.svg" type="image/svg+xml"><link rel="icon" href="{pre}favicon.ico" sizes="48x48"><link rel="apple-touch-icon" href="{pre}apple-touch-icon.png"><!--/icon-->'
 AD_LIST=ADS.load();AD_CLIENT=ADS.load_client()
+def crisis_link(name,t,pre):
+    """The footer's one plain link to the crisis and safety lines: the Spanish crisis section on Spanish pages, the
+    country's own crisis group on country pages, the directory's crisis category (for the state, on a state page)
+    elsewhere. The worldwide page has none: each country lists its own lines, and the U.S. directory would not fit."""
+    if name=='world.html':return ''
+    if name in ES_PAGES:
+        href='#ahora-h' if name=='espanol.html' else 'espanol.html#ahora-h'
+        return f' · <a class="crisis-link" href="{href}">Líneas de crisis y seguridad</a>'
+    if name.startswith('countries/'):href='#crisis'
+    else:
+        st=sorted(set(re.findall(r'local-help\.html\?state=([A-Z]{2})',t))) if name in STATE_PAGES else []
+        assert len(st)<=1,(name,st)
+        href=f'{pre}local-help.html?'+(f'state={st[0]}&amp;' if st else '')+'category=crisis'
+    return f' · <a class="crisis-link" href="{href}">Crisis and safety lines</a>'
 RELATED=('<!--related--><p class="related">More free guides: '
          '<a href="https://guide.vethomeguard.org/">Veteran Resource Guide</a> (veterans and their families) · '
          '<a href="https://www.yogamomtalk.com/">Yoga Mom Talk</a> (help for moms and families) · '
@@ -147,9 +158,16 @@ for name in ALL+['404.html']:
         t=t.replace('<nav aria-label="Main">','<nav id="site-nav" aria-label="Main">'+NAVBTN,1)
         t=t.replace('</head>','<!--navjs--><script>document.documentElement.classList.add("navjs")</script><!--/navjs--></head>',1)
         t=t.replace('</body>','<!--navjs--><script src="'+pre+'assets/nav.js" defer></script><!--/navjs--></body>',1)
-    # every page footer links to the privacy page, at the end of its first line (once)
+    # No crisis box on any page (owner direction, November 28, 2026: pages read as ordinary resource guides). The crisis
+    # lines stay in the listings, and every footer carries one plain link to where they are listed (once).
     pre='/' if name=='404.html' else ('../' if name.startswith(SUB) else '')
+    t=re.sub(r' · <a class="crisis-link"[^>]*>[^<]*</a>','',t)
     t=re.sub(r' · <a class="privacy-link"[^>]*>[^<]*</a>','',t)
+    crisis=crisis_link(name,t,pre)
+    if crisis:
+        t,n=re.subn(r'(<footer[^>]*>\s*<p>.*?)(</p>)',lambda m:m.group(1)+crisis+m.group(2),t,count=1,flags=re.S)
+        assert n==1,name+' has no footer line for the crisis lines link'
+    # every page footer links to the privacy page, at the end of its first line (once)
     link=(f' · <a class="privacy-link" href="{pre}privacy.html" hreflang="en">Privacidad (en inglés)</a>' if name in ES_PAGES
           else f' · <a class="privacy-link" href="{pre}privacy.html">Privacy</a>')
     t,n=re.subn(r'(<footer[^>]*>\s*<p>.*?)(</p>)',lambda m:m.group(1)+link+m.group(2),t,count=1,flags=re.S)

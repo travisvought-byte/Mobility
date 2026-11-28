@@ -7,7 +7,7 @@ Every page is generated; do not edit the output by hand. Run via `npm run build`
 import html,json,re
 from pathlib import Path
 from build_mobility_routes import STATES,TERRITORIES
-from site_parts import URGENT,RELAY,ABOUT_LINK,guides,prep_html,tel,icon,LANDING,lede
+from site_parts import RELAY,ABOUT_LINK,guides,prep_html,tel,icon,LANDING,lede
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'states'
 BASE='https://mobilitytalk.org/'
@@ -215,7 +215,6 @@ def state_page(code,name,recs,national):
     gcode=code.lower()
     # Ohio is the guide's home page; there is no oh.html.
     guide_page='?state=OH' if code=='OH' else f'{gcode}.html'
-    urgent='<div class="side-help">'+up(URGENT).replace('local-help.html?category=crisis',f'local-help.html?state={code}&amp;category=crisis')+'</div>'
     fc=first_calls(code,wide)
     calls=(f'<h2 id="first-h">Not sure where to start in {E(place)}?</h2><ul class="statelist firstcalls">'
            +''.join(f'<li><strong>{E(label)}:</strong> {E(nm)}{call} · <a href="#{anchor.replace("_","-")}">{E(CATS[anchor])}</a></li>' for label,anchor,nm,call in fc)+'</ul>') if fc else ''
@@ -235,7 +234,7 @@ def state_page(code,name,recs,national):
       +(extra and '<!--luul-->'+up(extra)+'<!--/luul-->')
       +''.join(secs)+everywhere
       +'<!--mif-->'+MIF+'<!--/mif-->'
-      +f'<section><p>Missing a program or see something out of date? <a href="mailto:travis@vethomeguard.org?subject={E("Correction: "+name)}">Tell us</a> and it will be checked against the program’s own page.</p></section>{urgent}</main>{FOOT}</body></html>')
+      +f'<section><p>Missing a program or see something out of date? <a href="mailto:travis@vethomeguard.org?subject={E("Correction: "+name)}">Tell us</a> and it will be checked against the program’s own page.</p></section></main>{FOOT}</body></html>')
     n=len(mine)
     return path,head(f'Disability and mobility resources in {place}',desc,path)+body,n
 SHOWN=set()  # groups that appear on at least one state or territory page, for the key on the states index
@@ -265,7 +264,7 @@ def index_page(rows,trows):
     return head('Disability and mobility resources by state',desc,'states/')+(f'<header>{NAV}<small>ALL STATES · ALL AGES · ALL DISABILITIES</small><h1>Disability and mobility resources by state</h1>{up(lede(L["intro"],L.get("actions",[])))}</header>'
       f'<main id="main">{mapsec}<section aria-labelledby="st-h"><h2 id="st-h">States and D.C.</h2><ul class="statelist cols" id="state-list">{li(rows)}</ul></section>'
       f'<section aria-labelledby="terr-h"><h2 id="terr-h">U.S. territories</h2><p>Each territory lists its main public disability agencies, plus national lines. Fewer community programs are listed than for the states.</p><ul class="statelist cols" id="territory-list">{li(trows)}</ul></section>{group_key()}<!--mif-->{MIF}<!--/mif-->'
-      f'<div class="side-help">{up(URGENT)}</div></main>{FOOT}</body></html>')
+      f'</main>{FOOT}</body></html>')
 def build():
     recs=DATA['records'];national=[r for i in NATIONAL for r in recs if r['id']==i]
     OUT.mkdir(exist_ok=True)
