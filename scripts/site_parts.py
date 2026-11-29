@@ -148,6 +148,7 @@ SISTER_GUIDES = {
     'https://the-reefer.com/': 'The Reefer',
     'https://earthrules.org/': 'Earth Rules',
     'https://www.findbingo.org/': 'Find Bingo',
+    'https://afromaps.org/': 'Afromaps',
 }
 
 
