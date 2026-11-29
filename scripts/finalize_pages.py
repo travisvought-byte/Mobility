@@ -152,7 +152,8 @@ RELATED=('<!--related--><p class="related">More free guides: '
          '<a href="https://abuseofoffice.org/">Abuse of Office (Ohio)</a> (rights with police, jails and courts) · '
          '<a href="https://the-reefer.com/">The Reefer</a> (cannabis laws and help in every state) · '
          '<a href="https://earthrules.org/">Earth Rules</a> (everyday adult know-how) · '
-         '<a href="https://www.findbingo.org/">Find Bingo</a> (bingo games and senior centers near you)</p><!--/related-->')
+         '<a href="https://www.findbingo.org/">Find Bingo</a> (bingo games and senior centers near you) · '
+         '<a href="https://afromaps.org/">Afromaps</a> (Black communities: organizing, land, funding and help)</p><!--/related-->')
 for name in ALL+['404.html']:
     p=ROOT/name;t=re.sub(r'<!--gc-->.*?<!--/gc-->','',p.read_text(),flags=re.S)
     t=re.sub(r'<!--icon-->.*?<!--/icon-->','',t,flags=re.S)

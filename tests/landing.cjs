@@ -40,7 +40,7 @@ for(const [f,c] of Object.entries(L)){
  assert.match(iam.querySelector('h2').textContent,/I’m here as/);
  const links=[...iam.querySelectorAll('a')];assert.equal(links.length,L['index.html'].iam.length);
  // a chooser link stays on this site, or goes to the sister guide made for that visitor and names it (owner direction, 2026-11-28)
- const SISTERS={'https://guide.vethomeguard.org/':'Veteran Resource Guide','https://www.yogamomtalk.com/':'Yoga Mom Talk','https://ninas-map.com/':'Nina’s Map','https://abuseofoffice.org/':'Abuse of Office','https://the-reefer.com/':'The Reefer','https://earthrules.org/':'Earth Rules','https://www.findbingo.org/':'Find Bingo'};
+ const SISTERS={'https://guide.vethomeguard.org/':'Veteran Resource Guide','https://www.yogamomtalk.com/':'Yoga Mom Talk','https://ninas-map.com/':'Nina’s Map','https://abuseofoffice.org/':'Abuse of Office','https://the-reefer.com/':'The Reefer','https://earthrules.org/':'Earth Rules','https://www.findbingo.org/':'Find Bingo','https://afromaps.org/':'Afromaps'};
  for(const a of links){const href=a.getAttribute('href');
   if(/^https:\/\//.test(href)){const base=Object.keys(SISTERS).find(b=>href.startsWith(b));assert(base,'chooser goes outside only to a sister guide: '+href);
    const g=a.querySelector('.iam-guide');assert(g&&g.textContent.replace(/[()]/g,'').replace(/'/g,'’')===SISTERS[base],'chooser names the sister guide it opens: '+href);continue;}
