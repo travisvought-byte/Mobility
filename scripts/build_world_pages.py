@@ -182,6 +182,17 @@ def fit_desc(lead, items, limit=158, tail='', sep=', '):
     return lead.rstrip(', :') + '.'
 
 
+# Search titles for country pages that Google already shows high for a search but that get no clicks, worded for that
+# search and true to what the page lists. The page heading stays the same. Portugal (November 28, 2026): Search Console
+# showed it at about position 3 for "disability insurance" (407 impressions, 0 clicks, Nov 15-26); the page lists the
+# state disability payment, so the title and description say what the state pays.
+SEARCH_HEAD = {
+    'portugal': ('Disability insurance in Portugal: state benefits',
+                 'Disability insurance in Portugal: the state Social Benefit for Inclusion (PSI) at 60% incapacity or more. '
+                 'Who qualifies, how to apply, free advice.'),
+}
+
+
 def country_page(c):
     place = the(c['name'])
 
@@ -233,7 +244,8 @@ def country_page(c):
             + f'<section><p>Know a national or local service in {E(place)} that should be here, or see something out of date? '
               f'<a href="mailto:{CORRECTIONS}?subject={E("Mobility Talk: " + c["name"])}">Tell us</a> and it will be checked against the program’s own page.</p></section>'
             f'</main>{foot("../")}</body></html>\n')
-    return country_head(c, title, desc) + body
+    head_title, head_desc = SEARCH_HEAD.get(c['slug'], (title, desc))
+    return country_head(c, head_title, head_desc) + body
 
 
 def world_page():
