@@ -22,6 +22,29 @@ STATUS_RANK={'official_source_reviewed':0,'official_search_extract_only':1,'dire
 MIF=(ROOT/'templates/partials/featured-mif.html').read_text().strip()
 LUUL=(ROOT/'templates/partials/featured-luul.html').read_text().strip()
 GUIDE_STATE_OK=True
+# Highlighted local nonprofits (owner direction, November 29, 2026): registered 501(c)(3)s that asked to be shown.
+# data/featured-nonprofits.json is the record; "_how" there holds the rules. Starts empty; nothing shows until confirmed.
+FEATURED_NP=json.loads((ROOT/'data/featured-nonprofits.json').read_text())['entries']
+ASK_URL='https://travisvought.com/grants/featured.html?from=mobility'
+DATE_RE=re.compile(r'^\d{4}-\d{2}-\d{2}$')
+for _r in FEATURED_NP:
+    if len(_r.get('summary') or '')>300 or not str(_r.get('url') or 'https://').startswith('https://') or any(_r.get(k) and not DATE_RE.match(_r[k]) for k in ('irs_checked','confirmed')):
+        raise SystemExit(f'data/featured-nonprofits.json: bad entry {_r.get("name")!r} (summary over 300 characters, non-https url or date not YYYY-MM-DD)')
+def np_ok(r):
+    """Shown only once the EIN was found as a 501(c)(3) on IRS Tax Exempt Organization Search and the organization confirmed."""
+    return r.get('status')=='confirmed' and all(str(r.get(k) or '').strip() for k in ('ein','irs_checked','confirmed'))
+def nonprofits(code,place):
+    """Cards for this state's confirmed entries (state-level and county-level: there are no county pages), then the one-line ask."""
+    rs=sorted((r for r in FEATURED_NP if r.get('state')==code and np_ok(r)),key=lambda r:r['name'].lower())
+    ask=f'<p class="meta" id="highlight-ask">Registered 501(c)(3) doing good work in {E(place)}? <a href="{ASK_URL}">Ask to be highlighted here</a>.</p>'
+    if not rs:return ask
+    def li(r):
+        nm=f'<a href="{E(r["url"])}" rel="noopener" target="_blank">{E(r["name"])}<span class="vh"> (new tab)</span></a>' if r.get('url') else E(r['name'])
+        where=', '.join(x for x in (r.get('city'),(r['county']+' County') if r.get('county') else None) if x)
+        return (f'<li class="card"><h3>{nm}</h3>'+(f'<p class="meta">{E(where)}</p>' if where else '')
+                +(f'<p>{E(r["summary"])}</p>' if r.get('summary') else '')+'<span class="badge">Registered 501(c)(3)</span></li>')
+    return (f'<section aria-labelledby="np-h"><h2 id="np-h">Local nonprofits in {E(place)}</h2>'
+            f'<ul class="grid" role="list" style="list-style:none;padding:0">{"".join(li(r) for r in rs)}</ul>{ask}</section>')
 def slug(name):return re.sub(r'[^a-z0-9]+','-',name.lower()).strip('-')
 def up(s):
     """Rewrite root-relative hrefs in shared chrome so it works from states/."""
@@ -241,6 +264,7 @@ def state_page(code,name,recs,national):
       +(extra and '<!--luul-->'+up(extra)+'<!--/luul-->')
       +''.join(secs)+everywhere
       +'<!--mif-->'+MIF+'<!--/mif-->'
+      +nonprofits(code,place)
       +f'<section><p>Missing a program or see something out of date? <a href="mailto:travis@vethomeguard.org?subject={E("Correction: "+name)}">Tell us</a> and it will be checked against the program’s own page.</p></section></main>{FOOT}</body></html>')
     n=len(mine)
     return path,head(f'Disability and mobility resources in {place}',desc,path)+body,n
