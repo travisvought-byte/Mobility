@@ -1,0 +1,338 @@
+{
+ "note": "Spanish version of data/medicaid-waivers.json (November 30, 2026). The facts, numbers, citations, phone numbers and directory records are the English guide's; build_topic_guides.py stops the build if any differ, and takes each source's address, title and checked date from the English file. Searched November 30, 2026 for Spanish versions of the Medicaid.gov pages: Medicaid.gov does not publish these home and community-based services pages in Spanish (Spanish waiver pages found were state agencies' own, such as California's, and are not the same facts), so every source is the English page, marked as English. Written in Spanish and not yet reviewed by a fluent speaker.",
+ "lang": "es",
+ "translation_of": "medicaid-waivers",
+ "page": "exenciones-medicaid.html",
+ "title": "Exenciones de Medicaid para cuidado en el hogar: quién califica y cómo solicitar",
+ "h1": "Exenciones de Medicaid: cuidado en el hogar en vez de un hogar de ancianos",
+ "description": "Cómo las exenciones de Medicaid pagan cuidado en el hogar y la comunidad: quién califica, qué cubren, las listas de espera y cómo solicitar en su estado.",
+ "eyebrow": "MEDICAID · EXENCIONES HCBS · CUIDADO EN EL HOGAR · CADA ESTADO",
+ "correction_subject": "Página de exenciones de Medicaid (español)",
+ "footer_note": "Esta es información general, no asesoría legal.",
+ "checked_on": "2026-11-30",
+ "checked_label": "30 de noviembre de 2026",
+ "start": "Una exención de Medicaid (en inglés, waiver) puede pagar ayuda en el hogar que Medicaid, de otro modo, pagaría solo en un hogar de ancianos u otra institución. Cada estado administra sus propias exenciones, así que la primera llamada es a la agencia de Medicaid de su estado.",
+ "start_paths": [
+  {
+   "icon": "benefits",
+   "who": "¿No conoce las exenciones?",
+   "text": "Qué son y qué pagan.",
+   "href": "#what"
+  },
+  {
+   "icon": "medical",
+   "who": "¿Quiere saber si califica?",
+   "text": "La regla del nivel de cuidado y las otras opciones de Medicaid.",
+   "href": "#who-qualifies"
+  },
+  {
+   "icon": "clock",
+   "who": "¿Le dijeron que hay una lista de espera?",
+   "text": "Por qué existen las listas y qué está cambiando.",
+   "href": "#waiting-lists"
+  },
+  {
+   "icon": "document",
+   "who": "¿Listo para solicitar?",
+   "text": "A quién llamar y qué preguntar.",
+   "href": "#apply"
+  }
+ ],
+ "sources": {
+  "mcd-1915c": {
+   "publisher": "Centros de Servicios de Medicare y Medicaid, Medicaid.gov",
+   "page_date": "la página no muestra fecha"
+  },
+  "mcd-authorities": {
+   "publisher": "Centros de Servicios de Medicare y Medicaid, Medicaid.gov",
+   "page_date": "la página no muestra fecha"
+  },
+  "mcd-1915i": {
+   "publisher": "Centros de Servicios de Medicare y Medicaid, Medicaid.gov",
+   "page_date": "la página no muestra fecha"
+  },
+  "mcd-selfdir": {
+   "publisher": "Centros de Servicios de Medicare y Medicaid, Medicaid.gov",
+   "page_date": "la página no muestra fecha"
+  },
+  "mcd-access": {
+   "publisher": "Centros de Servicios de Medicare y Medicaid, Medicaid.gov",
+   "page_date": "la página no muestra fecha"
+  },
+  "mcd-1915c11": {
+   "publisher": "Centros de Servicios de Medicare y Medicaid, Medicaid.gov",
+   "page_date": "presentación de capacitación sin fecha visible; el nombre del archivo tiene fecha del 20 de julio de 2026"
+  },
+  "mcd-waiver-list": {
+   "publisher": "Centros de Servicios de Medicare y Medicaid, Medicaid.gov",
+   "page_date": "la página no muestra fecha"
+  },
+  "mcd-help": {
+   "publisher": "Centros de Servicios de Medicare y Medicaid, Medicaid.gov",
+   "page_date": "la página no muestra fecha"
+  }
+ },
+ "sections": [
+  {
+   "id": "what",
+   "title": "Qué es una exención de Medicaid",
+   "icon": "benefits",
+   "lead": "Dentro de reglas federales amplias, los estados pueden crear exenciones de servicios en el hogar y la comunidad (HCBS, por sus siglas en inglés), para que las personas reciban cuidado a largo plazo en su casa o en la comunidad en vez de en una institución.",
+   "lead_src": [
+    "mcd-1915c",
+    "mcd-authorities"
+   ],
+   "points": [
+    {
+     "text": "Una exención le permite al estado dejar de lado algunas de las reglas de Medicaid que rigen el cuidado en instituciones.",
+     "src": [
+      "mcd-authorities"
+     ]
+    },
+    {
+     "text": "Cada exención puede estar dirigida a un grupo en particular, por edad o por diagnóstico, como autismo, epilepsia, parálisis cerebral, lesión cerebral traumática o VIH/SIDA.",
+     "src": [
+      "mcd-1915c"
+     ]
+    },
+    {
+     "text": "Los servicios comunes incluyen manejo de casos, ayuda con las tareas del hogar, asistente de salud en el hogar, cuidado personal, salud diurna para adultos, habilitación diurna y residencial, y cuidado de relevo.",
+     "src": [
+      "mcd-1915c"
+     ]
+    },
+    {
+     "text": "Los estados también pueden ofrecer otros servicios que ayudan a las personas a salir de una institución, o a no tener que entrar, y a vivir en su casa o en la comunidad.",
+     "src": [
+      "mcd-1915c"
+     ]
+    },
+    {
+     "text": "En los servicios autodirigidos, usted o su representante pueden buscar, contratar, capacitar y supervisar a sus propios trabajadores (autoridad de empleador), y pueden decidir cómo se gasta el dinero de Medicaid de un presupuesto (autoridad sobre el presupuesto).",
+     "src": [
+      "mcd-selfdir"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "who-qualifies",
+   "title": "Quién califica",
+   "icon": "medical",
+   "lead": "Para recibir servicios por medio de una exención 1915(c), usted debe necesitar un nivel de cuidado que cumpla las reglas de su estado para el cuidado en una institución, como un hogar de ancianos.",
+   "lead_src": [
+    "mcd-1915c"
+   ],
+   "points": [
+    {
+     "text": "También tiene que ser elegible para Medicaid en su estado y pertenecer al grupo al que sirve la exención.",
+     "src": [
+      "mcd-1915c",
+      "mcd-help"
+     ]
+    },
+    {
+     "text": "Los estados también pueden ofrecer servicios en el hogar y la comunidad por medio de su plan regular de Medicaid, llamado 1915(i). Las personas deben cumplir criterios que el estado fija según la necesidad, y el estado puede ofrecerlo a personas mayores o con discapacidades que tienen necesidades y factores de riesgo específicos.",
+     "src": [
+      "mcd-1915i"
+     ]
+    },
+    {
+     "text": "Otras opciones de Medicaid para el cuidado en el hogar son Community First Choice (1915(k)) y los servicios de asistencia personal autodirigidos (1915(j)). Pregunte en su estado cuáles tiene.",
+     "src": [
+      "mcd-authorities"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "waiting-lists",
+   "title": "Listas de espera",
+   "icon": "clock",
+   "lead": "Cada estado decide cuántas personas, como máximo, atenderá una exención. Cuando una exención está llena, las personas que solicitan después pueden tener que esperar.",
+   "lead_src": [
+    "mcd-1915c"
+   ],
+   "points": [
+    {
+     "text": "Las reglas federales ahora exigen que los estados informen sobre las listas de espera de sus programas de exención y sobre qué tan pronto empiezan ciertos servicios en el hogar y la comunidad.",
+     "src": [
+      "mcd-access"
+     ]
+    },
+    {
+     "text": "Un nuevo tipo de exención, bajo la Sección 1915(c)(11), no exigirá un nivel de cuidado de institución. CMS puede empezar a aprobar estas exenciones el 1 de julio de 2028.",
+     "src": [
+      "mcd-1915c11"
+     ]
+    },
+    {
+     "text": "CMS menciona a las personas con discapacidades intelectuales y del desarrollo que están en listas de espera, y cuyas necesidades no llegan a un nivel de cuidado de institución, entre las que podrían recibir servicios con las nuevas exenciones.",
+     "src": [
+      "mcd-1915c11"
+     ]
+    },
+    {
+     "text": "Un estado que use la nueva exención debe demostrar que no aumentará de forma importante la espera promedio de las personas que sí necesitan un nivel de cuidado de institución.",
+     "src": [
+      "mcd-1915c11"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "apply",
+   "title": "Cómo solicitar",
+   "icon": "document",
+   "lead": "Usted solicita por medio de la agencia de Medicaid de su estado.",
+   "lead_src": [
+    "mcd-help"
+   ],
+   "steps_title": "Pasos para pedir servicios de una exención",
+   "steps": [
+    {
+     "text": "Busque la agencia de Medicaid de su estado en Medicaid.gov, que muestra los contactos de cada estado y sus páginas de elegibilidad e inscripción.",
+     "src": [
+      "mcd-help"
+     ]
+    },
+    {
+     "text": "Pregunte qué exenciones o programas de servicios en el hogar y la comunidad corresponden a su edad y a su discapacidad.",
+     "src": [
+      "mcd-1915c",
+      "mcd-authorities"
+     ]
+    },
+    {
+     "text": "Pida una evaluación del nivel de cuidado que usted necesita.",
+     "src": [
+      "mcd-1915c"
+     ]
+    },
+    {
+     "text": "Pregunte si la exención está llena y, si lo está, cómo entrar en la lista de espera.",
+     "src": [
+      "mcd-1915c"
+     ]
+    }
+   ],
+   "points": [
+    {
+     "text": "En la lista de exenciones estatales de Medicaid.gov (State Waivers List) puede buscar y ordenar por estado, y filtrar las exenciones 1915(c), para ver lo que su estado tiene aprobado.",
+     "src": [
+      "mcd-waiver-list"
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "id": "state-medicaid-card",
+     "name": "Busque la agencia de Medicaid de su estado",
+     "org": "Medicaid.gov",
+     "text": "Elija su estado para ver los contactos de la agencia y sus páginas de elegibilidad e inscripción.",
+     "next": "Llame y pregunte para qué exenciones de servicios en el hogar y la comunidad podría calificar, y si hay que esperar.",
+     "links": [
+      {
+       "label": "Dónde recibir ayuda con Medicaid, por estado",
+       "href": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+       "lang": "en"
+      }
+     ],
+     "src": [
+      "mcd-help"
+     ]
+    },
+    {
+     "id": "waiver-list-card",
+     "name": "Lista de exenciones estatales",
+     "org": "Medicaid.gov",
+     "text": "Todas las exenciones estatales, actuales y pasadas, que muestra Medicaid.gov, con filtros para la autoridad 1915(c) y el estado de aprobación.",
+     "next": "Ordene por estado y filtre por 1915(c) para ver las exenciones de servicios en el hogar y la comunidad de su estado.",
+     "links": [
+      {
+       "label": "Lista de exenciones estatales en Medicaid.gov",
+       "href": "https://www.medicaid.gov/medicaid/section-1115-demo/demonstration-and-waiver-list",
+       "lang": "en"
+      }
+     ],
+     "src": [
+      "mcd-waiver-list"
+     ]
+    }
+   ],
+   "after": "<p class=\"meta\">La agencia de Medicaid de su estado, el centro de recursos para personas mayores y con discapacidades y la orientación gratuita sobre beneficios aparecen en <a href=\"states/index.html\" hreflang=\"en\">la página de su estado</a> (en inglés) y en <a href=\"local-help.html?category=benefits\" hreflang=\"en\">beneficios y cobertura de salud</a> (en inglés), en el directorio. ¿Vive en Puerto Rico? Vea <a href=\"discapacidad-puerto-rico.html#benefits\">la ayuda en Puerto Rico, en español</a>. Si Medicaid le dice que no, <a href=\"know-your-rights.html#benefit-denials\" hreflang=\"en\">Know your rights</a> (en inglés) dice quién le puede ayudar a apelar.</p><p>Veteranos y sus familias: nuestra guía hermana, la <a href=\"https://guide.vethomeguard.org/\" hreflang=\"en\">Veteran Resource Guide</a> (en inglés), reúne la ayuda del VA y la ayuda estatal para veteranos en cada estado. Personas indígenas, nativas americanas y nativas de Alaska: <a href=\"https://ninas-map.com/help.html\" hreflang=\"en\">Nina’s Map</a> (en inglés) reúne ayuda para personas indígenas con problemas de salud, vivienda y asuntos legales.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "¿Qué es una exención de Medicaid?",
+   "a": "Una exención de servicios en el hogar y la comunidad le permite a un estado pagar cuidado a largo plazo en la casa o en la comunidad, como cuidado personal, ayuda con las tareas del hogar, salud diurna para adultos y cuidado de relevo, para personas que de otro modo necesitarían cuidado en una institución.",
+   "src": [
+    "mcd-1915c"
+   ]
+  },
+  {
+   "q": "¿Quién califica para una exención de Medicaid?",
+   "a": "Usted debe ser elegible para Medicaid, pertenecer al grupo al que sirve la exención y necesitar un nivel de cuidado que cumpla las reglas de su estado para el cuidado en una institución.",
+   "src": [
+    "mcd-1915c"
+   ]
+  },
+  {
+   "q": "¿Por qué hay listas de espera para las exenciones de Medicaid?",
+   "a": "Cada estado decide cuántas personas, como máximo, atenderá una exención. Cuando está llena, las personas que solicitan después pueden tener que esperar. Las reglas federales ahora exigen que los estados informen sobre sus listas de espera.",
+   "src": [
+    "mcd-1915c",
+    "mcd-access"
+   ]
+  },
+  {
+   "q": "¿Puedo contratar a un familiar por medio de una exención de Medicaid?",
+   "a": "En los servicios autodirigidos usted puede buscar, contratar, capacitar y supervisar a sus propios trabajadores. Si se le puede pagar a un familiar depende del programa de su estado, así que pregúntele a la agencia de Medicaid de su estado.",
+   "src": [
+    "mcd-selfdir"
+   ]
+  },
+  {
+   "q": "¿Cómo solicito una exención de Medicaid?",
+   "a": "Comuníquese con la agencia de Medicaid de su estado, que Medicaid.gov muestra por estado. Pregunte qué exenciones le corresponden, pida una evaluación del nivel de cuidado y pregunte si hay lista de espera.",
+   "src": [
+    "mcd-help",
+    "mcd-1915c"
+   ]
+  }
+ ],
+ "related": [
+  {
+   "icon": "daily_living",
+   "href": "cuidador-familiar-pagado.html",
+   "label": "Recibir pago por cuidar a un familiar",
+   "text": "cuidado autodirigido, cuidado familiar estructurado y el estipendio del VA"
+  },
+  {
+   "icon": "ramps_home",
+   "href": "modificaciones-hogar.html",
+   "label": "Ayuda para pagar modificaciones del hogar",
+   "text": "incluso lo que pagan las exenciones para rampas y baños"
+  },
+  {
+   "icon": "benefits",
+   "href": "cuentas-able.html",
+   "label": "Cuentas ABLE",
+   "text": "ahorre dinero sin perder el SSI ni Medicaid"
+  },
+  {
+   "icon": "benefits",
+   "href": "incapacidad-seguro-social.html",
+   "label": "Beneficios por incapacidad del Seguro Social",
+   "text": "si recibe SSI, también puede recibir Medicaid"
+  },
+  {
+   "icon": "benefits",
+   "href": "local-help.html?category=benefits",
+   "label": "Beneficios y cobertura de salud en su estado",
+   "text": "la agencia de Medicaid de su estado y orientación gratuita sobre beneficios",
+   "lang": "en"
+  }
+ ]
+}

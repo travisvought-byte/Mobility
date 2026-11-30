@@ -51,15 +51,19 @@ def up(s):
     return re.sub(r'(href|src)="(?!https?:|mailto:|tel:|sms:|#|\.\./)([^"]*)"',lambda m:f'{m.group(1)}="../{m.group(2) if m.group(2) not in ("./","") else ""}"',s)
 NAV=up('<nav aria-label="Main"><a href="./">Home</a><a href="mobility-rights.html">Find your next step</a><a href="local-help.html">Local help &amp; programs</a><a href="states/index.html" aria-current="page">All states</a><a href="world.html">Worldwide</a><a href="know-your-rights.html">Know your rights</a><a href="ramps-home-access.html">Ramps &amp; home access</a><a href="disability-advocacy.html">Advocacy</a><a href="mobility-independence.html">Repair &amp; adapt</a><a href="partner.html">Partner with us</a><a href="espanol.html" lang="es" hreflang="es">Español</a></nav>')
 FOOT=up('<footer><p>Created and maintained by <a href="https://travisvought.com/">Travis Vought</a>. <a href="mailto:travis@vethomeguard.org">Corrections</a> · <a href="./">Home</a> · <a href="partner.html">Partner with us</a> · '+ABOUT_LINK+'</p><p>Program details come from the programs’ own published pages, each with the date it was checked. This is general information, not legal or medical advice, and it does not decide eligibility. Nothing you choose here is saved or sent.</p></footer>')
-def head(title,desc,path):
+# A state page with a Spanish version (November 30, 2026): Puerto Rico, built by build_puerto_rico_es.py from the same records.
+# The two pages carry hreflang alternates both ways (English is the default) and a link to each other.
+ES_VERSION={'PR':'discapacidad-puerto-rico.html'}
+def head(title,desc,path,es=None):
     url=BASE+path
+    alt=(f'<link rel="alternate" hreflang="en" href="{url}"><link rel="alternate" hreflang="es" href="{BASE}{es}"><link rel="alternate" hreflang="x-default" href="{url}">' if es else '')
     ld={'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'Mobility Talk','item':BASE},{'@type':'ListItem','position':2,'name':'All states','item':BASE+'states/'}]+([{'@type':'ListItem','position':3,'name':title.split(' | ')[0],'item':url}] if path!='states/' else [])}
     LD=json.dumps(ld).replace('<','\\u003c')
     return ('<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">\n'
       f'<title>{E(title)} | Mobility Talk</title><meta name="description" content="{E(desc)}">'
       '<link rel="stylesheet" href="../assets/site.css">'
       f'<link rel="canonical" href="{url}"><meta property="og:type" content="website"><meta property="og:site_name" content="Mobility Talk">'
-      f'<meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{BASE}assets/social-card.png"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#183449">'
+      f'<meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{BASE}assets/social-card.png"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#183449">{alt}'
       f'<script type="application/ld+json">{LD}</script></head>\n'
       '<body><a class="skip" href="#main">Skip to main content</a>\n')
 LINK_LABEL={'official':'Official page','gov':'Government page','directory':'Directory listing','news':'News article','rule':'Rule text','social':'Facebook page','source':'Source page'}
@@ -264,7 +268,8 @@ def state_page(code,name,recs,national):
           +'</p>')
         everywhere=f'<section class="panel"><h2>Available in every state</h2><p>These national lines help wherever you live, including {E(name)}.</p><ul class="statelist">{nat}</ul>'+CARE+'</section>'
     lede=state_lede(code,name,place,wide,local)
-    body=(f'<header>{NAV}<small>{E(name.upper())} · ALL AGES · ALL DISABILITIES</small><h1>Disability and mobility resources in {E(place)}</h1><p class="lede">{E(lede)}</p></header>\n'
+    body=(f'<header>{NAV}<small>{E(name.upper())} · ALL AGES · ALL DISABILITIES</small><h1>Disability and mobility resources in {E(place)}</h1><p class="lede">{E(lede)}</p>'
+      +(f'<p class="meta lang-switch"><a href="../{ES_VERSION[code]}" lang="es" hreflang="es">Lea esta página en español</a></p>' if code in ES_VERSION else '')+'</header>\n'
       f'<main id="main"><nav class="toc tiles" aria-label="What do you need? Jump to a group of programs">{toc}</nav>'
       +(f'<section class="panel" aria-labelledby="first-h">' if calls else '<section class="panel">')+f'{calls}{actions}{RELAY}</section>'
       # Washington's featured nonprofit sits right after the first calls, not at the foot of the page (owner, November 27, 2026)
@@ -274,7 +279,7 @@ def state_page(code,name,recs,national):
       +nonprofits(code,place)
       +f'<section><p>Missing a program or see something out of date? <a href="mailto:travis@vethomeguard.org?subject={E("Correction: "+name)}">Tell us</a> and it will be checked against the program’s own page.</p></section></main>{FOOT}</body></html>')
     n=len(mine)
-    return path,head(f'Disability and mobility resources in {place}',desc,path)+body,n
+    return path,head(f'Disability and mobility resources in {place}',desc,path,ES_VERSION.get(code))+body,n
 SHOWN=set()  # groups that appear on at least one state or territory page, for the key on the states index
 CARE='<p class="meta" id="caregiver-link">Caring for a family member or a veteran? <a href="../caregiver-respite.html">Caregiver and respite help</a>: finding a break, VA caregiver programs, Medicaid home care and paid family care. <a href="../paid-family-caregiver.html">Getting paid to care for a family member</a>: Medicaid, the VA stipend, leave and taxes.</p>'
 def tile_map():

@@ -1,0 +1,110 @@
+{
+ "note": "Spanish version of data/paratransit.json (November 30, 2026). The facts, numbers, citations, phone numbers and directory records are the English guide's; build_topic_guides.py stops the build if any differ, and takes each source's address, title and checked date from the English file. Searched November 30, 2026 for Spanish versions of the Federal Transit Administration pages: FTA does not publish its ADA question-and-answer page, paratransit training slides, origin-to-destination guidance or complaint page in Spanish (Spanish paratransit material found came from ADA centers, disability rights groups and city transit agencies), so every source is the English page, marked as English. Written in Spanish and not yet reviewed by a fluent speaker.",
+ "lang": "es",
+ "translation_of": "paratransit",
+ "page": "paratransito.html",
+ "title": "Paratránsito de la ADA: sus derechos, quién califica y cómo solicitarlo",
+ "h1": "Paratránsito de la ADA: transporte cuando no puede usar el autobús o el tren",
+ "description": "El paratránsito de la ADA: quién califica, cómo solicitar, la regla de los 21 días, tarifas de hasta el doble del pasaje, un asistente gratis y cómo quejarse.",
+ "eyebrow": "PARATRÁNSITO · VIAJES DE LA ADA · ELEGIBILIDAD · TARIFAS · QUEJAS",
+ "correction_subject": "Página de paratránsito (español)",
+ "footer_note": "Esta es información general, no asesoría legal.",
+ "checked_on": "2026-11-30",
+ "checked_label": "30 de noviembre de 2026",
+ "start": "El paratránsito de la ADA es el servicio de transporte que funciona junto a los autobuses (guaguas) y los trenes de una agencia de transporte público, para las personas cuya discapacidad no les permite usar esas rutas. Usted lo solicita a su agencia local de transporte.",
+ "start_paths": [
+  {"icon": "transportation", "who": "¿Qué servicio voy a recibir?", "text": "Lo que el paratránsito debe ofrecer.", "href": "#what"},
+  {"icon": "yes", "who": "¿Califico?", "text": "Depende de si usted puede usar el autobús o el tren, no de un diagnóstico.", "href": "#who-qualifies"},
+  {"icon": "document", "who": "¿Listo para solicitar?", "text": "Los pasos, la regla de los 21 días y las apelaciones.", "href": "#apply"},
+  {"icon": "rights_legal", "who": "¿Tiene problemas con el servicio?", "text": "Quéjese a la agencia de transporte y luego a la FTA.", "href": "#complaints"}
+ ],
+ "sources": {
+  "fta-faq": {"publisher": "Administración Federal de Tránsito (FTA), Oficina de Derechos Civiles", "page_date": "página actualizada por última vez el 21 de agosto de 2015"},
+  "fta-circular": {"publisher": "Administración Federal de Tránsito (FTA), Oficina de Derechos Civiles", "page_date": "con fecha del 3 de febrero de 2016"},
+  "fta-o2d": {"publisher": "Administración Federal de Tránsito (FTA), Oficina de Derechos Civiles", "page_date": "guía con fecha del 1 de septiembre de 2005; página actualizada por última vez el 1 de septiembre de 2015"},
+  "fta-complaint": {"publisher": "Administración Federal de Tránsito (FTA), Oficina de Derechos Civiles", "page_date": "página actualizada por última vez el 2 de julio de 2026"}
+ },
+ "sections": [
+  {
+   "id": "what",
+   "title": "Lo que el paratránsito de la ADA debe ofrecer",
+   "icon": "transportation",
+   "lead": "El paratránsito de la ADA debe ser comparable al sistema de autobuses o trenes de ruta fija, y un viaje debe tardar más o menos lo mismo que el mismo viaje en la ruta fija.",
+   "lead_src": ["fta-faq"],
+   "points": [
+    {"text": "Debe cubrir los viajes que empiezan y terminan a tres cuartos de milla, o menos, a cada lado de una ruta fija.", "src": ["fta-faq"]},
+    {"text": "Es un servicio de origen a destino: lo lleva desde donde sale hasta donde va. Donde el servicio básico es de acera a acera, es posible que el proveedor tenga que ayudarle más allá de la acera, según cada caso.", "src": ["fta-o2d"]},
+    {"text": "Puede reservar un viaje el día antes. La agencia puede negociar la hora de recogido, pero solo dentro de una hora de la hora que usted pidió.", "src": ["fta-circular", "fta-faq"]},
+    {"text": "La agencia no puede limitar los viajes según el motivo del viaje.", "src": ["fta-circular"]},
+    {"text": "No puede manejar el servicio de una manera que lo limite de forma importante, por ejemplo, negando viajes con frecuencia o con listas de espera.", "src": ["fta-circular"]}
+   ]
+  },
+  {
+   "id": "who-qualifies",
+   "title": "Quién califica",
+   "icon": "yes",
+   "lead": "Tener una discapacidad, por sí solo, no lo hace elegible. Lo que importa es si su discapacidad no le permite usar el sistema de ruta fija.",
+   "lead_src": ["fta-faq"],
+   "points": [
+    {"text": "La elegibilidad puede ser incondicional, condicional (para algunos viajes) o temporal.", "src": ["fta-circular"]},
+    {"text": "¿Va de visita a otra zona? La agencia de transporte de allí debe dar servicio a los visitantes que demuestren que son elegibles para el paratránsito de la ADA donde viven. No tiene que dar servicio a un visitante por más de 21 días en un período de 365 días.", "src": ["fta-faq"]}
+   ]
+  },
+  {
+   "id": "apply",
+   "title": "Cómo solicitar y cómo apelar",
+   "icon": "document",
+   "lead": "Solicite a la agencia de transporte que opera los autobuses o los trenes donde usted vive.",
+   "lead_src": ["fta-faq"],
+   "steps_title": "De la solicitud a la decisión",
+   "steps": [
+    {"text": "Pida a su agencia de transporte la solicitud de paratránsito de la ADA. Si le pide que vaya a una evaluación, no le pueden cobrar el viaje de ida y vuelta.", "src": ["fta-faq"]},
+    {"text": "La agencia debe decidir dentro de los 21 días después de recibir su solicitud completa. Si no ha decidido, debe tratarlo como elegible desde el día 22 hasta que decida.", "src": ["fta-circular"]},
+    {"text": "Una negación, o la elegibilidad para solo algunos viajes, debe venir con las razones específicas y con la forma de apelar.", "src": ["fta-circular"]},
+    {"text": "Tiene 60 días para pedir una apelación. Tiene derecho a que lo escuchen en persona, y la agencia no puede exigir que la apelación sea por escrito.", "src": ["fta-circular", "fta-faq"]},
+    {"text": "Si la apelación no se decide dentro de los 30 días, a usted se le trata como elegible hasta que se decida.", "src": ["fta-circular"]}
+   ],
+   "after": "<p class=\"meta\">El paratránsito y otros servicios de transporte cerca de usted, con números de teléfono: <a href=\"local-help.html?category=transportation\" hreflang=\"en\">transporte en el directorio</a> (en inglés), o el grupo de transporte en <a href=\"states/index.html\" hreflang=\"en\">la página de su estado</a> (en inglés). En Puerto Rico, el paratránsito de la AMA (Llame y Viaje), de Caguas y de Carolina aparece en <a href=\"discapacidad-puerto-rico.html#transportation\">la página de Puerto Rico en español</a>. ¿Va más lejos? <a href=\"accessible-travel.html\" hreflang=\"en\">Amtrak, autobuses entre ciudades y viajes en avión</a> (en inglés).</p>"
+  },
+  {
+   "id": "fares",
+   "title": "Tarifas y quién puede viajar con usted",
+   "icon": "chart",
+   "lead": "La tarifa no puede ser más del doble del pasaje completo de un viaje de distancia parecida en la ruta fija.",
+   "lead_src": ["fta-faq"],
+   "points": [
+    {"text": "Un asistente de cuidado personal viaja gratis.", "src": ["fta-faq", "fta-circular"]},
+    {"text": "La agencia puede preguntarle si viaja con un asistente de cuidado personal, pero no puede exigirle que lleve uno.", "src": ["fta-faq"]},
+    {"text": "Un acompañante paga la misma tarifa que usted.", "src": ["fta-circular"]}
+   ]
+  },
+  {
+   "id": "complaints",
+   "title": "Si tiene problemas",
+   "icon": "rights_legal",
+   "lead": "Quéjese primero a su agencia de transporte: bajo la ADA, debe tener un proceso local de quejas.",
+   "lead_src": ["fta-complaint"],
+   "points": [
+    {"text": "Si la agencia no lo resuelve, presente una queja ante la Oficina de Derechos Civiles de la Administración Federal de Tránsito dentro de los 180 días del problema, en línea o en letra grande u otro formato.", "src": ["fta-complaint", "fta-faq"]}
+   ],
+   "cards": [
+    {"id": "fta-ocr-card", "name": "Oficina de Derechos Civiles de la FTA", "org": "Administración Federal de Tránsito", "text": "Recibe quejas de que una agencia de transporte público, incluso su servicio de paratránsito, no cumple con la ADA.", "next": "Anote las fechas, las horas de los viajes y con quién habló, y presente la queja dentro de los 180 días.", "record": "us-ada-paratransit-rights", "phone": "888-446-4511", "phone_on_source": "(888) 446-4511", "phone_label": "Línea gratuita de derechos civiles de la FTA. Si es sordo, tiene dificultad para oír o una discapacidad del habla, marque 711", "phone_src": "fta-complaint", "links": [{"label": "Presentar una queja ante la FTA", "href": "https://www.transit.dot.gov/regulations-and-guidance/civil-rights-ada/file-complaint-fta", "lang": "en"}, {"label": "Preguntas y respuestas de la FTA sobre la ADA", "href": "https://www.transit.dot.gov/regulations-and-guidance/civil-rights-ada/frequently-asked-questions", "lang": "en"}], "src": ["fta-complaint"]}
+   ],
+   "after": "<p class=\"meta\">La ayuda legal gratuita y la agencia de Protección y Defensa de su estado aparecen en <a href=\"states/index.html\" hreflang=\"en\">la página de su estado</a> (en inglés). Los pasos sobre <a href=\"know-your-rights.html#transit\" hreflang=\"en\">autobuses, trenes y paratránsito</a> (en inglés), en Know your rights, dicen a quién llamar.</p><p>Veteranos y sus familias: nuestra guía hermana, la <a href=\"https://guide.vethomeguard.org/\" hreflang=\"en\">Veteran Resource Guide</a> (en inglés), reúne la ayuda del VA y la ayuda estatal para veteranos en cada estado.</p>"
+  }
+ ],
+ "faq": [
+  {"q": "¿Quién califica para el paratránsito de la ADA?", "a": "Tener una discapacidad, por sí solo, no lo hace elegible. La agencia de transporte mira si su discapacidad no le permite usar el sistema de autobuses o trenes de ruta fija.", "src": ["fta-faq"]},
+  {"q": "¿Cuánto tiempo tiene la agencia de transporte para decidir mi solicitud de paratránsito?", "a": "21 días desde que recibe su solicitud completa. Si no ha decidido para entonces, debe tratarlo como elegible desde el día 22 hasta que decida.", "src": ["fta-circular"]},
+  {"q": "¿Cuánto puede costar el paratránsito de la ADA?", "a": "No más del doble del pasaje completo de la ruta fija para un viaje de distancia parecida. Un asistente de cuidado personal viaja gratis.", "src": ["fta-faq"]},
+  {"q": "¿Puedo usar el paratránsito cuando visito otra ciudad?", "a": "Sí. La agencia de transporte de allí debe dar servicio a los visitantes que demuestren que son elegibles para el paratránsito de la ADA donde viven, aunque no tiene que hacerlo por más de 21 días en un período de 365 días.", "src": ["fta-faq"]},
+  {"q": "¿Dónde me quejo del paratránsito?", "a": "Primero a su agencia de transporte. Si eso no lo resuelve, presente una queja ante la Oficina de Derechos Civiles de la Administración Federal de Tránsito dentro de los 180 días.", "src": ["fta-complaint"]}
+ ],
+ "related": [
+  {"icon": "transportation", "href": "local-help.html?category=transportation", "label": "Transporte en su estado", "text": "paratránsito, transporte por llamada y viajes de Medicaid", "lang": "en"},
+  {"icon": "plane", "href": "accessible-travel.html", "label": "Viajes accesibles", "text": "Amtrak, autobuses entre ciudades y volar con silla de ruedas", "lang": "en"},
+  {"icon": "transportation", "href": "vehiculos-adaptados.html", "label": "Ayuda para pagar un vehículo adaptado", "text": "vans, controles manuales y elevadores"},
+  {"icon": "transportation", "href": "estacionamiento-discapacidad.html", "label": "Estacionamiento para personas con discapacidades", "text": "rótulos y tablillas en cada estado"},
+  {"icon": "rights_legal", "href": "know-your-rights.html#transit", "label": "Know your rights: autobuses, trenes y paratránsito", "text": "quién atiende una queja", "lang": "en"}
+ ]
+}

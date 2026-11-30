@@ -165,9 +165,10 @@ assert(doc('disability-housing.html').querySelector('#related a[href="disability
 // and its checked date (and the agency's Spanish page where listed), and links to English pages marked as English.
 const T={'vehiculos-adaptados':'accessible-vehicles','equipo-medico-gratis':'free-medical-equipment','incapacidad-seguro-social':'social-security-disability',
  'cuidador-familiar-pagado':'paid-family-caregiver','modificaciones-hogar':'home-modifications','vivienda-discapacidad':'disability-housing','empleo-discapacidad':'disability-jobs',
- 'estacionamiento-discapacidad':'disability-parking'};
+ 'estacionamiento-discapacidad':'disability-parking','exenciones-medicaid':'medicaid-waivers','educacion-especial':'special-education','cuentas-able':'able-accounts',
+ 'paratransito':'paratransit','votar-discapacidad':'voting-disability'};
 const hubLinks=[...doc('espanol.html').querySelectorAll('#guias-h ~ ul a')].map(a=>a.getAttribute('href'));
-const SPANISH=new Set(['espanol.html',...Object.keys(T).map(s=>s+'.html')]);
+const SPANISH=new Set(['espanol.html','discapacidad-puerto-rico.html',...Object.keys(T).map(s=>s+'.html')]);
 for(const [es,en] of Object.entries(T)){
  const F=es+'.html',EN=en+'.html',data=JSON.parse(fs.readFileSync('data/'+es+'.json','utf8')),endata=JSON.parse(fs.readFileSync('data/'+en+'.json','utf8')),html=fs.readFileSync(F,'utf8');
  const want=[['en','https://mobilitytalk.org/'+EN],['es','https://mobilitytalk.org/'+F],['x-default','https://mobilitytalk.org/'+EN]];

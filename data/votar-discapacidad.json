@@ -1,0 +1,402 @@
+{
+ "note": "Spanish version of data/voting-disability.json (November 30, 2026). The facts, numbers, citations, phone numbers and directory records are the English guide's; build_topic_guides.py stops the build if any differ, and takes each source's address, title and checked date from the English file. Checked November 30, 2026: the Justice Department's Spanish guide to federal voting laws (Conozca su derecho al voto), which has a chapter on voters with disabilities, is listed as a related Spanish page for the ADA.gov source, and the Election Assistance Commission's Spanish voter questions (Preguntas electorales más frecuentes), with a section on voting with a disability, as a related Spanish page for the EAC rights source. Vote.gov's disability page and the EAC state list had no Spanish version found. Written in Spanish and not yet reviewed by a fluent speaker.",
+ "lang": "es",
+ "translation_of": "voting-disability",
+ "page": "votar-discapacidad.html",
+ "title": "Votar con una discapacidad: votación accesible, ayuda para votar y voto por correo",
+ "h1": "Votar con una discapacidad: sus derechos y sus opciones",
+ "description": "Sus derechos como votante con discapacidad: lugares de votación accesibles, llevar a alguien que le ayude, votar desde el carro, votar por correo y quejas.",
+ "eyebrow": "VOTAR · PAPELETAS ACCESIBLES · AYUDA PARA VOTAR · VOTO POR CORREO",
+ "correction_subject": "Página de votar con una discapacidad (español)",
+ "footer_note": "Esta es información general, no asesoría legal.",
+ "checked_on": "2026-11-30",
+ "checked_label": "30 de noviembre de 2026",
+ "start": "La ley federal protege su derecho a votar en privado y por su cuenta, en persona o por correo. Dígale a su oficina electoral lo que necesita antes del día de las elecciones.",
+ "start_paths": [
+  {
+   "icon": "ballot",
+   "who": "¿Va a votar en persona?",
+   "text": "Lo que debe tener todo lugar de votación.",
+   "href": "#rights"
+  },
+  {
+   "icon": "independent_living",
+   "who": "¿Necesita que alguien le ayude a votar?",
+   "text": "A quién puede llevar y a quién no.",
+   "href": "#help"
+  },
+  {
+   "icon": "document",
+   "who": "¿Va a votar por correo?",
+   "text": "Papeletas accesibles y otras formas de devolverlas.",
+   "href": "#by-mail"
+  },
+  {
+   "icon": "rights_legal",
+   "who": "¿No lo dejaron votar o tuvo un problema?",
+   "text": "A quién llamar.",
+   "href": "#problems"
+  }
+ ],
+ "sources": {
+  "vote-gov": {
+   "publisher": "Vote.gov",
+   "page_date": "la página no muestra fecha"
+  },
+  "ada-voting": {
+   "publisher": "Departamento de Justicia de EE. UU., División de Derechos Civiles (ADA.gov)",
+   "page_date": "con fecha del 18 de abril de 2024",
+   "es": {
+    "url": "https://www.justice.gov/crt/media/1249591/dl",
+    "title": "Conozca su derecho al voto: su guía a las leyes federales sobre el derecho al voto",
+    "page_date": "el documento no muestra fecha",
+    "related": true
+   }
+  },
+  "eac-rights": {
+   "publisher": "Comisión de Asistencia Electoral de EE. UU. (EAC)",
+   "page_date": "con fecha del 23 de diciembre de 2025",
+   "es": {
+    "url": "https://www.eac.gov/sites/default/files/2024-01/Voter_FAQs_SPA.pdf",
+    "title": "Preguntas electorales más frecuentes",
+    "page_date": "el documento no muestra fecha; la dirección del archivo indica enero de 2024",
+    "related": true
+   }
+  },
+  "eac-states": {
+   "publisher": "Comisión de Asistencia Electoral de EE. UU. (EAC)",
+   "page_date": "con fecha del 23 de diciembre de 2025"
+  }
+ },
+ "sections": [
+  {
+   "id": "rights",
+   "title": "Sus derechos en el lugar de votación",
+   "icon": "ballot",
+   "lead": "Los votantes con discapacidades tienen derecho a votar en privado y por su cuenta, en un lugar de votación accesible con máquinas de votación para votantes con discapacidades.",
+   "lead_src": [
+    "eac-rights"
+   ],
+   "points": [
+    {
+     "text": "En las elecciones federales, todo lugar de votación debe tener al menos un sistema de votación accesible para personas con discapacidades, según la Ley Ayude a América a Votar (Help America Vote Act).",
+     "src": [
+      "ada-voting"
+     ]
+    },
+    {
+     "text": "Los lugares de votación deben ser accesibles por dentro y por fuera, incluso con entradas y puertas de al menos 32 pulgadas de ancho.",
+     "src": [
+      "vote-gov"
+     ]
+    },
+    {
+     "text": "Los trabajadores electorales pueden ayudarle a usar la máquina de votación accesible.",
+     "src": [
+      "vote-gov",
+      "eac-rights"
+     ]
+    },
+    {
+     "text": "La ADA exige que los gobiernos estatales y locales den a las personas con discapacidades una oportunidad plena e igual de votar, desde inscribirse hasta emitir el voto, incluso en los sitios web electorales.",
+     "src": [
+      "ada-voting"
+     ]
+    },
+    {
+     "text": "Un estado no puede impedir que las personas con discapacidades intelectuales o de salud mental se inscriban o voten solo por su discapacidad o porque están bajo tutela.",
+     "src": [
+      "ada-voting"
+     ]
+    },
+    {
+     "text": "Si no aparece en la lista de votantes de su lugar de votación, pida una papeleta provisional.",
+     "src": [
+      "eac-rights"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "help",
+   "title": "Ayuda para votar",
+   "icon": "independent_living",
+   "lead": "Puede llevar a alguien que le ayude a votar.",
+   "lead_src": [
+    "eac-rights",
+    "vote-gov"
+   ],
+   "points": [
+    {
+     "text": "La persona que le ayude puede ser cualquiera que usted escoja, excepto su empleador o alguien que actúe en nombre de su empleador, o un oficial o agente de su sindicato.",
+     "src": [
+      "ada-voting",
+      "vote-gov"
+     ]
+    },
+    {
+     "text": "No tiene que aceptar la ayuda de un trabajador electoral.",
+     "src": [
+      "ada-voting"
+     ]
+    },
+    {
+     "text": "Si el lugar de votación no es accesible para usted, puede votar desde el carro, en la acera, donde un trabajador electoral le lleva todo lo que necesita, o en otro lugar de votación que sí sea accesible.",
+     "src": [
+      "vote-gov"
+     ]
+    },
+    {
+     "text": "En las elecciones federales, si no hay un lugar de votación accesible, le deben dar otra forma de votar el día de las elecciones.",
+     "src": [
+      "ada-voting"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "by-mail",
+   "title": "Votar por correo o en ausencia",
+   "icon": "document",
+   "lead": "En muchos estados puede escoger votar en ausencia si su lugar de votación no es accesible para usted. Pida una papeleta de voto en ausencia en su estado.",
+   "lead_src": [
+    "vote-gov"
+   ],
+   "points": [
+    {
+     "text": "Puede pedir los materiales de votación en otro formato, como letra grande o audio.",
+     "src": [
+      "vote-gov"
+     ]
+    },
+    {
+     "text": "Pregunte por un sistema accesible para marcar la papeleta a distancia, que le permite marcarla en un aparato, imprimirla y devolverla.",
+     "src": [
+      "vote-gov"
+     ]
+    },
+    {
+     "text": "Es posible que pueda firmar de otra manera, por ejemplo, escribiendo su firma en el teclado.",
+     "src": [
+      "vote-gov"
+     ]
+    },
+    {
+     "text": "Según su estado, puede devolver la papeleta por correo, en un buzón de entrega o pidiéndole a otra persona que la entregue por usted.",
+     "src": [
+      "vote-gov"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "register",
+   "title": "Inscribirse para votar",
+   "icon": "yes",
+   "lead": "La mayoría de los estados le permiten inscribirse para votar, o actualizar su inscripción, en línea.",
+   "lead_src": [
+    "vote-gov"
+   ],
+   "points": [
+    {
+     "text": "En la mayoría de los estados también puede usar el Formulario Nacional de Inscripción de Votantes por Correo: descárguelo, imprímalo y envíelo.",
+     "src": [
+      "vote-gov"
+     ]
+    },
+    {
+     "text": "No hay una fecha límite nacional para inscribirse, así que averigüe la de su estado.",
+     "src": [
+      "vote-gov"
+     ]
+    },
+    {
+     "text": "Puede llevar a alguien que le ayude a inscribirse.",
+     "src": [
+      "vote-gov"
+     ]
+    },
+    {
+     "text": "La Ley Nacional de Inscripción de Votantes exige que algunas oficinas de asistencia pública y oficinas que sirven a personas con discapacidades ofrezcan la inscripción de votantes.",
+     "src": [
+      "ada-voting"
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "id": "eac-states-card",
+     "name": "Inscribirse y votar en su estado",
+     "org": "Comisión de Asistencia Electoral de EE. UU.",
+     "text": "Cada estado y territorio maneja sus elecciones de manera distinta. La EAC resume las reglas de cada uno, tomadas del sitio web del propio estado.",
+     "next": "Elija su estado y luego comuníquese con la oficina electoral estatal o local antes del día de las elecciones para decir exactamente lo que necesita.",
+     "links": [
+      {
+       "label": "Inscribirse y votar en su estado (EAC)",
+       "href": "https://www.eac.gov/voters/register-and-vote-in-your-state",
+       "lang": "en"
+      },
+      {
+       "label": "Votar con una discapacidad (Vote.gov)",
+       "href": "https://vote.gov/guide-to-voting/disability",
+       "lang": "en"
+      }
+     ],
+     "src": [
+      "eac-states",
+      "vote-gov"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "problems",
+   "title": "Si algo sale mal",
+   "icon": "rights_legal",
+   "lead": "Comuníquese con la oficina electoral estatal o local antes del día de las elecciones para pedir lo que necesita.",
+   "lead_src": [
+    "vote-gov"
+   ],
+   "points": [
+    {
+     "text": "Si cree que lo discriminaron por su discapacidad al votar, repórtelo al Departamento de Justicia de EE. UU.",
+     "src": [
+      "vote-gov",
+      "ada-voting"
+     ]
+    },
+    {
+     "text": "Puede preguntarle a la oficina electoral por las ayudas para votar, la asistencia para votar y los trámites del voto en ausencia.",
+     "src": [
+      "eac-rights"
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "id": "doj-voting-card",
+     "name": "Sección de Votación del Departamento de Justicia",
+     "org": "Departamento de Justicia de EE. UU., División de Derechos Civiles",
+     "text": "Recibe quejas sobre el derecho al voto, como cuando a un votante con discapacidad le niegan ayuda o una forma accesible de votar.",
+     "next": "Anote la fecha, el lugar de votación y lo que pasó, y luego llame o repórtelo en línea.",
+     "phone": "800-253-3931",
+     "phone_on_source": "800-253-3931",
+     "phone_src": "ada-voting",
+     "links": [
+      {
+       "label": "Leyes federales que protegen a los votantes con discapacidades, y cómo reportar",
+       "href": "https://www.ada.gov/resources/protecting-voter-rights/",
+       "lang": "en"
+      },
+      {
+       "label": "Conozca su derecho al voto, guía en español del Departamento de Justicia",
+       "href": "https://www.justice.gov/crt/media/1249591/dl"
+      }
+     ],
+     "src": [
+      "ada-voting"
+     ]
+    },
+    {
+     "id": "eac-card",
+     "name": "Comisión de Asistencia Electoral de EE. UU.",
+     "org": "Comisión de Asistencia Electoral de EE. UU.",
+     "text": "Explica sus derechos como votante, incluso los derechos de los votantes con discapacidades.",
+     "record": "us-voting-accessibility",
+     "phone": "866-747-1471",
+     "phone_on_source": "866-747-1471",
+     "phone_src": "eac-rights",
+     "links": [
+      {
+       "label": "¿Cuáles son mis derechos como votante?",
+       "href": "https://www.eac.gov/what-are-my-rights-as-a-voter",
+       "lang": "en"
+      },
+      {
+       "label": "Preguntas electorales más frecuentes, en español",
+       "href": "https://www.eac.gov/sites/default/files/2024-01/Voter_FAQs_SPA.pdf"
+      }
+     ],
+     "src": [
+      "eac-rights"
+     ]
+    }
+   ],
+   "after": "<p class=\"meta\">Si no lo dejan votar, la agencia de Protección y Defensa de su estado le puede ayudar: búsquela en <a href=\"states/index.html\" hreflang=\"en\">la página de su estado</a> (en inglés). En Puerto Rico, es la Oficina de Protección y Defensa que aparece en <a href=\"discapacidad-puerto-rico.html#rights-legal\">la página de Puerto Rico en español</a>. Los pasos sobre <a href=\"know-your-rights.html#voting\" hreflang=\"en\">votar</a> (en inglés), en Know your rights, dicen quién atiende qué.</p><p>Veteranos y sus familias: nuestra guía hermana, la <a href=\"https://guide.vethomeguard.org/\" hreflang=\"en\">Veteran Resource Guide</a> (en inglés), reúne la ayuda del VA y la ayuda estatal para veteranos en cada estado.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "¿Cuáles son mis derechos como votante con discapacidad?",
+   "a": "Tiene derecho a votar en privado y por su cuenta, en un lugar de votación accesible con máquinas de votación para votantes con discapacidades, y a llevar a alguien que le ayude a votar.",
+   "src": [
+    "eac-rights"
+   ]
+  },
+  {
+   "q": "¿Quién me puede ayudar a votar?",
+   "a": "Cualquier persona que usted escoja, excepto su empleador o alguien que actúe en nombre de su empleador, o un oficial o agente de su sindicato.",
+   "src": [
+    "ada-voting"
+   ]
+  },
+  {
+   "q": "¿Qué pasa si mi lugar de votación no es accesible?",
+   "a": "Puede votar desde el carro, donde un trabajador electoral le lleva todo lo necesario, votar en otro lugar accesible o, en muchos estados, votar en ausencia.",
+   "src": [
+    "vote-gov"
+   ]
+  },
+  {
+   "q": "¿Puedo recibir una papeleta de voto en ausencia accesible?",
+   "a": "Puede pedir los materiales de votación en letra grande o en audio, y preguntar por un sistema accesible para marcar la papeleta a distancia, que le permite marcarla en un aparato, imprimirla y devolverla.",
+   "src": [
+    "vote-gov"
+   ]
+  },
+  {
+   "q": "¿Puede votar una persona que está bajo tutela?",
+   "a": "La ADA no permite que un estado impida que una persona se inscriba o vote solo porque tiene una discapacidad intelectual o de salud mental, o porque está bajo tutela.",
+   "src": [
+    "ada-voting"
+   ]
+  },
+  {
+   "q": "¿Dónde reporto la discriminación por discapacidad al votar?",
+   "a": "Repórtela al Departamento de Justicia de EE. UU. Su Sección de Votación recibe llamadas al 800-253-3931.",
+   "src": [
+    "ada-voting",
+    "vote-gov"
+   ]
+  }
+ ],
+ "related": [
+  {
+   "icon": "rights_legal",
+   "href": "know-your-rights.html#voting",
+   "label": "Know your rights: votar",
+   "text": "los primeros pasos y a quién contactar",
+   "lang": "en"
+  },
+  {
+   "icon": "transportation",
+   "href": "paratransito.html",
+   "label": "Paratránsito de la ADA",
+   "text": "transporte para ir a votar y a cualquier otro lugar cuando no puede usar el autobús"
+  },
+  {
+   "icon": "rights_legal",
+   "href": "local-help.html?category=rights_legal",
+   "label": "Ayuda legal en su estado",
+   "text": "agencias de Protección y Defensa y ayuda legal",
+   "lang": "en"
+  },
+  {
+   "icon": "ballot",
+   "href": "disability-advocacy.html",
+   "label": "Pida cambios a sus legisladores",
+   "text": "envíe un mensaje a sus legisladores estatales o federales",
+   "lang": "en"
+  }
+ ]
+}

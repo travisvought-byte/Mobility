@@ -1,0 +1,494 @@
+{
+ "note": "Spanish layer for the Puerto Rico page (November 30, 2026). discapacidad-puerto-rico.html is built by scripts/build_puerto_rico_es.py from the same directory records as states/puerto-rico.html (data/local-programs.json, state PR): phone numbers, emails, addresses, counties and review dates come from the records, and only the words here are Spanish. The build stops unless every Puerto Rico record (and every national line on the English page) has a Spanish entry here, no entry names a record that is gone, each entry keeps the record's list of good-to-know notes, and every number in a record's text is the same in Spanish. 'official_es' lists the Puerto Rico government and federal Spanish-language pages opened and confirmed on November 30, 2026, each with the date the page itself shows; a phone number appears beside one only where it was read on that page. Written in Spanish and not yet reviewed by a fluent speaker. 'link_lang' marks each record's link as English (hreflang en, '(en inglés)') or Spanish (hreflang es) where the page was opened; links not listed carry no language mark.",
+ "page": "discapacidad-puerto-rico.html",
+ "translation_of": "states/puerto-rico.html",
+ "state": "PR",
+ "checked_on": "2026-11-30",
+ "checked_label": "30 de noviembre de 2026",
+ "title": "Recursos de discapacidad y movilidad en Puerto Rico, en español",
+ "description": "Ayuda por discapacidad en Puerto Rico, con teléfonos: Medicaid, intervención temprana, rehabilitación vocacional, paratránsito, vida independiente y derechos.",
+ "eyebrow": "PUERTO RICO · TODAS LAS EDADES · TODAS LAS DISCAPACIDADES",
+ "h1": "Recursos de discapacidad y movilidad en Puerto Rico",
+ "categories": {
+  "equipment": {
+   "title": "Equipo, reparaciones y tecnología de asistencia",
+   "lead": "Probar, pedir prestado, reparar, financiar o reusar sillas de ruedas y tecnología de asistencia."
+  },
+  "transportation": {
+   "title": "Transporte",
+   "lead": "Transporte para personas mayores y personas con discapacidades: paratránsito, el rótulo de estacionamiento y ayuda para viajar."
+  },
+  "benefits": {
+   "title": "Ingresos, beneficios y cobertura de salud",
+   "lead": "Medicaid, el Seguro Social y otros beneficios que ayudan a pagar la vida diaria y el cuidado de salud."
+  },
+  "housing": {
+   "title": "Ayuda con la vivienda",
+   "lead": "Vivienda asequible y accesible, y programas de vivienda del gobierno."
+  },
+  "work_school": {
+   "title": "Trabajo, estudios y capacitación",
+   "lead": "Prepararse para un empleo, encontrarlo y mantenerlo."
+  },
+  "children": {
+   "title": "Bebés, niños y la escuela",
+   "lead": "Intervención temprana para bebés y niños pequeños, educación especial y apoyo para familias."
+  },
+  "sensory": {
+   "title": "Visión, audición y comunicación",
+   "lead": "Libros en audio y braille gratis, y equipo de comunicación para personas sordociegas."
+  },
+  "independent_living": {
+   "title": "Centros de vida independiente",
+   "lead": "Centros dirigidos por personas con discapacidades que ayudan con equipo, acceso al hogar, apoyo entre pares y defensa de derechos."
+  },
+  "navigation": {
+   "title": "Orientación para personas mayores y con discapacidades",
+   "lead": "Agencias y centros que le pueden indicar a dónde ir y qué solicitar."
+  },
+  "rights_legal": {
+   "title": "Derechos, defensa y ayuda legal",
+   "lead": "Ayuda cuando le niegan un servicio, encuentra una barrera de acceso o violan sus derechos."
+  },
+  "crisis": {
+   "title": "Crisis, seguridad y salud mental",
+   "lead": "Servicios públicos de salud mental y líneas de ayuda."
+  }
+ },
+ "audiences": {
+  "mobility": "personas con discapacidad física o de movilidad",
+  "blind": "personas ciegas o con baja visión",
+  "deafblind": "personas sordociegas",
+  "idd": "personas con discapacidad intelectual o del desarrollo",
+  "mental_health": "personas con una condición de salud mental",
+  "children": "niños, jóvenes y familias"
+ },
+ "first_calls": {
+  "rights_legal": "Problemas con sus derechos por discapacidad",
+  "work_school": "Ayuda para conseguir o mantener un empleo",
+  "benefits": "Medicaid y ayuda en el hogar",
+  "children": "Intervención temprana para un bebé o niño pequeño"
+ },
+ "guide_links": {
+  "equipment": [
+   [
+    "equipo-medico-gratis.html",
+    "Sillas de ruedas y equipo médico gratis o de bajo costo"
+   ]
+  ],
+  "transportation": [
+   [
+    "paratransito.html",
+    "Paratránsito de la ADA: sus derechos"
+   ],
+   [
+    "estacionamiento-discapacidad.html",
+    "Estacionamiento para personas con discapacidades"
+   ],
+   [
+    "vehiculos-adaptados.html",
+    "Ayuda para pagar un vehículo adaptado"
+   ]
+  ],
+  "benefits": [
+   [
+    "incapacidad-seguro-social.html",
+    "Cómo solicitar beneficios por incapacidad del Seguro Social"
+   ],
+   [
+    "exenciones-medicaid.html",
+    "Exenciones de Medicaid: cuidado en el hogar"
+   ],
+   [
+    "cuentas-able.html",
+    "Cuentas ABLE: ahorrar sin perder el SSI ni Medicaid"
+   ]
+  ],
+  "housing": [
+   [
+    "vivienda-discapacidad.html",
+    "Ayuda de vivienda para personas con discapacidades"
+   ],
+   [
+    "modificaciones-hogar.html",
+    "Ayuda para pagar modificaciones del hogar"
+   ]
+  ],
+  "work_school": [
+   [
+    "empleo-discapacidad.html",
+    "Empleo y trabajo con una discapacidad"
+   ]
+  ],
+  "children": [
+   [
+    "educacion-especial.html",
+    "Educación especial: el IEP, el plan 504 y sus derechos"
+   ]
+  ],
+  "rights_legal": [
+   [
+    "votar-discapacidad.html",
+    "Votar con una discapacidad"
+   ]
+  ]
+ },
+ "official_es": [
+  {
+   "id": "salud-medicaid",
+   "category": "benefits",
+   "record": "pr-medicaid-agency",
+   "publisher": "Departamento de Salud de Puerto Rico",
+   "title": "Programa Medicaid",
+   "url": "https://www.salud.pr.gov/CMS/85",
+   "page_date": "fecha en la página: 23 de octubre de 2026",
+   "checked": "2026-11-30",
+   "text": "Cómo solicitar Medicaid en línea, por teléfono o en una oficina local, y qué documentos llevar."
+  },
+  {
+   "id": "adsef",
+   "category": "benefits",
+   "publisher": "Administración de Desarrollo Socioeconómico de la Familia (ADSEF)",
+   "title": "ADSEF Digital: servicios en línea",
+   "url": "https://serviciosenlinea.adsef.pr.gov/",
+   "page_date": "la página no muestra fecha",
+   "checked": "2026-11-30",
+   "text": "Preelegibilidad en línea para el Programa de Asistencia Nutricional (PAN) y la ayuda temporal para familias necesitadas (TANF), y citas."
+  },
+  {
+   "id": "salud-it",
+   "category": "children",
+   "record": "pr-early-intervention",
+   "publisher": "Departamento de Salud de Puerto Rico",
+   "title": "Intervención Temprana (sistema Avanzando Juntos)",
+   "url": "https://www.salud.pr.gov/CMS/67",
+   "page_date": "fecha en la página: 10 de noviembre de 2026",
+   "checked": "2026-11-30",
+   "text": "Para niños desde el nacimiento hasta los 36 meses con retraso en el desarrollo y sus familias, con el formulario de referido y las oficinas regionales."
+  },
+  {
+   "id": "de-educacion-especial",
+   "category": "children",
+   "publisher": "Departamento de Educación de Puerto Rico",
+   "title": "Educación Especial",
+   "url": "https://de.pr.gov/educacion-especial/",
+   "page_date": "modificada por última vez el 24 de noviembre de 2026, según sus propios datos",
+   "checked": "2026-11-30",
+   "text": "La Secretaría Asociada de Educación Especial: los Centros de Servicios de Educación Especial de cada región, procedimientos, formularios y los derechos de los padres."
+  },
+  {
+   "id": "arv",
+   "category": "work_school",
+   "record": "pr-vr-agency",
+   "publisher": "Administración de Rehabilitación Vocacional (ARV)",
+   "title": "Administración de Rehabilitación Vocacional",
+   "url": "https://arv.pr.gov/",
+   "page_date": "la página no muestra fecha",
+   "checked": "2026-11-30",
+   "text": "Criterios de elegibilidad, cómo solicitar y la solicitud de servicios."
+  },
+  {
+   "id": "opdpi",
+   "category": "rights_legal",
+   "record": "pr-protection-advocacy",
+   "publisher": "Oficina de Protección y Defensa de las Personas con Impedimentos (OPDPI)",
+   "title": "OPDPI: Protección y Defensa (P&A) de Puerto Rico",
+   "url": "https://www.opdpi.pr.gov/",
+   "page_date": "la página no muestra fecha",
+   "checked": "2026-11-30",
+   "text": "La agencia de Protección y Defensa: protege y promueve los derechos de las personas con impedimentos."
+  },
+  {
+   "id": "dpi",
+   "category": "rights_legal",
+   "publisher": "Defensoría de las Personas con Impedimentos (DPI)",
+   "title": "Defensoría de las Personas con Impedimentos",
+   "url": "https://dpi.pr.gov/",
+   "page_date": "la página no muestra fecha",
+   "checked": "2026-11-30",
+   "text": "Vela por los derechos de las personas con impedimentos bajo la Carta de Derechos (Ley 238-2004), recibe querellas y tiene la Oficina de Enlace con la Comunidad Sorda."
+  },
+  {
+   "id": "cedd",
+   "category": "navigation",
+   "record": "pr-dd-council",
+   "publisher": "Consejo Estatal sobre Deficiencias en el Desarrollo (CEDD)",
+   "title": "Consejo Estatal sobre Deficiencias en el Desarrollo",
+   "url": "https://www.cedd.pr.gov",
+   "page_date": "la página no muestra fecha",
+   "checked": "2026-11-30",
+   "text": "El consejo de política pública y defensa para personas con deficiencias en el desarrollo."
+  },
+  {
+   "id": "assmca",
+   "category": "crisis",
+   "record": "pr-mental-health-agency",
+   "publisher": "Administración de Servicios de Salud Mental y Contra la Adicción (ASSMCA)",
+   "title": "ASSMCA",
+   "url": "https://www.assmca.pr.gov",
+   "page_date": "la página no muestra fecha",
+   "checked": "2026-11-30",
+   "text": "Servicios públicos de salud mental y contra la adicción, y la Línea PAS de primera ayuda psicosocial.",
+   "phone": "1-800-981-0023",
+   "phone_on_source": "1-800-981-0023",
+   "phone_label": "Línea PAS, según la página de ASSMCA"
+  },
+  {
+   "id": "ssa-es",
+   "category": "national",
+   "record": "us-ssa-disability-apply",
+   "publisher": "Administración del Seguro Social",
+   "title": "¿Cómo puedo solicitar los beneficios de Seguro Social por incapacidad?",
+   "url": "https://www.ssa.gov/faqs/es/questions/KA-01795.html",
+   "page_date": "fecha en la página: 29 de octubre de 2024",
+   "checked": "2026-11-30",
+   "text": "Solicite en línea, llame al número nacional y marque 7 para español, o vaya a su oficina local del Seguro Social."
+  }
+ ],
+ "records": {
+  "pr-medicaid-agency": {
+   "name": "Programa Medicaid de Puerto Rico: solicitar Medicaid",
+   "org": "Programa Medicaid de Puerto Rico",
+   "description": "Es el contacto que Medicaid.gov indica para Puerto Rico para solicitar Medicaid o CHIP, verificar su elegibilidad o una solicitud, reemplazar una tarjeta o buscar un proveedor.",
+   "next_step": "Llame o entre al sitio web y diga que quiere solicitar Medicaid, o preguntar por una solicitud. Pregunte qué servicios están cubiertos y cómo apelar si se la niegan.",
+   "constraints": [
+    "Las reglas de elegibilidad y los servicios cubiertos se deciden localmente; pregunte qué está cubierto."
+   ],
+   "phone_note": "Según Medicaid.gov. TTY/TDD 787-625-6955."
+  },
+  "pr-parent-center": {
+   "name": "APNI, Inc.: ayuda para familias de niños con discapacidades en Puerto Rico",
+   "org": "APNI, Inc.",
+   "description": "Los Centros de Padres reciben fondos del Departamento de Educación de EE. UU. bajo la Ley de Educación para Personas con Discapacidades (IDEA) para dar capacitación e información a las familias de niños y jóvenes con discapacidades, y cada estado tiene al menos uno. El Centro de Información y Recursos para Padres lo muestra como el Centro de Capacitación e Información para Padres de Puerto Rico, en San Juan.",
+   "next_step": "Llame o escriba y cuente lo que está pasando con su hijo en la escuela, como una evaluación, un IEP o plan 504, o un desacuerdo con la escuela. Pida ayuda para entender sus derechos y prepararse para las reuniones.",
+   "constraints": [
+    "La página nacional de Centros de Padres para este territorio se actualizó por última vez hace varios años; confirme los datos cuando llame.",
+    "La ayuda por lo general es gratis para las familias. Los Centros de Padres dan información y apoyo, no representación legal."
+   ],
+   "phone_note": "Según la página nacional de Centros de Padres para Puerto Rico; también 787-250-4552"
+  },
+  "pr-early-intervention": {
+   "name": "Intervención temprana para bebés y niños pequeños (desde el nacimiento hasta los 3 años)",
+   "org": "Sección de Salud Materno, Infantil y Adolescente; División de Salud de la Familia y el Niño; Departamento de Salud de Puerto Rico",
+   "description": "El programa de intervención temprana de Puerto Rico atiende a niños desde el nacimiento hasta los tres años que tienen un retraso en el desarrollo o una discapacidad. Los padres no tienen que esperar un referido, y la evaluación es gratis.",
+   "next_step": "Llame a la oficina del programa, o use su sitio web, y pregunte cómo referir a su hijo donde usted vive. Diga que le preocupa el desarrollo de su hijo y que quiere una evaluación bajo la Parte C de IDEA. Anote el nombre de cada persona con quien hable y la fecha.",
+   "constraints": [
+    "Para niños menores de tres años. Si su hijo tiene tres años o más, pida a su distrito escolar una evaluación de educación especial, que también es gratis.",
+    "La evaluación y la coordinación de servicios son gratis. Según la política del estado, algunos servicios pueden tener un cargo según los ingresos. A un niño no se le pueden negar los servicios porque la familia no pueda pagar.",
+    "Para un niño elegible, los pasos desde el referido hasta un plan de servicios por escrito (un Plan Individualizado de Servicios para la Familia) deben tomar 45 días.",
+    "Esta es la oficina que el Centro ECTA, un centro de asistencia técnica financiado por el Departamento de Educación de EE. UU., indica para Puerto Rico bajo la Parte C de la Ley de Educación para Personas con Discapacidades (IDEA). Los datos sobre el referido, el costo y el tiempo vienen del Centro de Información y Recursos para Padres."
+   ],
+   "phone_note": "Extensión 4598. Oficina del programa. Según el Centro ECTA"
+  },
+  "pr-parent-center-2": {
+   "name": "El Centro Margarita, Inc.: ayuda para familias de niños con discapacidades en Puerto Rico",
+   "org": "El Centro Margarita, Inc.",
+   "description": "Los Centros de Padres reciben fondos del Departamento de Educación de EE. UU. bajo la Ley de Educación para Personas con Discapacidades (IDEA) para dar capacitación e información a las familias de niños y jóvenes con discapacidades, y cada estado tiene al menos uno. El Centro de Información y Recursos para Padres lo muestra como un Centro Comunitario de Recursos para Padres en Cidra, Puerto Rico.",
+   "next_step": "Llame o escriba y cuente lo que está pasando con su hijo en la escuela, como una evaluación, un IEP o plan 504, o un desacuerdo con la escuela. Pida ayuda para entender sus derechos y prepararse para las reuniones.",
+   "constraints": [
+    "Un centro comunitario de recursos para padres sirve a una comunidad o región en particular.",
+    "La página nacional de Centros de Padres para este territorio se actualizó por última vez hace varios años; confirme los datos cuando llame.",
+    "La ayuda por lo general es gratis para las familias. Los Centros de Padres dan información y apoyo, no representación legal."
+   ],
+   "phone_note": "Según la página nacional de Centros de Padres para Puerto Rico"
+  },
+  "pr-f2f-health-center": {
+   "name": "Centro de Información de Salud de Familia a Familia de Puerto Rico",
+   "org": "Centro de Información de Salud de Familia a Familia",
+   "description": "Un centro dirigido por familias para familias de niños y jóvenes con necesidades especiales de salud en Puerto Rico. El personal son familiares que han pasado por lo mismo. Ayudan a las familias a entender la cobertura de salud, encontrar servicios y conectarse con otros padres. La ayuda es gratis para las familias.",
+   "next_step": "Llame y cuente lo que su hijo necesita y dónde está atascado, como una negación del seguro, encontrar un especialista o planificar el paso al cuidado de salud de adultos. Pida hablar con un padre o una madre que haya pasado por lo mismo.",
+   "constraints": [
+    "Family Voices lo muestra como un Centro de Información de Salud de Familia a Familia para Puerto Rico. Los centros reciben fondos del Negociado federal de Salud Materno-Infantil."
+   ],
+   "phone_note": "Número de contacto que Family Voices indica para este centro. Según Family Voices"
+  },
+  "pr-mental-health-agency": {
+   "name": "Administración de Servicios de Salud Mental y Contra la Adicción (ASSMCA): agencia de salud mental de Puerto Rico",
+   "org": "Administración de Servicios de Salud Mental y Contra la Adicción (ASSMCA)",
+   "description": "SAMHSA la muestra como la agencia estatal de salud mental de Puerto Rico. La agencia de cada estado supervisa los programas de tratamiento de salud mental y, según SAMHSA, puede dar más información sobre los servicios de tratamiento del estado y sobre cómo se licencian los centros de tratamiento.",
+   "next_step": "Llame o visite el sitio web de la agencia y pregunte cómo encontrar servicios públicos de salud mental donde vive, como un centro comunitario de salud mental, y qué ayuda hay si no tiene seguro o tiene Medicaid.",
+   "constraints": [
+    "En una crisis de salud mental, llame o envíe un texto al 988, o chatee en 988lifeline.org. No tiene que tener pensamientos suicidas para pedir ayuda.",
+    "Este listado viene del directorio nacional de 2024 de SAMHSA; el nombre, el número o el sitio web de la agencia pueden haber cambiado desde entonces."
+   ],
+   "phone_note": "Según el Directorio Nacional de Centros de Tratamiento de Salud Mental de 2024 de SAMHSA"
+  },
+  "pr-at-program": {
+   "name": "Programa de Asistencia Tecnológica de Puerto Rico",
+   "org": "Programa de la Ley de Tecnología de Asistencia",
+   "description": "El programa de la Ley de Tecnología de Asistencia para Puerto Rico. El programa federal da una subvención a cada estado y territorio para ayudar a personas con discapacidades de todas las edades a probar, pedir prestada, reusar y pagar tecnología de asistencia.",
+   "next_step": "Llame y pregunte qué equipos puede probar o pedir prestados, si hay equipo reusado disponible y qué ayuda hay para pagar un equipo.",
+   "constraints": [
+    "Lo que hay disponible varía. Pregunte qué tienen antes de ir."
+   ],
+   "phone_note": "Según el directorio de programas de la Ley de Tecnología de Asistencia del Centro AT3. Libre de costo: (855) 449-2999"
+  },
+  "pr-housing-finance-agency": {
+   "name": "Autoridad para el Financiamiento de la Vivienda de Puerto Rico",
+   "org": "Autoridad para el Financiamiento de la Vivienda de Puerto Rico",
+   "description": "El Consejo Nacional de Agencias Estatales de Vivienda (NCSHA) muestra a la Autoridad para el Financiamiento de la Vivienda como la agencia de financiamiento de vivienda de Puerto Rico. Estas agencias, creadas por los estados, administran muchos programas de vivienda asequible, como el financiamiento de casas y apartamentos de alquiler asequibles para familias de ingresos bajos y medianos.",
+   "next_step": "Busque en el sitio web de la agencia los alquileres asequibles, la ayuda para comprar la primera casa y los programas de reparación o accesibilidad del hogar, y pregunte qué ofrece para personas con discapacidades.",
+   "constraints": [
+    "Para vales de alquiler y vivienda pública, use el listado de la Agencia de Vivienda Pública en este directorio."
+   ],
+   "contact_how": "Los datos de contacto están en el sitio web de la agencia."
+  },
+  "pr-cil-directory": {
+   "name": "Centros de Vida Independiente en Puerto Rico",
+   "org": "Centros de Vida Independiente con fondos federales",
+   "description": "Centros dirigidos por personas con discapacidades que ayudan con equipo, acceso al hogar, apoyo entre pares, defensa de derechos y la mudanza de una institución de vuelta a la comunidad. Centros con fondos federales en Puerto Rico: Movimiento para el Alcance de Vida Independiente (MAVI) (San Juan, 787-758-7901); Centro Pro Vida Independiente (Ponce, 787-848-5240).",
+   "next_step": "Llame al centro más cercano, diga lo que necesita (rampa, equipo, apoyo entre pares) y pregunte qué zonas atiende.",
+   "constraints": [
+    "Cada centro atiende zonas distintas; pregunte qué municipios atiende cada uno.",
+    "La lista federal incluye solo los centros de la Parte C; en algunos lugares también hay otros centros."
+   ],
+   "contact_how": "Los teléfonos de cada centro están en la descripción."
+  },
+  "pr-cil-centro-ponce-o-de-vida-indepen": {
+   "name": "Centro Ponceño de Vida Independiente (CEPVI)",
+   "org": "Centro Ponceño de Vida Independiente",
+   "description": "Un centro de vida independiente en Ponce que sirve a personas con discapacidades.",
+   "next_step": "Llame a CEPVI y pregunte qué servicios de vida independiente ofrece y qué pueblos cubre.",
+   "constraints": []
+  },
+  "pr-silc-consejo-estatal-de-vida-indepe": {
+   "name": "Consejo Estatal de Vida Independiente (CEVI)",
+   "org": "Consejo Estatal de Vida Independiente de Puerto Rico",
+   "description": "El consejo estatal de vida independiente de Puerto Rico. Redacta y vigila el Plan Estatal de Vida Independiente, de tres años, junto con los centros de vida independiente de la isla.",
+   "next_step": "Llame a CEVI para preguntar por el Plan Estatal de Vida Independiente, las reuniones públicas o qué centro de vida independiente sirve a su pueblo.",
+   "constraints": []
+  },
+  "pr-cil-mavi": {
+   "name": "Movimiento para el Alcance de Vida Independiente (MAVI)",
+   "org": "MAVI",
+   "description": "Un centro de vida independiente que ofrece programas de vida independiente y empleo con apoyo, orientación sobre beneficios (WIPA), cursos de lenguaje de señas, grupos de apoyo, donación de equipo y defensa de derechos.",
+   "next_step": "Llame a MAVI y pregunte por los servicios de vida independiente, el empleo con apoyo o la orientación sobre beneficios en su municipio.",
+   "constraints": []
+  },
+  "pr-dd-council": {
+   "name": "Consejo Estatal sobre Deficiencias en el Desarrollo de Puerto Rico (CEDD)",
+   "org": "Consejo Estatal sobre Deficiencias en el Desarrollo (CEDD)",
+   "description": "Cada estado tiene un Consejo de Deficiencias en el Desarrollo nombrado por el gobernador, formado sobre todo por personas con deficiencias en el desarrollo y sus familiares. Trabaja en política pública, defensa, capacitación y subvenciones, no en servicios directos, pero su personal le puede indicar la agencia estatal, la junta local o el grupo de autogestoría que le corresponde.",
+   "next_step": "Llame al consejo y pregunte dónde solicitar servicios para deficiencias en el desarrollo y qué grupos de autogestoría hay cerca de usted.",
+   "constraints": [
+    "Es un consejo de política pública y defensa; no recibe solicitudes ni da servicios directos."
+   ],
+   "phone_note": "Línea principal según el directorio nacional de Consejos de Deficiencias en el Desarrollo (NACDD); confírmela antes de llamar"
+  },
+  "pr-ucedd-university-of-puerto-rico-medi": {
+   "name": "Instituto de Deficiencias en el Desarrollo (Centro Universitario de Excelencia en Deficiencias en el Desarrollo de Puerto Rico)",
+   "org": "Universidad de Puerto Rico, Recinto de Ciencias Médicas, Escuela Graduada de Salud Pública",
+   "description": "El centro universitario de Puerto Rico designado por el gobierno federal para las deficiencias en el desarrollo. Capacita a profesionales, da adiestramiento y asistencia técnica en la comunidad a personas con discapacidades y familias, y tiene programas como un centro de desarrollo infantil y el Centro de Familia a Familia de Puerto Rico.",
+   "next_step": "Llame al centro y pregunte con qué programas de capacitación, de la primera infancia o de apoyo a la familia lo puede conectar.",
+   "constraints": []
+  },
+  "pr-protection-advocacy": {
+   "name": "Defensoría de las Personas con Impedimentos de Puerto Rico (Oficina de Protección y Defensa de las Personas con Impedimentos)",
+   "org": "Agencia de Protección y Defensa",
+   "description": "La agencia de Protección y Defensa designada por el gobierno federal para las personas con discapacidades en Puerto Rico. Da información, defensa y ayuda legal sobre los derechos de las personas con discapacidades.",
+   "next_step": "Llame o visite el sitio web y pregunte si le pueden ayudar con su situación, como una negación, una barrera de acceso o una violación de sus derechos, y cómo es el proceso para recibir ayuda.",
+   "constraints": [],
+   "phone_note": "Según la Red Nacional de Derechos de las Personas con Discapacidades (NDRN)."
+  },
+  "pr-ada-center-northeast-ada-center": {
+   "name": "Centro ADA del Noreste (Northeast ADA Center)",
+   "org": "Instituto Yang-Tan sobre Empleo y Discapacidad, Universidad de Cornell (Red Nacional ADA, Región 2)",
+   "description": "Información, asistencia técnica y capacitación gratis sobre la Ley de Estadounidenses con Discapacidades (ADA) para personas en Nueva York, Nueva Jersey, Puerto Rico y las Islas Vírgenes de EE. UU., con servicio en español.",
+   "next_step": "Llame a la línea gratuita y haga su pregunta sobre la ADA: sus derechos en el trabajo, en lugares públicos o con el gobierno local.",
+   "constraints": []
+  },
+  "pr-talking-book-libra-national-library-service-for-t": {
+   "name": "El Servicio Nacional de Bibliotecas para Ciegos (biblioteca de libros parlantes de Puerto Rico)",
+   "org": "Biblioteca de la red del Servicio Nacional de Bibliotecas para Ciegos y Personas con Impedimentos para Leer Material Impreso, para Puerto Rico",
+   "description": "La biblioteca de Puerto Rico en la red del programa de libros parlantes de la Biblioteca del Congreso, que presta gratis audiolibros, materiales en braille y equipos para escucharlos a personas que no pueden leer letra impresa normal.",
+   "next_step": "Llame al número gratuito y pregunte cómo inscribirse para recibir libros parlantes y un reproductor gratis.",
+   "constraints": []
+  },
+  "pr-phone-equipment-perkins-school-for-the-blind-w": {
+   "name": "iCanConnect Puerto Rico (Programa Nacional de Distribución de Equipos para Personas Sordociegas)",
+   "org": "Escuela Perkins para Ciegos con el Programa de Asistencia Tecnológica de Puerto Rico (UPR)",
+   "description": "Equipo de comunicación gratis, como teléfonos inteligentes, tabletas, computadoras y equipos de braille, además de evaluación y adiestramiento, para personas con pérdida importante de la visión y de la audición que cumplen los límites de ingresos.",
+   "next_step": "Llame y pida una solicitud de iCanConnect (en inglés o en español).",
+   "constraints": []
+  },
+  "pr-disabled-parking-placard": {
+   "name": "Rótulo removible de estacionamiento para personas con impedimentos en Puerto Rico: cómo solicitarlo",
+   "org": "Departamento de Transportación y Obras Públicas de Puerto Rico (DTOP)",
+   "description": "En Puerto Rico, los permisos de estacionamiento para personas con impedimentos son rótulos removibles que emite el Departamento de Transportación y Obras Públicas (DTOP) bajo la Ley de Vehículos y Tránsito (Ley 22-2000, Artículo 2.25), para personas con un impedimento permanente o de larga duración que limita de forma sustancial su capacidad de moverse. Quién puede certificar el impedimento: un médico, en la certificación médica que se entrega con la solicitud.",
+   "next_step": "Solicítelo en un Centro de Servicios al Conductor (CESCO) del DTOP con la certificación médica. Pregunte al DTOP por el formulario vigente y si necesita cita.",
+   "constraints": [
+    "Este listado se basa en la ley de Puerto Rico según la publica la biblioteca de leyes del gobierno y en documentos legislativos, que describen el rótulo como gratis pero con certificación médica, y válido por diez años. La ley se ha enmendado varias veces; confirme con el DTOP.",
+    "Los formularios, los cargos y las reglas cambian. Revise la página de la agencia antes de solicitar."
+   ],
+   "contact_how": "Solicítelo en un Centro de Servicios al Conductor (CESCO) del DTOP."
+  },
+  "pr-local-transit-municipio-aut-nomo-de-caguas-d": {
+   "name": "Paratránsito, Departamento de Movilidad Ciudadana, Municipio Autónomo de Caguas",
+   "org": "Municipio Autónomo de Caguas, Departamento de Movilidad Ciudadana",
+   "description": "Paratránsito complementario de la ADA gratis, de acera a acera, para personas cuya discapacidad no les permite usar las rutas fijas de Caguas o llegar a la parada más cercana, dentro de 3/4 de milla de las rutas fijas. Funciona de lunes a viernes de 6 a.m. a 6 p.m.; los visitantes pueden usarlo hasta 21 días al año.",
+   "next_step": "Llame y pida una solicitud de elegibilidad para paratránsito; los viajes se reservan con al menos un día de anticipación, de lunes a viernes de 8 a.m. a 4 p.m.",
+   "constraints": []
+  },
+  "pr-local-transit-autoridad-metropolitana-de-aut": {
+   "name": "Programa Llame y Viaje, paratránsito de la Autoridad Metropolitana de Autobuses",
+   "org": "Autoridad Metropolitana de Autobuses (AMA), Departamento de Transportación y Obras Públicas, Gobierno de Puerto Rico",
+   "description": "Paratránsito de viaje compartido para personas con limitaciones físicas o mentales que no pueden subir, viajar o bajar de una guagua de la AMA, en San Juan, Guaynabo, Cataño, Bayamón, Toa Baja (Levittown), Trujillo Alto y Loíza (Vía Piñones), hasta 3/4 de milla más allá de las rutas regulares. Funciona de lunes a viernes de 5 a.m. a 9 p.m. y los sábados de 5 a.m. a 8 p.m.; la tarifa básica es $1.50 por viaje.",
+   "next_step": "Llame y pida la solicitud de inscripción de Llame y Viaje; necesitará dos fotos pequeñas.",
+   "constraints": []
+  },
+  "pr-local-transit-municipality-of-carolina-inter": {
+   "name": "Servicio de Paratránsito SITRAC-ADA, Municipio de Carolina",
+   "org": "Municipio de Carolina, Sistema Intermodal de Transportación (SITRAC)",
+   "description": "Paratránsito gratis para personas que no pueden usar las rutas fijas de SITRAC por una discapacidad física, mental o visual, en todo el municipio de Carolina. De acera a acera, con ayuda de origen a destino si la pide al reservar; de lunes a viernes de 6 a.m. a 6 p.m.",
+   "next_step": "Llame a reservaciones y pida el formulario de solicitud de ADA-Paratránsito, que se entrega en la Oficina de SITRAC en el 2.º piso de la Alcaldía de Carolina.",
+   "constraints": []
+  },
+  "pr-vr-agency": {
+   "name": "Administración de Rehabilitación Vocacional (ARV)",
+   "org": "Administración de Rehabilitación Vocacional",
+   "description": "La agencia de rehabilitación vocacional ayuda a las personas con discapacidades a prepararse para un empleo, encontrarlo y mantenerlo. Cuando se necesita equipo para una meta de empleo, puede pagar tecnología de asistencia y modificaciones del vehículo y, en algunos lugares, modificaciones del hogar. La elegibilidad y el orden de los servicios se deciden localmente.",
+   "next_step": "Llame para solicitar, y pregunte por la ayuda para tecnología de asistencia, modificaciones del vehículo y modificaciones del hogar antes de comprar algo.",
+   "constraints": [
+    "Los servicios deben estar ligados a una meta de empleo.",
+    "Solicite y espere la aprobación antes de comprar equipo o empezar modificaciones.",
+    "Algunas agencias tienen lista de espera u orden de selección."
+   ],
+   "phone_note": "Según el directorio AskJAN de agencias de rehabilitación vocacional"
+  }
+ },
+ "link_lang": {
+  "en": [
+   "pr-medicaid-agency",
+   "pr-parent-center",
+   "pr-parent-center-2",
+   "pr-at-program",
+   "pr-cil-centro-ponce-o-de-vida-indepen",
+   "pr-ada-center-northeast-ada-center",
+   "pr-talking-book-libra-national-library-service-for-t",
+   "pr-phone-equipment-perkins-school-for-the-blind-w",
+   "pr-local-transit-municipality-of-carolina-inter"
+  ],
+  "es": [
+   "pr-early-intervention",
+   "pr-mental-health-agency",
+   "pr-dd-council",
+   "pr-protection-advocacy",
+   "pr-vr-agency"
+  ]
+ },
+ "national": {
+  "us-988-lifeline": "988 Línea de Prevención del Suicidio y Crisis: llame, envíe un texto o chatee, a cualquier hora",
+  "us-211": "211: una llamada para ayuda local con comida, vivienda, facturas y más",
+  "us-711-relay": "711 retransmisión: llamadas telefónicas para personas sordas, con dificultad para oír o con una discapacidad del habla",
+  "us-ssa-disability-apply": "Seguro Social: solicitar beneficios por incapacidad (SSDI y SSI)",
+  "us-ada-information-line": "Línea de Información sobre la ADA (Departamento de Justicia de EE. UU.): preguntas sobre la ley de derechos de las personas con discapacidades",
+  "us-hud-housing-agency": "Ayuda con el alquiler: busque su Agencia de Vivienda Pública local (vales y vivienda pública)",
+  "us-jan": "Red de Acomodos en el Empleo (JAN): consejos gratis sobre acomodos en el trabajo",
+  "us-eeoc": "EEOC: presentar un cargo de discriminación en el empleo",
+  "us-medicare-equipment-repair": "Problemas con equipo de Medicare: reparaciones, deberes del suplidor de alquiler y reemplazo después de un desastre",
+  "us-ship-medicare-counseling": "Programa Estatal de Asistencia sobre Seguros de Salud (SHIP): orientación local gratis sobre Medicare",
+  "us-wipa-benefits-counseling": "Planificación y Asistencia de Incentivos de Trabajo (WIPA): orientación gratis sobre beneficios para personas con SSDI o SSI",
+  "us-icanconnect": "iCanConnect (Programa Nacional de Distribución de Equipos para Personas Sordociegas): línea nacional de información",
+  "us-tsa-cares": "TSA Cares: ayuda con la inspección de seguridad en el aeropuerto para viajeros con discapacidades"
+ }
+}

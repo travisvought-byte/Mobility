@@ -63,15 +63,17 @@ def outputs():
     # the guides that have a Spanish version (November 27, 2026); the heading is not a jump-tile section, so it has no icon
     g=d.get('guides')
     if g:
-        from build_topic_guides import ES_GUIDES
-        for x in g['links']:assert x['href'].removesuffix('.html') in ES_GUIDES,x['href']
+        from build_topic_guides import ES_GUIDES,PR_ES
+        # the Spanish guides, and the Spanish Puerto Rico page (November 30, 2026)
+        for x in g['links']:assert x['href'].removesuffix('.html') in ES_GUIDES or x['href']==PR_ES,x['href']
         body+=(f'<section class="panel" aria-labelledby="guias-h"><h2 id="guias-h">{E(g["title"])}</h2><p>{E(g["intro"])}</p><ul class="iconlist">'
                +''.join(f'<li>{icon(x["icon"])}<span><a href="{E(x["href"])}">{E(x["label"])}</a>: {E(x["text"])}</span></li>' for x in g['links'])+'</ul></section>')
     m=d['more']
     body+=(f'<section class="panel" aria-labelledby="mas-h"><h2 id="mas-h">{E(m["title"])}</h2><ul>'
            +''.join(f'<li><a href="{E(x["href"])}" hreflang="en">{E(x["label"])}</a></li>' for x in m['links'])+'</ul></section>')
     nav=('<nav aria-label="Principal"><a href="./" hreflang="en">Inicio (en inglés)</a><a href="local-help.html" hreflang="en">Directorio de ayuda (en inglés)</a>'
-         '<a href="know-your-rights.html" hreflang="en">Sus derechos (en inglés)</a><a href="espanol.html" aria-current="page">Ayuda en español</a></nav>')
+         '<a href="know-your-rights.html" hreflang="en">Sus derechos (en inglés)</a><a href="espanol.html" aria-current="page">Ayuda en español</a>'
+         '<a href="discapacidad-puerto-rico.html">Puerto Rico</a></nav>')
     foot=('<footer><p>Creado y mantenido por Travis Vought. <a href="mailto:travis@vethomeguard.org">Correcciones</a> · <a href="./" hreflang="en">Inicio (en inglés)</a> · '
           '<a href="about.html" hreflang="en">Acerca de este sitio, fuentes y accesibilidad (en inglés)</a></p>'
           f'<p>Esta página ofrece información general tomada de las páginas que publica cada programa, revisadas el {E(d["reviewed_on"])}. No es asesoría legal ni médica. '

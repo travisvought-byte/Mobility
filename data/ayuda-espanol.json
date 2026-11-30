@@ -4,7 +4,7 @@
  "title": "Ayuda en español para personas con discapacidades | Mobility Talk",
  "description": "Líneas nacionales que atienden en español para personas con discapacidades y sus familias: crisis, comida, salud, ceguera y baja visión, y niños pequeños.",
  "h1": "Ayuda en español",
- "lead": "Estas líneas nacionales atienden en español o tienen información en español. Ocho guías también están en español; el resto del sitio está en inglés por ahora.",
+ "lead": "Estas líneas nacionales atienden en español o tienen información en español. Trece guías y una página de Puerto Rico también están en español; el resto del sitio está en inglés por ahora.",
  "sections": [
   {
    "id": "ahora",
@@ -268,7 +268,7 @@
  },
  "guides": {
   "title": "Guías en español",
-  "intro": "Estas guías son la versión en español de ocho guías del sitio, con las mismas fuentes oficiales.",
+  "intro": "Estas guías son la versión en español de trece guías del sitio, con las mismas fuentes oficiales. La página de Puerto Rico tiene los mismos programas que la página en inglés, con las páginas oficiales en español del gobierno de Puerto Rico.",
   "links": [
    {"href": "vehiculos-adaptados.html", "icon": "transportation", "label": "Ayuda para pagar un vehículo adaptado", "text": "el VA, rehabilitación vocacional, Medicaid, reembolsos e impuestos"},
    {"href": "equipo-medico-gratis.html", "icon": "equipment", "label": "Sillas de ruedas y equipo médico gratis o de bajo costo", "text": "pedir prestado, reusar, Medicare, Medicaid, el VA y subvenciones"},
@@ -277,7 +277,13 @@
    {"href": "modificaciones-hogar.html", "icon": "ramps_home", "label": "Ayuda para pagar modificaciones del hogar", "text": "rampas, salvaescaleras, baños y puertas: el VA, el USDA, Medicaid e impuestos"},
    {"href": "vivienda-discapacidad.html", "icon": "housing", "label": "Ayuda de vivienda para personas con discapacidades", "text": "la Sección 8, los vales Mainstream y NED, la Sección 811, la vivienda justa y las facturas de energía"},
    {"href": "empleo-discapacidad.html", "icon": "work_school", "label": "Empleo y trabajo con una discapacidad", "text": "rehabilitación vocacional, el Boleto para Trabajar y cómo trabajar sin perder el SSDI o el SSI"},
-   {"href": "estacionamiento-discapacidad.html", "icon": "map_pin", "label": "Permisos y placas de estacionamiento por discapacidad", "text": "quién califica, cómo renovar, otros estados y la página oficial de cada estado"}
+   {"href": "estacionamiento-discapacidad.html", "icon": "map_pin", "label": "Permisos y placas de estacionamiento por discapacidad", "text": "quién califica, cómo renovar, otros estados y la página oficial de cada estado"},
+   {"href": "exenciones-medicaid.html", "icon": "benefits", "label": "Exenciones de Medicaid: cuidado en el hogar y la comunidad", "text": "qué pagan, quién califica, las listas de espera y cómo solicitar"},
+   {"href": "educacion-especial.html", "icon": "children", "label": "Educación especial: el IEP, el plan 504 y sus derechos", "text": "pedir una evaluación gratis, qué incluye un IEP, qué hacer si no está de acuerdo y los Centros de Padres"},
+   {"href": "cuentas-able.html", "icon": "funding", "label": "Cuentas ABLE: ahorrar sin perder el SSI ni Medicaid", "text": "quién puede abrir una, los límites de 2026 y cómo abrirla"},
+   {"href": "paratransito.html", "icon": "transportation", "label": "Paratránsito de la ADA: sus derechos", "text": "quién califica, cómo solicitar, tarifas y quejas"},
+   {"href": "votar-discapacidad.html", "icon": "rights_legal", "label": "Votar con una discapacidad", "text": "lugares de votación accesibles, ayuda para votar, voto por correo y quejas"},
+   {"href": "discapacidad-puerto-rico.html", "icon": "map_pin", "label": "Recursos de discapacidad y movilidad en Puerto Rico", "text": "Medicaid, intervención temprana, educación especial, rehabilitación vocacional, paratránsito y derechos, con teléfonos"}
   ]
  },
  "more": {

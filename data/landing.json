@@ -315,9 +315,64 @@
         {"label": "Usarlo en otro estado", "href": "#other-states"}
       ]
     },
+    "exenciones-medicaid.html": {
+      "audience": "Una persona mayor o con discapacidad, o un familiar, que prefiere leer en español, necesita ayuda en el hogar y oyó que una exención de Medicaid la puede pagar, o le dijeron que hay una lista de espera.",
+      "intro": "¿Necesita ayuda en el hogar para no tener que ir a un hogar de ancianos? Aquí está qué es una exención de Medicaid para servicios en el hogar y la comunidad, qué puede pagar, quién califica, por qué hay listas de espera y cómo solicitar en la agencia de Medicaid de su estado. Cada afirmación indica la página de Medicaid.gov de donde proviene.",
+      "actions": [
+        {"label": "Cómo solicitar", "href": "#apply"},
+        {"label": "Quién califica", "href": "#who-qualifies"},
+        {"label": "Listas de espera", "href": "#waiting-lists"}
+      ]
+    },
+    "educacion-especial.html": {
+      "audience": "Un padre, una madre o un cuidador de un niño con discapacidad, o un estudiante, que prefiere leer en español y necesita ayuda en la escuela: el IEP, el plan 504, las evaluaciones y qué hacer si no está de acuerdo con la escuela.",
+      "intro": "¿A su hijo le cuesta la escuela por una discapacidad? Aquí está la diferencia entre un IEP y un plan 504, cómo pedir una evaluación gratis y la regla de los 60 días, qué debe incluir un IEP, los plazos si no está de acuerdo con la escuela y el Centro de Padres gratis de cada estado. Cada afirmación indica la página oficial de donde proviene.",
+      "actions": [
+        {"label": "Pedir una evaluación", "href": "#evaluation"},
+        {"label": "¿IEP o plan 504?", "href": "#iep-or-504"},
+        {"label": "El Centro de Padres de su estado", "href": "#parent-centers"}
+      ]
+    },
+    "cuentas-able.html": {
+      "audience": "Una persona con discapacidad, o un familiar, que prefiere leer en español y quiere ahorrar sin perder el SSI ni Medicaid, incluso quienes pueden abrir una cuenta desde que el límite de edad subió a 46 años en 2026.",
+      "intro": "¿Quiere ahorrar dinero sin perder el SSI ni Medicaid? Aquí está qué es una cuenta ABLE, quién puede abrir una ahora que el límite de edad es de 46 años, los límites de 2026, cómo tratan la cuenta el SSI y Medicaid, y cómo abrirla. Cada afirmación indica la página oficial de donde proviene.",
+      "actions": [
+        {"label": "Quién puede abrir una", "href": "#who-can-open"},
+        {"label": "El SSI y Medicaid", "href": "#ssi-medicaid"},
+        {"label": "Abrir una cuenta", "href": "#open"}
+      ]
+    },
+    "paratransito.html": {
+      "audience": "Una persona que por su discapacidad no puede usar el autobús o el tren, o un familiar, que prefiere leer en español y quiere solicitar el paratránsito de la ADA, recibió una negación o tiene problemas con el servicio.",
+      "intro": "¿No puede usar el autobús o el tren por una discapacidad? Aquí está lo que el paratránsito de la ADA debe ofrecer, quién califica, cómo solicitar y apelar, la regla de los 21 días para decidir, cuánto puede costar y dónde quejarse. Cada afirmación indica la página de la Administración Federal de Tránsito de donde proviene.",
+      "actions": [
+        {"label": "Cómo solicitar", "href": "#apply"},
+        {"label": "Quién califica", "href": "#who-qualifies"},
+        {"label": "Quejas", "href": "#complaints"}
+      ]
+    },
+    "votar-discapacidad.html": {
+      "audience": "Un votante con discapacidad, o quien le ayuda, que prefiere leer en español y quiere saber qué debe ofrecer el lugar de votación, quién le puede ayudar a votar, cómo votar por correo y a quién llamar si hay un problema.",
+      "intro": "¿Va a votar y tiene una discapacidad? Aquí está lo que todo lugar de votación debe tener, a quién puede llevar para que le ayude a votar, el voto desde el carro, las formas accesibles de votar por correo, cómo inscribirse y a quién llamar si algo sale mal. Cada afirmación indica la página oficial de donde proviene.",
+      "actions": [
+        {"label": "Sus derechos al votar", "href": "#rights"},
+        {"label": "Votar por correo", "href": "#by-mail"},
+        {"label": "Reportar un problema", "href": "#problems"}
+      ]
+    },
+    "discapacidad-puerto-rico.html": {
+      "audience": "Una persona con discapacidad en Puerto Rico, o su familia, que prefiere leer en español y busca a quién llamar: Medicaid, intervención temprana, educación especial, rehabilitación vocacional, paratránsito, vida independiente o sus derechos.",
+      "intro": "¿Vive en Puerto Rico con una discapacidad, o ayuda a alguien que la tiene? Aquí están las agencias públicas que sirven a toda la isla, los servicios de paratránsito por municipio y las líneas nacionales, cada uno con su teléfono, además de las páginas oficiales en español del Departamento de Salud, Educación, la ARV y la Defensoría.",
+      "actions": [
+        {"label": "Por dónde empezar", "href": "#first-h"},
+        {"label": "Medicaid y beneficios", "href": "#benefits"},
+        {"label": "Bebés, niños y la escuela", "href": "#children"},
+        {"label": "Sus derechos", "href": "#rights-legal"}
+      ]
+    },
     "espanol.html": {
       "audience": "Una persona con discapacidad, o su familia, que prefiere recibir ayuda en español.",
-      "intro": "¿Usted o alguien de su familia tiene una discapacidad y prefiere recibir ayuda en español? Estas líneas nacionales atienden en español o tienen información en español. Ocho guías también están en español; el resto del sitio está en inglés por ahora.",
+      "intro": "¿Usted o alguien de su familia tiene una discapacidad y prefiere recibir ayuda en español? Estas líneas nacionales atienden en español o tienen información en español. Trece guías y una página de Puerto Rico también están en español; el resto del sitio está en inglés por ahora.",
       "actions": [
         {"label": "Ayuda en su zona", "href": "#local-h"},
         {"label": "Beneficios y Medicare", "href": "#beneficios-h"},
