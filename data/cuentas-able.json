@@ -1,0 +1,123 @@
+{
+ "note": "Spanish version of data/able-accounts.json (November 30, 2026). The facts, numbers, citations, phone numbers and directory records are the English guide's; build_topic_guides.py stops the build if any differ, and takes each source's address, title and checked date from the English file. Checked November 30, 2026: Social Security's Spanish page on programs for people who get SSI (ssa.gov/es/ssi/get-more-help) names ABLE accounts and links the English ABLE spotlight, so it is listed as a related Spanish page for that source. No Spanish version was found on irs.gov or ablenrc.org for the other sources; Spanish ABLE material found elsewhere came from state plans and nonprofits and is not used. Written in Spanish and not yet reviewed by a fluent speaker.",
+ "lang": "es",
+ "translation_of": "able-accounts",
+ "page": "cuentas-able.html",
+ "title": "Cuentas ABLE: quién puede abrir una, límites de 2026 y reglas del SSI y Medicaid",
+ "h1": "Cuentas ABLE: ahorre dinero sin perder el SSI ni Medicaid",
+ "description": "Cuentas ABLE en 2026: abra una si su discapacidad empezó antes de los 46 años, el límite anual de $20,000, cómo las tratan el SSI y Medicaid, y cómo abrirla.",
+ "eyebrow": "ABLE · AHORROS · SSI · MEDICAID · REGLA DE LOS 46 AÑOS",
+ "correction_subject": "Página de cuentas ABLE (español)",
+ "footer_note": "Esta es información general, no asesoría legal, tributaria ni financiera.",
+ "checked_on": "2026-11-30",
+ "checked_label": "30 de noviembre de 2026",
+ "start": "Una cuenta ABLE le permite a una persona con discapacidad ahorrar e invertir sin que la mayor parte del dinero cuente en contra del SSI, y sin perder Medicaid. Desde 2026, usted puede abrir una si su discapacidad empezó antes de los 46 años.",
+ "start_paths": [
+  {"icon": "yes", "who": "¿Puedo abrir una?", "text": "La regla de la edad y cómo demostrar que califica.", "href": "#who-can-open"},
+  {"icon": "chart", "who": "¿Cuánto se puede depositar?", "text": "Los límites de 2026 en una sola tabla.", "href": "#limits"},
+  {"icon": "benefits", "who": "¿Recibe SSI o Medicaid?", "text": "Qué cuenta y qué no cuenta.", "href": "#ssi-medicaid"},
+  {"icon": "document", "who": "¿Listo para abrir una?", "text": "Elija un plan estatal y solicite en línea.", "href": "#open"}
+ ],
+ "sources": {
+  "irs-able": {"publisher": "Servicio de Impuestos Internos (IRS)", "page_date": "página revisada o actualizada por última vez el 17 de noviembre de 2026"},
+  "ssa-able": {"publisher": "Administración del Seguro Social", "page_date": "edición de 2026", "es": {"url": "https://www.ssa.gov/es/ssi/get-more-help", "title": "Programas para recibir más ayuda mientras recibe SSI", "page_date": "la página no muestra fecha; según sus propios datos, publicada el 4 de agosto de 2023 y modificada por última vez el 18 de noviembre de 2024", "related": true}},
+  "ablenrc-what": {"publisher": "Centro Nacional de Recursos ABLE (ABLE National Resource Center)", "page_date": "la página no muestra fecha; según sus propios datos, modificada por última vez el 14 de septiembre de 2026"},
+  "ablenrc-faq": {"publisher": "Centro Nacional de Recursos ABLE (ABLE National Resource Center)", "page_date": "la página no muestra fecha; según sus propios datos, modificada por última vez el 19 de agosto de 2026"},
+  "ablenrc-age": {"publisher": "Centro Nacional de Recursos ABLE (ABLE National Resource Center)", "page_date": "según sus propios datos, publicada el 28 de marzo de 2025 y modificada por última vez el 10 de noviembre de 2025"}
+ },
+ "sections": [
+  {
+   "id": "what",
+   "title": "Qué es una cuenta ABLE",
+   "icon": "benefits",
+   "lead": "Una cuenta ABLE es una cuenta de ahorro o de inversión para personas con discapacidades que califican.",
+   "lead_src": ["ablenrc-what"],
+   "points": [
+    {"text": "Cada persona puede tener una sola cuenta ABLE.", "src": ["ablenrc-what"]},
+    {"text": "Cualquier persona puede depositar dinero, incluso el dueño de la cuenta, su familia, sus amistades o un empleador.", "src": ["ablenrc-what"]},
+    {"text": "El dinero que se saca no paga impuestos cuando se usa para gastos calificados por discapacidad.", "src": ["irs-able"]},
+    {"text": "Los gastos calificados por discapacidad incluyen educación, comida, vivienda, transporte, capacitación y apoyo para el empleo, tecnología de asistencia, servicios de apoyo personal, gastos médicos, de prevención y de bienestar, manejo de dinero, honorarios legales y más.", "src": ["ablenrc-what"]}
+   ]
+  },
+  {
+   "id": "who-can-open",
+   "title": "Quién puede abrir una",
+   "icon": "yes",
+   "lead": "Desde el 1 de enero de 2026, usted puede abrir una cuenta ABLE si su discapacidad o ceguera empezó antes de los 46 años. Antes de 2026 la edad era 26 años.",
+   "lead_src": ["irs-able", "ssa-able", "ablenrc-age"],
+   "points": [
+    {"text": "Puede demostrar que califica si recibe SSI o beneficios por incapacidad del Seguro Social (SSDI).", "src": ["ablenrc-what", "ablenrc-faq"]},
+    {"text": "Si no recibe SSI ni SSDI, puede calificar con una certificación de discapacidad: un médico con licencia firma una declaración de que usted tiene limitaciones funcionales marcadas y graves que empezaron antes de los 46 años.", "src": ["ablenrc-what", "ablenrc-faq"]}
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Cuánto se puede depositar",
+   "icon": "chart",
+   "lead": "En la mayoría de las cuentas se pueden depositar hasta $20,000 en total en 2026, sumando lo que pongan todas las personas.",
+   "lead_src": ["irs-able", "ssa-able"],
+   "table": {
+    "caption": "Cantidades de las cuentas ABLE en 2026",
+    "headers": ["Regla", "Cantidad"],
+    "rows": [
+     ["Total de depósitos en un año, en la mayoría de las cuentas", "$20,000"],
+     ["Parte del saldo que el SSI no cuenta", "Los primeros $100,000"],
+     ["Saldo total más alto que permite un plan estatal", "De $234,000 a $596,000, según el plan"]
+    ],
+    "src": ["irs-able", "ssa-able", "ablenrc-faq"]
+   },
+   "points": [
+    {"text": "Si usted trabaja, puede depositar más del límite anual con su propio sueldo: hasta lo que ganó o hasta el nivel federal de pobreza para una persona, lo que sea menor. Esto no aplica si su empleador puso dinero para usted en ciertos planes de retiro ese año.", "src": ["irs-able", "ssa-able"]},
+    {"text": "El límite de saldo de un plan estatal es igual al límite de ese estado para los planes 529 de ahorro para la educación.", "src": ["ablenrc-faq"]},
+    {"text": "Es posible que pueda reclamar el Crédito por Aportaciones a Cuentas de Ahorro para la Jubilación (Saver’s Credit) por el dinero que deposite en su propia cuenta ABLE.", "src": ["irs-able"]},
+    {"text": "El dinero de un plan 529 de ahorro para la educación se puede pasar a su cuenta ABLE o a la de un familiar, hasta un límite.", "src": ["irs-able"]}
+   ]
+  },
+  {
+   "id": "ssi-medicaid",
+   "title": "El SSI y Medicaid",
+   "icon": "medical",
+   "lead": "El Seguro Social no cuenta los primeros $100,000 de una cuenta ABLE como un recurso para el SSI.",
+   "lead_src": ["ssa-able"],
+   "points": [
+    {"text": "Si lo que pasa de $100,000 lo pone por encima del límite de recursos del SSI, el Seguro Social suspende su pago de SSI hasta que sus recursos contables vuelvan a estar por debajo del límite. Los pagos vuelven a empezar cuando usted esté otra vez por debajo.", "src": ["ssa-able"]},
+    {"text": "Su Medicaid sigue mientras el SSI está suspendido porque su cuenta ABLE pasa de $100,000, siempre que usted cumpla los demás requisitos.", "src": ["ssa-able"]},
+    {"text": "El dinero que saque para vivienda, o para algo que no sea un gasto calificado por discapacidad, cuenta como recurso si todavía lo tiene el mes siguiente. Si lo gasta el mismo mes en que lo saca, no afecta el SSI.", "src": ["ssa-able"]},
+    {"text": "Cuando el dueño de la cuenta muere, parte o todo lo que quede puede ir a un estado que presente un reclamo para que le devuelvan lo que pagó Medicaid, después de pagar los gastos del funeral y del entierro y otros gastos calificados. Algunos estados limitan esta devolución.", "src": ["ssa-able"]}
+   ]
+  },
+  {
+   "id": "open",
+   "title": "Cómo abrir una cuenta",
+   "icon": "document",
+   "lead": "Las cuentas ABLE las administran programas estatales, y la mayoría permite abrir la cuenta en línea.",
+   "lead_src": ["ablenrc-faq"],
+   "steps_title": "Pasos para abrir una cuenta ABLE",
+   "steps": [
+    {"text": "Mire primero el plan de su propio estado: puede darle un crédito o una deducción en los impuestos estatales.", "src": ["ablenrc-what"]},
+    {"text": "Si el plan de otro estado le conviene más, la mayoría de los planes aceptan a personas de otros estados. Algunos estados exigen que usted viva allí.", "src": ["ablenrc-what", "ablenrc-faq"]},
+    {"text": "Tenga a mano la prueba de que recibe SSI o SSDI, o una certificación de discapacidad firmada por un médico con licencia.", "src": ["ablenrc-what", "ablenrc-faq"]},
+    {"text": "Abra la cuenta en el sitio web del plan. Algunos planes también aceptan solicitudes en papel.", "src": ["ablenrc-faq"]}
+   ],
+   "cards": [
+    {"id": "ablenrc-card", "name": "Centro Nacional de Recursos ABLE", "org": "ABLE National Resource Center", "text": "Explica cómo funcionan las cuentas ABLE y contesta preguntas comunes, como cómo calificar y en qué se diferencian los planes estatales.", "next": "Lea las preguntas y respuestas, y luego compare el plan de su estado con otros.", "links": [{"label": "¿Qué son las cuentas ABLE?", "href": "https://www.ablenrc.org/what-is-able/what-are-able-accounts/", "lang": "en"}, {"label": "Preguntas y respuestas sobre ABLE", "href": "https://www.ablenrc.org/frequently-asked-questions/", "lang": "en"}], "src": ["ablenrc-what", "ablenrc-faq"]},
+    {"id": "ssa-able-card", "name": "Cómo trata el SSI una cuenta ABLE", "org": "Administración del Seguro Social", "text": "La explicación del propio Seguro Social sobre la regla de los $100,000, los gastos de vivienda y lo que pasa con Medicaid.", "links": [{"label": "La página del Seguro Social sobre ABLE", "href": "https://www.ssa.gov/ssi/spotlights/spot-able.html", "lang": "en"}, {"label": "Programas para recibir más ayuda mientras recibe SSI, en español", "href": "https://www.ssa.gov/es/ssi/get-more-help"}], "src": ["ssa-able"]}
+   ],
+   "after": "<p class=\"meta\">La orientación gratuita sobre beneficios, que le puede ayudar a planificar con el SSI y Medicaid, aparece en <a href=\"local-help.html?category=benefits\" hreflang=\"en\">beneficios y cobertura de salud</a> (en inglés), en el directorio, y en <a href=\"states/index.html\" hreflang=\"en\">la página de su estado</a> (en inglés). En Puerto Rico, vea <a href=\"discapacidad-puerto-rico.html#benefits\">la ayuda en Puerto Rico, en español</a>.</p><p>Veteranos y sus familias: nuestra guía hermana, la <a href=\"https://guide.vethomeguard.org/\" hreflang=\"en\">Veteran Resource Guide</a> (en inglés), reúne la ayuda del VA y la ayuda estatal para veteranos en cada estado.</p>"
+  }
+ ],
+ "faq": [
+  {"q": "¿Cuál es el límite de edad para una cuenta ABLE en 2026?", "a": "Desde el 1 de enero de 2026, su discapacidad o ceguera debe haber empezado antes de los 46 años. Antes de 2026 tenía que haber empezado antes de los 26 años.", "src": ["irs-able", "ssa-able"]},
+  {"q": "¿Cuánto puedo depositar en una cuenta ABLE en 2026?", "a": "El total de depósitos por lo general tiene un límite de $20,000 en 2026. Si usted trabaja, es posible que pueda depositar más de su propio sueldo.", "src": ["irs-able"]},
+  {"q": "¿Una cuenta ABLE afecta mi SSI?", "a": "El Seguro Social no cuenta los primeros $100,000. Si pasa de esa cantidad, los pagos de SSI se suspenden hasta que sus recursos contables vuelvan a estar por debajo del límite, y Medicaid sigue.", "src": ["ssa-able"]},
+  {"q": "¿Tengo que recibir SSI o SSDI para abrir una cuenta ABLE?", "a": "No. Si su discapacidad empezó antes de los 46 años, también puede calificar con una certificación de discapacidad firmada por un médico con licencia.", "src": ["ablenrc-what"]},
+  {"q": "¿Puedo abrir una cuenta ABLE en otro estado?", "a": "La mayoría de los planes aceptan a personas de otros estados, pero mire primero el plan de su propio estado, porque puede ofrecerle un crédito o una deducción en los impuestos estatales.", "src": ["ablenrc-what"]}
+ ],
+ "related": [
+  {"icon": "benefits", "href": "incapacidad-seguro-social.html", "label": "Beneficios por incapacidad del Seguro Social", "text": "cómo solicitar el SSDI o el SSI, y cómo apelar"},
+  {"icon": "chart", "href": "empleo-discapacidad.html", "label": "Empleo y trabajo con una discapacidad", "text": "ganar dinero sin perder el SSDI o el SSI"},
+  {"icon": "benefits", "href": "exenciones-medicaid.html", "label": "Exenciones de Medicaid", "text": "cuidado en el hogar pagado por Medicaid"},
+  {"icon": "school", "href": "educacion-especial.html", "label": "Educación especial", "text": "planes IEP y 504 para estudiantes"},
+  {"icon": "benefits", "href": "local-help.html?category=benefits", "label": "Beneficios y cobertura de salud en su estado", "text": "Medicaid, programas ABLE y orientación gratuita sobre beneficios", "lang": "en"}
+ ]
+}

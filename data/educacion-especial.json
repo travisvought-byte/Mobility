@@ -1,0 +1,429 @@
+{
+ "note": "Spanish version of data/special-education.json (November 30, 2026). The facts, numbers, citations, phone numbers and directory records are the English guide's; build_topic_guides.py stops the build if any differ, and takes each source's address, title and checked date from the English file. Checked November 30, 2026: the Center for Parent Information and Resources publishes a Spanish explanation of the special education process under IDEA (Sobre el Proceso de Educación Especial bajo IDEA, April 2022), listed as a related Spanish page for its Parent Center source. The U.S. Department of Education pages and IDEA regulations used here have no Spanish version on ed.gov; Spanish 504 and IEP material found elsewhere came from state and school district sites and is not used. Written in Spanish and not yet reviewed by a fluent speaker.",
+ "lang": "es",
+ "translation_of": "special-education",
+ "page": "educacion-especial.html",
+ "title": "Educación especial: planes IEP y 504, evaluaciones y Centros de Padres",
+ "h1": "Educación especial: el IEP, el plan 504 y sus derechos",
+ "description": "¿IEP o plan 504? Cómo pedirle a la escuela una evaluación gratis, qué debe incluir un IEP, los plazos si no está de acuerdo y el Centro de Padres de su estado.",
+ "eyebrow": "IEP · PLAN 504 · EVALUACIÓN · CENTROS DE PADRES · CADA ESTADO",
+ "correction_subject": "Página de educación especial (español)",
+ "footer_note": "Esta es información general, no asesoría legal.",
+ "checked_on": "2026-11-30",
+ "checked_label": "30 de noviembre de 2026",
+ "start": "Las escuelas públicas deben darle a un estudiante con discapacidad una educación pública gratuita y apropiada. Dos leyes federales lo garantizan: IDEA, por medio de un IEP (programa de educación individualizado), y la Sección 504, muchas veces por medio de un plan 504. Las dos empiezan con una evaluación, y usted puede pedirla.",
+ "start_paths": [
+  {
+   "icon": "school",
+   "who": "¿No sabe qué plan le conviene?",
+   "text": "En qué se diferencian un IEP y un plan 504.",
+   "href": "#iep-or-504"
+  },
+  {
+   "icon": "document",
+   "who": "¿Le preocupa cómo le va a su hijo en la escuela?",
+   "text": "Pida por escrito una evaluación gratuita.",
+   "href": "#evaluation"
+  },
+  {
+   "icon": "rights_legal",
+   "who": "¿No está de acuerdo con la escuela?",
+   "text": "Sus opciones y sus plazos.",
+   "href": "#disagree"
+  },
+  {
+   "icon": "children",
+   "who": "¿Quiere a alguien de su lado?",
+   "text": "El Centro de Padres gratuito de su estado.",
+   "href": "#parent-centers"
+  }
+ ],
+ "sources": {
+  "ocr-504-fape": {
+   "publisher": "Departamento de Educación de EE. UU., Oficina de Derechos Civiles",
+   "page_date": "página revisada por última vez el 30 de junio de 2025"
+  },
+  "idea-301": {
+   "publisher": "Departamento de Educación de EE. UU., sitio web de la Ley de Educación para Personas con Discapacidades (IDEA)",
+   "page_date": "página modificada por última vez el 3 de mayo de 2017"
+  },
+  "idea-320": {
+   "publisher": "Departamento de Educación de EE. UU., sitio web de la Ley de Educación para Personas con Discapacidades (IDEA)",
+   "page_date": "página modificada por última vez el 12 de julio de 2017"
+  },
+  "idea-502": {
+   "publisher": "Departamento de Educación de EE. UU., sitio web de la Ley de Educación para Personas con Discapacidades (IDEA)",
+   "page_date": "página modificada por última vez el 2 de mayo de 2017"
+  },
+  "idea-506": {
+   "publisher": "Departamento de Educación de EE. UU., sitio web de la Ley de Educación para Personas con Discapacidades (IDEA)",
+   "page_date": "la página no muestra fecha"
+  },
+  "idea-507": {
+   "publisher": "Departamento de Educación de EE. UU., sitio web de la Ley de Educación para Personas con Discapacidades (IDEA)",
+   "page_date": "página modificada por última vez el 2 de mayo de 2017"
+  },
+  "idea-safeguards": {
+   "publisher": "Departamento de Educación de EE. UU., Oficina de Programas de Educación Especial",
+   "page_date": "el documento no muestra fecha"
+  },
+  "ocr-file": {
+   "publisher": "Departamento de Educación de EE. UU., Oficina de Derechos Civiles",
+   "page_date": "página revisada por última vez el 26 de agosto de 2025"
+  },
+  "cpir": {
+   "publisher": "Centro de Información y Recursos para Padres (Center for Parent Information and Resources), producido para la Oficina de Programas de Educación Especial del Departamento de Educación de EE. UU.",
+   "page_date": "página modificada por última vez el 17 de febrero de 2026",
+   "es": {
+    "url": "https://www.parentcenterhub.org/wp-content/uploads/repo_items/spanish/10steps-spanish.pdf",
+    "title": "Sobre el Proceso de Educación Especial bajo IDEA",
+    "page_date": "abril de 2022",
+    "related": true
+   }
+  }
+ },
+ "sections": [
+  {
+   "id": "iep-or-504",
+   "title": "¿IEP o plan 504?",
+   "icon": "school",
+   "lead": "La Sección 504 exige que los distritos escolares le den a cada estudiante con discapacidad que califique una educación pública gratuita y apropiada: educación regular o especial, y ayudas y servicios relacionados diseñados para lo que el estudiante necesita.",
+   "lead_src": [
+    "ocr-504-fape"
+   ],
+   "cards_first": true,
+   "cards": [
+    {
+     "id": "iep-card",
+     "name": "IEP: educación especial bajo IDEA",
+     "org": "Ley de Educación para Personas con Discapacidades (IDEA)",
+     "text": "Un estudiante elegible bajo IDEA debe tener un programa de educación individualizado (IEP): un plan escrito con metas, servicios y la forma de medir su progreso.",
+     "links": [
+      {
+       "label": "Lo que debe incluir un IEP (regla federal)",
+       "href": "https://sites.ed.gov/idea/regs/b/d/300.320",
+       "lang": "en"
+      }
+     ],
+     "src": [
+      "ocr-504-fape",
+      "idea-320"
+     ]
+    },
+    {
+     "id": "plan-504-card",
+     "name": "Plan 504: igualdad de acceso bajo la Sección 504",
+     "org": "Sección 504 de la Ley de Rehabilitación",
+     "text": "Cubre a un estudiante con un impedimento físico o mental que limita de forma sustancial una actividad principal de la vida, como aprender. Un estudiante que no califica bajo IDEA todavía puede ser elegible bajo la Sección 504.",
+     "links": [
+      {
+       "label": "Preguntas y respuestas sobre la Sección 504",
+       "href": "https://www.ed.gov/laws-and-policy/civil-rights-laws/disability-discrimination/frequently-asked-questions-section-504-free-appropriate-public-education-fape",
+       "lang": "en"
+      }
+     ],
+     "src": [
+      "ocr-504-fape"
+     ]
+    }
+   ],
+   "points": [
+    {
+     "text": "Una forma de cumplir con la Sección 504 es llevar a cabo un IEP, así que un estudiante con IEP está protegido por las dos leyes.",
+     "src": [
+      "ocr-504-fape"
+     ]
+    },
+    {
+     "text": "La Sección 504 aplica a los programas que reciben dinero federal, incluso los distritos escolares públicos. El Título II de la ADA cubre a las escuelas públicas reciban o no dinero federal.",
+     "src": [
+      "ocr-504-fape"
+     ]
+    },
+    {
+     "text": "Bajo la Sección 504, las decisiones de ubicación las toma un grupo que incluye a personas que entienden los resultados de la evaluación y las opciones de ubicación.",
+     "src": [
+      "ocr-504-fape"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evaluation",
+   "title": "Pida una evaluación",
+   "icon": "document",
+   "lead": "El padre, la madre o la escuela pueden pedir una primera evaluación para educación especial. La escuela debe evaluar al estudiante antes de darle educación especial o servicios bajo la Sección 504.",
+   "lead_src": [
+    "idea-301",
+    "ocr-504-fape"
+   ],
+   "steps_title": "Pasos para pedir una evaluación",
+   "steps": [
+    {
+     "text": "Escriba a la escuela o al distrito y pida una evaluación completa para educación especial. Guarde una copia y anote la fecha.",
+     "src": [
+      "idea-301"
+     ]
+    },
+    {
+     "text": "La escuela debe tener su consentimiento antes de la primera evaluación. La Sección 504 también exige el permiso informado de los padres.",
+     "src": [
+      "idea-301",
+      "ocr-504-fape"
+     ]
+    },
+    {
+     "text": "Bajo IDEA, la evaluación debe hacerse dentro de los 60 días después de que la escuela reciba su consentimiento, o dentro del plazo que fije su estado.",
+     "src": [
+      "idea-301"
+     ]
+    },
+    {
+     "text": "La escuela debe enviarle un aviso que explique sus decisiones de evaluación y de ubicación.",
+     "src": [
+      "ocr-504-fape"
+     ]
+    }
+   ],
+   "after": "<p class=\"meta\">¿Un bebé o un niño pequeño de menos de tres años? La evaluación la hace el programa de intervención temprana, no el distrito escolar: <a href=\"know-your-rights.html#early-intervention\" hreflang=\"en\">cómo pedirla al programa de intervención temprana de su estado</a> (en inglés). En Puerto Rico, vea <a href=\"discapacidad-puerto-rico.html#children\">la ayuda para familias en Puerto Rico, en español</a>.</p>"
+  },
+  {
+   "id": "iep",
+   "title": "Lo que debe incluir un IEP",
+   "icon": "yes",
+   "lead": "El IEP es un plan escrito. Las reglas federales dicen lo que debe incluir.",
+   "lead_src": [
+    "idea-320"
+   ],
+   "points": [
+    {
+     "text": "Cómo le va a su hijo ahora en la escuela y en su funcionamiento diario, y cómo la discapacidad afecta su aprendizaje en el currículo general.",
+     "src": [
+      "idea-320"
+     ]
+    },
+    {
+     "text": "Metas anuales medibles, cómo se medirá el progreso hacia ellas y cuándo recibirá usted informes de progreso.",
+     "src": [
+      "idea-320"
+     ]
+    },
+    {
+     "text": "La educación especial, los servicios relacionados y las ayudas y servicios suplementarios que dará la escuela, y cualquier cambio en el programa o apoyo para el personal.",
+     "src": [
+      "idea-320"
+     ]
+    },
+    {
+     "text": "Cuánto tiempo del día, si alguno, su hijo no estará en las clases y actividades regulares con niños sin discapacidades.",
+     "src": [
+      "idea-320"
+     ]
+    },
+    {
+     "text": "Los acomodos para las pruebas estatales y del distrito.",
+     "src": [
+      "idea-320"
+     ]
+    },
+    {
+     "text": "Cuándo empiezan los servicios, y con qué frecuencia, dónde y por cuánto tiempo se dan.",
+     "src": [
+      "idea-320"
+     ]
+    },
+    {
+     "text": "A más tardar en el primer IEP vigente cuando su hijo cumpla 16 años, metas para después de la escuela superior y los servicios de transición para alcanzarlas, actualizados cada año.",
+     "src": [
+      "idea-320"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "disagree",
+   "title": "Si no está de acuerdo con la escuela",
+   "icon": "rights_legal",
+   "lead": "Tiene varias maneras de impugnar una decisión. Cada una tiene su propio plazo.",
+   "table": {
+    "caption": "Plazos federales si no está de acuerdo con la escuela",
+    "headers": [
+     "Opción",
+     "Plazo o límite de tiempo"
+    ],
+    "rows": [
+     [
+      "Queja estatal bajo IDEA",
+      "El problema ocurrió no más de 1 año antes de la queja"
+     ],
+     [
+      "Querella de debido proceso bajo IDEA",
+      "Dentro de los 2 años desde que supo o debió saber del problema, salvo que su estado fije su propio límite"
+     ],
+     [
+      "Reunión de resolución después de una querella de debido proceso",
+      "Dentro de los 15 días de la querella"
+     ],
+     [
+      "Queja ante la Oficina de Derechos Civiles (Sección 504 o ADA)",
+      "Por lo general, dentro de los 180 días del último acto de discriminación"
+     ]
+    ],
+    "src": [
+     "idea-safeguards",
+     "idea-507",
+     "ocr-file"
+    ]
+   },
+   "points": [
+    {
+     "text": "Si no está de acuerdo con la evaluación de la escuela, tiene derecho a una evaluación educativa independiente pagada con fondos públicos, sujeta a las condiciones de la regla.",
+     "src": [
+      "idea-502"
+     ]
+    },
+    {
+     "text": "La mediación es una opción, y el estado debe pagarla.",
+     "src": [
+      "idea-506",
+      "idea-safeguards"
+     ]
+    },
+    {
+     "text": "El padre, la madre o la escuela pueden presentar una querella de debido proceso sobre la identificación, la evaluación o la ubicación de un niño, o sobre la educación pública gratuita y apropiada que recibe.",
+     "src": [
+      "idea-507"
+     ]
+    },
+    {
+     "text": "Bajo la Sección 504, el aviso de la escuela debe explicar su derecho a ver los expedientes de su hijo y a apelar por medio de una audiencia imparcial.",
+     "src": [
+      "ocr-504-fape"
+     ]
+    },
+    {
+     "text": "Puede presentar una queja de discriminación ante la Oficina de Derechos Civiles en línea, o por correo electrónico a ocr@ed.gov.",
+     "src": [
+      "ocr-file"
+     ]
+    }
+   ],
+   "after": "<p class=\"meta\">La agencia de Protección y Defensa de su estado y la ayuda legal gratuita aparecen en <a href=\"states/index.html\" hreflang=\"en\">la página de su estado</a> (en inglés). Los pasos sobre <a href=\"know-your-rights.html#school\" hreflang=\"en\">la escuela y la universidad</a> (en inglés), en Know your rights, dicen quién atiende una queja.</p>"
+  },
+  {
+   "id": "parent-centers",
+   "title": "El Centro de Padres de su estado",
+   "icon": "children",
+   "lead": "Los Centros de Padres ayudan a las familias de bebés, niños pequeños, niños y jóvenes con discapacidades, desde el nacimiento hasta los 26 años. Hay casi 100 en EE. UU. y los territorios.",
+   "lead_src": [
+    "cpir"
+   ],
+   "cards": [
+    {
+     "id": "cpir-card",
+     "name": "Busque su Centro de Padres",
+     "org": "Centro de Información y Recursos para Padres",
+     "text": "El directorio nacional de los Centros de Capacitación e Información para Padres y de los Centros Comunitarios de Recursos para Padres. Elija su estado en el mapa o en la lista.",
+     "next": "Llame al Centro de Padres de su estado antes de una reunión del IEP o del plan 504 y pida ayuda para prepararse.",
+     "record": "us-parent-centers",
+     "phone": "973-642-8100",
+     "phone_on_source": "(973) 642-8100",
+     "phone_label": "Oficina nacional del Centro de Información y Recursos para Padres, no un centro estatal",
+     "phone_src": "cpir",
+     "links": [
+      {
+       "label": "Busque su Centro de Padres",
+       "href": "https://www.parentcenterhub.org/find-your-center/",
+       "lang": "en"
+      },
+      {
+       "label": "Sobre el proceso de educación especial bajo IDEA, en español",
+       "href": "https://www.parentcenterhub.org/wp-content/uploads/repo_items/spanish/10steps-spanish.pdf"
+      }
+     ],
+     "src": [
+      "cpir"
+     ]
+    }
+   ],
+   "directory_list": {
+    "pattern": "[a-z]{2}-parent-center(-\\d+)?",
+    "group": "children",
+    "title": "Centros de Padres por estado",
+    "label": "{state}: ayuda para familias con niños"
+   },
+   "after": "<p>Mamás, papás y familias: nuestra guía hermana, Yoga Mom Talk, tiene <a href=\"https://www.yogamomtalk.com/help.html#kids-differently\" hreflang=\"en\">ayuda cuando un niño aprende o crece de otra manera</a> (en inglés).</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "¿Cuál es la diferencia entre un IEP y un plan 504?",
+   "a": "El IEP es el plan escrito de educación especial que debe tener un estudiante elegible bajo IDEA. La Sección 504 cubre a un estudiante con un impedimento que limita de forma sustancial una actividad principal de la vida, como aprender, y un estudiante que no califica bajo IDEA todavía puede ser elegible bajo la Sección 504.",
+   "src": [
+    "ocr-504-fape"
+   ]
+  },
+  {
+   "q": "¿Cómo le pido a la escuela que evalúe a mi hijo?",
+   "a": "El padre o la madre pueden pedir una primera evaluación. Haga la petición por escrito. Bajo IDEA, la evaluación debe hacerse dentro de los 60 días después de que la escuela reciba su consentimiento, o dentro del plazo que fije su estado.",
+   "src": [
+    "idea-301"
+   ]
+  },
+  {
+   "q": "¿Qué pasa si no estoy de acuerdo con la evaluación de la escuela?",
+   "a": "Tiene derecho a una evaluación educativa independiente pagada con fondos públicos, sujeta a las condiciones de la regla federal.",
+   "src": [
+    "idea-502"
+   ]
+  },
+  {
+   "q": "¿Cuánto tiempo tengo para presentar una querella de debido proceso?",
+   "a": "La querella debe ser sobre algo que pasó no más de 2 años antes de que usted lo supiera o debiera saberlo, salvo que su estado fije su propio límite.",
+   "src": [
+    "idea-507"
+   ]
+  },
+  {
+   "q": "¿Quién me puede ayudar gratis con una reunión del IEP o del plan 504?",
+   "a": "El Centro de Padres de su estado. Los Centros de Padres ayudan a las familias de niños y jóvenes con discapacidades desde el nacimiento hasta los 26 años.",
+   "src": [
+    "cpir"
+   ]
+  }
+ ],
+ "related": [
+  {
+   "icon": "children",
+   "href": "local-help.html?category=children",
+   "label": "Ayuda para familias y niños en su estado",
+   "text": "Centros de Padres, intervención temprana e información de salud para familias",
+   "lang": "en"
+  },
+  {
+   "icon": "rights_legal",
+   "href": "know-your-rights.html#school",
+   "label": "Know your rights: la escuela o la universidad",
+   "text": "quién atiende una queja de discriminación",
+   "lang": "en"
+  },
+  {
+   "icon": "benefits",
+   "href": "cuentas-able.html",
+   "label": "Cuentas ABLE",
+   "text": "ahorrar para un niño con discapacidad sin perder el SSI ni Medicaid"
+  },
+  {
+   "icon": "benefits",
+   "href": "exenciones-medicaid.html",
+   "label": "Exenciones de Medicaid",
+   "text": "ayuda en el hogar para niños y adultos con discapacidades"
+  },
+  {
+   "icon": "work_school",
+   "href": "empleo-discapacidad.html",
+   "label": "Empleo y trabajo con una discapacidad",
+   "text": "rehabilitación vocacional, el Boleto para Trabajar y cómo mantener sus beneficios mientras trabaja"
+  }
+ ]
+}

@@ -34,6 +34,17 @@ and their Spanish versions (November 27, 2026), each built from a data file that
   empleo-discapacidad.html         data/empleo-discapacidad.json        (disability-jobs)
   estacionamiento-discapacidad.html data/estacionamiento-discapacidad.json (disability-parking)
 
+and the Spanish versions of the core topics (November 30, 2026), built the same way:
+
+  exenciones-medicaid.html         data/exenciones-medicaid.json        (medicaid-waivers)
+  educacion-especial.html          data/educacion-especial.json         (special-education)
+  cuentas-able.html                data/cuentas-able.json               (able-accounts)
+  paratransito.html                data/paratransito.json               (paratransit)
+  votar-discapacidad.html          data/votar-discapacidad.json         (voting-disability)
+
+A by-state directory list on a Spanish page links each state's page marked as English, except Puerto Rico, which links
+the Spanish Puerto Rico page (discapacidad-puerto-rico.html, built by build_puerto_rico_es.py before this script).
+
 Each page follows the caregiver and service animal pages: jump tiles, "where to start" paths, sections of short
 statements each with a numbered citation, program cards, a numbered step list where order matters, quick answers
 (with FAQ structured data built from the same questions and answers shown on the page) and a full source list.
@@ -73,13 +84,18 @@ GUIDES=['accessible-vehicles','free-medical-equipment','social-security-disabili
         'disability-housing','disability-jobs','disability-parking',
         'medicaid-waivers','special-education','able-accounts','paratransit','voting-disability']
 ES_GUIDES=['vehiculos-adaptados','equipo-medico-gratis','incapacidad-seguro-social','cuidador-familiar-pagado','modificaciones-hogar',
-           'vivienda-discapacidad','empleo-discapacidad','estacionamiento-discapacidad']
+           'vivienda-discapacidad','empleo-discapacidad','estacionamiento-discapacidad',
+           'exenciones-medicaid','educacion-especial','cuentas-able','paratransito','votar-discapacidad']
+# the Spanish Puerto Rico page (build_puerto_rico_es.py), which the Spanish guides and menu link
+PR_ES='discapacidad-puerto-rico.html'
 NAV='<nav aria-label="Main"><a href="./">Home</a><a href="mobility-rights.html">Find your next step</a><a href="local-help.html">Local help &amp; programs</a><a href="know-your-rights.html">Know your rights</a><a href="ramps-home-access.html">Ramps &amp; home access</a><a href="disability-advocacy.html">Advocacy</a><a href="mobility-independence.html">Repair &amp; adapt</a></nav>'
 # The Spanish pages keep their own short menu, like the Spanish help page: the rest of the site is in English
 NAV_ES=[('./','Inicio (en inglés)','en'),('espanol.html','Ayuda en español',None),('vehiculos-adaptados.html','Vehículos adaptados',None),
         ('equipo-medico-gratis.html','Equipo médico',None),('incapacidad-seguro-social.html','Incapacidad del Seguro Social',None),
         ('cuidador-familiar-pagado.html','Pago a cuidadores',None),('modificaciones-hogar.html','Modificaciones del hogar',None),
         ('vivienda-discapacidad.html','Vivienda',None),('empleo-discapacidad.html','Empleo',None),('estacionamiento-discapacidad.html','Estacionamiento',None),
+        ('exenciones-medicaid.html','Exenciones de Medicaid',None),('educacion-especial.html','Educación especial',None),('cuentas-able.html','Cuentas ABLE',None),
+        ('paratransito.html','Paratránsito',None),('votar-discapacidad.html','Votar',None),('discapacidad-puerto-rico.html','Puerto Rico',None),
         ('local-help.html','Directorio de ayuda (en inglés)','en')]
 RELAY_ES=('<p class="relay"><strong>¿Es sordo, tiene dificultad para oír o una discapacidad del habla?</strong> <a href="tel:711">Marque 711</a> '
           'para hacer una llamada gratuita por el servicio de retransmisión a cualquier número de esta página.</p>')
@@ -105,7 +121,7 @@ def foot(note,lang='en'):
             f'<p>Every statement on this page names the official page it comes from, with the date it was checked. {E(note)} Nothing you choose here is saved or sent.</p></footer>')
 def exists(href):
     f=href.split('#')[0].split('?')[0]
-    return (ROOT/f).exists() or f in [g+'.html' for g in GUIDES+ES_GUIDES]
+    return (ROOT/f).exists() or f in [g+'.html' for g in GUIDES+ES_GUIDES]+[PR_ES]
 def link(href,label,lang='en',hl=None):
     """An outside link opens in a new tab and says so; a link to another page of this site must point at a file that exists.
     hl='en' on a Spanish page marks a link to an English page: hreflang, and "(en inglés)" after it."""
@@ -279,7 +295,14 @@ def build(slug):
                 page_html=ROOT/f'states/{sp}.html'
                 assert page_html.exists() and f'id="{dl["group"].replace("_","-")}"' in page_html.read_text(),f'{s["id"]}: {nm} page has no {dl["group"]} group'
                 orgs=sorted({r['org'] for r in by[code]})
-                lis.append(f'<li><strong>{E(nm)}:</strong> {E("; ".join(orgs))} · <a href="states/{sp}.html#{dl["group"].replace("_","-")}">{E(dl["label"].format(state=nm))}</a></li>')
+                g=dl["group"].replace("_","-")
+                if lang=='es' and code=='PR':
+                    # the Spanish page sends Puerto Rico to the Spanish Puerto Rico page, at the same group
+                    assert f'id="{g}"' in (ROOT/PR_ES).read_text(),f'{s["id"]}: {PR_ES} has no {g} group'
+                    a=f'<a href="{PR_ES}#{g}">{E(dl["label"].format(state=nm))}</a>'
+                elif lang=='es':a=f'<a href="states/{sp}.html#{g}" hreflang="en">{E(dl["label"].format(state=nm))}</a>{UI["es"]["in_en"]}'
+                else:a=f'<a href="states/{sp}.html#{g}">{E(dl["label"].format(state=nm))}</a>'
+                lis.append(f'<li><strong>{E(nm)}:</strong> {E("; ".join(orgs))} · {a}</li>')
             body+=(f'<h3 id="{E(s["id"])}-list">{E(dl["title"])}</h3><div class="statelinks"><ul>'+''.join(lis)+'</ul></div>')
         if s.get('after'):
             # links to this site must point at a page that exists; a sister guide's page is checked against its own repo

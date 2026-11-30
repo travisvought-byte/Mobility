@@ -39,10 +39,11 @@ TOPICS = ['know-your-rights', 'ramps-home-access', 'mobility-rights', 'mobility-
           'medicaid-waivers', 'special-education', 'able-accounts', 'paratransit', 'voting-disability',
           'vehiculos-adaptados', 'equipo-medico-gratis', 'incapacidad-seguro-social', 'cuidador-familiar-pagado',
           'modificaciones-hogar', 'vivienda-discapacidad', 'empleo-discapacidad',
-          'estacionamiento-discapacidad']
+          'estacionamiento-discapacidad', 'exenciones-medicaid', 'educacion-especial', 'cuentas-able', 'paratransito',
+          'votar-discapacidad']
 # pages that never carry an ad, whatever the data says
 NO_ADS = {'local-help.html', 'handout.html', 'espanol.html', '404.html', 'about.html', 'partner.html', 'privacy.html',
-          'states/index.html'}
+          'states/index.html', 'discapacidad-puerto-rico.html'}
 STATE_SLUGS = sorted(p.stem for p in (ROOT / 'states').glob('*.html') if p.name != 'index.html')
 SLOTS = {'home', 'every-topic', 'every-state', *TOPICS, *('state-' + s for s in STATE_SLUGS)}
 FIELDS = {'slot', 'sponsor', 'text', 'url', 'image', 'alt', 'start', 'end'}
