@@ -74398,6 +74398,2059 @@
    "reviewed_on": "2026-11-23",
    "record_status": "official_source_reviewed",
    "origin": "pipeline/batches/2026-11-23-thin-places/candidates.csv"
+  },
+  {
+   "id": "al-equipment-reuse-birmingham-metro-baptist-assoc",
+   "family": "equipment-reuse",
+   "name": "ReMedy Center: durable medical equipment loans (Birmingham)",
+   "org": "Birmingham Metro Baptist Association, in partnership with the Alabama Department of Rehabilitation Services",
+   "state": "AL",
+   "scope": "statewide",
+   "counties": [],
+   "category": "equipment",
+   "description": "Lends donated durable medical equipment to people with temporary or chronic disabilities who have a real need but cannot afford the equipment. Works with individuals, social services agencies and the medical community.",
+   "next_step": "Call and ask what equipment is available to borrow and how to request a loan.",
+   "constraints": [],
+   "phone": "(205) 783-9170",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.bmbaonline.org/remedy",
+   "sources": [
+    "https://www.bmbaonline.org/remedy",
+    "https://www.rehab.alabama.gov/Documents/STAR/APTAT_Device_Reuse_Card_4-23-24.pdf"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "al-equipment-reuse-easterseals-central-alabama",
+   "family": "equipment-reuse",
+   "name": "CARE Project: refurbished medical equipment reuse (Montgomery)",
+   "org": "Easterseals Central Alabama",
+   "state": "AL",
+   "scope": "statewide",
+   "counties": [],
+   "category": "equipment",
+   "description": "Provides refurbished, repaired and sanitized medical equipment at no cost, including manual and power wheelchairs, shower chairs, commodes, hospital beds, patient lifts, walkers, canes, crutches and portable ramps.",
+   "next_step": "Call and ask whether the item you need is in stock and how to submit a request.",
+   "constraints": [],
+   "phone": "334-387-3261",
+   "phone_note": null,
+   "email": "info@eastersealsca.org",
+   "web": null,
+   "url": "https://eastersealsca.org/program/care-project/",
+   "sources": [
+    "https://eastersealsca.org/program/care-project/",
+    "https://www.rehab.alabama.gov/Documents/STAR/APTAT_Device_Reuse_Card_4-23-24.pdf"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "az-equipment-reuse-city-of-scottsdale",
+   "family": "equipment-reuse",
+   "name": "Medical Equipment Loan Out (Scottsdale senior centers)",
+   "org": "City of Scottsdale",
+   "state": "AZ",
+   "scope": "counties",
+   "counties": [
+    "Maricopa"
+   ],
+   "category": "equipment",
+   "description": "Loans walkers, wheelchairs and knee scooters at no cost for short-term or ongoing use; inventory depends on donations.",
+   "next_step": "Call the senior center before visiting to confirm the item is available.",
+   "constraints": [],
+   "phone": "480-312-1700",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://scottsdaleaz.gov/seniors/services/medical-equipment-loan-out",
+   "sources": [
+    "https://scottsdaleaz.gov/seniors/services/medical-equipment-loan-out"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "az-equipment-reuse-southwest-lending-closet-avond",
+   "family": "equipment-reuse",
+   "name": "Southwest Lending Closet (Avondale)",
+   "org": "Southwest Lending Closet",
+   "state": "AZ",
+   "scope": "statewide",
+   "counties": [],
+   "category": "equipment",
+   "description": "Lends durable medical equipment for up to 90 days, including wheelchairs, transport chairs, walkers, shower chairs, raised toilet seats and tub transfer benches. Borrowers need a valid state-issued photo ID or driver's license.",
+   "next_step": "Call and ask whether the equipment you need is available and what to bring.",
+   "constraints": [],
+   "phone": "(623) 932-1016",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://swlendingcloset.org",
+   "sources": [
+    "https://search.211arizona.org/search/1c30e4c6-29c3-59e3-a3a0-2410267da7d7",
+    "https://swlendingcloset.org"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "az-equipment-reuse-medical-loan-closet-prescott",
+   "family": "equipment-reuse",
+   "name": "Medical Loan Closet (Prescott)",
+   "org": "Catholic Charities Community Services",
+   "state": "AZ",
+   "scope": "statewide",
+   "counties": [],
+   "category": "equipment",
+   "description": "Provides medical equipment such as crutches, walkers, raised toilet seats and wheelchairs for seniors, people with low income, and people with disabilities or immediate health needs.",
+   "next_step": "Call and ask what equipment is available and how to borrow it.",
+   "constraints": [],
+   "phone": "(928) 707-4687",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://search.211arizona.org/search/8f73b1a7-12ac-5650-9868-3199a813308c",
+   "sources": [
+    "https://search.211arizona.org/search/8f73b1a7-12ac-5650-9868-3199a813308c"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "de-equipment-reuse-milton-lions-club",
+   "family": "equipment-reuse",
+   "name": "Medical Equipment Loan Program (Milton Lions Club)",
+   "org": "Milton Lions Club",
+   "state": "DE",
+   "scope": "statewide",
+   "counties": [],
+   "category": "equipment",
+   "description": "Loans hospital beds, wheelchairs, crutches, walkers and similar equipment free of charge to people who need them; the club also builds wheelchair ramps.",
+   "next_step": "Message the club through its Facebook page @lionsclubsmiltonDE and ask about borrowing equipment.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://e-clubhouse.org/sites/miltonde/projects.php",
+   "sources": [
+    "https://e-clubhouse.org/sites/miltonde/projects.php",
+    "https://www.beebehealthcare.org/news-release/beebe-home-care-services-supports-milton-lions-club",
+    "https://www.beebehealthcare.org/sites/default/files/2026-03/SeniorCommunityResourceGuide-3-12-26.pdf"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "de-equipment-reuse-pike-creek-green-hills-lions-c",
+   "family": "equipment-reuse",
+   "name": "Medical Equipment Loan Program (Pike Creek Green Hills Lions Club)",
+   "org": "Pike Creek Green Hills Lions Club",
+   "state": "DE",
+   "scope": "counties",
+   "counties": [
+    "New Castle"
+   ],
+   "category": "equipment",
+   "description": "Lends wheelchairs, transport chairs, walkers and other medical equipment to community members in need in New Castle County.",
+   "next_step": "Use the club's contact page to ask what equipment is available to borrow.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://e-clubhouse.org/sites/pike_creek_green_hills/projects.php",
+   "sources": [
+    "https://e-clubhouse.org/sites/pike_creek_green_hills/projects.php"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "dc-equipment-reuse-the-als-association",
+   "family": "equipment-reuse",
+   "name": "ALS Association medical equipment loan closet (DC/MD/VA)",
+   "org": "The ALS Association",
+   "state": "DC",
+   "scope": "counties",
+   "counties": [
+    "District of Columbia"
+   ],
+   "category": "equipment",
+   "description": "Free support for people with ALS, including a medical equipment loan closet (wheelchairs, power lifts and aids for daily living), assistive technology, respite and care coordination.",
+   "next_step": "Call, register as a person with ALS, and ask your care services coordinator for an equipment loan.",
+   "constraints": [],
+   "phone": "(301) 978-9855",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.als.org/support/programs/durable-medical-equipment-loan-program-16",
+   "sources": [
+    "https://search.211md.org/search/9248c1cf-d9b4-5f4f-a5cb-ff945baff3da",
+    "https://www.als.org/support/programs/durable-medical-equipment-loan-program-16"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "hi-equipment-reuse-all-saints-episcopal-church-an",
+   "family": "equipment-reuse",
+   "name": "Medical Equipment Lending (All Saints' Episcopal Church, Kapa'a)",
+   "org": "All Saints' Episcopal Church and Preschool",
+   "state": "HI",
+   "scope": "counties",
+   "counties": [
+    "Kauai"
+   ],
+   "category": "equipment",
+   "description": "Lends wheelchairs, walkers, crutches, shower benches and similar items to people who need them temporarily, such as after an injury. By appointment only.",
+   "next_step": "Call and ask for the Medical Equipment Lending ministry leader to set up an appointment.",
+   "constraints": [],
+   "phone": "808-822-4267",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.allsaintskauai.org/outreach.html",
+   "sources": [
+    "https://www.allsaintskauai.org/outreach.html",
+    "https://allsaintskauai.org/news/medical-equipment-loan-ministry",
+    "https://www.thegardenisland.com/?p=49380"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "hi-equipment-reuse-equipment-loan-program-als-net",
+   "family": "equipment-reuse",
+   "name": "Equipment Loan Program (ALS Network, Hawaii)",
+   "org": "ALS Network",
+   "state": "HI",
+   "scope": "statewide",
+   "counties": [],
+   "category": "equipment",
+   "description": "Free loans of durable medical equipment and communication devices, such as wheelchairs, walkers, commode chairs, Hoyer lifts, bath benches and ramps, for people with ALS or a related diagnosis who lack coverage or cannot afford equipment.",
+   "next_step": "Call the Hawaii equipment lending coordinator and ask about a loan.",
+   "constraints": [],
+   "phone": "808-394-7642",
+   "phone_note": null,
+   "email": "info@alsnetwork.org",
+   "web": null,
+   "url": "https://alsnetwork.org/serving-hawaiis-als-community/",
+   "sources": [
+    "https://alsnetwork.org/serving-hawaiis-als-community/",
+    "https://alsnetwork.org/navigating-als/our-care-services/equipment-loan-program/"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "ia-equipment-reuse-loan-closet-bremer-county-heal",
+   "family": "equipment-reuse",
+   "name": "Loan Closet (Bremer County Health Department)",
+   "org": "Bremer County Health Department",
+   "state": "IA",
+   "scope": "counties",
+   "counties": [
+    "Bremer"
+   ],
+   "category": "equipment",
+   "description": "Lends wheelchairs, shower chairs, bath benches, commodes, raised toilet seats, walkers, canes, crutches, reachers and knee scooters free for up to five months; commodes carry a $10 bucket fee.",
+   "next_step": "Call and ask whether the item you need is available to borrow.",
+   "constraints": [],
+   "phone": "(319) 352-0082",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.bremercounty.iowa.gov/departments/health_department/loan_closet.php",
+   "sources": [
+    "https://www.bremercounty.iowa.gov/departments/health_department/loan_closet.php"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "ia-equipment-reuse-saint-vincent-de-paul-society",
+   "family": "equipment-reuse",
+   "name": "Medical Equipment Lending Closet (Cedar Rapids)",
+   "org": "Saint Vincent de Paul Society of Cedar Rapids",
+   "state": "IA",
+   "scope": "counties",
+   "counties": [
+    "Linn"
+   ],
+   "category": "equipment",
+   "description": "Lends wheelchairs, walkers, crutches and commodes free of charge, open to anyone in Cedar Rapids, Hiawatha, Marion, Ely, Fairfax and Robins.",
+   "next_step": "Call to check what equipment is available before going.",
+   "constraints": [],
+   "phone": "(319) 365-5091",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://search.ne211.org/search/8ce2581a-d422-5ec2-85eb-dbf3b7e5d010",
+   "sources": [
+    "https://search.ne211.org/search/8ce2581a-d422-5ec2-85eb-dbf3b7e5d010"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "ia-equipment-reuse-iowa-compass-university-of-iow",
+   "family": "equipment-reuse",
+   "name": "Iowa Compass: help finding equipment loan closets",
+   "org": "Iowa Compass, University of Iowa Health Care Center for Disabilities and Development",
+   "state": "IA",
+   "scope": "statewide",
+   "counties": [],
+   "category": "equipment",
+   "description": "Statewide information and referral service that helps people with disabilities find local equipment loan closets for wheelchairs, commodes, walkers, shower chairs, crutches, hospital beds and specialized speech or vision equipment.",
+   "next_step": "Call and ask for equipment loan closets near your ZIP code.",
+   "constraints": [],
+   "phone": "1-800-779-2001",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://iowacompass.org/work/assistive-technology-equipment-loan-closets",
+   "sources": [
+    "https://iowacompass.org/work/assistive-technology-equipment-loan-closets"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "ma-equipment-reuse-stavros-center-for-independent",
+   "family": "equipment-reuse",
+   "name": "Equipment Loan Program (Stavros Center for Independent Living)",
+   "org": "Stavros Center for Independent Living",
+   "state": "MA",
+   "scope": "statewide",
+   "counties": [],
+   "category": "equipment",
+   "description": "Loans donated medical equipment free of charge for a set period, working with DME REquipment; items generally include power wheelchairs, crutches, walkers, bath chairs, lifts and grab bars.",
+   "next_step": "Call and ask what equipment is in stock to borrow.",
+   "constraints": [],
+   "phone": "(800) 804-1899",
+   "phone_note": null,
+   "email": "info@stavros.org",
+   "web": null,
+   "url": "https://www.stavros.org/durable-medical-equipment",
+   "sources": [
+    "https://www.stavros.org/durable-medical-equipment",
+    "https://www.mass.gov/info-details/device-loans"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "ma-equipment-reuse-massachusetts-freemasons-smd-h",
+   "family": "equipment-reuse",
+   "name": "Hospital Equipment Loan Program (HELP), Woburn",
+   "org": "Massachusetts Freemasons (SMD-HELP Foundation Inc.)",
+   "state": "MA",
+   "scope": "statewide",
+   "counties": [],
+   "category": "equipment",
+   "description": "Loans home medical equipment with no fees, including wheelchairs, crutches, rollators, motorized beds, canes, commodes, knee walkers and bed rails; open Saturdays 9 a.m. to noon at 500 West Cummings Park, Woburn, with no delivery.",
+   "next_step": "Go on a Saturday morning, or call ahead to schedule a bed or lift pickup.",
+   "constraints": [],
+   "phone": "781-322-1052",
+   "phone_note": null,
+   "email": "info@FreemasonsHELP.org",
+   "web": null,
+   "url": "https://smd-help.org/",
+   "sources": [
+    "https://smd-help.org/",
+    "https://www.mass.gov/info-details/device-loans"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "ma-equipment-reuse-town-of-concord-council-on-agi",
+   "family": "equipment-reuse",
+   "name": "Medical Equipment Loan (Concord Council on Aging)",
+   "org": "Town of Concord Council on Aging/Senior Services",
+   "state": "MA",
+   "scope": "counties",
+   "counties": [
+    "Middlesex"
+   ],
+   "category": "equipment",
+   "description": "Lends canes, commodes, raised toilet seats, shower chairs, tub transfer benches, walkers, rollators, wheelchairs and small daily-living aids free of charge, first come first served.",
+   "next_step": "Call the Council on Aging to check whether the item is available.",
+   "constraints": [],
+   "phone": "(978) 318-3020",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://concordma.gov/936/Medical-Equipment-Loan",
+   "sources": [
+    "https://concordma.gov/936/Medical-Equipment-Loan"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "nv-equipment-reuse-foundation-assisting-seniors",
+   "family": "equipment-reuse",
+   "name": "Durable Medical Equipment Program (Foundation Assisting Seniors)",
+   "org": "Foundation Assisting Seniors",
+   "state": "NV",
+   "scope": "counties",
+   "counties": [
+    "Clark"
+   ],
+   "category": "equipment",
+   "description": "Provides free durable medical equipment to seniors in the Las Vegas Valley for as long as needed, including canes, walkers, wheelchairs, shower chairs, commodes, knee walkers, medical beds and Hoyer lifts; beds and lifts may ask a small donation, but no one is turned away.",
+   "next_step": "Call to check availability and request equipment.",
+   "constraints": [],
+   "phone": "(725) 244-4200",
+   "phone_note": null,
+   "email": "Hello@myfas.org",
+   "web": null,
+   "url": "https://foundationassistingseniors.org/get-equipment/",
+   "sources": [
+    "https://foundationassistingseniors.org/get-equipment/",
+    "https://www.foundationassistingseniors.org/"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "nv-equipment-reuse-northern-nevada-center-for-ind",
+   "family": "equipment-reuse",
+   "name": "Equipment Loan (Northern Nevada Center for Independent Living, Elko)",
+   "org": "Northern Nevada Center for Independent Living (NNCIL)",
+   "state": "NV",
+   "scope": "counties",
+   "counties": [
+    "Elko",
+    "Humboldt"
+   ],
+   "category": "equipment",
+   "description": "Loans donated wheelchairs, walkers, canes, shower chairs and other accessible equipment at no cost, depending on availability, from its Elko office at 331 7th Street.",
+   "next_step": "Call NNCIL and ask about borrowing equipment from the Elko office.",
+   "constraints": [],
+   "phone": "775-353-3599",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://veterans.nv.gov/?p=2908",
+   "sources": [
+    "https://veterans.nv.gov/?p=2908",
+    "https://www.nncil.org"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "nh-equipment-reuse-st-joseph-hospital",
+   "family": "equipment-reuse",
+   "name": "Joseph's Closet: free medical equipment loan closet (Nashua)",
+   "org": "St. Joseph Hospital",
+   "state": "NH",
+   "scope": "counties",
+   "counties": [
+    "Hillsborough"
+   ],
+   "category": "equipment",
+   "description": "Volunteers hand out durable medical equipment free of charge to people in need in the Greater Nashua area, including wheelchairs, rollators, walkers, commodes, shower chairs, knee walkers and bed rails. Open Tuesdays 10 a.m. to 2 p.m. at 174 Kinsley Street, Nashua.",
+   "next_step": "Call or stop by on a Tuesday and ask whether the item you need is in stock.",
+   "constraints": [],
+   "phone": "(603) 579-5634",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.stjosephhospital.com/community-health/josephs-closet",
+   "sources": [
+    "https://www.stjosephhospital.com/community-health/josephs-closet",
+    "https://nhfv.org/resources/medical-equipment-closets/"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "nh-equipment-reuse-granite-state-independent-livi",
+   "family": "equipment-reuse",
+   "name": "The Refurbished Equipment Marketplace (REM): refurbished and reused mobility equipment",
+   "org": "Granite State Independent Living (GSIL)",
+   "state": "NH",
+   "scope": "statewide",
+   "counties": [],
+   "category": "equipment",
+   "description": "Sells cleaned and refurbished pre-owned equipment at reduced prices, including manual and power wheelchairs, scooters, bath equipment, walking aids, patient lifts, hospital beds and pediatric items, with a 7-day return policy and 30-day warranty. NH residents with an intellectual or developmental disability may qualify for help paying through a NH Council on Developmental Disabilities grant.",
+   "next_step": "Call REM and ask what is in stock and whether you qualify for the purchase-assistance grant.",
+   "constraints": [],
+   "phone": "(603) 226-2903",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://shoprem.com/",
+   "sources": [
+    "https://shoprem.com/",
+    "https://nhfv.org/resources/medical-equipment-closets/"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "nh-equipment-reuse-community-caregivers-of-greate",
+   "family": "equipment-reuse",
+   "name": "Loaner's Closet: free medical equipment loans (Derry)",
+   "org": "Community Caregivers of Greater Derry",
+   "state": "NH",
+   "scope": "statewide",
+   "counties": [],
+   "category": "equipment",
+   "description": "Lends home medical equipment free, including shower chairs, tub benches, commodes, canes, crutches, walkers, rollators, knee scooters, wheelchairs (bariatric too), bed rails and transfer boards; a waitlist is kept when items are out. There are no geographic limits, though most borrowers live in New Hampshire.",
+   "next_step": "Call extension 3 for the Loaner's Closet coordinator and ask whether the item is available or to join the waitlist.",
+   "constraints": [],
+   "phone": "603-432-0877",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://comcaregivers.org/loaners-closet/",
+   "sources": [
+    "https://comcaregivers.org/loaners-closet/",
+    "https://seniorsmobility.org/?p=18024"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "nc-equipment-reuse-orange-county-department-of-ag",
+   "family": "equipment-reuse",
+   "name": "Durable Medical Equipment Loan Program, Orange County Department of Aging",
+   "org": "Orange County Department of Aging (Aging Transitions Services)",
+   "state": "NC",
+   "scope": "counties",
+   "counties": [
+    "Orange"
+   ],
+   "category": "equipment",
+   "description": "Lends donated equipment such as walkers, canes, wheelchairs, transport chairs, shower chairs, tub benches, bedside commodes, toilet risers and bed rails to Orange County residents aged 55 and up and their caregivers. Large items like hospital beds and lifts go through a separate DME Connections program.",
+   "next_step": "Call the Aging Helpline and ask whether the item you need is available to borrow.",
+   "constraints": [],
+   "phone": "(919) 968-2087",
+   "phone_note": null,
+   "email": "agingtransitions@orangecountync.gov",
+   "web": null,
+   "url": "https://orangecountync.gov/226/Durable-Medical-Equipment",
+   "sources": [
+    "https://orangecountync.gov/226/Durable-Medical-Equipment"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "nc-equipment-reuse-chatham-county-aging-services",
+   "family": "equipment-reuse",
+   "name": "Assistive Equipment Loan Program, Chatham County Aging Services",
+   "org": "Chatham County Aging Services",
+   "state": "NC",
+   "scope": "counties",
+   "counties": [
+    "Chatham"
+   ],
+   "category": "equipment",
+   "description": "Lets people sign out canes, walkers, wheelchairs, shower transfer benches, bedside toilets and hospital beds for as long as they need them, then return them.",
+   "next_step": "Call the Aging In Place Specialist and ask what equipment is available to sign out.",
+   "constraints": [],
+   "phone": "919-542-4512",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://chathamcountync.gov/government/departments-programs-a-h/aging-services/services",
+   "sources": [
+    "https://chathamcountync.gov/government/departments-programs-a-h/aging-services/services"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "nc-equipment-reuse-edgecombe-county-office-on-agi",
+   "family": "equipment-reuse",
+   "name": "Used Wheelchairs and Canes reuse program, Edgecombe County Office on Aging",
+   "org": "Edgecombe County Office on Aging",
+   "state": "NC",
+   "scope": "counties",
+   "counties": [
+    "Edgecombe"
+   ],
+   "category": "equipment",
+   "description": "Collects used wheelchairs and canes in good condition and passes them on to older adults who have trouble getting one.",
+   "next_step": "Call the Office on Aging and ask whether a used wheelchair or cane is available.",
+   "constraints": [],
+   "phone": "(252) 641-7835",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.edgecombecountync.gov/departments/office_on_aging/departments/used_wheelchairs_and_canes.php",
+   "sources": [
+    "https://www.edgecombecountync.gov/departments/office_on_aging/departments/used_wheelchairs_and_canes.php"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "or-equipment-reuse-hasl-center-for-independent-li",
+   "family": "equipment-reuse",
+   "name": "Medical Equipment Loan Program, HASL Center for Independent Living",
+   "org": "HASL Center for Independent Living",
+   "state": "OR",
+   "scope": "counties",
+   "counties": [
+    "Jackson",
+    "Josephine"
+   ],
+   "category": "equipment",
+   "description": "Free temporary loans of manual wheelchairs, walkers, canes, crutches, commodes, shower chairs, Hoyer lifts and knee scooters; hospital beds and lift recliners have a waiting list. Loans start at 3 months and can be extended another 3 months; serves Grants Pass and Southern Oregon.",
+   "next_step": "Call or visit the Grants Pass office and ask to borrow the item you need.",
+   "constraints": [],
+   "phone": "541-479-4275",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://haslonline.org/medical-equipment-loan-program",
+   "sources": [
+    "https://haslonline.org/medical-equipment-loan-program",
+    "https://211info.org/agency/16569/12462"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "or-equipment-reuse-mcminnville-lions-club",
+   "family": "equipment-reuse",
+   "name": "Medical Device Loan Program, McMinnville Lions Club",
+   "org": "McMinnville Lions Club",
+   "state": "OR",
+   "scope": "counties",
+   "counties": [
+    "Yamhill"
+   ],
+   "category": "equipment",
+   "description": "Lends medical devices free of charge, including wheelchairs, walkers, hospital beds, Hoyer lifts, commodes, raised toilet seats, shower seats and benches, braces and slings. Open Mondays 11 a.m. to 1 p.m. and Tuesdays and Fridays 10 a.m. to 2 p.m. at 500 NW Hill Road, Suite 200, McMinnville.",
+   "next_step": "Visit during open hours, or email, and ask whether the item you need is on hand.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": "info@mcminnvillelions.org",
+   "web": null,
+   "url": "https://www.maclionsclub.org/medicaldevices",
+   "sources": [
+    "https://www.maclionsclub.org/medicaldevices",
+    "https://yamhillcounty.gov/1260/Home-Medical-Equipment"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "or-equipment-reuse-st-john-s-medical-loan-closet",
+   "family": "equipment-reuse",
+   "name": "St. John's Medical Loan Closet (Bandon)",
+   "org": "St. John's, Bandon",
+   "state": "OR",
+   "scope": "counties",
+   "counties": [
+    "Coos",
+    "Curry",
+    "Douglas"
+   ],
+   "category": "equipment",
+   "description": "Short-term loans, usually up to 3 months, of wheelchairs, walkers, knee scooters, crutches, canes, commodes, shower stools and transfer benches, with no fees. Open to anyone, focusing on people recovering from surgery or injury, in hospice, or waiting on insurance.",
+   "next_step": "Call for an appointment to borrow equipment.",
+   "constraints": [],
+   "phone": "(541) 590-2443",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://gethelp.211info.org/agency/23048/19345",
+   "sources": [
+    "https://gethelp.211info.org/agency/23048/19345"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "ri-equipment-reuse-grand-lodge-of-rhode-island-ma",
+   "family": "equipment-reuse",
+   "name": "Robert J. Allen Medical Equipment Distribution Center: free medical equipment loans (Warwick)",
+   "org": "Grand Lodge of Rhode Island (Masons)",
+   "state": "RI",
+   "scope": "statewide",
+   "counties": [],
+   "category": "equipment",
+   "description": "Volunteers lend donated walkers, canes, wheelchairs, transport chairs, commodes, shower chairs, electric hospital beds, lift chairs and ramps free of charge to anyone in need, Mason or not, first come, first served. Open Fridays 9 a.m. to noon at the Buttonwoods Masonic Youth Center, Long Street, Warwick.",
+   "next_step": "Call the center or go on a Friday morning and ask for the item you need.",
+   "constraints": [],
+   "phone": "401-451-0184",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://rimasons.org/freemasonry-community-rhode-island/masonic-news/13-masons-in-our-community/337-allen-medical-center",
+   "sources": [
+    "https://rimasons.org/freemasonry-community-rhode-island/masonic-news/13-masons-in-our-community/337-allen-medical-center",
+    "https://warwickonline.com/stories/giving-medical-equipment-a-second-life-and-those-who-need-it-dignity-indepedence,164226"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "sd-equipment-reuse-the-legacy-foundation",
+   "family": "equipment-reuse",
+   "name": "Owen's Outfitters: free medical equipment lending library (Sioux Falls)",
+   "org": "The Legacy Foundation",
+   "state": "SD",
+   "scope": "counties",
+   "counties": [
+    "Minnehaha",
+    "Lincoln",
+    "Brookings",
+    "Lake",
+    "McCook",
+    "Moody",
+    "Turner"
+   ],
+   "category": "equipment",
+   "description": "Lends donated durable medical equipment and supplies at no charge, including wheelchairs, walkers, crutches, scooters, lifts, ramps, hospital beds, bathroom safety items, pumps and monitors. Open Monday to Friday 9 a.m. to 4 p.m. and Sunday 9 a.m. to 2 p.m. at 1417 A Avenue, Sioux Falls.",
+   "next_step": "Call or visit during open hours and ask to borrow the item you need.",
+   "constraints": [],
+   "phone": "(605) 215-0884",
+   "phone_note": null,
+   "email": "Info@TheLegacyFoundationSD.com",
+   "web": null,
+   "url": "https://www.thelegacyfoundationsd.com/owens-outfitters",
+   "sources": [
+    "https://www.thelegacyfoundationsd.com/owens-outfitters",
+    "https://dakotaathome.sd.gov/search/27b16f6f-8721-5a4c-9c30-cdc7e5f480db"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "tx-equipment-reuse-age-of-central-texas",
+   "family": "equipment-reuse",
+   "name": "Health Equipment Lending Program (H.E.L.P.) loan closet, AGE of Central Texas",
+   "org": "AGE of Central Texas",
+   "state": "TX",
+   "scope": "counties",
+   "counties": [
+    "Travis",
+    "Williamson",
+    "Caldwell"
+   ],
+   "category": "equipment",
+   "description": "Lends gently used medical equipment free to older adults in need, including wheelchairs, walkers, rollators, canes, crutches, shower chairs and benches, bedside commodes and raised toilet seats, and gives free incontinence supplies. Closets are in Austin, Georgetown, Lockhart and Leander.",
+   "next_step": "Call the office nearest you, say what you need, and schedule a pickup if it is in stock.",
+   "constraints": [],
+   "phone": "512-451-4611",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://ageofcentraltx.org/index.php/seniors/health-equipment/",
+   "sources": [
+    "https://ageofcentraltx.org/index.php/seniors/health-equipment/",
+    "https://communityimpact.com/austin/cedar-park-far-northwest-austin/government/2024/05/02/williamson-county-partnership-increases-access-to-durable-medical-equipment"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "tx-equipment-reuse-joseph-thomas-foundation",
+   "family": "equipment-reuse",
+   "name": "Closet Program: free gently used medical equipment (Abilene)",
+   "org": "Joseph Thomas Foundation",
+   "state": "TX",
+   "scope": "counties",
+   "counties": [
+    "Taylor"
+   ],
+   "category": "equipment",
+   "description": "Provides gently used medical equipment and supplies free of charge to people of all ages in need. Office at 1433 S 14th St, Abilene, open weekdays 9 a.m. to 4 p.m.",
+   "next_step": "Call the foundation and ask whether the equipment you need is available through the Closet Program.",
+   "constraints": [],
+   "phone": "(325) 704-1129",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://josephthomasfoundation.org/",
+   "sources": [
+    "https://josephthomasfoundation.org/",
+    "https://seniorsmobility.org/?p=18185"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "wv-equipment-reuse-west-virginia-assistive-techno",
+   "family": "equipment-reuse",
+   "name": "Pay It Forward West Virginia: long-term loans of reused pediatric equipment",
+   "org": "West Virginia Assistive Technology System (WVATS), WVU Center for Excellence in Disabilities",
+   "state": "WV",
+   "scope": "statewide",
+   "counties": [],
+   "category": "equipment",
+   "description": "Gives qualifying West Virginia families long-term loans of pediatric therapy and recreation equipment such as gait trainers, standers and adapted tricycles; items come back when outgrown and go to the next family. The child works with a physical or occupational therapist to fit the equipment.",
+   "next_step": "Call WVATS and ask for a Pay It Forward application.",
+   "constraints": [],
+   "phone": "800-841-8436",
+   "phone_note": null,
+   "email": "wvats@hsc.wvu.edu",
+   "web": null,
+   "url": "https://wvats.cedwvu.org/pay-it-forward/",
+   "sources": [
+    "https://wvats.cedwvu.org/pay-it-forward/"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "wv-equipment-reuse-mountain-state-centers-for-ind",
+   "family": "equipment-reuse",
+   "name": "Assistive Technology Loaner Program, Mountain State Centers for Independent Living",
+   "org": "Mountain State Centers for Independent Living (MTSTCIL)",
+   "state": "WV",
+   "scope": "statewide",
+   "counties": [],
+   "category": "equipment",
+   "description": "Lends assistive technology devices for short periods to consumers and the general public until they can find funding to buy their own, and helps with funding applications. Offices are in Huntington and Beckley.",
+   "next_step": "Call the Huntington or Beckley office and ask what devices are available to borrow.",
+   "constraints": [],
+   "phone": "304-525-3324",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://mtstcil.org/services/wvats.html",
+   "sources": [
+    "https://mtstcil.org/services/wvats.html",
+    "https://mtstcil.org/",
+    "https://seniorsmobility.org/?p=18248"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "wy-equipment-reuse-loan-closet-platte-county-publ",
+   "family": "equipment-reuse",
+   "name": "Loan Closet, Platte County Public Health",
+   "org": "Platte County Public Health",
+   "state": "WY",
+   "scope": "counties",
+   "counties": [
+    "Platte"
+   ],
+   "category": "equipment",
+   "description": "Walk-in loan closet for Platte County residents regardless of income, lending donated medically necessary equipment such as wheelchairs. Most loans last 3 months, wheelchairs 1 month; a deposit may be asked for items taken more than 10 miles outside Wheatland.",
+   "next_step": "Call or walk in to Public Health in Wheatland and ask whether the item is available.",
+   "constraints": [],
+   "phone": "307-322-2540",
+   "phone_note": null,
+   "email": "phnwheatland@wyo.gov",
+   "web": null,
+   "url": "https://plattecountywyoming.com/departments/PublicHealth/LoanCloset",
+   "sources": [
+    "https://plattecountywyoming.com/departments/PublicHealth/LoanCloset"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "wy-equipment-reuse-wyoming-life-resource-center-w",
+   "family": "equipment-reuse",
+   "name": "Anna Maria Weston Therapeutic Equipment Lending Library",
+   "org": "Wyoming Life Resource Center (Wyoming Department of Health)",
+   "state": "WY",
+   "scope": "statewide",
+   "counties": [],
+   "category": "equipment",
+   "description": "Anyone living in Wyoming may borrow therapeutic equipment and assistive technology at no charge; much of it is donated from around the state. Housed at the Wyoming Life Resource Center in Lander, open weekdays 8 a.m. to 4:30 p.m.",
+   "next_step": "Call the Administrative Office and ask what equipment is available to borrow.",
+   "constraints": [],
+   "phone": "307-335-6700",
+   "phone_note": null,
+   "email": "wlrc@wyo.gov",
+   "web": null,
+   "url": "https://health.wyo.gov/behavioralhealth/wlrc/therapeutic-services-information/",
+   "sources": [
+    "https://health.wyo.gov/behavioralhealth/wlrc/therapeutic-services-information/"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "wy-equipment-reuse-loan-closet-cheyenne-housing-a",
+   "family": "equipment-reuse",
+   "name": "Loan Closet, Cheyenne Housing Authority",
+   "org": "Cheyenne Housing Authority (Family Caregiver Program)",
+   "state": "WY",
+   "scope": "counties",
+   "counties": [
+    "Laramie"
+   ],
+   "category": "equipment",
+   "description": "Lends walkers, wheelchairs, canes and toilet risers, and offers incontinence supplies, free of charge to program clients and the wider community.",
+   "next_step": "Call to check what is available and set a pickup time.",
+   "constraints": [],
+   "phone": "(307)633-8333",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.cheyennehousing.org/senior-programs/caregivers",
+   "sources": [
+    "https://www.cheyennehousing.org/senior-programs/caregivers",
+    "https://www.cheyennehousing.org/",
+    "https://www.cheyenneregional.org/wp-content/uploads/2023/05/Assistive-Devices-Resources.pdf"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "pr-local-transit-autoridad-metropolitana-de-aut",
+   "family": "local-transit",
+   "name": "Programa Llame y Viaje (Call and Ride Program), paratransit of the Autoridad Metropolitana de Autobuses (Metropolitan Bus Authority)",
+   "org": "Autoridad Metropolitana de Autobuses (AMA), Departamento de Transportación y Obras Públicas, Government of Puerto Rico",
+   "state": "PR",
+   "scope": "counties",
+   "counties": [
+    "San Juan",
+    "Guaynabo",
+    "Cataño",
+    "Bayamón",
+    "Toa Baja",
+    "Trujillo Alto",
+    "Loíza"
+   ],
+   "category": "transportation",
+   "description": "Shared-ride paratransit for people with physical or mental limitations who cannot board, ride or exit an AMA bus, in San Juan, Guaynabo, Cataño, Bayamón, Toa Baja (Levittown), Trujillo Alto and Loíza (Vía Piñones), up to 3/4 mile beyond regular bus routes. Runs Monday to Friday 5 a.m. to 9 p.m. and Saturday 5 a.m. to 8 p.m.; base fare $1.50 per trip.",
+   "next_step": "Call and ask for a Llame y Viaje registration application (solicitud de inscripción); you will need two small photos.",
+   "constraints": [],
+   "phone": "(787) 294-0500",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://docs.pr.gov/files/DTOP/AMA/Llame%20y%20Viaje/Folleto%20de%20Llame%20y%20Viaje.pdf",
+   "sources": [
+    "https://docs.pr.gov/files/DTOP/AMA/Llame%20y%20Viaje/Folleto%20de%20Llame%20y%20Viaje.pdf",
+    "https://docs.pr.gov/files/ATI/Servicio%20de%20Trasportacion/Llame%20y%20Viaje/SOLICITUD%20LLAME%20Y%20VIAJE%20ESPAN%CC%83OL.pdf"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "pr-local-transit-municipality-of-carolina-inter",
+   "family": "local-transit",
+   "name": "SITRAC-ADA Paratransit Service, Municipality of Carolina",
+   "org": "Municipality of Carolina, Intermodal Transportation System (SITRAC)",
+   "state": "PR",
+   "scope": "counties",
+   "counties": [
+    "Carolina"
+   ],
+   "category": "transportation",
+   "description": "Free paratransit for people who cannot use SITRAC fixed-route service because of a physical, mental or visual disability, across the municipality of Carolina. Curb-to-curb, with origin-to-destination help if requested when booking; Monday to Friday 6 a.m. to 6 p.m.",
+   "next_step": "Call reservations and ask for the ADA-Paratransit application form, which you return to the SITRAC Office on the 2nd floor of Carolina City Hall.",
+   "constraints": [],
+   "phone": "(787) 757-2626",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.municipiocarolina.com/wp-content/uploads/2024/05/ADA-Paratransit-Riders-Guide-Rev-July-2023-DSG-sin-logo.pdf",
+   "sources": [
+    "https://www.municipiocarolina.com/wp-content/uploads/2024/05/ADA-Paratransit-Riders-Guide-Rev-July-2023-DSG-sin-logo.pdf"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "pr-local-transit-municipio-aut-nomo-de-caguas-d",
+   "family": "local-transit",
+   "name": "Paratránsito (paratransit), Departamento de Movilidad Ciudadana, Municipio Autónomo de Caguas",
+   "org": "Municipio Autónomo de Caguas, Departamento de Movilidad Ciudadana",
+   "state": "PR",
+   "scope": "counties",
+   "counties": [
+    "Caguas"
+   ],
+   "category": "transportation",
+   "description": "Free curb-to-curb ADA complementary paratransit for people whose disability keeps them from using Caguas fixed-route service or reaching the nearest stop, within 3/4 mile of the fixed routes. Runs Monday to Friday 6 a.m. to 6 p.m.; visitors may ride up to 21 days a year.",
+   "next_step": "Call and ask for a paratransit eligibility application; trips are booked at least a day ahead, Monday to Friday 8 a.m. to 4 p.m.",
+   "constraints": [],
+   "phone": "(787) 653-3388",
+   "phone_note": null,
+   "email": "Servicios.Movilidad@caguas.pr.gov",
+   "web": null,
+   "url": "https://caguas.gov.pr/wp-content/uploads/2026/08/Guia-operacional-Servicio-Paratransito.pdf",
+   "sources": [
+    "https://caguas.gov.pr/wp-content/uploads/2026/08/Guia-operacional-Servicio-Paratransito.pdf"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "gu-local-transit-guam-regional-transit-authorit",
+   "family": "local-transit",
+   "name": "Paratransit (ADA complementary paratransit), Guam Regional Transit Authority",
+   "org": "Guam Regional Transit Authority (GRTA)",
+   "state": "GU",
+   "scope": "counties",
+   "counties": [
+    "Guam"
+   ],
+   "category": "transportation",
+   "description": "Curb-to-curb paratransit island-wide for people who cannot use the fixed-route bus because of a disability, with unconditional or conditional eligibility. Runs Monday to Saturday 5:30 a.m. to 8:30 p.m.; rides can be booked up to 14 days ahead and personal care attendants ride free.",
+   "next_step": "Call or email for an appointment to apply for paratransit eligibility (new and renewal applications are by appointment only).",
+   "constraints": [],
+   "phone": "(671) 475-4686",
+   "phone_note": null,
+   "email": "ride@grta.guam.gov",
+   "web": null,
+   "url": "https://www.grta.guam.gov/services/paratransit-riders-guide/general-information",
+   "sources": [
+    "https://www.grta.guam.gov/services/paratransit-riders-guide/general-information",
+    "https://www.grta.guam.gov/services/paratransit-riders-guide/american-disabilities-ada-directives",
+    "https://grta.guam.gov/node/14"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "vi-local-transit-virgin-islands-department-of-p",
+   "family": "local-transit",
+   "name": "VITRAN Plus Paratransit (ADA paratransit), Virgin Islands Department of Public Works",
+   "org": "Virgin Islands Department of Public Works (VITRAN)",
+   "state": "VI",
+   "scope": "counties",
+   "counties": [
+    "St. Croix",
+    "St. Thomas",
+    "St. John"
+   ],
+   "category": "transportation",
+   "description": "Shared-ride ADA paratransit on St. Croix, St. Thomas and St. John for riders certified through an application with a medical professional's part and an in-person interview, within 3/4 mile of VITRAN fixed routes. Curb-to-curb or door-to-door; $4.00 per trip, personal care attendants ride free; book by 4:30 p.m. the day before.",
+   "next_step": "Call the Paratransit ADA Office and ask for a VITRAN Plus application and an interview appointment; free transport to the interview is available if you ask when booking.",
+   "constraints": [],
+   "phone": "(340) 773-1664",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://dpw.vi.gov/apply/",
+   "sources": [
+    "https://dpw.vi.gov/apply/",
+    "https://dpw.vi.gov/wp-content/uploads/2024/07/Ride-Guide-Updated-Sept-2022.pdf",
+    "https://dpw.vi.gov/?p=11445",
+    "https://dpw.vi.gov/?p=11371"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "vi-local-transit-virgin-islands-department-of-p-2",
+   "family": "local-transit",
+   "name": "VITRAN fixed-route bus, Virgin Islands Department of Public Works",
+   "org": "Virgin Islands Department of Public Works (VITRAN)",
+   "state": "VI",
+   "scope": "counties",
+   "counties": [
+    "St. Thomas",
+    "St. John",
+    "St. Croix"
+   ],
+   "category": "transportation",
+   "description": "Public bus service on St. Thomas, St. John and St. Croix. The fixed-route fare is $2 since June 1, 2024, with discounts for Medicare cardholders and free rides for seniors.",
+   "next_step": "Call the DPW office on your island and ask about the Medicare cardholder discount and senior free-ride policy.",
+   "constraints": [],
+   "phone": "(340) 773-1290",
+   "phone_note": null,
+   "email": "contactdpw@dpw.vi.gov",
+   "web": null,
+   "url": "https://dpw.vi.gov/?p=11445",
+   "sources": [
+    "https://dpw.vi.gov/?p=11445",
+    "https://dpw.vi.gov/?p=11371",
+    "https://dpw.vi.gov/?p=11368"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "mp-local-transit-commonwealth-office-of-transit",
+   "family": "local-transit",
+   "name": "Call-A-Ride Saipan (CARS) Paratransit, Commonwealth Office of Transit Authority",
+   "org": "Commonwealth Office of Transit Authority (COTA, Transit CNMI)",
+   "state": "MP",
+   "scope": "counties",
+   "counties": [
+    "Saipan"
+   ],
+   "category": "transportation",
+   "description": "Reservation-based shared-ride service across Saipan, curb-to-curb or door-to-door, in ADA-compliant lift vehicles; paratransit riders complete an eligibility application. One-way fares: ADA complementary paratransit $2.00, paratransit $5.00, general public $7.00; book two days ahead.",
+   "next_step": "Call and ask for the Call-A-Ride Saipan/Paratransit eligibility application, then book rides two days ahead.",
+   "constraints": [],
+   "phone": "(670) 236-2682",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://transit.cnmi.gov/services/call-a-ride-saipan-paratransit/",
+   "sources": [
+    "https://transit.cnmi.gov/services/call-a-ride-saipan-paratransit/",
+    "https://transit.cnmi.gov/?p=361",
+    "https://transit.cnmi.gov/?p=38"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "mp-local-transit-commonwealth-office-of-transit-2",
+   "family": "local-transit",
+   "name": "Call-A-Ride Tinian and Call-A-Ride Rota, Commonwealth Office of Transit Authority",
+   "org": "Commonwealth Office of Transit Authority (COTA, Transit CNMI)",
+   "state": "MP",
+   "scope": "counties",
+   "counties": [
+    "Tinian",
+    "Rota"
+   ],
+   "category": "transportation",
+   "description": "COTA's demand-response Call-A-Ride service on Tinian and Rota, Monday to Friday 8 a.m. to 3 p.m., closed weekends and holidays. Rides are scheduled through COTA's One-Call/One-Click Transportation Resource Center.",
+   "next_step": "Call COTA's One-Call/One-Click center and ask to schedule a Call-A-Ride trip on Tinian or Rota and whether paratransit eligibility applies.",
+   "constraints": [],
+   "phone": "(670) 236-2682",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://transit.cnmi.gov/services/call-a-ride-saipan-paratransit/",
+   "sources": [
+    "https://transit.cnmi.gov/services/call-a-ride-saipan-paratransit/",
+    "https://tinianmayor.cnmi.gov/?p=2736"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "dc-local-transit-metroaccess-paratransit-wmata",
+   "family": "local-transit",
+   "name": "MetroAccess Paratransit (WMATA)",
+   "org": "Washington Metropolitan Area Transit Authority (Metro)",
+   "state": "DC",
+   "scope": "counties",
+   "counties": [
+    "District of Columbia"
+   ],
+   "category": "transportation",
+   "description": "Shared-ride paratransit for people whose disability keeps them from using Metro bus and rail some or all of the time, or who cannot reach a stop or station. Trips run in the District of Columbia, Maryland and Virginia within 3/4 mile of Metro bus and rail service.",
+   "next_step": "Call the Transit Accessibility Center and ask for a MetroAccess application and an eligibility assessment appointment.",
+   "constraints": [],
+   "phone": "202-962-2700",
+   "phone_note": null,
+   "email": "eligibility@wmata.com",
+   "web": null,
+   "url": "https://www.wmata.com/ride/accessibility/metro-access/eligibility.html",
+   "sources": [
+    "https://www.wmata.com/ride/accessibility/metro-access/eligibility.html"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "dc-local-transit-dc-department-of-for-hire-vehi",
+   "family": "local-transit",
+   "name": "Transport DC (taxi rides for MetroAccess customers)",
+   "org": "DC Department of For-Hire Vehicles (DFHV)",
+   "state": "DC",
+   "scope": "counties",
+   "counties": [
+    "District of Columbia"
+   ],
+   "category": "transportation",
+   "description": "Same-day taxi rides anywhere in DC for DC residents registered with MetroAccess, including wheelchair-accessible vehicles, up to 10 one-way trips a month at $7 per ride; dialysis trips do not count toward the limit.",
+   "next_step": "Once enrolled in MetroAccess, call the Transport DC trip line to book a ride.",
+   "constraints": [],
+   "phone": "(844) 322-7732",
+   "phone_note": null,
+   "email": "transportdc@dc.gov",
+   "web": null,
+   "url": "https://dfhv.dc.gov/service/transport-dc",
+   "sources": [
+    "https://dfhv.dc.gov/service/transport-dc"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "ri-local-transit-rhode-island-public-transit-au",
+   "family": "local-transit",
+   "name": "RIde Paratransit Program (ADA paratransit), RIPTA",
+   "org": "Rhode Island Public Transit Authority (RIPTA)",
+   "state": "RI",
+   "scope": "statewide",
+   "counties": [],
+   "category": "transportation",
+   "description": "Door-to-door paratransit for people whose disability prevents them from using fixed-route buses or getting to bus stops. Trips must start and end within 3/4 mile of a fixed route, during fixed-route hours.",
+   "next_step": "Call RIde and ask for an ADA paratransit application.",
+   "constraints": [],
+   "phone": "(401) 461-9760",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.ripta.com/ride-paratransit-program/",
+   "sources": [
+    "https://www.ripta.com/ride-paratransit-program/"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "ri-local-transit-ride-anywhere-statewide-paratr",
+   "family": "local-transit",
+   "name": "RIde Anywhere statewide paratransit, RIPTA",
+   "org": "Rhode Island Public Transit Authority (RIPTA)",
+   "state": "RI",
+   "scope": "statewide",
+   "counties": [],
+   "category": "transportation",
+   "description": "Door-to-door paratransit anywhere in Rhode Island for riders accepted through the RIde ADA application, at $4.00 one way; made permanent in 2025. ADA trips take priority when capacity is limited.",
+   "next_step": "Call RIde and ask to book a RIde Anywhere trip, or for the RIde ADA application if not yet approved.",
+   "constraints": [],
+   "phone": "(401) 461-9760",
+   "phone_note": null,
+   "email": "RIde@RIPTA.com",
+   "web": null,
+   "url": "https://ripta.com/RIdeAnywhere",
+   "sources": [
+    "https://ripta.com/RIdeAnywhere"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "nv-local-transit-regional-transportation-commis",
+   "family": "local-transit",
+   "name": "RTC Paratransit, Regional Transportation Commission of Southern Nevada",
+   "org": "Regional Transportation Commission of Southern Nevada (RTC)",
+   "state": "NV",
+   "scope": "counties",
+   "counties": [
+    "Clark"
+   ],
+   "category": "transportation",
+   "description": "Shared-ride paratransit for people who cannot independently use fixed-route buses, decided by an in-person functional assessment. Runs 24 hours a day in the urbanized area of Clark County, 3/4 mile beyond fixed routes; curbside with door-to-door help on request, and ID holders ride fixed routes free.",
+   "next_step": "Call RTC Customer Care and ask how to schedule a paratransit eligibility assessment.",
+   "constraints": [],
+   "phone": "(702) 228-4800",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.rtcsnv.com/ways-to-travel/paratransit-accessibility/",
+   "sources": [
+    "https://www.rtcsnv.com/ways-to-travel/paratransit-accessibility/"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "nv-local-transit-rtc-access-ada-paratransit-rtc",
+   "family": "local-transit",
+   "name": "RTC ACCESS (ADA paratransit), RTC Washoe",
+   "org": "Regional Transportation Commission of Washoe County",
+   "state": "NV",
+   "scope": "counties",
+   "counties": [
+    "Washoe"
+   ],
+   "category": "transportation",
+   "description": "Door-to-door, prescheduled paratransit in the Reno area for people whose disability keeps them from riding RTC RIDE buses independently some or all of the time. Trips must start and end within the RTC ACCESS service area; visitors can ride up to 21 days a year.",
+   "next_step": "Call the RTC Mobility Center and ask for an RTC ACCESS eligibility application.",
+   "constraints": [],
+   "phone": "(775) 348-0477",
+   "phone_note": null,
+   "email": "RTCAccessApplication@rtcwashoe.com",
+   "web": null,
+   "url": "https://rtcwashoe.com/rtc-access/",
+   "sources": [
+    "https://rtcwashoe.com/rtc-access/",
+    "https://rtcwashoe.com/?p=1465"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "nv-local-transit-carson-city-public-works-jump",
+   "family": "local-transit",
+   "name": "JAC Assist (ADA paratransit), Jump Around Carson",
+   "org": "Carson City Public Works, Jump Around Carson (JAC)",
+   "state": "NV",
+   "scope": "counties",
+   "counties": [
+    "Carson City"
+   ],
+   "category": "transportation",
+   "description": "ADA complementary paratransit for people certified as unable to use fixed-route buses, mainly curb-to-curb with door-to-door on request. $3.00 one way within 3/4 mile of a route, $6.00 from 3/4 to 1 mile; personal care attendants ride free.",
+   "next_step": "Call JAC and ask for a JAC Assist application.",
+   "constraints": [],
+   "phone": "(775) 841-7433",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.carsoncity.gov/government/departments-g-z/public-works/transportation/jac-jump-around-carson/jac-assist",
+   "sources": [
+    "https://www.carsoncity.gov/government/departments-g-z/public-works/transportation/jac-jump-around-carson/jac-assist"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "nh-local-transit-manchester-transit-authority-m",
+   "family": "local-transit",
+   "name": "StepSaver ADA Paratransit, Manchester Transit Authority",
+   "org": "Manchester Transit Authority (MTA)",
+   "state": "NH",
+   "scope": "counties",
+   "counties": [
+    "Hillsborough",
+    "Merrimack"
+   ],
+   "category": "transportation",
+   "description": "Origin-to-destination shared-ride paratransit for people with disabilities who cannot use fixed-route buses, covering most of Manchester and parts of Goffstown, Bedford and Hooksett within 3/4 mile of routes. $4.00 one way; personal care attendants ride free; no Sunday service.",
+   "next_step": "Call MTA, option 2, and ask for a StepSaver application and interview.",
+   "constraints": [],
+   "phone": "(603) 623-8801",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://mtabus.org/shared-ride-transportation-service/",
+   "sources": [
+    "https://mtabus.org/shared-ride-transportation-service/"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "nh-local-transit-nts-ada-paratransit-nashua-tra",
+   "family": "local-transit",
+   "name": "NTS ADA Paratransit, Nashua Transit System",
+   "org": "City of Nashua, Nashua Transit System (NTS)",
+   "state": "NH",
+   "scope": "counties",
+   "counties": [
+    "Hillsborough"
+   ],
+   "category": "transportation",
+   "description": "Shared-ride curb-to-curb paratransit, door-to-door on request, for people whose disability or health condition makes the CityBus hard or impossible to use, within 3/4 mile of a CityBus route. $3.00 per one-way trip.",
+   "next_step": "Call NTS at extension 4 and ask for an ADA Paratransit application.",
+   "constraints": [],
+   "phone": "(603) 880-0100",
+   "phone_note": null,
+   "email": "ntsfeedback@nashuanh.gov",
+   "web": null,
+   "url": "https://www.nashuanh.gov/1682/ADA-Paratransit",
+   "sources": [
+    "https://www.nashuanh.gov/1682/ADA-Paratransit"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "nh-local-transit-cooperative-alliance-for-seaco",
+   "family": "local-transit",
+   "name": "COAST ADA Complementary Paratransit (Seacoast)",
+   "org": "Cooperative Alliance for Seacoast Transportation (COAST)",
+   "state": "NH",
+   "scope": "statewide",
+   "counties": [],
+   "category": "transportation",
+   "description": "Paratransit for people whose disability prevents them from using COAST fixed-route buses, to destinations within 3/4 mile of a COAST route, usually curb-to-curb with door help on request. $4.00 per one-way ride; visitors with ADA eligibility elsewhere can ride up to 21 days a year.",
+   "next_step": "Call TripLink and ask to complete the TripLink Common Application for COAST paratransit.",
+   "constraints": [],
+   "phone": "603-834-6010",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://coastbus.org/ada-paratransit/",
+   "sources": [
+    "https://coastbus.org/ada-paratransit/",
+    "https://coastbus.org/about-coast/civil-rights"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "wy-local-transit-city-of-cheyenne-public-works",
+   "family": "local-transit",
+   "name": "ADA Complementary Paratransit Service, Cheyenne Transit",
+   "org": "City of Cheyenne Public Works, Transit",
+   "state": "WY",
+   "scope": "counties",
+   "counties": [
+    "Laramie"
+   ],
+   "category": "transportation",
+   "description": "Shared-ride paratransit for people who meet ADA eligibility, within 3/4 mile of Cheyenne's fixed routes. Pickup is at the curb; help beyond the curb can be requested when booking.",
+   "next_step": "Contact Cheyenne Transit and ask for an ADA paratransit application.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://cheyennecity.org/Your-Government/Departments/Public-Works/Transit/ADA-Complementary-Paratransit-Service",
+   "sources": [
+    "https://cheyennecity.org/Your-Government/Departments/Public-Works/Transit/ADA-Complementary-Paratransit-Service"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "wy-local-transit-casper-area-transit",
+   "family": "local-transit",
+   "name": "ASSIST door-to-door and ADA paratransit, Casper Area Transit",
+   "org": "Casper Area Transit",
+   "state": "WY",
+   "scope": "counties",
+   "counties": [
+    "Natrona"
+   ],
+   "category": "transportation",
+   "description": "Door-to-door rides in Casper with fares for seniors, people with disabilities and Medicare card holders; ADA complementary paratransit eligibility is set through an application. Book by phone up to four weeks ahead; no same-day service.",
+   "next_step": "Call the transit office and ask to register for ASSIST or for the ADA paratransit eligibility application.",
+   "constraints": [],
+   "phone": "(307) 235-8273",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.casperwy.gov/residents/roads_and_parking/metropolitan_planning_organization/casper_area_transit_/assist_door-to-door",
+   "sources": [
+    "https://www.casperwy.gov/residents/roads_and_parking/metropolitan_planning_organization/casper_area_transit_/assist_door-to-door"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "wy-local-transit-start-bus-ada-paratransit-jack",
+   "family": "local-transit",
+   "name": "START Bus ADA Paratransit (Jackson)",
+   "org": "Town of Jackson, START Bus",
+   "state": "WY",
+   "scope": "counties",
+   "counties": [
+    "Teton"
+   ],
+   "category": "transportation",
+   "description": "Paratransit for people unable to use START fixed-route buses without help because of a physical or mental disability, within 3/4 mile of regular routes in the Town of Jackson, Teton Village and points between. Free in the Town of Jackson; $3 each way to Teton Village.",
+   "next_step": "Call START and ask for the ADA application, then book rides on the ADA reservations line.",
+   "constraints": [],
+   "phone": "(307) 413-4548",
+   "phone_note": null,
+   "email": "info@startbus.com",
+   "web": null,
+   "url": "https://jacksonwy.gov/369/ADA",
+   "sources": [
+    "https://jacksonwy.gov/369/ADA"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "me-local-transit-regional-transportation-progra",
+   "family": "local-transit",
+   "name": "RTP ADA Complementary Paratransit (Greater Portland)",
+   "org": "Regional Transportation Program (RTP)",
+   "state": "ME",
+   "scope": "counties",
+   "counties": [
+    "Cumberland"
+   ],
+   "category": "transportation",
+   "description": "ADA complementary paratransit for people with a permanent or temporary disability that limits their use of Greater Portland Metro buses, run by RTP. RTP also gives door-to-door rides in lift-equipped vehicles across Cumberland County (except Brunswick and Harpswell) for seniors and people with disabilities.",
+   "next_step": "Call RTP and ask for an ADA rider application.",
+   "constraints": [],
+   "phone": "(207) 774-2666",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.rtprides.org/about/",
+   "sources": [
+    "https://www.rtprides.org/about/",
+    "https://www.gpmetro.org/ada-complementary-paratransit/"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "me-local-transit-ada-paratransit-community-conn",
+   "family": "local-transit",
+   "name": "ADA Paratransit, Community Connector (Bangor)",
+   "org": "City of Bangor, Community Connector",
+   "state": "ME",
+   "scope": "counties",
+   "counties": [
+    "Penobscot"
+   ],
+   "category": "transportation",
+   "description": "Shared-ride curb-to-curb paratransit for people whose disability keeps them from using the fixed-route bus, within 3/4 mile of routes. $3 each way; personal care attendants ride free; visitors may ride 21 days a year.",
+   "next_step": "Call or email the Community Connector and ask for an ADA paratransit application and interview.",
+   "constraints": [],
+   "phone": "207-992-4670",
+   "phone_note": null,
+   "email": "community.connector@bangormaine.gov",
+   "web": null,
+   "url": "https://bangormaine.gov/263/ADA-Paratransit",
+   "sources": [
+    "https://bangormaine.gov/263/ADA-Paratransit"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "me-local-transit-kennebec-valley-community-acti",
+   "family": "local-transit",
+   "name": "KV Van door-to-door paratransit (Kennebec and Somerset)",
+   "org": "Kennebec Valley Community Action Program (KVCAP)",
+   "state": "ME",
+   "scope": "counties",
+   "counties": [
+    "Kennebec",
+    "Somerset"
+   ],
+   "category": "transportation",
+   "description": "Door-to-door van and volunteer-driver rides in Kennebec and Somerset Counties, mainly for elderly, disabled and low-income riders under social service programs, with accessible vans and trained drivers; private-pay rides are open to the public. Rides are booked at least three days ahead after an application.",
+   "next_step": "Call KVCAP transportation and ask for a KV Van rider application.",
+   "constraints": [],
+   "phone": "207-859-1500",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.kvcap.org/transportation/non-emergency-transportation/the-kv-van/",
+   "sources": [
+    "https://www.kvcap.org/transportation/non-emergency-transportation/the-kv-van/",
+    "https://www.kvcap.org/wp-content/uploads/2026/04/Riders-Guide.pdf"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "wv-local-transit-kanawha-valley-regional-transp",
+   "family": "local-transit",
+   "name": "KRTplus Paratransit, Kanawha Valley Regional Transportation Authority (KRT)",
+   "org": "Kanawha Valley Regional Transportation Authority",
+   "state": "WV",
+   "scope": "statewide",
+   "counties": [],
+   "category": "transportation",
+   "description": "Demand-response, curb-to-curb paratransit for people who cannot use KRT's regular fixed-route buses, with eligibility based on ADA criteria. All KRT buses and vans are wheelchair accessible.",
+   "next_step": "Call KRTplus and ask for a paratransit eligibility application.",
+   "constraints": [],
+   "phone": "(304) 343-0489",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://rideonkrt.com/?p=504",
+   "sources": [
+    "https://rideonkrt.com/?p=504"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "wv-local-transit-fairmont-marion-county-transit",
+   "family": "local-transit",
+   "name": "ADA Paratransit, Fairmont-Marion County Transit Authority (FMCTA)",
+   "org": "Fairmont-Marion County Transit Authority",
+   "state": "WV",
+   "scope": "counties",
+   "counties": [
+    "Marion"
+   ],
+   "category": "transportation",
+   "description": "Curb-to-curb ADA paratransit for certified riders whose disability prevents them from using FMCTA buses, within 3/4 mile of an FMCTA route, on weekdays. Fares match the regular bus fare by zone; visitors may ride up to 21 days a year with documentation.",
+   "next_step": "Call FMCTA and ask for an ADA paratransit application; a written decision comes within 21 days.",
+   "constraints": [],
+   "phone": "(304) 366-8177",
+   "phone_note": null,
+   "email": "contact@fmcta.com",
+   "web": null,
+   "url": "https://fmcta.com/?p=1609",
+   "sources": [
+    "https://fmcta.com/?p=1609"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "wv-local-transit-eastern-panhandle-transit-auth",
+   "family": "local-transit",
+   "name": "Dial-A-Ride (demand response), Eastern Panhandle Transit Authority (EPTA)",
+   "org": "Eastern Panhandle Transit Authority",
+   "state": "WV",
+   "scope": "counties",
+   "counties": [
+    "Berkeley",
+    "Jefferson"
+   ],
+   "category": "transportation",
+   "description": "Scheduled demand-response rides, reserved for passengers who cannot access EPTA's regular bus routes, in select areas of Berkeley and Jefferson counties, weekdays 8 a.m. to 5 p.m. One aide may ride free with a passenger who needs help.",
+   "next_step": "Call EPTA dispatch before the business day of your trip to ask about eligibility, fares and booking a Dial-A-Ride trip.",
+   "constraints": [],
+   "phone": "304-263-0876",
+   "phone_note": null,
+   "email": "info@eptawv.com",
+   "web": null,
+   "url": "https://www.eptawv.com/dial-a-ride",
+   "sources": [
+    "https://www.eptawv.com/dial-a-ride",
+    "https://www.eptawv.com/"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "wv-local-transit-mountain-line-transit-authorit",
+   "family": "local-transit",
+   "name": "NewFIT demand-response vans, Mountain Line Transit Authority",
+   "org": "Mountain Line Transit Authority",
+   "state": "WV",
+   "scope": "counties",
+   "counties": [
+    "Monongalia"
+   ],
+   "category": "transportation",
+   "description": "Mountain Line runs demand-response vans (NewFIT) for passengers who cannot use regular bus service to meet their needs, and offers route deviations by request; it serves Morgantown and Monongalia County. Riders with disabilities pay half the regular fixed-route fare.",
+   "next_step": "Call Mountain Line's ADA Compliance Officer and ask how to qualify for NewFIT or Call and Ride service.",
+   "constraints": [],
+   "phone": "(304) 296-3680",
+   "phone_note": null,
+   "email": "ADAOfficer@busride.org",
+   "web": null,
+   "url": "https://www.busride.org/accessibility",
+   "sources": [
+    "https://www.busride.org/accessibility",
+    "https://busride.org/how-to-ride"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "vt-local-transit-green-mountain-transit-operate",
+   "family": "local-transit",
+   "name": "ADA Paratransit, Green Mountain Transit (operated by SSTA)",
+   "org": "Green Mountain Transit; operated by Special Services Transportation Agency (SSTA)",
+   "state": "VT",
+   "scope": "statewide",
+   "counties": [],
+   "category": "transportation",
+   "description": "ADA paratransit for people who cannot use GMT fixed-route buses because of a disability, for trips within 3/4 mile of GMT routes. Each trip costs $4 from December 1, 2025; eligible visitors can set up visitor status.",
+   "next_step": "Call GMT and ask for an ADA paratransit application (a health care professional completes Part 2).",
+   "constraints": [],
+   "phone": "802-540-2468",
+   "phone_note": null,
+   "email": "ADA@RideGMT.com",
+   "web": null,
+   "url": "https://ridegmt.com/accessibility/paratransit/",
+   "sources": [
+    "https://ridegmt.com/accessibility/paratransit/"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "vt-local-transit-marble-valley-regional-transit",
+   "family": "local-transit",
+   "name": "Complementary Paratransit and Older Adult and Disability (O&D) rides, Marble Valley Regional Transit District (The Bus)",
+   "org": "Marble Valley Regional Transit District",
+   "state": "VT",
+   "scope": "counties",
+   "counties": [
+    "Rutland"
+   ],
+   "category": "transportation",
+   "description": "Free point-to-point ADA paratransit within 3/4 mile of the Rutland City fixed routes for registered, ADA-certified riders, plus free O&D rides in Rutland County for people 60 and over or with ADA-defined disabilities (medical visits, shopping, job interviews).",
+   "next_step": "Call The Bus and ask how to register for ADA paratransit certification or the O&D program.",
+   "constraints": [],
+   "phone": "(802) 747-3502",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://thebus.com/routes/paratransit/",
+   "sources": [
+    "https://thebus.com/routes/paratransit/"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "vt-local-transit-dial-a-ride-tri-valley-transit",
+   "family": "local-transit",
+   "name": "Dial-A-Ride, Tri-Valley Transit",
+   "org": "Tri-Valley Transit",
+   "state": "VT",
+   "scope": "counties",
+   "counties": [
+    "Addison",
+    "Orange",
+    "Windsor",
+    "Washington"
+   ],
+   "category": "transportation",
+   "description": "Free door-to-door rides for people 60 or older or with an ADA disability who can't use regular buses, for groceries, medical visits, work, errands and social events, by volunteer drivers or wheelchair-accessible buses. Medicaid rides are also arranged.",
+   "next_step": "Call your county's Tri-Valley Transit office and ask to check eligibility and schedule a Dial-A-Ride trip.",
+   "constraints": [],
+   "phone": "(802) 388-2287",
+   "phone_note": null,
+   "email": "info@trivalleytransit.org",
+   "web": null,
+   "url": "https://www.trivalleytransit.org/dial-a-ride/",
+   "sources": [
+    "https://www.trivalleytransit.org/dial-a-ride/"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "vt-local-transit-southeast-vermont-transit-the",
+   "family": "local-transit",
+   "name": "ADA Paratransit and Older or Disabled rides, Southeast Vermont Transit (The MOOver)",
+   "org": "Southeast Vermont Transit (The MOOver)",
+   "state": "VT",
+   "scope": "counties",
+   "counties": [
+    "Windham",
+    "Windsor"
+   ],
+   "category": "transportation",
+   "description": "Free door-to-door demand-response rides for people 60 and over or with an ADA-defined disability across Windham and southern Windsor County towns, plus ADA paratransit for pre-approved riders living within 3/4 mile of Brattleboro's Red or White Line.",
+   "next_step": "Call The MOOver info line and ask for an ADA paratransit eligibility application or to enroll for Older or Disabled rides.",
+   "constraints": [],
+   "phone": "802-460-7433",
+   "phone_note": null,
+   "email": "info@moover.com",
+   "web": null,
+   "url": "https://www.moover.com/elderly-disabled-medicaid-ada/",
+   "sources": [
+    "https://www.moover.com/elderly-disabled-medicaid-ada/",
+    "https://www.moover.com/?p=380"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "mt-local-transit-city-of-billings-met-transit",
+   "family": "local-transit",
+   "name": "MET Plus (ADA) Paratransit, Billings MET Transit",
+   "org": "City of Billings MET Transit",
+   "state": "MT",
+   "scope": "counties",
+   "counties": [
+    "Yellowstone"
+   ],
+   "category": "transportation",
+   "description": "Curb-to-curb ADA paratransit, with door-to-door help on request, for certified riders who cannot use the fixed-route bus because of a disability, within Billings city limits and 3/4 mile of a MET route. Fare is $3.50 per one-way ride.",
+   "next_step": "Call MET Transit and ask for a MET Plus paratransit application (a medical professional completes Section 2).",
+   "constraints": [],
+   "phone": "406-657-8218",
+   "phone_note": null,
+   "email": "metplus@billingsmt.gov",
+   "web": null,
+   "url": "https://billingsmt.gov/3049/MET-Plus-ADA",
+   "sources": [
+    "https://billingsmt.gov/3049/MET-Plus-ADA"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "mt-local-transit-ada-paratransit-mountain-line",
+   "family": "local-transit",
+   "name": "ADA Paratransit, Mountain Line (Missoula)",
+   "org": "Missoula Urban Transportation District (Mountain Line)",
+   "state": "MT",
+   "scope": "counties",
+   "counties": [
+    "Missoula"
+   ],
+   "category": "transportation",
+   "description": "Origin-to-destination ADA paratransit for people whose disability prevents them from using fixed-route buses, within 3/4 mile of existing routes, seven days a week. A separate free curb-to-curb Shuttle Van serves seniors 60+ who don't qualify for ADA paratransit.",
+   "next_step": "Call Mountain Line customer service and ask for a paratransit service application.",
+   "constraints": [],
+   "phone": "(406) 721-3333",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://mountainline.com/index.php/accessibility",
+   "sources": [
+    "https://mountainline.com/index.php/accessibility"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "mt-local-transit-paratransit-great-falls-transi",
+   "family": "local-transit",
+   "name": "Paratransit, Great Falls Transit District",
+   "org": "Great Falls Transit District",
+   "state": "MT",
+   "scope": "counties",
+   "counties": [
+    "Cascade"
+   ],
+   "category": "transportation",
+   "description": "Paratransit for people with disabilities who cannot use the fixed-route system and meet federal ADA criteria, described as door-to-door/curb-to-curb. Fare is $2.00 per ride.",
+   "next_step": "Call the Great Falls Transit main office and ask for a paratransit application (a medical provider completes part of it).",
+   "constraints": [],
+   "phone": "406-727-0382",
+   "phone_note": null,
+   "email": "admin@gftransit.com",
+   "web": null,
+   "url": "https://gftransit.com/paratransit",
+   "sources": [
+    "https://gftransit.com/paratransit"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "sd-local-transit-paratransit-sioux-area-metro-s",
+   "family": "local-transit",
+   "name": "Paratransit, Sioux Area Metro (SAM)",
+   "org": "City of Sioux Falls, Sioux Area Metro",
+   "state": "SD",
+   "scope": "counties",
+   "counties": [
+    "Minnehaha",
+    "Lincoln"
+   ],
+   "category": "transportation",
+   "description": "Origin-to-destination shared-ride paratransit for ADA-certified riders who can't use accessible fixed-route buses because of a functional limitation, within the required ADA areas of Sioux Falls, weekdays, weekday evenings and Saturdays.",
+   "next_step": "Call Sioux Area Metro and ask for a paratransit application or the Rider's Guide in large print or audio.",
+   "constraints": [],
+   "phone": "(605) 367-7613",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://siouxfalls.org/sam/paratransit",
+   "sources": [
+    "https://siouxfalls.org/sam/paratransit"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "sd-local-transit-city-of-rapid-city-rapid-trans",
+   "family": "local-transit",
+   "name": "Dial-A-Ride, Rapid Transit System (Rapid City)",
+   "org": "City of Rapid City, Rapid Transit System",
+   "state": "SD",
+   "scope": "counties",
+   "counties": [
+    "Pennington"
+   ],
+   "category": "transportation",
+   "description": "Curb-to-curb paratransit, with limited door-to-door help, for people whose disabilities prevent them from using fixed-route buses, within Rapid City limits; ADA-eligible visitors may ride up to 21 days a year. One-way fare is $3.00.",
+   "next_step": "Call the Rapid Transit System and ask for an ADA Dial-A-Ride application.",
+   "constraints": [],
+   "phone": "605-394-6631",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.rapidtransitsystem.org/dial-a-ride/",
+   "sources": [
+    "https://www.rapidtransitsystem.org/dial-a-ride/",
+    "https://dakotaathome.sd.gov/search/2be8f380-4d81-5876-a21c-08e619301ed0"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "sd-local-transit-river-cities-public-transit-rc",
+   "family": "local-transit",
+   "name": "River Cities Public Transit (RCPT)",
+   "org": "River Cities Public Transit",
+   "state": "SD",
+   "scope": "counties",
+   "counties": [
+    "Hughes",
+    "Stanley",
+    "Hand",
+    "Hyde",
+    "Dewey",
+    "Ziebach",
+    "Haakon",
+    "Pennington",
+    "Jackson",
+    "Jones",
+    "Lyman",
+    "Minnehaha"
+   ],
+   "category": "transportation",
+   "description": "Nonprofit public transit serving people with disabilities, older adults and the general public across central and western South Dakota counties, with dispatch 24 hours a day and coordinated rides statewide. It accepts Medicaid.",
+   "next_step": "Call River Cities Public Transit and ask about rides, fares and wheelchair access where you live.",
+   "constraints": [],
+   "phone": "(605) 945-2360",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.rcptransit.com/",
+   "sources": [
+    "https://www.rcptransit.com/",
+    "https://rcptransit.com/contact/",
+    "https://dakotaathome.sd.gov/search/8a31e807-aa53-5f54-af2e-1dcd1462ff72"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "nd-local-transit-mat-paratransit-matbus-fargo-m",
+   "family": "local-transit",
+   "name": "MAT Paratransit, MATBUS (Fargo-Moorhead)",
+   "org": "MATBUS (Metro Area Transit)",
+   "state": "ND",
+   "scope": "counties",
+   "counties": [
+    "Cass"
+   ],
+   "category": "transportation",
+   "description": "Door-to-door shared-ride paratransit for ADA-eligible people who can't use MATBUS fixed-route buses independently, within the city limits of Fargo and West Fargo, ND and Moorhead and Dilworth, MN. Fare is $4.00 per one-way trip; personal care attendants ride free.",
+   "next_step": "Call MATBUS paratransit and ask for the eligibility application before booking rides.",
+   "constraints": [],
+   "phone": "701.235.4464",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://matbus.com/paratransit/paratransit-overview",
+   "sources": [
+    "https://matbus.com/paratransit/paratransit-overview",
+    "https://matbus.com/paratransit/scheduling-a-ride"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "nd-local-transit-bis-man-transit",
+   "family": "local-transit",
+   "name": "Paratransit, Bis-Man Transit (Bismarck-Mandan)",
+   "org": "Bis-Man Transit",
+   "state": "ND",
+   "scope": "counties",
+   "counties": [
+    "Burleigh",
+    "Morton"
+   ],
+   "category": "transportation",
+   "description": "Door-to-door paratransit for people with a certifiable disability of any type and adults 70 or older, within Bismarck, Mandan and Lincoln city limits or 3/4 mile of a fixed route. ADA-eligible visitors may ride up to 21 days a year.",
+   "next_step": "Call Bis-Man Transit and ask for a paratransit application (a provider certifies the disability).",
+   "constraints": [],
+   "phone": "(701) 258-6817",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://bismantransit.com/eligibility-criteria/",
+   "sources": [
+    "https://bismantransit.com/eligibility-criteria/"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
+  },
+  {
+   "id": "nd-local-transit-city-of-grand-forks-cities-are",
+   "family": "local-transit",
+   "name": "Dial-A-Ride (ADA complementary paratransit), Cities Area Transit (Grand Forks)",
+   "org": "City of Grand Forks, Cities Area Transit (CAT)",
+   "state": "ND",
+   "scope": "counties",
+   "counties": [
+    "Grand Forks"
+   ],
+   "category": "transportation",
+   "description": "ADA complementary paratransit for people who cannot use the fixed-route bus because of a disability, within Grand Forks, ND and East Grand Forks, MN; drivers help to and from the outside door. Fare is $4.00 per trip; a personal care attendant rides free.",
+   "next_step": "Call CAT and ask for a Dial-A-Ride application to be mailed to you.",
+   "constraints": [],
+   "phone": "701-787-9120",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.grandforksgov.com/government/city-departments/cities-area-transit-cat/dial-a-ride-senior-rider",
+   "sources": [
+    "https://www.grandforksgov.com/government/city-departments/cities-area-transit-cat/dial-a-ride-senior-rider"
+   ],
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
   }
  ]
 }

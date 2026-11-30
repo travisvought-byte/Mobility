@@ -1,0 +1,408 @@
+[
+ {
+  "place": "WV",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "KRTplus Paratransit, Kanawha Valley Regional Transportation Authority (KRT)",
+  "org": "Kanawha Valley Regional Transportation Authority",
+  "what": "Demand-response, curb-to-curb paratransit for people who cannot use KRT's regular fixed-route buses, with eligibility based on ADA criteria. All KRT buses and vans are wheelchair accessible.",
+  "next_step": "Call KRTplus and ask for a paratransit eligibility application.",
+  "counties": [],
+  "phone": "(304) 343-0489",
+  "phone_note": "Schedule info (304) 343-7586",
+  "url": "https://rideonkrt.com/?p=504",
+  "sources": [
+   "https://rideonkrt.com/?p=504"
+  ],
+  "reviewed_on": "2026-11-30",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "KRT Special Services page describes KRTplus curb-to-curb ADA paratransit and lists the eligibility and schedule numbers."
+ },
+ {
+  "place": "WV",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "ADA Paratransit, Fairmont-Marion County Transit Authority (FMCTA)",
+  "org": "Fairmont-Marion County Transit Authority",
+  "what": "Curb-to-curb ADA paratransit for certified riders whose disability prevents them from using FMCTA buses, within 3/4 mile of an FMCTA route, on weekdays. Fares match the regular bus fare by zone; visitors may ride up to 21 days a year with documentation.",
+  "next_step": "Call FMCTA and ask for an ADA paratransit application; a written decision comes within 21 days.",
+  "counties": [
+   "Marion"
+  ],
+  "phone": "(304) 366-8177",
+  "phone_note": "TDD (304) 366-5295",
+  "email": "contact@fmcta.com",
+  "url": "https://fmcta.com/?p=1609",
+  "sources": [
+   "https://fmcta.com/?p=1609"
+  ],
+  "reviewed_on": "2026-11-30",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "FMCTA ADA Paratransit Guidelines page covers eligibility, 3/4-mile area, curb-to-curb service, hours, fares and how to apply."
+ },
+ {
+  "place": "WV",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "Dial-A-Ride (demand response), Eastern Panhandle Transit Authority (EPTA)",
+  "org": "Eastern Panhandle Transit Authority",
+  "what": "Scheduled demand-response rides, reserved for passengers who cannot access EPTA's regular bus routes, in select areas of Berkeley and Jefferson counties, weekdays 8 a.m. to 5 p.m. One aide may ride free with a passenger who needs help.",
+  "next_step": "Call EPTA dispatch before the business day of your trip to ask about eligibility, fares and booking a Dial-A-Ride trip.",
+  "counties": [
+   "Berkeley",
+   "Jefferson"
+  ],
+  "phone": "304-263-0876",
+  "email": "info@eptawv.com",
+  "url": "https://www.eptawv.com/dial-a-ride",
+  "sources": [
+   "https://www.eptawv.com/dial-a-ride",
+   "https://www.eptawv.com/"
+  ],
+  "reviewed_on": "2026-11-30",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "EPTA Dial-A-Ride page says rides are only for passengers unable to use regular routes and gives booking rules; home page names Berkeley and Jefferson counties."
+ },
+ {
+  "place": "WV",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "NewFIT demand-response vans, Mountain Line Transit Authority",
+  "org": "Mountain Line Transit Authority",
+  "what": "Mountain Line runs demand-response vans (NewFIT) for passengers who cannot use regular bus service to meet their needs, and offers route deviations by request; it serves Morgantown and Monongalia County. Riders with disabilities pay half the regular fixed-route fare.",
+  "next_step": "Call Mountain Line's ADA Compliance Officer and ask how to qualify for NewFIT or Call and Ride service.",
+  "counties": [
+   "Monongalia"
+  ],
+  "phone": "(304) 296-3680",
+  "phone_note": "TDD (304) 291-7467",
+  "email": "ADAOfficer@busride.org",
+  "url": "https://www.busride.org/accessibility",
+  "sources": [
+   "https://www.busride.org/accessibility",
+   "https://busride.org/how-to-ride"
+  ],
+  "reviewed_on": "2026-11-30",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "How to Ride page describes NewFIT demand-response vans for those who can't use regular buses; Accessibility page gives the ADA officer contacts and half fare for disabled riders."
+ },
+ {
+  "place": "VT",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "ADA Paratransit, Green Mountain Transit (operated by SSTA)",
+  "org": "Green Mountain Transit; operated by Special Services Transportation Agency (SSTA)",
+  "what": "ADA paratransit for people who cannot use GMT fixed-route buses because of a disability, for trips within 3/4 mile of GMT routes. Each trip costs $4 from December 1, 2025; eligible visitors can set up visitor status.",
+  "next_step": "Call GMT and ask for an ADA paratransit application (a health care professional completes Part 2).",
+  "counties": [],
+  "phone": "802-540-2468",
+  "phone_note": "SSTA call center 802-878-1527",
+  "email": "ADA@RideGMT.com",
+  "url": "https://ridegmt.com/accessibility/paratransit/",
+  "sources": [
+   "https://ridegmt.com/accessibility/paratransit/"
+  ],
+  "reviewed_on": "2026-11-30",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "GMT paratransit page covers eligibility, 3/4-mile area, $4 fare, SSTA operator and the application steps."
+ },
+ {
+  "place": "VT",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "Complementary Paratransit and Older Adult and Disability (O&D) rides, Marble Valley Regional Transit District (The Bus)",
+  "org": "Marble Valley Regional Transit District",
+  "what": "Free point-to-point ADA paratransit within 3/4 mile of the Rutland City fixed routes for registered, ADA-certified riders, plus free O&D rides in Rutland County for people 60 and over or with ADA-defined disabilities (medical visits, shopping, job interviews).",
+  "next_step": "Call The Bus and ask how to register for ADA paratransit certification or the O&D program.",
+  "counties": [
+   "Rutland"
+  ],
+  "phone": "(802) 747-3502",
+  "phone_note": "Office (802) 773-3244; TDD/Relay 711",
+  "url": "https://thebus.com/routes/paratransit/",
+  "sources": [
+   "https://thebus.com/routes/paratransit/"
+  ],
+  "reviewed_on": "2026-11-30",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Paratransit Services page lists free Complementary Paratransit (Rutland City) and the Marble Valley O&D program (Rutland County) with phones."
+ },
+ {
+  "place": "VT",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "Dial-A-Ride, Tri-Valley Transit",
+  "org": "Tri-Valley Transit",
+  "what": "Free door-to-door rides for people 60 or older or with an ADA disability who can't use regular buses, for groceries, medical visits, work, errands and social events, by volunteer drivers or wheelchair-accessible buses. Medicaid rides are also arranged.",
+  "next_step": "Call your county's Tri-Valley Transit office and ask to check eligibility and schedule a Dial-A-Ride trip.",
+  "counties": [
+   "Addison",
+   "Orange",
+   "Windsor",
+   "Washington"
+  ],
+  "phone": "(802) 388-2287",
+  "phone_note": "Addison County; Orange and Northern Windsor (802) 728-3773; Washington County (802) 223-7287; TDD 711",
+  "email": "info@trivalleytransit.org",
+  "url": "https://www.trivalleytransit.org/dial-a-ride/",
+  "sources": [
+   "https://www.trivalleytransit.org/dial-a-ride/"
+  ],
+  "reviewed_on": "2026-11-30",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Dial-A-Ride page gives eligibility (60+, disability, Medicaid), the counties served and a phone per county."
+ },
+ {
+  "place": "VT",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "ADA Paratransit and Older or Disabled rides, Southeast Vermont Transit (The MOOver)",
+  "org": "Southeast Vermont Transit (The MOOver)",
+  "what": "Free door-to-door demand-response rides for people 60 and over or with an ADA-defined disability across Windham and southern Windsor County towns, plus ADA paratransit for pre-approved riders living within 3/4 mile of Brattleboro's Red or White Line.",
+  "next_step": "Call The MOOver info line and ask for an ADA paratransit eligibility application or to enroll for Older or Disabled rides.",
+  "counties": [
+   "Windham",
+   "Windsor"
+  ],
+  "phone": "802-460-7433",
+  "phone_note": "Also 1-888-869-6287; TTY 711; ADA coordinator 802-463-2470",
+  "email": "info@moover.com",
+  "url": "https://www.moover.com/elderly-disabled-medicaid-ada/",
+  "sources": [
+   "https://www.moover.com/elderly-disabled-medicaid-ada/",
+   "https://www.moover.com/?p=380"
+  ],
+  "reviewed_on": "2026-11-30",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "MOOver pages describe free door-to-door rides for 60+/disabled riders, the towns served, and ADA paratransit eligibility and booking."
+ },
+ {
+  "place": "MT",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "MET Plus (ADA) Paratransit, Billings MET Transit",
+  "org": "City of Billings MET Transit",
+  "what": "Curb-to-curb ADA paratransit, with door-to-door help on request, for certified riders who cannot use the fixed-route bus because of a disability, within Billings city limits and 3/4 mile of a MET route. Fare is $3.50 per one-way ride.",
+  "next_step": "Call MET Transit and ask for a MET Plus paratransit application (a medical professional completes Section 2).",
+  "counties": [
+   "Yellowstone"
+  ],
+  "phone": "406-657-8218",
+  "email": "metplus@billingsmt.gov",
+  "url": "https://billingsmt.gov/3049/MET-Plus-ADA",
+  "sources": [
+   "https://billingsmt.gov/3049/MET-Plus-ADA"
+  ],
+  "reviewed_on": "2026-11-30",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "City of Billings MET Plus page covers eligibility, area, curb-to-curb and door-to-door rules, $3.50 fare, hours and application."
+ },
+ {
+  "place": "MT",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "ADA Paratransit, Mountain Line (Missoula)",
+  "org": "Missoula Urban Transportation District (Mountain Line)",
+  "what": "Origin-to-destination ADA paratransit for people whose disability prevents them from using fixed-route buses, within 3/4 mile of existing routes, seven days a week. A separate free curb-to-curb Shuttle Van serves seniors 60+ who don't qualify for ADA paratransit.",
+  "next_step": "Call Mountain Line customer service and ask for a paratransit service application.",
+  "counties": [
+   "Missoula"
+  ],
+  "phone": "(406) 721-3333",
+  "phone_note": "Riders guide requests (406) 721-2848",
+  "url": "https://mountainline.com/index.php/accessibility",
+  "sources": [
+   "https://mountainline.com/index.php/accessibility"
+  ],
+  "reviewed_on": "2026-11-30",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Mountain Line accessibility page describes ADA paratransit eligibility, 3/4-mile area, hours, booking and the Shuttle Van."
+ },
+ {
+  "place": "MT",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "Paratransit, Great Falls Transit District",
+  "org": "Great Falls Transit District",
+  "what": "Paratransit for people with disabilities who cannot use the fixed-route system and meet federal ADA criteria, described as door-to-door/curb-to-curb. Fare is $2.00 per ride.",
+  "next_step": "Call the Great Falls Transit main office and ask for a paratransit application (a medical provider completes part of it).",
+  "counties": [
+   "Cascade"
+  ],
+  "phone": "406-727-0382",
+  "phone_note": "Paratransit reservations 406-452-7272",
+  "email": "admin@gftransit.com",
+  "url": "https://gftransit.com/paratransit",
+  "sources": [
+   "https://gftransit.com/paratransit"
+  ],
+  "reviewed_on": "2026-11-30",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Great Falls Transit paratransit page gives eligibility, $2 fare, application steps and the reservation line."
+ },
+ {
+  "place": "SD",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "Paratransit, Sioux Area Metro (SAM)",
+  "org": "City of Sioux Falls, Sioux Area Metro",
+  "what": "Origin-to-destination shared-ride paratransit for ADA-certified riders who can't use accessible fixed-route buses because of a functional limitation, within the required ADA areas of Sioux Falls, weekdays, weekday evenings and Saturdays.",
+  "next_step": "Call Sioux Area Metro and ask for a paratransit application or the Rider's Guide in large print or audio.",
+  "counties": [
+   "Minnehaha",
+   "Lincoln"
+  ],
+  "phone": "(605) 367-7613",
+  "url": "https://siouxfalls.org/sam/paratransit",
+  "sources": [
+   "https://siouxfalls.org/sam/paratransit"
+  ],
+  "reviewed_on": "2026-11-30",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "City of Sioux Falls SAM Paratransit page covers eligibility, service areas, hours and the application."
+ },
+ {
+  "place": "SD",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "Dial-A-Ride, Rapid Transit System (Rapid City)",
+  "org": "City of Rapid City, Rapid Transit System",
+  "what": "Curb-to-curb paratransit, with limited door-to-door help, for people whose disabilities prevent them from using fixed-route buses, within Rapid City limits; ADA-eligible visitors may ride up to 21 days a year. One-way fare is $3.00.",
+  "next_step": "Call the Rapid Transit System and ask for an ADA Dial-A-Ride application.",
+  "counties": [
+   "Pennington"
+  ],
+  "phone": "605-394-6631",
+  "phone_note": "Press 0 for a dispatcher",
+  "url": "https://www.rapidtransitsystem.org/dial-a-ride/",
+  "sources": [
+   "https://www.rapidtransitsystem.org/dial-a-ride/",
+   "https://dakotaathome.sd.gov/search/2be8f380-4d81-5876-a21c-08e619301ed0"
+  ],
+  "reviewed_on": "2026-11-30",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Rapid Transit System Dial-A-Ride page gives ADA eligibility, city-limits area, fares, hours and scheduling; Dakota at Home lists it for Pennington County."
+ },
+ {
+  "place": "SD",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "River Cities Public Transit (RCPT)",
+  "org": "River Cities Public Transit",
+  "what": "Nonprofit public transit serving people with disabilities, older adults and the general public across central and western South Dakota counties, with dispatch 24 hours a day and coordinated rides statewide. It accepts Medicaid.",
+  "next_step": "Call River Cities Public Transit and ask about rides, fares and wheelchair access where you live.",
+  "counties": [
+   "Hughes",
+   "Stanley",
+   "Hand",
+   "Hyde",
+   "Dewey",
+   "Ziebach",
+   "Haakon",
+   "Pennington",
+   "Jackson",
+   "Jones",
+   "Lyman",
+   "Minnehaha"
+  ],
+  "phone": "(605) 945-2360",
+  "phone_note": "Relay South Dakota 711",
+  "url": "https://www.rcptransit.com/",
+  "sources": [
+   "https://www.rcptransit.com/",
+   "https://rcptransit.com/contact/",
+   "https://dakotaathome.sd.gov/search/8a31e807-aa53-5f54-af2e-1dcd1462ff72"
+  ],
+  "reviewed_on": "2026-11-30",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "RCPT home page lists who it serves and its counties (east Pennington, north half of Jackson); contact page gives the phone and 24/7 service."
+ },
+ {
+  "place": "ND",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "MAT Paratransit, MATBUS (Fargo-Moorhead)",
+  "org": "MATBUS (Metro Area Transit)",
+  "what": "Door-to-door shared-ride paratransit for ADA-eligible people who can't use MATBUS fixed-route buses independently, within the city limits of Fargo and West Fargo, ND and Moorhead and Dilworth, MN. Fare is $4.00 per one-way trip; personal care attendants ride free.",
+  "next_step": "Call MATBUS paratransit and ask for the eligibility application before booking rides.",
+  "counties": [
+   "Cass"
+  ],
+  "phone": "701.235.4464",
+  "phone_note": "Option 2 to schedule; MATBUS Helpline 701.232.7500; TDD 711",
+  "url": "https://matbus.com/paratransit/paratransit-overview",
+  "sources": [
+   "https://matbus.com/paratransit/paratransit-overview",
+   "https://matbus.com/paratransit/scheduling-a-ride"
+  ],
+  "reviewed_on": "2026-11-30",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "MATBUS paratransit overview gives eligibility, cities and door-to-door service; scheduling page gives the booking line and $4 fare."
+ },
+ {
+  "place": "ND",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "Paratransit, Bis-Man Transit (Bismarck-Mandan)",
+  "org": "Bis-Man Transit",
+  "what": "Door-to-door paratransit for people with a certifiable disability of any type and adults 70 or older, within Bismarck, Mandan and Lincoln city limits or 3/4 mile of a fixed route. ADA-eligible visitors may ride up to 21 days a year.",
+  "next_step": "Call Bis-Man Transit and ask for a paratransit application (a provider certifies the disability).",
+  "counties": [
+   "Burleigh",
+   "Morton"
+  ],
+  "phone": "(701) 258-6817",
+  "phone_note": "Also (701) 323-9228; visitor reservations (701) 223-9001",
+  "url": "https://bismantransit.com/eligibility-criteria/",
+  "sources": [
+   "https://bismantransit.com/eligibility-criteria/"
+  ],
+  "reviewed_on": "2026-11-30",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Bis-Man Transit eligibility page lists who qualifies, service area, door-to-door service, application steps and phones."
+ },
+ {
+  "place": "ND",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "Dial-A-Ride (ADA complementary paratransit), Cities Area Transit (Grand Forks)",
+  "org": "City of Grand Forks, Cities Area Transit (CAT)",
+  "what": "ADA complementary paratransit for people who cannot use the fixed-route bus because of a disability, within Grand Forks, ND and East Grand Forks, MN; drivers help to and from the outside door. Fare is $4.00 per trip; a personal care attendant rides free.",
+  "next_step": "Call CAT and ask for a Dial-A-Ride application to be mailed to you.",
+  "counties": [
+   "Grand Forks"
+  ],
+  "phone": "701-787-9120",
+  "url": "https://www.grandforksgov.com/government/city-departments/cities-area-transit-cat/dial-a-ride-senior-rider",
+  "sources": [
+   "https://www.grandforksgov.com/government/city-departments/cities-area-transit-cat/dial-a-ride-senior-rider"
+  ],
+  "reviewed_on": "2026-11-30",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "City of Grand Forks Dial-A-Ride page covers eligibility, area, hours, $4 fare and application."
+ },
+ {
+  "skipped": [
+   {
+    "place": "DE",
+    "what": "Other local paratransit or dial-a-ride providers",
+    "why": "DART (already listed) is the statewide paratransit; New Freedom Transportation Program appears only on a University of Delaware page last updated 2021 with no own site; ITN Southern Delaware has shut down. No new DE row."
+   },
+   {
+    "place": "WV",
+    "what": "Tri-State Transit Authority (Huntington) paratransit",
+    "why": "Could not find or read the agency's own website; only third-party listings found."
+   },
+   {
+    "place": "MT",
+    "what": "Streamline / Galavan (Bozeman)",
+    "why": "Did not reach an own page confirming paratransit details; skipped to keep within time."
+   },
+   {
+    "place": "SD",
+    "what": "River Cities Public Transit email",
+    "why": "Contact page shows two different addresses (text vs. link), so email left out."
+   }
+  ]
+ }
+]
