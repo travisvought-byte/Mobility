@@ -125,12 +125,20 @@ for st in PLACES:
         for f in ('phone','phone_note','email','web'):
             if d.get(f) and not k.get(f): k[f]=d[f]
 # County names as the map writes them: the guide spells out Alaska's "Borough", "Census Area" and "Municipality"
-_geo={}
+_geo={};_alias={}
+# the County filter compares names after this (assets/local-help.js nk), so "DeWitt" and "De Witt" are one county there
+_nk=lambda x:re.sub(r'[^a-z0-9]','',re.sub(r'\bsaint\b','st',x.lower()))
 def map_county(st,c):
     if st not in _geo:
         g=ROOT/'data/geo'/(st+'.json')
-        _geo[st]={x['n'] for x in json.load(open(g))['counties']} if g.exists() else set()
+        cs=json.load(open(g))['counties'] if g.exists() else []
+        _geo[st]={x['n'] for x in cs}
+        # the map's own name for each spelling it knows: other spacing (DeSoto, LaSalle) and a Virginia city without "City"
+        _alias[st]={_nk(a):x['n'] for x in cs for a in [x['n']]+(x.get('a') or [])}
     if c in _geo[st] or not _geo[st]: return c
+    if _nk(c) in _alias[st]: return _alias[st][_nk(c)]
+    # Falls Church, Virginia is too small for the map's outlines; one spelling keeps it one entry in the County menu
+    if st=='VA' and _nk(c)=='fallschurch': return 'Falls Church City'
     bare=re.sub(r'\s+(City and Borough|Census Area|Borough|Municipality)$','',c)
     if bare in _geo[st]: return bare
     # Alaska split Valdez-Cordova into Chugach and Copper River in 2019; the map still draws the older area

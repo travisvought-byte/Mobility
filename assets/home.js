@@ -2,7 +2,7 @@
 (function(){
   'use strict';
   var sel=document.getElementById('need-state');if(!sel)return;
-  var links=document.querySelectorAll('#needgrid a[href^="local-help.html"],#whorow a[href^="local-help.html"],.urgent a[href^="local-help.html"]');
+  var links=document.querySelectorAll('#needgrid a[href^="local-help.html"],#whorow a[href^="local-help.html"]');
   var finder=document.getElementById('home-state');
   var page=document.getElementById('need-statepage');
   function slug(t){return String(t).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');}

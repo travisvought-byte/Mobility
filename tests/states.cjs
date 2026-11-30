@@ -33,7 +33,7 @@ for(const f of files){
  const code=d.querySelector('a.button[href*="local-help.html?state="]').getAttribute('href').split('=')[1];
  const mine=data.filter(r=>r.state===code&&r.category!=='veterans'),terr=TERR.includes(code);
  assert(terr?mine.length>=2:mine.length>=15,code+' has a substantive list');
- assert(d.querySelector('.urgent a[href="tel:988"]')&&d.querySelector('a[href="tel:711"]'),code+' urgent strip and relay note');
+ assert(!d.querySelector('.side-help,.urgent')&&d.querySelector(`footer a.crisis-link[href="../local-help.html?state=${code}&category=crisis"]`)&&d.querySelector('a[href="tel:711"]'),code+' no crisis box; footer links the state crisis lines; relay note');
  assert.equal(d.querySelectorAll('h4').length,0,code+' cards use h3 under the section h2');
  // every non-veterans record for this state is on the page, by name, and no other state's records are
  const text=d.querySelector('main').textContent;
@@ -47,6 +47,11 @@ for(const f of files){
   assert(d.querySelector('a[href="https://guide.vethomeguard.org/'+(code==='OH'?'?state=OH':code.toLowerCase()+'.html')+'"]'),code+' guide link');assert(d.querySelector('details.prep'),code+' before-you-call guide');}
  else assert(d.querySelector('a[href="https://dial.acl.gov/home"]'),code+' points to the DIAL database');
  const luul=!!d.querySelector('.featured-org--also');if(code==='WA')waLuul=luul?1:0;else assert(!luul,code+' must not carry Light Upon Light');
+ // highlighted local nonprofits: confirmed entries only, then the one-line ask at the foot of main, never in a box at the top
+ const np=JSON.parse(fs.readFileSync('data/featured-nonprofits.json','utf8')).entries.filter(r=>r.state===code&&r.status==='confirmed'&&r.ein&&r.irs_checked&&r.confirmed);
+ const ask=d.querySelectorAll('#highlight-ask');assert.equal(ask.length,1,code+' one highlight ask line');
+ assert(ask[0].closest('main')&&!ask[0].closest('header,.panel')&&ask[0].querySelector('a[href="https://travisvought.com/grants/featured.html?from=mobility"]').textContent==='Ask to be highlighted here',code+' highlight ask line and link');
+ assert.equal(d.querySelectorAll('#np-h + ul > li.card').length,np.length,code+' confirmed nonprofits only');
  total+=mine.length;
 }
 assert.equal(waLuul,1,'Washington leads with Light Upon Light');

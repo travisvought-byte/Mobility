@@ -13,7 +13,7 @@ the visit counter.
 """
 import html,json,re
 from pathlib import Path
-from site_parts import URGENT,RELAY,ABOUT_LINK,tel,icon
+from site_parts import RELAY,ABOUT_LINK,tel,icon
 ROOT=Path(__file__).resolve().parents[1]
 E=lambda s:html.escape(str(s),quote=True)
 digits=lambda s:re.sub(r'\D','',str(s or ''))[-10:]
@@ -63,7 +63,7 @@ def outputs():
                 +f'<p class="meta">Sources:{cite(src)}</p></article>')
     secs=[];toc=[]
     for s in d['sections']:
-        toc.append(f'<a href="#{E(s["id"])}">{E(s["title"])}</a>')
+        toc.append(f'<a href="#{E(s["id"])}">{icon(s["icon"],"tic")}<span class="tl">{E(s["title"])}</span></a>')
         body=(f'<section id="{E(s["id"])}" aria-labelledby="{E(s["id"])}-h"><h2 id="{E(s["id"])}-h" class="cat-h">{icon(s["icon"],"hic")}{E(s["title"])}</h2>'
               f'<p class="lead">{E(s["lead"])}'+(cite(s['lead_src']) if s.get('lead_src') else '')+'</p>')
         if s['points']:body+='<ul>'+''.join(f'<li>{E(p["text"])}{cite(p["src"])}</li>' for p in s['points'])+'</ul>'
@@ -73,15 +73,15 @@ def outputs():
     unused=set(S)-set(order);assert not unused,f'sources never cited: {sorted(unused)}'
     srcs='<ol class="sources">'+''.join(f'<li id="src-{E(i)}">{E(S[i]["publisher"])}: {ext(S[i]["url"],S[i]["title"])}. {E(S[i]["page_date"][0].upper()+S[i]["page_date"][1:])}; checked {E(S[i]["checked"])}.</li>' for i in order)+'</ol>'
     checked=d['checked_label']
-    intro=('<p>For anyone who looks after a family member, friend or veteran with a disability or illness: where to find a break, '
-           'which public programs help caregivers, and how some families get paid for care. Each statement links to the official page it comes from.</p>'
+    # the opening is filled from data/landing.json by finalize_pages.py
+    intro=('<!--lede--><!--/lede-->'
            f'<p class="meta" id="checked-line">Sources checked {E(checked)}.</p>')
     page=('<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">\n'
       f'<title>{E(TITLE)} | Mobility Talk</title><meta name="description" content="{E(DESC)}"><link rel="stylesheet" href="assets/site.css"></head>\n'
       '<body><a class="skip" href="#main">Skip to main content</a>\n'
       f'<header>{NAV}<small>CAREGIVERS · RESPITE · VETERANS · EVERY STATE</small><h1>{E(H1)}</h1>{intro}</header>\n'
-      f'<main id="main">{URGENT}<section class="panel" aria-labelledby="start-h"><h2 id="start-h">On this page</h2>'
-      f'<nav class="toc" aria-label="Jump to a section">{"".join(toc)}<a href="#sources">Sources</a></nav>'
+      f'<main id="main"><section class="panel" aria-labelledby="start-h"><h2 id="start-h">On this page</h2>'
+      f'<nav class="toc tiles guide" aria-label="Jump to a section">{"".join(toc)}<a href="#sources">{icon("book","tic")}<span class="tl">Sources</span></a></nav>'
       '<p>Not sure where to start? Call the Eldercare Locator for help near you. If the person you care for is a veteran enrolled in VA health care, also call the VA Caregiver Support Line. Both numbers are below.</p>'
       f'{RELAY}</section>'
       +''.join(secs)

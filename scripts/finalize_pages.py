@@ -2,11 +2,12 @@
 """Add canonical and social tags and the visit counter to every page, and write sitemap.xml and robots.txt. Idempotent."""
 import html,json,re
 from pathlib import Path
-from site_parts import URGENT,icon
+from site_parts import icon,LANDING,lede,iam,sprite
 import ads as ADS
+from build_topic_guides import translations
 ROOT=Path(__file__).resolve().parents[1]
 BASE='https://mobilitytalk.org/'
-PAGES=['index.html','mobility-rights.html','local-help.html','know-your-rights.html','ramps-home-access.html','disability-advocacy.html','mobility-independence.html','partner.html','handout.html','about.html','espanol.html','blind-low-vision.html','deaf-hard-of-hearing.html','service-animals.html','caregiver-respite.html','privacy.html','auction.html','world.html']
+PAGES=['index.html','mobility-rights.html','local-help.html','know-your-rights.html','ramps-home-access.html','disability-advocacy.html','mobility-independence.html','partner.html','handout.html','about.html','espanol.html','blind-low-vision.html','deaf-hard-of-hearing.html','service-animals.html','caregiver-respite.html','accessible-vehicles.html','free-medical-equipment.html','social-security-disability.html','accessible-travel.html','paid-family-caregiver.html','home-modifications.html','disability-housing.html','disability-jobs.html','disability-parking.html','vehiculos-adaptados.html','equipo-medico-gratis.html','incapacidad-seguro-social.html','cuidador-familiar-pagado.html','modificaciones-hogar.html','vivienda-discapacidad.html','empleo-discapacidad.html','estacionamiento-discapacidad.html','privacy.html','auction.html','world.html']
 ABOUT=' · <a href="about.html">About, sources and accessibility</a>'
 MIF=(ROOT/'templates/partials/featured-mif.html').read_text().strip()
 LUUL=(ROOT/'templates/partials/featured-luul.html').read_text().strip()
@@ -16,7 +17,17 @@ LUUL=(ROOT/'templates/partials/featured-luul.html').read_text().strip()
 LUUL_PAGES={'index.html':('after-mif',False),'local-help.html':('before-mif',True),'mobility-rights.html':('<section id="route-result"',True),'disability-advocacy.html':('<section id="compose" class="compose"',True)}
 LUUL_SCRIPT_PAGES={'mobility-rights.html','disability-advocacy.html'}
 # page -> text the featured organization block is inserted before
-MIF_BEFORE={'index.html':'<section class="panel" id="partner-invite">','local-help.html':'<section class="panel" id="locators">','ramps-home-access.html':'<section><p>Need a ramp or repair','mobility-rights.html':'<footer>','mobility-independence.html':'<footer>','blind-low-vision.html':'<section><p>Missing a program','deaf-hard-of-hearing.html':'<section><p>Missing a program','service-animals.html':'<section><p>Missing a program','caregiver-respite.html':'<section><p>Missing a program'}
+MIF_BEFORE={'index.html':'<section class="panel" id="partner-invite">','local-help.html':'<section class="panel" id="locators">','ramps-home-access.html':'<section><p>Need a ramp or repair','mobility-rights.html':'<footer>','mobility-independence.html':'<footer>','blind-low-vision.html':'<section><p>Missing a program','deaf-hard-of-hearing.html':'<section><p>Missing a program','service-animals.html':'<section><p>Missing a program','caregiver-respite.html':'<section><p>Missing a program','accessible-vehicles.html':'<section><p>Missing a program','free-medical-equipment.html':'<section><p>Missing a program','social-security-disability.html':'<section><p>Missing a program','accessible-travel.html':'<section><p>Missing a program','paid-family-caregiver.html':'<section><p>Missing a program','home-modifications.html':'<section><p>Missing a program','disability-housing.html':'<section><p>Missing a program','disability-jobs.html':'<section><p>Missing a program','disability-parking.html':'<section><p>Missing a program',
+           'vehiculos-adaptados.html':'<section><p>¿Falta un programa','equipo-medico-gratis.html':'<section><p>¿Falta un programa','incapacidad-seguro-social.html':'<section><p>¿Falta un programa',
+           'cuidador-familiar-pagado.html':'<section><p>¿Falta un programa','modificaciones-hogar.html':'<section><p>¿Falta un programa',
+           'vivienda-discapacidad.html':'<section><p>¿Falta un programa','empleo-discapacidad.html':'<section><p>¿Falta un programa',
+           'estacionamiento-discapacidad.html':'<section><p>¿Falta un programa'}
+# Spanish pages (November 27, 2026): the Spanish help page and the Spanish versions of eight guides. English guide -> its
+# Spanish version, for the hreflang alternates both ways; the Spanish pages keep their own menu, a Spanish privacy link,
+# and the English featured block marked as English; the English sister-guides line is left off them, as on espanol.html.
+TRANSLATIONS=translations()
+ES_PAGES={'espanol.html',*TRANSLATIONS.values()}
+ALTERNATES={**{en:(en,es) for en,es in TRANSLATIONS.items()},**{es:(en,es) for en,es in TRANSLATIONS.items()}}
 MAKER='Created and maintained by <a href="https://travisvought.com/">Travis Vought</a>.'
 WORLD=json.loads((ROOT/'data/world.json').read_text())
 ORG={'@context':'https://schema.org','@type':'Organization','@id':BASE+'#org','name':'Mobility Talk','url':BASE,'logo':BASE+'assets/social-card.png','email':'travis@vethomeguard.org','founder':{'@type':'Person','name':'Travis Vought','url':'https://travisvought.com/'},'areaServed':['US']+[c['code'] for c in WORLD['countries']],'description':'A free, source-linked guide to disability and mobility resources, rights and advocacy: every U.S. state, plus a growing list of other countries.'}
@@ -40,6 +51,18 @@ for name in PAGES:
     t=re.sub(r'<!--seo-->.*?<!--/seo-->','',t,flags=re.S)
     t=re.sub(r'<link rel="canonical"[^>]*>','',t);t=re.sub(r'<meta property="og:[^>]*>','',t)
     t=re.sub(r'<!--mif-->.*?<!--/mif-->','',t,flags=re.S);t=re.sub(r'<!--luul-->.*?<!--/luul-->','',t,flags=re.S);t=re.sub(r'<!--luulj-->.*?<!--/luulj-->','',t,flags=re.S)
+    # Landing copy (data/landing.json): the page's title, description and heading where given, and the opening it speaks
+    # to its visitor with, so each page reads as written for the person most likely to arrive on it (November 23, 2026).
+    L=LANDING.get(name)
+    if L:
+        if L.get('title'):t=re.sub(r'<title>.*?</title>',lambda m:'<title>'+html.escape(L['title'],quote=False)+'</title>',t,count=1,flags=re.S)
+        if L.get('description'):t=re.sub(r'<meta name="description" content="[^"]*">',lambda m:'<meta name="description" content="'+html.escape(L['description'],quote=True)+'">',t,count=1)
+        if L.get('h1'):t=re.sub(r'(<h1[^>]*>).*?(</h1>)',lambda m:m.group(1)+L['h1']+m.group(2),t,count=1,flags=re.S)
+        assert t.count('<!--lede-->')==1,name+' needs one <!--lede--> block for its landing copy'
+        t=re.sub(r'<!--lede-->.*?<!--/lede-->',lambda m:lede(L['intro'],L.get('actions',[]),plain='assets/site.css' not in t and name!='index.html'),t,count=1,flags=re.S)
+        if L.get('iam'):
+            assert t.count('<!--iam-->')==1,name+' needs one <!--iam--> block'
+            t=re.sub(r'<!--iam-->.*?<!--/iam-->',lambda m:iam(L['iam']),t,count=1,flags=re.S)
     place,wa_only=LUUL_PAGES.get(name,(None,False))
     blk=''
     if place:
@@ -49,17 +72,14 @@ for name in PAGES:
         blk='<!--luul-->'+blk+'<!--/luul-->'
     if name in MIF_BEFORE:
         assert MIF_BEFORE[name] in t,name
-        mif='<!--mif-->'+MIF+'<!--/mif-->'
+        mif='<!--mif-->'+(MIF.replace('<section class="featured-org"','<section class="featured-org" lang="en"',1) if name in ES_PAGES else MIF)+'<!--/mif-->'
         t=t.replace(MIF_BEFORE[name],(blk if place=='before-mif' else '')+mif+(blk if place=='after-mif' else '')+MIF_BEFORE[name],1)
     if place and place not in ('before-mif','after-mif'):
         assert place in t,(name,place)
         t=t.replace(place,blk+place,1)
     if name in LUUL_SCRIPT_PAGES:
         t=t.replace('</body>','<!--luulj--><script src="assets/featured-wa.js" defer></script><!--/luulj--></body>',1)
-    # the home page is written by hand; its urgent strip is always the shared one, so the wording cannot drift
     if name=='index.html':
-        assert t.count('<aside class="urgent"')==1,name
-        t=re.sub(r'<aside class="urgent".*?</aside>',lambda m:URGENT,t,count=1,flags=re.S)
         # each need on the home grid gets the same small icon its group carries on the state pages
         t=re.sub(r'<ul class="needgrid" id="needgrid">.*?</ul>',lambda m:needgrid_icons(m.group(0)),t,count=1,flags=re.S)
     if name in ('index.html','mobility-independence.html') and 'assets/site.css' not in t:
@@ -81,6 +101,13 @@ for name in PAGES:
     url=BASE if name=='index.html' else BASE+name
     e=lambda s:html.escape(s,quote=True)
     block=f'<!--seo--><link rel="canonical" href="{url}"><meta property="og:type" content="website"><meta property="og:site_name" content="Mobility Talk"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{BASE}assets/social-card.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Mobility Talk: mobility and disability resources, every state"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#183449"><!--/seo-->'
+    if name in ALTERNATES:
+        # the page in each language, and English as the default for everyone else
+        en,es=ALTERNATES[name]
+        alt=(f'<link rel="alternate" hreflang="en" href="{BASE}{en}"><link rel="alternate" hreflang="es" href="{BASE}{es}">'
+             f'<link rel="alternate" hreflang="x-default" href="{BASE}{en}">')
+        if name in ES_PAGES:alt+='<meta property="og:locale" content="es_US"><meta property="og:locale:alternate" content="en_US">'
+        block=block.replace('<!--/seo-->',alt+'<!--/seo-->',1)
     t=re.sub(r"(<nav aria-label=\"Main\">.*?</nav>)",lambda m:re.sub(r"<a href=\"%s\">"%re.escape(name),"<a href=\"%s\" aria-current=\"page\">"%name,m.group(1)),t,count=1,flags=re.S)
     # structured data: the site and its maker on the home page, a breadcrumb trail everywhere else
     t=re.sub(r'<!--ld-->.*?<!--/ld-->','',t,flags=re.S)
@@ -102,6 +129,31 @@ COUNTER=('<!--gc--><script>window.goatcounter={path:function(){return "/mobility
 # Site icon for browser tabs, bookmarks and search results (the 404 page uses root paths; it is served at any depth).
 def icon(pre):return f'<!--icon--><link rel="icon" href="{pre}favicon.svg" type="image/svg+xml"><link rel="icon" href="{pre}favicon.ico" sizes="48x48"><link rel="apple-touch-icon" href="{pre}apple-touch-icon.png"><!--/icon-->'
 AD_LIST=ADS.load();AD_CLIENT=ADS.load_client()
+def crisis_link(name,t,pre):
+    """The footer's one plain link to the crisis and safety lines: the Spanish crisis section on Spanish pages, the
+    country's own crisis group on country pages, the directory's crisis category (for the state, on a state page)
+    elsewhere. The worldwide page has none: each country lists its own lines, and the U.S. directory would not fit."""
+    if name=='world.html':return ''
+    if name in ES_PAGES:
+        href='#ahora-h' if name=='espanol.html' else 'espanol.html#ahora-h'
+        return f' · <a class="crisis-link" href="{href}">Líneas de crisis y seguridad</a>'
+    if name.startswith('countries/'):href='#crisis'
+    else:
+        st=sorted(set(re.findall(r'local-help\.html\?state=([A-Z]{2})',t))) if name in STATE_PAGES else []
+        assert len(st)<=1,(name,st)
+        href=f'{pre}local-help.html?'+(f'state={st[0]}&amp;' if st else '')+'category=crisis'
+    return f' · <a class="crisis-link" href="{href}">Crisis and safety lines</a>'
+# Sister guides, every one, in the shared order (owner direction, November 28, 2026: guides link to each other by how
+# visitors identify). Abuse of Office covers Ohio only, so its link text says so on this national site.
+RELATED=('<!--related--><p class="related">More free guides: '
+         '<a href="https://guide.vethomeguard.org/">Veteran Resource Guide</a> (veterans and their families) · '
+         '<a href="https://www.yogamomtalk.com/">Yoga Mom Talk</a> (moms, parents and families) · '
+         '<a href="https://ninas-map.com/">Nina\'s Map</a> (Native and Indigenous people) · '
+         '<a href="https://abuseofoffice.org/">Abuse of Office (Ohio)</a> (rights with police, jails and courts) · '
+         '<a href="https://the-reefer.com/">The Reefer</a> (cannabis laws and help in every state) · '
+         '<a href="https://earthrules.org/">Earth Rules</a> (everyday adult know-how) · '
+         '<a href="https://www.findbingo.org/">Find Bingo</a> (bingo games and senior centers near you) · '
+         '<a href="https://afromaps.org/">Afromaps</a> (Black communities: organizing, land, funding and help)</p><!--/related-->')
 for name in ALL+['404.html']:
     p=ROOT/name;t=re.sub(r'<!--gc-->.*?<!--/gc-->','',p.read_text(),flags=re.S)
     t=re.sub(r'<!--icon-->.*?<!--/icon-->','',t,flags=re.S)
@@ -113,13 +165,24 @@ for name in ALL+['404.html']:
         t=t.replace('<nav aria-label="Main">','<nav id="site-nav" aria-label="Main">'+NAVBTN,1)
         t=t.replace('</head>','<!--navjs--><script>document.documentElement.classList.add("navjs")</script><!--/navjs--></head>',1)
         t=t.replace('</body>','<!--navjs--><script src="'+pre+'assets/nav.js" defer></script><!--/navjs--></body>',1)
-    # every page footer links to the privacy page, at the end of its first line (once)
+    # No crisis box on any page (owner direction, November 28, 2026: pages read as ordinary resource guides). The crisis
+    # lines stay in the listings, and every footer carries one plain link to where they are listed (once).
     pre='/' if name=='404.html' else ('../' if name.startswith(SUB) else '')
+    t=re.sub(r' · <a class="crisis-link"[^>]*>[^<]*</a>','',t)
     t=re.sub(r' · <a class="privacy-link"[^>]*>[^<]*</a>','',t)
-    link=(f' · <a class="privacy-link" href="{pre}privacy.html" hreflang="en">Privacidad (en inglés)</a>' if name=='espanol.html'
+    crisis=crisis_link(name,t,pre)
+    if crisis:
+        t,n=re.subn(r'(<footer[^>]*>\s*<p>.*?)(</p>)',lambda m:m.group(1)+crisis+m.group(2),t,count=1,flags=re.S)
+        assert n==1,name+' has no footer line for the crisis lines link'
+    # every page footer links to the privacy page, at the end of its first line (once)
+    link=(f' · <a class="privacy-link" href="{pre}privacy.html" hreflang="en">Privacidad (en inglés)</a>' if name in ES_PAGES
           else f' · <a class="privacy-link" href="{pre}privacy.html">Privacy</a>')
     t,n=re.subn(r'(<footer[^>]*>\s*<p>.*?)(</p>)',lambda m:m.group(1)+link+m.group(2),t,count=1,flags=re.S)
     assert n==1,name+' has no footer line for the privacy link'
+    # sister guides for the same visitors (owner direction, November 26, 2026; every guide since November 28, 2026)
+    t=re.sub(r'<!--related-->.*?<!--/related-->','',t,flags=re.S)
+    if name not in ES_PAGES and not name.startswith('lite/'):
+        t=t.replace('</footer>',RELATED+'</footer>',1)
     # advertising: only where data/ads.json has an active ad for this page's slot; otherwise nothing is written
     t=ADS.apply(t,name,AD_LIST,AD_CLIENT)
     assert t.count('</head>')==1,name
@@ -128,5 +191,7 @@ for name in ALL+['404.html']:
 # ads.txt names the AdSense publisher, or is removed when there is none
 if AD_CLIENT:(ROOT/'ads.txt').write_text(ADS.ads_txt(AD_CLIENT))
 else:(ROOT/'ads.txt').unlink(missing_ok=True)
+# the shared icon file that the guide and country pages point to (assets/icons.svg), from the same drawings as the inline icons
+(ROOT/'assets/icons.svg').write_text(sprite())
 (ROOT/'robots.txt').write_text(f'User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n')
 print('Finalized',len(PAGES),'pages,',len(STATE_PAGES),'state pages,',len(COUNTRY_PAGES),'country pages, sitemap.xml and robots.txt.')

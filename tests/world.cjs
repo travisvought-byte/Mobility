@@ -1,6 +1,6 @@
 // Worldwide pages (owner direction, November 19, 2026: Mobility Talk goes global, not only U.S.).
 // Checks world.html and every countries/<slug>.html against data/world.json: each listing is on its page with the
-// number it dials, each page leads with its own emergency number instead of the U.S. strip, sources and dates are
+// number it dials, each page lists its own emergency number with its crisis lines (no crisis box), sources and dates are
 // shown, links work, the pages are in the sitemap and every main menu offers the worldwide page.
 const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),{JSDOM}=require('jsdom');
 const W=JSON.parse(fs.readFileSync('data/world.json','utf8'));
@@ -36,7 +36,7 @@ for(const c of W.countries){
  assert(row.querySelector(`a[href="tel:${c.emergency.number}"]`),c.code+' emergency number on the world page');
 }
 for(const r of W.worldwide)assert(w.querySelector('main').textContent.includes(r.name),'world page lists '+r.name);
-assert(!w.querySelector('aside.urgent')&&!w.querySelector('a[href="tel:988"]'),'world page does not use the U.S. crisis strip');
+assert(!w.querySelector('.side-help,aside.urgent,aside.emergency')&&!w.querySelector('a[href="tel:988"]'),'world page carries no crisis box and no U.S. crisis line');
 assert(w.querySelector('#site-nav a[href="world.html"][aria-current="page"]'),'world page marked current in the menu');
 assert(/<!--gc-->/.test(fs.readFileSync('world.html','utf8')),'world page counts visits');
 
@@ -53,13 +53,18 @@ for(const c of W.countries){
  assert(d.querySelector('meta[property="og:image"]')&&d.querySelector('meta[name=description]'),f+' social and description');
  const ld=JSON.parse(d.querySelector('script[type="application/ld+json"]').textContent);
  assert.equal(ld['@type'],'BreadcrumbList');assert.equal(ld.itemListElement[1].item,'https://mobilitytalk.org/world.html');
- // the country's own emergency number leads the page, not the U.S. strip
- assert.equal(main.firstElementChild.tagName,'ASIDE',f+' emergency box first');
- assert(main.firstElementChild.classList.contains('emergency')&&main.firstElementChild.querySelector(`a[href="tel:${c.emergency.number}"]`),f+' emergency number');
- assert(!d.querySelector('aside.urgent'),f+' no U.S. urgent strip');
+ // no crisis box (owner direction, November 28, 2026): the country's own emergency number opens its crisis group, and the footer links there
+ assert(!d.querySelector('.side-help,aside.emergency'),f+' no crisis box');
+ assert(d.querySelector(`#crisis a[href="tel:${c.emergency.number}"]`),f+' emergency number in the crisis group');
+ assert(d.querySelector('footer a.crisis-link[href="#crisis"]'),f+' footer links the crisis group');
+ // the opening speaks to the visitor and lists what is there for that country, each group linked
+ const lede=d.querySelector('header .lede');assert(lede&&lede.textContent.includes(c.name.replace(/^(the )/,'')),f+' opening');
+ for(const k of ['start','money','equipment-home','work','rights'])if(c.resources.some(r=>r.section===k))assert(d.querySelector(`header .lede-list a[href="#${k}"]`)&&d.getElementById(k),f+' opening links '+k);
+ assert(!/\b\d+ (national programs|listings)\b/.test(d.body.textContent),f+' states no count of listings');
+ assert(!d.querySelector('aside.urgent'),f+' no U.S. crisis box');
  if(c.code!=='CA')assert(!d.querySelector('a[href="tel:988"],a[href="tel:911"],a[href="tel:711"]')||c.emergency.number==='911',f+' no U.S. numbers');
  const crisis=c.resources.find(r=>r.section==='help-now');
- assert(main.firstElementChild.querySelector(`a[href="tel:${crisis.dial}"]`),f+' crisis line in the emergency box');
+ assert(d.querySelector(`#crisis a[href="tel:${crisis.dial}"]`),f+' crisis line in the crisis group');
  // every listing, with its number, sources and date
  for(const r of c.resources){
   const card=[...d.querySelectorAll('article.card')].find(a=>a.querySelector('h3').textContent===r.name);
@@ -91,8 +96,8 @@ for(const c of W.countries){
  assert(!/undefined|null<|\[object/.test(html),f+' no template leaks');
 }
 // every main menu offers the worldwide page
-const roots=fs.readdirSync('.').filter(f=>f.endsWith('.html')&&!/^google[0-9a-f]{16}\.html$/.test(f)&&!['404.html','espanol.html'].includes(f));
+const roots=fs.readdirSync('.').filter(f=>f.endsWith('.html')&&!/^google[0-9a-f]{16}\.html$/.test(f)&&!['404.html','espanol.html','vehiculos-adaptados.html','equipo-medico-gratis.html','incapacidad-seguro-social.html','cuidador-familiar-pagado.html','modificaciones-hogar.html','vivienda-discapacidad.html','empleo-discapacidad.html','estacionamiento-discapacidad.html'].includes(f));
 for(const f of roots)assert(doc(f).querySelector('nav[aria-label="Main"] a[href="world.html"],nav[aria-label="Back"] a[href="world.html"]'),f+' menu links Worldwide');
 for(const f of fs.readdirSync('states').filter(f=>f.endsWith('.html')))assert(doc('states/'+f).querySelector('#site-nav a[href="../world.html"]'),'states/'+f+' menu links Worldwide');
 assert(doc('index.html').querySelector('#world-line a[href="world.html"]'),'home page points to the worldwide page');
-console.log(`PASS world: world.html and ${files.length} country pages, ${listings} listings with ${calls} call links that dial the number shown, sources and dates on every card, each page led by its own emergency number and crisis line, sitemap, menus, privacy link, visit counter and no ads.`);
+console.log(`PASS world: world.html and ${files.length} country pages, ${listings} listings with ${calls} call links that dial the number shown, sources and dates on every card, each page opening with what is listed there and carrying its own emergency number and crisis line in its crisis group with no crisis box, sitemap, menus, privacy link, visit counter and no ads.`);

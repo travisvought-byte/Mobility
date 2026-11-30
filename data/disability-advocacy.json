@@ -105,7 +105,7 @@
         "US": "Improve Medicare access to medically necessary mobility equipment and repairs. Ask for transparent authorization timelines, understandable denial notices, clear appeal routes and a workable plan when essential equipment is unusable."
       },
       "help": "Find accessibility and equipment referral resources.",
-      "help_url": "./?view=accessibility#accessibility-guide",
+      "help_url": "local-help.html?category=equipment",
       "subject": "Please improve access to usable mobility equipment"
     },
     {
@@ -123,7 +123,7 @@
         "US": "Support accessible housing and home-modification funding that helps people remain at home. Improve coordination across housing and disability programs so people can find an appropriate application route."
       },
       "help": "Find home accessibility programs and preparation checklists.",
-      "help_url": "./?view=accessibility#accessibility-guide",
+      "help_url": "ramps-home-access.html",
       "subject": "Please improve home accessibility support"
     },
     {
@@ -159,7 +159,7 @@
         "US": "Strengthen home- and community-based services and community integration. Support a stable personal-assistance workforce, continuity of support and meaningful participation by people with disabilities in program decisions."
       },
       "help": "Find care, home support and independent-living referrals.",
-      "help_url": "./?view=seniors#seniors-guide",
+      "help_url": "local-help.html?category=independent_living",
       "subject": "Please strengthen community living support"
     }
   ]

@@ -11,7 +11,7 @@ const {chromium}=require('playwright');
   await p.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
   const fits=async()=>assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'no sideways scrolling at '+p.viewportSize().width+'px on '+p.url());
   // home: pick a state, then a need
-  await p.goto(base);await fits();assert(await p.locator('.urgent').isVisible());
+  await p.goto(base);await fits();assert.equal(await p.locator('.side-help,.urgent').count(),0,'no crisis box on the home page');assert(await p.locator('footer a.crisis-link').isVisible());
   // the reel: buttons move one slide, the count follows, and Pause stops it
   // landed(k): the count names slide k+1 and the track has actually stopped on that slide (the last slide stops at the end of the track)
   const landed=k=>p.waitForFunction(k=>{const t=document.getElementById('reel-track'),s=t.querySelectorAll('.reel-slide');return document.getElementById('reel-count').textContent===(k+1)+' of '+s.length&&Math.abs(t.scrollLeft-Math.min(s[k].offsetLeft-t.offsetLeft,t.scrollWidth-t.clientWidth))<3},k,{timeout:5000});
@@ -58,7 +58,7 @@ const {chromium}=require('playwright');
   const plain=await browser.newContext({javaScriptEnabled:false,viewport:{width:390,height:844}}),np=await plain.newPage();
   // without JavaScript the full menu shows on a phone and there is no dead Menu button
   await np.goto(base);assert(await np.locator('#site-nav a[href="local-help.html"]').isVisible()&&!(await np.locator('.navtoggle').isVisible()),'no-JS phone menu shows every link');
-  await np.goto(base);assert.equal(await np.locator('#needgrid a').first().getAttribute('href'),'local-help.html?category=crisis');assert(await np.locator('.urgent a[href="tel:988"]').isVisible());
+  await np.goto(base);assert.equal(await np.locator('#needgrid a').first().getAttribute('href'),'local-help.html?category=crisis');assert(await np.locator('footer a.crisis-link[href="local-help.html?category=crisis"]').isVisible());
   await np.goto(base+'know-your-rights.html');assert((await np.locator('#work').textContent()).includes('180 calendar days'));
   await np.goto(base+'states/ohio.html');assert((await np.locator('main').textContent()).includes('Ohio Adult Protective Services'));assert(await np.locator('#crisis').count()===1);
   await np.goto(base+'local-help.html');assert(await np.locator('noscript').isVisible());

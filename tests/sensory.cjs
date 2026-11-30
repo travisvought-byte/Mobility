@@ -17,7 +17,7 @@ for(const [f,cfg] of Object.entries(PAGES)){
  const ld=JSON.parse(d.querySelector('script[type="application/ld+json"]').textContent);assert.equal(ld['@type'],'BreadcrumbList',f+' breadcrumb');assert.equal(ld.itemListElement.at(-1).item,'https://mobilitytalk.org/'+f);
  assert(/gc\.zgo\.at\/count\.js/.test(html),f+' visit counter');
  assert.equal(d.querySelectorAll('.featured-org:not(.featured-org--also)').length,1,f+' features MIF once');
- assert(d.querySelector('main').firstElementChild.classList.contains('urgent'),f+' urgent strip leads');
+ assert(!d.querySelector('.side-help,.urgent')&&d.querySelector('footer a.crisis-link[href="local-help.html?category=crisis"]'),f+' no crisis box on the page; the footer links the crisis lines (owner direction 2026-11-28)');
  assert(!/undefined|null<|\[object/.test(html),f+' no template leaks');
  const nat=recs.filter(r=>r.state==='US'&&has(r,cfg.nat));
  const cards=[...d.querySelectorAll('#nat-h ~ .grid .card h3')].map(h=>h.textContent);
