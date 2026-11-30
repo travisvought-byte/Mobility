@@ -1,5 +1,5 @@
 {
-  "note": "Spanish version of data/social-security-disability.json (November 27, 2026). The facts, numbers, citations, phone numbers and directory records are the English guide's; build_topic_guides.py stops the build if any differ, and takes each source's address, title and checked date from the English file. Where Social Security publishes the same page in Spanish, es gives it (related: a Spanish companion page rather than the same page). Terms follow Social Security's own Spanish pages: Seguro por Incapacidad del Seguro Social (SSDI), Seguridad de Ingreso Suplementario (SSI), trabajo sustancial y lucrativo (SGA), Aprobación por compasión. An item with es_note adds a fact read on a Spanish page. The Spanish text has not yet been reviewed by a native speaker. General information, not legal advice.",
+  "note": "Spanish version of data/social-security-disability.json (November 27, 2026; the four appeal levels added and every source, Spanish versions included, read again on November 30, 2026). The facts, numbers, citations, phone numbers and directory records are the English guide's; build_topic_guides.py stops the build if any differ, and takes each source's address, title and checked date from the English file. Where Social Security publishes the same page in Spanish, es gives it (related: a Spanish companion page rather than the same page). Terms follow Social Security's own Spanish pages: Seguro por Incapacidad del Seguro Social (SSDI), Seguridad de Ingreso Suplementario (SSI), trabajo sustancial y lucrativo (SGA), Aprobación por compasión. An item with es_note adds a fact read on a Spanish page. The Spanish text has not yet been reviewed by a native speaker. General information, not legal advice.",
   "lang": "es",
   "translation_of": "social-security-disability",
   "page": "incapacidad-seguro-social.html",
@@ -9,8 +9,8 @@
   "eyebrow": "SSDI · SSI · SOLICITAR · APELAR · TODOS LOS ESTADOS",
   "correction_subject": "Página de incapacidad del Seguro Social (español)",
   "footer_note": "Esta es información general, no asesoría legal.",
-  "checked_on": "2026-11-27",
-  "checked_label": "27 de noviembre de 2026",
+  "checked_on": "2026-11-30",
+  "checked_label": "30 de noviembre de 2026",
   "start": "El Seguro Social tiene dos programas por incapacidad con reglas distintas. Reúna lo que pueda y solicite. Si la respuesta es no, tiene 60 días para apelar.",
   "start_paths": [
     {"icon": "benefits", "who": "¿No sabe cuál programa?", "text": "El SSDI depende de su historial de trabajo; el SSI, de sus ingresos y ahorros.", "href": "#which-program"},
@@ -31,7 +31,11 @@
     "ssa-cal": {"publisher": "Administración del Seguro Social", "page_date": "la página no muestra fecha",
       "es": {"url": "https://www.ssa.gov/faqs/es/questions/KA-01783.html", "title": "¿Qué es el programa de Aprobación por compasión?", "page_date": "publicada el 14 de noviembre de 2022", "related": true}},
     "ssa-recon": {"publisher": "Administración del Seguro Social", "page_date": "página modificada por última vez el 12 de septiembre de 2025",
-      "es": {"url": "https://www.ssa.gov/es/apply/appeal-decision-we-made/request-reconsideration", "title": "Solicitar una reconsideración", "page_date": "página modificada por última vez el 12 de septiembre de 2025"}}
+      "es": {"url": "https://www.ssa.gov/es/apply/appeal-decision-we-made/request-reconsideration", "title": "Solicitar una reconsideración", "page_date": "página modificada por última vez el 12 de septiembre de 2025"}},
+    "ssa-appeal-pub": {"publisher": "Administración del Seguro Social", "page_date": "con fecha de marzo de 2026"},
+    "ssa-hearing": {"publisher": "Administración del Seguro Social", "page_date": "página modificada por última vez el 23 de julio de 2025"},
+    "ssa-ac": {"publisher": "Administración del Seguro Social", "page_date": "página modificada por última vez el 16 de enero de 2025"},
+    "ssa-court": {"publisher": "Administración del Seguro Social", "page_date": "página modificada por última vez el 30 de octubre de 2024"}
   },
   "sections": [
     {
@@ -142,11 +146,20 @@
       "id": "appeal",
       "title": "Si el Seguro Social le dice que no",
       "icon": "rights_legal",
-      "lead": "Pida una reconsideración dentro de 60 días.",
-      "lead_src": ["ssa-recon"],
+      "lead": "Hay cuatro niveles de apelación. Pida cada uno dentro de 60 días de recibir la decisión anterior.",
+      "lead_src": ["ssa-appeal-pub"],
+      "steps_title": "Los cuatro niveles de apelación",
+      "steps": [
+        {"text": "Reconsideración: una revisión completa de su caso por alguien que no participó en la primera decisión. Pídala en línea, suba el formulario SSA-561 o llame.", "src": ["ssa-appeal-pub", "ssa-recon"]},
+        {"text": "Audiencia: si la reconsideración le dice que no, pida una audiencia con un juez de derecho administrativo, en línea o con el formulario HA-501. La audiencia es en línea, en persona o por teléfono.", "src": ["ssa-hearing", "ssa-appeal-pub"]},
+        {"text": "Consejo de Apelaciones: si no está de acuerdo con la decisión del juez, pida al Consejo de Apelaciones que la revise, en línea o con el formulario HA-520. Puede negar la solicitud, decidir el caso o devolverlo a un juez.", "src": ["ssa-ac", "ssa-appeal-pub"]},
+        {"text": "Tribunal federal: si no está de acuerdo con el Consejo de Apelaciones, tiene 60 días para presentar una demanda civil en el tribunal federal de distrito más cercano.", "src": ["ssa-court", "ssa-appeal-pub"]}
+      ],
       "points": [
-        {"text": "Puede empezar la solicitud en línea o llenar y subir el formulario SSA-561.", "src": ["ssa-recon"]},
-        {"text": "Los pasos de la apelación son la reconsideración, una audiencia, la revisión de la decisión de la audiencia y la revisión por un tribunal federal de distrito.", "src": ["ssa-recon"]}
+        {"text": "El Seguro Social supone que usted recibió su carta 5 días después de la fecha que aparece en ella, a menos que pueda mostrar que le llegó después. Por eso los 60 días por lo general vencen 65 días después de la fecha de la carta.", "src": ["ssa-appeal-pub"]},
+        {"text": "Si tiene una buena razón para no cumplir un plazo, el Seguro Social puede darle más tiempo. Pídalo por escrito y explique por qué se atrasó.", "src": ["ssa-appeal-pub"]},
+        {"text": "Si le van a suspender los beneficios después de una revisión médica, apele dentro de 10 días de recibir la carta y sus pagos continuarán mientras el Seguro Social decide.", "src": ["ssa-appeal-pub"]},
+        {"text": "Puede tener un representante. Muchos cobran, pero algunos ayudan gratis si usted califica, y ningún representante puede cobrarle sin la aprobación por escrito del Seguro Social.", "src": ["ssa-appeal-pub"]}
       ],
       "cards": [
         {
@@ -174,7 +187,8 @@
     {"q": "¿Cuánto tardan en aprobar una solicitud por incapacidad?", "a": "El Seguro Social dice que el trámite tarda de seis a ocho meses en promedio. Enviar los registros médicos y el historial de trabajo que pide puede acelerarlo.", "src": ["ssa-db-pub"]},
     {"q": "¿Cuánto puedo ganar y todavía calificar por incapacidad?", "a": "Si gana más de un límite mensual, llamado trabajo sustancial y lucrativo, por lo general no se le considera con una incapacidad. El límite es de $1,690 al mes en 2026 y $1,770 en 2027, o $2,830 y $2,950 para las personas que son ciegas según la definición de la ley.", "src": ["ssa-sga"]},
     {"q": "¿Cuánto paga el SSI?", "a": "El pago federal básico del SSI es de $994 al mes para una persona y $1,491 para una pareja en 2026, y de $1,029 y $1,544 en 2027.", "src": ["ssa-cola-2027"]},
-    {"q": "¿Qué puedo hacer si me niegan la solicitud por incapacidad?", "a": "Pida una reconsideración dentro de 60 días, en línea o con el formulario SSA-561. Si también se la niegan, los siguientes pasos son una audiencia, la revisión de la decisión de la audiencia y un tribunal federal de distrito.", "src": ["ssa-recon"]},
+    {"q": "¿Qué puedo hacer si me niegan la solicitud por incapacidad?", "a": "Pida una reconsideración dentro de 60 días, en línea o con el formulario SSA-561. Si también se la niegan, los siguientes pasos son una audiencia con un juez, la revisión del Consejo de Apelaciones y un tribunal federal de distrito.", "src": ["ssa-recon", "ssa-appeal-pub"]},
+    {"q": "¿Cuánto tiempo tengo para apelar una decisión del Seguro Social?", "a": "Por lo general, 60 días desde que recibe la decisión. El Seguro Social supone que recibió la carta 5 días después de la fecha que aparece en ella, así que el plazo por lo general vence 65 días después de esa fecha. Si tiene una buena razón para atrasarse, pida más tiempo por escrito.", "src": ["ssa-appeal-pub"]},
     {"q": "¿Cuándo empieza Medicare para las personas que reciben SSDI?", "a": "Después de haber recibido beneficios por incapacidad por dos años.", "src": ["ssa-db-pub"]}
   ],
   "related": [

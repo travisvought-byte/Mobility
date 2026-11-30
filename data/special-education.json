@@ -1,0 +1,131 @@
+{
+ "note": "Special education in U.S. public schools: IEPs under the Individuals with Disabilities Education Act (IDEA) and Section 504 plans, national. Every statement names the U.S. Department of Education page or regulation it comes from (sources below), each read on the date in checked. The by-state Parent Center list is built from the site's own directory records (pattern xx-parent-center), which came from the Center for Parent Information and Resources, the federally funded directory; each line links that state's page, where the contacts are. Deadlines are the federal ones; a state may set its own timeline for some steps, so the notice from the school or state is the one to follow. General information, not legal advice.",
+ "page": "special-education.html",
+ "title": "Special education rights: IEP and 504 plans, evaluations and Parent Centers",
+ "h1": "Special education: IEPs, 504 plans and your rights",
+ "description": "IEP or 504 plan? How to ask the school for a free evaluation, what an IEP must include, the deadlines when you disagree, and your state’s Parent Center.",
+ "eyebrow": "IEP · 504 PLAN · EVALUATION · PARENT CENTERS · EVERY STATE",
+ "correction_subject": "Special education page",
+ "footer_note": "This is general information, not legal advice.",
+ "checked_on": "2026-11-30",
+ "checked_label": "November 30, 2026",
+ "start": "Public schools must give a student with a disability a free appropriate public education. Two federal laws do that: IDEA, through an IEP, and Section 504, often through a 504 plan. Either starts with an evaluation, and you can ask for one.",
+ "start_paths": [
+  {"icon": "school", "who": "Not sure which plan fits?", "text": "how an IEP and a 504 plan differ.", "href": "#iep-or-504"},
+  {"icon": "document", "who": "Worried about your child at school?", "text": "ask for a free evaluation in writing.", "href": "#evaluation"},
+  {"icon": "rights_legal", "who": "Disagree with the school?", "text": "your options and their deadlines.", "href": "#disagree"},
+  {"icon": "children", "who": "Want someone on your side?", "text": "your state’s free Parent Center.", "href": "#parent-centers"}
+ ],
+ "sources": {
+  "ocr-504-fape": {"title": "Frequently Asked Questions: Section 504 Free Appropriate Public Education (FAPE)", "publisher": "U.S. Department of Education, Office for Civil Rights", "url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/disability-discrimination/frequently-asked-questions-section-504-free-appropriate-public-education-fape", "page_date": "page last reviewed June 30, 2025", "checked": "2026-11-30"},
+  "idea-301": {"title": "Sec. 300.301 Initial evaluations", "publisher": "U.S. Department of Education, Individuals with Disabilities Education Act website", "url": "https://sites.ed.gov/idea/regs/b/d/300.301", "page_date": "page last modified May 3, 2017", "checked": "2026-11-30"},
+  "idea-320": {"title": "Sec. 300.320 Definition of individualized education program", "publisher": "U.S. Department of Education, Individuals with Disabilities Education Act website", "url": "https://sites.ed.gov/idea/regs/b/d/300.320", "page_date": "page last modified July 12, 2017", "checked": "2026-11-30"},
+  "idea-502": {"title": "Sec. 300.502 (b) (1), Independent educational evaluation", "publisher": "U.S. Department of Education, Individuals with Disabilities Education Act website", "url": "https://sites.ed.gov/idea/regs/b/e/300.502/b/1", "page_date": "page last modified May 2, 2017", "checked": "2026-11-30"},
+  "idea-506": {"title": "Sec. 300.506 (b), Mediation", "publisher": "U.S. Department of Education, Individuals with Disabilities Education Act website", "url": "https://sites.ed.gov/idea/regs/b/e/300.506/b", "page_date": "no date shown on the page", "checked": "2026-11-30"},
+  "idea-507": {"title": "Sec. 300.507 Filing a due process complaint", "publisher": "U.S. Department of Education, Individuals with Disabilities Education Act website", "url": "https://sites.ed.gov/idea/regs/b/e/300.507", "page_date": "page last modified May 2, 2017", "checked": "2026-11-30"},
+  "idea-safeguards": {"title": "Procedural Safeguards: State Complaints, Mediation, Due Process Procedures, and the Resolution Process", "publisher": "U.S. Department of Education, Office of Special Education Programs", "url": "https://sites.ed.gov/idea/files/Procedural_Safeguards_3-28-07.pdf", "page_date": "no date shown in the document", "checked": "2026-11-30"},
+  "ocr-file": {"title": "How to File a Discrimination Complaint with OCR", "publisher": "U.S. Department of Education, Office for Civil Rights", "url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr", "page_date": "page last reviewed August 26, 2025", "checked": "2026-11-30"},
+  "cpir": {"title": "Find Your Parent Center", "publisher": "Center for Parent Information and Resources, produced under the U.S. Department of Education, Office of Special Education Programs", "url": "https://www.parentcenterhub.org/find-your-center/", "page_date": "page last modified February 17, 2026", "checked": "2026-11-30"}
+ },
+ "sections": [
+  {
+   "id": "iep-or-504",
+   "title": "IEP or 504 plan: which one",
+   "icon": "school",
+   "lead": "Section 504 requires school districts to give each qualified student with a disability a free appropriate public education: regular or special education and related aids and services designed to meet the student’s needs.",
+   "lead_src": ["ocr-504-fape"],
+   "cards_first": true,
+   "cards": [
+    {"id": "iep-card", "name": "IEP: special education under IDEA", "org": "Individuals with Disabilities Education Act", "text": "A student who is eligible under IDEA must have an individualized education program (IEP): a written plan with goals, services and how progress is measured.", "links": [{"label": "What an IEP must include (federal rule)", "href": "https://sites.ed.gov/idea/regs/b/d/300.320"}], "src": ["ocr-504-fape", "idea-320"]},
+    {"id": "plan-504-card", "name": "504 plan: equal access under Section 504", "org": "Section 504 of the Rehabilitation Act", "text": "Covers a student whose physical or mental impairment substantially limits a major life activity, such as learning. A student who does not qualify under IDEA may still be eligible under Section 504.", "links": [{"label": "Section 504 questions and answers", "href": "https://www.ed.gov/laws-and-policy/civil-rights-laws/disability-discrimination/frequently-asked-questions-section-504-free-appropriate-public-education-fape"}], "src": ["ocr-504-fape"]}
+   ],
+   "points": [
+    {"text": "One way to meet Section 504 is to carry out an IEP, so a student with an IEP is covered by both laws.", "src": ["ocr-504-fape"]},
+    {"text": "Section 504 applies to programs that receive federal money, including public school districts. Title II of the ADA covers public schools whether or not they get federal money.", "src": ["ocr-504-fape"]},
+    {"text": "Placement decisions under Section 504 are made by a group of people that includes people who understand the evaluation results and the placement options.", "src": ["ocr-504-fape"]}
+   ]
+  },
+  {
+   "id": "evaluation",
+   "title": "Ask for an evaluation",
+   "icon": "document",
+   "lead": "A parent or the school can ask for a first evaluation for special education. The school must evaluate a student before providing special education, or services under Section 504.",
+   "lead_src": ["idea-301", "ocr-504-fape"],
+   "steps_title": "Steps to ask for an evaluation",
+   "steps": [
+    {"text": "Write to the school or district and ask for a full evaluation for special education. Keep a copy and note the date.", "src": ["idea-301"]},
+    {"text": "The school must get your consent before the first evaluation. Section 504 also requires informed parental permission.", "src": ["idea-301", "ocr-504-fape"]},
+    {"text": "Under IDEA, the evaluation must be done within 60 days of the school getting your consent, or within the timeline your state sets.", "src": ["idea-301"]},
+    {"text": "The school must send you notice explaining its evaluation and placement decisions.", "src": ["ocr-504-fape"]}
+   ],
+   "after": "<p class=\"meta\">A baby or toddler under three? Early intervention, not the school district, does the evaluation: <a href=\"know-your-rights.html#early-intervention\">how to ask your state’s early intervention program</a>.</p>"
+  },
+  {
+   "id": "iep",
+   "title": "What an IEP must include",
+   "icon": "yes",
+   "lead": "The IEP is a written plan. Federal rules list what it must say.",
+   "lead_src": ["idea-320"],
+   "points": [
+    {"text": "How your child is doing now in school and in daily functioning, and how the disability affects learning in the general curriculum.", "src": ["idea-320"]},
+    {"text": "Measurable yearly goals, how progress toward them will be measured, and when you will get progress reports.", "src": ["idea-320"]},
+    {"text": "The special education, related services and supplementary aids and services the school will provide, and any changes to the program or supports for staff.", "src": ["idea-320"]},
+    {"text": "How much of the day, if any, your child will not be in regular classes and activities with children without disabilities.", "src": ["idea-320"]},
+    {"text": "Accommodations for state and district tests.", "src": ["idea-320"]},
+    {"text": "When services start, and how often, where and for how long they are given.", "src": ["idea-320"]},
+    {"text": "Starting no later than the first IEP in effect when your child turns 16, goals for after high school and the transition services to reach them, updated every year.", "src": ["idea-320"]}
+   ]
+  },
+  {
+   "id": "disagree",
+   "title": "If you disagree with the school",
+   "icon": "rights_legal",
+   "lead": "You have several ways to challenge a decision. Each has its own deadline.",
+   "table": {
+    "caption": "Federal deadlines when you disagree with the school",
+    "headers": ["Option", "Deadline or time limit"],
+    "rows": [
+     ["IDEA state complaint", "The problem happened no more than 1 year before the complaint"],
+     ["IDEA due process complaint", "Within 2 years of when you knew or should have known, unless your state sets its own limit"],
+     ["Resolution meeting after a due process complaint", "Within 15 days of the complaint"],
+     ["Complaint to the Office for Civil Rights (Section 504 or ADA)", "Usually within 180 days of the last act of discrimination"]
+    ],
+    "src": ["idea-safeguards", "idea-507", "ocr-file"]
+   },
+   "points": [
+    {"text": "If you disagree with the school’s evaluation, you have the right to an independent educational evaluation at public expense, subject to conditions in the rule.", "src": ["idea-502"]},
+    {"text": "Mediation is an option, and the state must pay for it.", "src": ["idea-506", "idea-safeguards"]},
+    {"text": "A parent or the school can file a due process complaint about the identification, evaluation or placement of a child, or the free appropriate public education the child gets.", "src": ["idea-507"]},
+    {"text": "Under Section 504, the school’s notice must explain your right to see your child’s records and to appeal through an impartial hearing.", "src": ["ocr-504-fape"]},
+    {"text": "You can file a discrimination complaint with the Office for Civil Rights online, or by email to ocr@ed.gov.", "src": ["ocr-file"]}
+   ],
+   "after": "<p class=\"meta\">Your state Protection and Advocacy agency and free legal help are on <a href=\"states/index.html\">your state’s page</a>. The <a href=\"know-your-rights.html#school\">school and college</a> steps on Know your rights say who handles a complaint.</p>"
+  },
+  {
+   "id": "parent-centers",
+   "title": "Your state’s Parent Center",
+   "icon": "children",
+   "lead": "Parent Centers help families of infants, toddlers, children and youth with disabilities, from birth to age 26. There are nearly 100 of them in the U.S. and the territories.",
+   "lead_src": ["cpir"],
+   "cards": [
+    {"id": "cpir-card", "name": "Find your Parent Center", "org": "Center for Parent Information and Resources", "text": "The national directory of Parent Training and Information Centers and Community Parent Resource Centers. Choose your state on the map or from the list.", "next": "Call your state’s Parent Center before an IEP or 504 meeting and ask for help preparing.", "record": "us-parent-centers", "phone": "973-642-8100", "phone_on_source": "(973) 642-8100", "phone_label": "National office of the Center for Parent Information and Resources, not a state center", "phone_src": "cpir", "links": [{"label": "Find your Parent Center", "href": "https://www.parentcenterhub.org/find-your-center/"}], "src": ["cpir"]}
+   ],
+   "directory_list": {"pattern": "[a-z]{2}-parent-center(-\\d+)?", "group": "children", "title": "Parent Centers by state", "label": "{state}: help for families of children"},
+   "after": "<p>Moms and parents: our sister guide, Yoga Mom Talk, has <a href=\"https://www.yogamomtalk.com/help.html#kids-differently\">help when a child learns or grows differently</a>.</p>"
+  }
+ ],
+ "faq": [
+  {"q": "What is the difference between an IEP and a 504 plan?", "a": "An IEP is the written special education plan a student eligible under IDEA must have. Section 504 covers a student whose impairment substantially limits a major life activity, such as learning, and a student who does not qualify under IDEA may still be eligible under Section 504.", "src": ["ocr-504-fape"]},
+  {"q": "How do I ask the school to evaluate my child?", "a": "A parent can ask for a first evaluation. Put the request in writing. Under IDEA, the evaluation must be done within 60 days of the school getting your consent, or within the timeline your state sets.", "src": ["idea-301"]},
+  {"q": "What if I disagree with the school’s evaluation?", "a": "You have the right to an independent educational evaluation at public expense, subject to conditions in the federal rule.", "src": ["idea-502"]},
+  {"q": "How long do I have to file a due process complaint?", "a": "The complaint must be about something that happened no more than 2 years before you knew or should have known about it, unless your state sets its own limit.", "src": ["idea-507"]},
+  {"q": "Who can help me with an IEP or 504 meeting for free?", "a": "Your state’s Parent Center. Parent Centers help families of children and youth with disabilities from birth to age 26.", "src": ["cpir"]}
+ ],
+ "related": [
+  {"icon": "children", "href": "local-help.html?category=children", "label": "Help for families and children in your state", "text": "Parent Centers, early intervention and family health information"},
+  {"icon": "rights_legal", "href": "know-your-rights.html#school", "label": "Know your rights: school or college", "text": "who handles a discrimination complaint"},
+  {"icon": "benefits", "href": "able-accounts.html", "label": "ABLE accounts", "text": "saving for a child with a disability without losing SSI or Medicaid"},
+  {"icon": "benefits", "href": "medicaid-waivers.html", "label": "Medicaid waivers", "text": "help at home for children and adults with disabilities"},
+  {"icon": "work_school", "href": "disability-jobs.html", "label": "Jobs and work with a disability", "text": "vocational rehabilitation, Ticket to Work and keeping benefits while working"}
+ ]
+}

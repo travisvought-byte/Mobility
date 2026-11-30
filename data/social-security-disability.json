@@ -1,5 +1,5 @@
 {
-  "note": "Applying for Social Security disability benefits (SSDI and SSI), national. Every statement names the Social Security page or publication it comes from (sources below), each read on the date in checked. A phone number appears only where the source page showed it; where the same line is in the directory (record), the build checks that the directory number matches the number read on the source page (phone_on_source). Amounts are the ones Social Security published for 2026 and 2027, as read on that date. General information, not legal advice.",
+  "note": "Applying for Social Security disability benefits (SSDI and SSI), national. Every statement names the Social Security page or publication it comes from (sources below), each read on the date in checked. A phone number appears only where the source page showed it; where the same line is in the directory (record), the build checks that the directory number matches the number read on the source page (phone_on_source). Amounts are the ones Social Security published for 2026 and 2027, as read on that date. The four appeal levels and their deadlines were merged into the appeal section on November 30, 2026 (a gap review asked for an appeals page; this guide already had its natural home), and every source was read again that day. General information, not legal advice.",
   "page": "social-security-disability.html",
   "title": "How to apply for Social Security disability: SSDI and SSI, step by step",
   "h1": "How to apply for Social Security disability",
@@ -7,8 +7,8 @@
   "eyebrow": "SSDI · SSI · APPLY · APPEAL · EVERY STATE",
   "correction_subject": "Social Security disability page",
   "footer_note": "This is general information, not legal advice.",
-  "checked_on": "2026-11-27",
-  "checked_label": "November 27, 2026",
+  "checked_on": "2026-11-30",
+  "checked_label": "November 30, 2026",
   "start": "Social Security runs two disability programs with different rules. Gather what you can and apply. If the answer is no, you have 60 days to appeal.",
   "start_paths": [
     {"icon": "benefits", "who": "Not sure which program?", "text": "SSDI depends on your work record; SSI depends on income and savings.", "href": "#which-program"},
@@ -17,13 +17,17 @@
     {"icon": "rights_legal", "who": "Told no?", "text": "ask for reconsideration within 60 days.", "href": "#appeal"}
   ],
   "sources": {
-    "ssa-db-pub": {"title": "Disability Benefits (Publication No. 05-10029)", "publisher": "Social Security Administration", "url": "https://www.ssa.gov/pubs/EN-05-10029.pdf", "page_date": "dated July 2026", "checked": "2026-11-27"},
-    "ssa-ssi-pub": {"title": "Supplemental Security Income (SSI) (Publication No. 05-11000)", "publisher": "Social Security Administration", "url": "https://www.ssa.gov/pubs/EN-05-11000.pdf", "page_date": "dated April 2026", "checked": "2026-11-27"},
-    "ssa-apply-online": {"title": "Apply Online for Disability Benefits", "publisher": "Social Security Administration", "url": "https://www.ssa.gov/applyfordisability/index.htm", "page_date": "no date shown on the page", "checked": "2026-11-27"},
-    "ssa-sga": {"title": "Substantial Gainful Activity", "publisher": "Social Security Administration, Office of the Chief Actuary", "url": "https://www.ssa.gov/oact/cola/sga.html", "page_date": "current text as shown on the page, with 2027 amounts", "checked": "2026-11-27"},
-    "ssa-cola-2027": {"title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet", "publisher": "Social Security Administration", "url": "https://www.ssa.gov/cola/factsheets/2027.html", "page_date": "certified October 14, 2026", "checked": "2026-11-27"},
-    "ssa-cal": {"title": "Compassionate Allowances", "publisher": "Social Security Administration", "url": "https://www.ssa.gov/compassionateallowances/", "page_date": "no date shown on the page", "checked": "2026-11-27"},
-    "ssa-recon": {"title": "Request reconsideration", "publisher": "Social Security Administration", "url": "https://www.ssa.gov/apply/appeal-decision-we-made/request-reconsideration", "page_date": "page last modified September 12, 2025", "checked": "2026-11-27"}
+    "ssa-db-pub": {"title": "Disability Benefits (Publication No. 05-10029)", "publisher": "Social Security Administration", "url": "https://www.ssa.gov/pubs/EN-05-10029.pdf", "page_date": "dated July 2026", "checked": "2026-11-30"},
+    "ssa-ssi-pub": {"title": "Supplemental Security Income (SSI) (Publication No. 05-11000)", "publisher": "Social Security Administration", "url": "https://www.ssa.gov/pubs/EN-05-11000.pdf", "page_date": "dated April 2026", "checked": "2026-11-30"},
+    "ssa-apply-online": {"title": "Apply Online for Disability Benefits", "publisher": "Social Security Administration", "url": "https://www.ssa.gov/applyfordisability/index.htm", "page_date": "no date shown on the page", "checked": "2026-11-30"},
+    "ssa-sga": {"title": "Substantial Gainful Activity", "publisher": "Social Security Administration, Office of the Chief Actuary", "url": "https://www.ssa.gov/oact/cola/sga.html", "page_date": "current text as shown on the page, with 2027 amounts", "checked": "2026-11-30"},
+    "ssa-cola-2027": {"title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet", "publisher": "Social Security Administration", "url": "https://www.ssa.gov/cola/factsheets/2027.html", "page_date": "certified October 14, 2026", "checked": "2026-11-30"},
+    "ssa-cal": {"title": "Compassionate Allowances", "publisher": "Social Security Administration", "url": "https://www.ssa.gov/compassionateallowances/", "page_date": "no date shown on the page", "checked": "2026-11-30"},
+    "ssa-recon": {"title": "Request reconsideration", "publisher": "Social Security Administration", "url": "https://www.ssa.gov/apply/appeal-decision-we-made/request-reconsideration", "page_date": "page last modified September 12, 2025", "checked": "2026-11-30"},
+    "ssa-appeal-pub": {"title": "Your Right to Question the Decision Made on Your Claim (Publication No. 05-10058)", "publisher": "Social Security Administration", "url": "https://www.ssa.gov/pubs/EN-05-10058.pdf", "page_date": "dated March 2026", "checked": "2026-11-30"},
+    "ssa-hearing": {"title": "Request hearing with a judge", "publisher": "Social Security Administration", "url": "https://www.ssa.gov/apply/appeal-decision-we-made/request-hearing", "page_date": "page last modified July 23, 2025", "checked": "2026-11-30"},
+    "ssa-ac": {"title": "Request review of hearing decision", "publisher": "Social Security Administration", "url": "https://www.ssa.gov/apply/appeal-decision-we-made/request-review-hearing-decision", "page_date": "page last modified January 16, 2025", "checked": "2026-11-30"},
+    "ssa-court": {"title": "File review by federal district court", "publisher": "Social Security Administration", "url": "https://www.ssa.gov/apply/appeal-decision-we-made/file-review-federal-district-court", "page_date": "page last modified October 30, 2024", "checked": "2026-11-30"}
   },
   "sections": [
     {
@@ -126,11 +130,20 @@
       "id": "appeal",
       "title": "If Social Security says no",
       "icon": "rights_legal",
-      "lead": "Ask for reconsideration within 60 days.",
-      "lead_src": ["ssa-recon"],
+      "lead": "There are four levels of appeal. Ask for each one within 60 days of getting the decision before it.",
+      "lead_src": ["ssa-appeal-pub"],
+      "steps_title": "The four levels of appeal",
+      "steps": [
+        {"text": "Reconsideration: a complete review of your claim by someone who did not take part in the first decision. Ask online, upload form SSA-561, or call.", "src": ["ssa-appeal-pub", "ssa-recon"]},
+        {"text": "Hearing: if reconsideration says no, ask for a hearing with an administrative law judge, online or with form HA-501. The hearing is online, in person or by phone.", "src": ["ssa-hearing", "ssa-appeal-pub"]},
+        {"text": "Appeals Council: if you disagree with the judge’s decision, ask the Appeals Council to review it, online or with form HA-520. It may deny the request, decide the case itself, or send it back to a judge.", "src": ["ssa-ac", "ssa-appeal-pub"]},
+        {"text": "Federal court: if you disagree with the Appeals Council, you have 60 days to file a civil action in the closest U.S. district court.", "src": ["ssa-court", "ssa-appeal-pub"]}
+      ],
       "points": [
-        {"text": "You can start the request online or fill out and upload form SSA-561.", "src": ["ssa-recon"]},
-        {"text": "The appeal steps are reconsideration, a hearing, review of the hearing decision, and review by a federal district court.", "src": ["ssa-recon"]}
+        {"text": "Social Security assumes you got its letter 5 days after the date on it, unless you can show it came later. So the 60 days usually run out 65 days after the date on the letter.", "src": ["ssa-appeal-pub"]},
+        {"text": "If you have a good reason for missing a deadline, Social Security may give you more time. Ask in writing and say why you are late.", "src": ["ssa-appeal-pub"]},
+        {"text": "If your benefits are being stopped after a medical review, appeal within 10 days of getting the letter and your payments continue while Social Security decides.", "src": ["ssa-appeal-pub"]},
+        {"text": "You can have a representative. Many charge a fee, but some help for free if you are eligible, and no representative can charge you without Social Security’s written approval.", "src": ["ssa-appeal-pub"]}
       ],
       "cards": [
         {
@@ -156,13 +169,16 @@
     {"q": "How long does it take to get approved for disability?", "a": "Social Security says processing takes six to eight months on average. Sending the medical records and work history it asks for may speed it up.", "src": ["ssa-db-pub"]},
     {"q": "How much can I earn and still qualify for disability?", "a": "Earnings above a monthly limit, called substantial gainful activity, generally mean you are not considered disabled. The limit is $1,690 a month in 2026 and $1,770 in 2027, or $2,830 and $2,950 for people who are statutorily blind.", "src": ["ssa-sga"]},
     {"q": "How much does SSI pay?", "a": "The basic federal SSI payment is $994 a month for one person and $1,491 for a couple in 2026, and $1,029 and $1,544 in 2027.", "src": ["ssa-cola-2027"]},
-    {"q": "What can I do if my disability claim is denied?", "a": "Ask for reconsideration within 60 days, online or with form SSA-561. If that is denied too, the next steps are a hearing, review of the hearing decision, and federal district court.", "src": ["ssa-recon"]},
+    {"q": "What can I do if my disability claim is denied?", "a": "Ask for reconsideration within 60 days, online or with form SSA-561. If that is denied too, the next steps are a hearing with a judge, Appeals Council review, and federal district court.", "src": ["ssa-recon", "ssa-appeal-pub"]},
+    {"q": "How long do I have to appeal a Social Security decision?", "a": "Generally 60 days from when you get the decision. Social Security assumes you got the letter 5 days after the date on it, so the deadline is usually 65 days after that date. Ask in writing for more time if you have a good reason for being late.", "src": ["ssa-appeal-pub"]},
     {"q": "When does Medicare start for people on SSDI?", "a": "After you have received disability benefits for two years.", "src": ["ssa-db-pub"]}
   ],
   "related": [
     {"icon": "benefits", "href": "local-help.html?category=benefits", "label": "Benefits and health coverage in your state", "text": "Medicaid, Medicare counseling, ABLE accounts and benefits counseling"},
     {"icon": "rights_legal", "href": "know-your-rights.html", "label": "Know your rights", "text": "which law, which office and what deadline"},
     {"icon": "work_school", "href": "local-help.html?category=work_school", "label": "Work, school and training", "text": "vocational rehabilitation and job help"},
+    {"icon": "benefits", "href": "able-accounts.html", "label": "ABLE accounts", "text": "save money without losing SSI or Medicaid"},
+    {"icon": "benefits", "href": "medicaid-waivers.html", "label": "Medicaid waivers", "text": "care at home paid for by Medicaid"},
     {"icon": "chart", "href": "disability-jobs.html", "label": "Jobs and work with a disability", "text": "the trial work period, SSI earnings rules, Ticket to Work and free benefits counseling"},
     {"icon": "equipment", "href": "free-medical-equipment.html", "label": "Free and low-cost wheelchairs and equipment", "text": "borrow, reuse or get help paying"}
   ]

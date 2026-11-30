@@ -198,6 +198,51 @@
         {"label": "Using it in another state", "href": "#other-states"}
       ]
     },
+    "medicaid-waivers.html": {
+      "audience": "An older adult or person with a disability, or a family member, who needs help at home and has heard Medicaid waivers can pay for it, or was told there is a waiting list.",
+      "intro": "Need help at home to avoid a nursing home? Here is what a Medicaid home and community-based services waiver is, what it can pay for, who qualifies, why there are waiting lists and what is changing, and how to apply through your state Medicaid agency. Each statement links to the Medicaid.gov page it comes from.",
+      "actions": [
+        {"label": "How to apply", "href": "#apply"},
+        {"label": "Who qualifies", "href": "#who-qualifies"},
+        {"label": "Waiting lists", "href": "#waiting-lists"}
+      ]
+    },
+    "special-education.html": {
+      "audience": "A parent or caregiver of a child with a disability, or a student, who needs help at school and wants to know about IEPs, 504 plans, evaluations and what to do when they disagree with the school.",
+      "intro": "Is your child struggling at school because of a disability? Here is how an IEP and a 504 plan differ, how to ask for a free evaluation and the 60-day rule, what an IEP must include, the deadlines when you disagree with the school, and the free Parent Center in every state. Each statement links to the Department of Education page it comes from.",
+      "actions": [
+        {"label": "Ask for an evaluation", "href": "#evaluation"},
+        {"label": "IEP or 504 plan?", "href": "#iep-or-504"},
+        {"label": "Your state’s Parent Center", "href": "#parent-centers"}
+      ]
+    },
+    "able-accounts.html": {
+      "audience": "A person with a disability, or a parent or family member, who wants to save money without losing SSI or Medicaid, including people newly eligible since the age limit rose to 46 in 2026.",
+      "intro": "Want to save money without losing SSI or Medicaid? Here is what an ABLE account is, who can open one now that the age limit is 46, the 2026 limits, how SSI and Medicaid treat the account, and how to open one. Each statement links to the IRS, Social Security or ABLE National Resource Center page it comes from.",
+      "actions": [
+        {"label": "Who can open one", "href": "#who-can-open"},
+        {"label": "SSI and Medicaid", "href": "#ssi-medicaid"},
+        {"label": "Open an account", "href": "#open"}
+      ]
+    },
+    "paratransit.html": {
+      "audience": "A person whose disability keeps them from using the bus or train, or a family member, who wants to apply for ADA paratransit, was denied, or is having problems with the service.",
+      "intro": "Can’t use the bus or train because of a disability? Here is what ADA paratransit must provide, who qualifies, how to apply and appeal, the 21-day decision rule, what it can cost, and where to complain. Each statement links to the Federal Transit Administration page it comes from.",
+      "actions": [
+        {"label": "How to apply", "href": "#apply"},
+        {"label": "Who qualifies", "href": "#who-qualifies"},
+        {"label": "Complaints", "href": "#complaints"}
+      ]
+    },
+    "voting-disability.html": {
+      "audience": "A voter with a disability, or someone helping them, who wants to know what the polling place must provide, who can help them vote, how to vote by mail, and who to call about a problem.",
+      "intro": "Voting with a disability? Here is what every polling place must have, who you can bring to help you vote, curbside voting, accessible ways to vote by mail, registering, and who to call if something goes wrong. Each statement links to the Vote.gov, ADA.gov or Election Assistance Commission page it comes from.",
+      "actions": [
+        {"label": "Your rights at the polls", "href": "#rights"},
+        {"label": "Voting by mail", "href": "#by-mail"},
+        {"label": "Report a problem", "href": "#problems"}
+      ]
+    },
     "vehiculos-adaptados.html": {
       "audience": "Una persona que usa silla de ruedas, o su familia, que prefiere leer en español y busca ayuda para pagar un vehículo adaptado o controles manuales.",
       "intro": "¿Necesita una camioneta adaptada para silla de ruedas, controles manuales o un elevador? Aquí está quién puede ayudar a pagar: el VA, la rehabilitación vocacional, Medicaid, los fabricantes de autos, préstamos e impuestos. Cada afirmación indica la página oficial de donde proviene.",

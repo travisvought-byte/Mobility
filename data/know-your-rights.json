@@ -47,7 +47,7 @@
    "steps": ["Call your state’s early intervention program and ask for an evaluation under Part C of IDEA. Parents do not have to wait for a referral.", "The evaluation is free. Write down the name of each person you speak with and the date.", "If your child is three or older, ask your school district for a special education evaluation instead.", "A Parent Center can explain the steps and help if you disagree with a decision."],
    "deadline": null,
    "records": ["us-early-intervention", "us-parent-centers"],
-   "more": [{"label": "The early intervention program in your state", "href": "local-help.html?category=children"}],
+   "more": [{"label": "The early intervention program in your state", "href": "local-help.html?category=children"}, {"label": "Age three and up: IEP and 504 plans at school", "href": "special-education.html"}],
    "note": "For an eligible child, the steps from referral to a written service plan should take 45 days.",
    "elsewhere": [{"who": "A mom or parent", "label": "Help when a child learns or grows differently, from Yoga Mom Talk", "href": "https://www.yogamomtalk.com/help.html#kids-differently"}]
   },
@@ -60,7 +60,7 @@
    "steps": ["Contact the Parent Center for your state and ask for help with the school plan and with what to do when you disagree with the school.", "To file a discrimination complaint, use the Office for Civil Rights electronic complaint form."],
    "deadline": "The Department’s complaint page does not state the deadline. File soon, and ask the office or a Parent Center how long you have.",
    "records": ["us-parent-centers", "us-ed-ocr-complaint"],
-   "more": [{"label": "Help for a child: programs in your state", "href": "local-help.html?category=children"}],
+   "more": [{"label": "Help for a child: programs in your state", "href": "local-help.html?category=children"}, {"label": "IEP and 504 plans: asking for an evaluation, deadlines and Parent Centers", "href": "special-education.html"}],
    "elsewhere": [{"who": "A mom or parent", "label": "Help when a child learns or grows differently, from Yoga Mom Talk", "href": "https://www.yogamomtalk.com/help.html#kids-differently"}]
   },
   {
@@ -83,7 +83,7 @@
    "steps": ["Call your local transit agency and ask for its ADA paratransit application.", "If you are denied or keep having problems, call the FTA Office of Civil Rights.", "For Amtrak, ask for the change you need when you book, at least 72 hours ahead when you can."],
    "deadline": null,
    "records": ["us-ada-paratransit-rights", "us-amtrak-accessible-travel"],
-   "more": [{"label": "Rides and transportation programs in your state", "href": "local-help.html?category=transportation"}, {"label": "Amtrak, intercity buses and other accessible travel", "href": "accessible-travel.html"}]
+   "more": [{"label": "Rides and transportation programs in your state", "href": "local-help.html?category=transportation"}, {"label": "Amtrak, intercity buses and other accessible travel", "href": "accessible-travel.html"}, {"label": "ADA paratransit: who qualifies, applying, fares and appeals", "href": "paratransit.html"}]
   },
   {
    "id": "air-travel",
@@ -116,7 +116,7 @@
    "steps": ["Before Election Day, contact your election office and say exactly what you need.", "If your voting location is not accessible, ask about curbside voting, another location or voting by mail.", "If you are turned away, call your state Protection and Advocacy agency."],
    "deadline": null,
    "records": ["us-voting-accessibility"],
-   "more": [{"label": "Your state Protection and Advocacy agency", "href": "local-help.html?category=rights_legal"}]
+   "more": [{"label": "Your state Protection and Advocacy agency", "href": "local-help.html?category=rights_legal"}, {"label": "Voting with a disability: your rights at the polls and by mail", "href": "voting-disability.html"}]
   },
   {
    "id": "benefit-denials",
@@ -128,7 +128,7 @@
    "deadline": "Social Security says to request reconsideration within 60 days of receiving the decision. Other programs set their own deadlines; look on your notice or ask.",
    "deadline_chart": [{"label": "Ask Social Security for reconsideration, from receiving the decision", "value": "60 days", "days": 60}],
    "records": ["us-ssa-appeal", "us-ship-medicare-counseling", "us-medicare-rights-center"],
-   "more": [{"label": "Your state Medicaid agency and benefits help", "href": "local-help.html?category=benefits"}, {"label": "Equipment coverage denied: rules and next step for your state", "href": "mobility-rights.html"}, {"label": "Applying for SSDI or SSI and appealing, step by step", "href": "social-security-disability.html"}, {"label": "Equipment Medicaid or Medicare will not pay for: other ways to get it", "href": "free-medical-equipment.html"}]
+   "more": [{"label": "Your state Medicaid agency and benefits help", "href": "local-help.html?category=benefits"}, {"label": "Equipment coverage denied: rules and next step for your state", "href": "mobility-rights.html"}, {"label": "Applying for SSDI or SSI and the four levels of appeal, step by step", "href": "social-security-disability.html"}, {"label": "Medicaid waivers for care at home: applying and waiting lists", "href": "medicaid-waivers.html"}, {"label": "Equipment Medicaid or Medicare will not pay for: other ways to get it", "href": "free-medical-equipment.html"}]
   },
   {
    "id": "abuse-neglect",

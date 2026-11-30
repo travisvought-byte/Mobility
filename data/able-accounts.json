@@ -1,0 +1,121 @@
+{
+ "note": "ABLE accounts (Section 529A), national. Every statement names the IRS, Social Security or ABLE National Resource Center page it comes from (sources below), each read on the date in checked. The age rule is the one in effect from January 1, 2026 (disability began before age 46, up from 26), as the IRS, Social Security and the ABLE National Resource Center each state it. Amounts are for 2026. General information, not legal or tax advice.",
+ "page": "able-accounts.html",
+ "title": "ABLE accounts: who can open one, 2026 limits, and SSI and Medicaid rules",
+ "h1": "ABLE accounts: save money without losing SSI or Medicaid",
+ "description": "ABLE accounts in 2026: open one if your disability began before age 46, the $20,000 yearly limit, how SSI and Medicaid treat it, and how to open one.",
+ "eyebrow": "ABLE · SAVINGS · SSI · MEDICAID · AGE 46 RULE",
+ "correction_subject": "ABLE accounts page",
+ "footer_note": "This is general information, not legal, tax or financial advice.",
+ "checked_on": "2026-11-30",
+ "checked_label": "November 30, 2026",
+ "start": "An ABLE account lets a person with a disability save and invest without most of it counting against SSI, and without losing Medicaid. Starting in 2026, you can open one if your disability began before age 46.",
+ "start_paths": [
+  {"icon": "yes", "who": "Can I open one?", "text": "the age rule and how to show you qualify.", "href": "#who-can-open"},
+  {"icon": "chart", "who": "How much can go in?", "text": "the 2026 limits in one table.", "href": "#limits"},
+  {"icon": "benefits", "who": "On SSI or Medicaid?", "text": "what counts and what does not.", "href": "#ssi-medicaid"},
+  {"icon": "document", "who": "Ready to open one?", "text": "pick a state plan and apply online.", "href": "#open"}
+ ],
+ "sources": {
+  "irs-able": {"title": "ABLE accounts: tax benefit for people with disabilities", "publisher": "Internal Revenue Service", "url": "https://www.irs.gov/government-entities/federal-state-local-governments/able-accounts-tax-benefit-for-people-with-disabilities", "page_date": "page last reviewed or updated November 17, 2026", "checked": "2026-11-30"},
+  "ssa-able": {"title": "Spotlight on Achieving a Better Life Experience (ABLE) Accounts", "publisher": "Social Security Administration", "url": "https://www.ssa.gov/ssi/spotlights/spot-able.html", "page_date": "2026 edition", "checked": "2026-11-30"},
+  "ablenrc-what": {"title": "What are ABLE Accounts?", "publisher": "ABLE National Resource Center", "url": "https://www.ablenrc.org/what-is-able/what-are-able-accounts/", "page_date": "no date shown on the page; last modified September 14, 2026, by the page’s own data", "checked": "2026-11-30"},
+  "ablenrc-faq": {"title": "Frequently Asked Questions", "publisher": "ABLE National Resource Center", "url": "https://www.ablenrc.org/frequently-asked-questions/", "page_date": "no date shown on the page; last modified August 19, 2026, by the page’s own data", "checked": "2026-11-30"},
+  "ablenrc-age": {"title": "The ABLE Age Adjustment Act Fact Sheet", "publisher": "ABLE National Resource Center", "url": "https://www.ablenrc.org/the-able-age-adjustment-act-fact-sheet/", "page_date": "published March 28, 2025, last modified November 10, 2025, by the page’s own data", "checked": "2026-11-30"}
+ },
+ "sections": [
+  {
+   "id": "what",
+   "title": "What an ABLE account is",
+   "icon": "benefits",
+   "lead": "An ABLE account is a savings or investment account for people with disabilities who qualify.",
+   "lead_src": ["ablenrc-what"],
+   "points": [
+    {"text": "A person may have one ABLE account.", "src": ["ablenrc-what"]},
+    {"text": "Anyone can put money in, including the account owner, family, friends or an employer.", "src": ["ablenrc-what"]},
+    {"text": "Money taken out is tax-free when it is used for qualified disability expenses.", "src": ["irs-able"]},
+    {"text": "Qualified disability expenses include education, food, housing, transportation, job training and support, assistive technology, personal support services, medical, prevention and wellness costs, financial management, legal fees and more.", "src": ["ablenrc-what"]}
+   ]
+  },
+  {
+   "id": "who-can-open",
+   "title": "Who can open one",
+   "icon": "yes",
+   "lead": "Starting January 1, 2026, you can open an ABLE account if your disability or blindness began before age 46. Before 2026 the age was 26.",
+   "lead_src": ["irs-able", "ssa-able", "ablenrc-age"],
+   "points": [
+    {"text": "You can show you qualify by getting SSI or Social Security disability benefits (SSDI).", "src": ["ablenrc-what", "ablenrc-faq"]},
+    {"text": "If you do not get SSI or SSDI, you can qualify with a disability certification: a licensed physician signs a statement that you have marked and severe functional limitations that began before age 46.", "src": ["ablenrc-what", "ablenrc-faq"]}
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "How much can go in",
+   "icon": "chart",
+   "lead": "Most accounts can take up to $20,000 in total contributions in 2026, from everyone who puts money in.",
+   "lead_src": ["irs-able", "ssa-able"],
+   "table": {
+    "caption": "ABLE account amounts for 2026",
+    "headers": ["Rule", "Amount"],
+    "rows": [
+     ["Total contributions in a year, most accounts", "$20,000"],
+     ["Part of the balance SSI does not count", "The first $100,000"],
+     ["Highest total balance a state plan allows", "$234,000 to $596,000, depending on the plan"]
+    ],
+    "src": ["irs-able", "ssa-able", "ablenrc-faq"]
+   },
+   "points": [
+    {"text": "If you work, you may put in more than the yearly limit from your own pay: up to the lesser of what you earned or the federal poverty level for one person. This does not apply if your employer put money into certain retirement plans for you that year.", "src": ["irs-able", "ssa-able"]},
+    {"text": "A state plan’s balance limit matches that state’s limit for 529 education savings plans.", "src": ["ablenrc-faq"]},
+    {"text": "You may be able to claim the Saver’s Credit for money you put into your own ABLE account.", "src": ["irs-able"]},
+    {"text": "Money in a 529 education savings plan can be rolled into your ABLE account or a family member’s, up to a limit.", "src": ["irs-able"]}
+   ]
+  },
+  {
+   "id": "ssi-medicaid",
+   "title": "SSI and Medicaid",
+   "icon": "medical",
+   "lead": "Social Security does not count the first $100,000 in an ABLE account as a resource for SSI.",
+   "lead_src": ["ssa-able"],
+   "points": [
+    {"text": "If the amount over $100,000 puts you over the SSI resource limit, Social Security suspends your SSI payment until your countable resources are back under the limit. Payments start again once you are back under it.", "src": ["ssa-able"]},
+    {"text": "Your Medicaid continues while SSI is suspended because your ABLE account is over $100,000, as long as you are otherwise eligible.", "src": ["ssa-able"]},
+    {"text": "Money taken out for housing, or for anything that is not a qualified disability expense, counts as a resource if you still have it the next month. If you spend it in the month you take it out, it does not affect SSI.", "src": ["ssa-able"]},
+    {"text": "After the account owner dies, some or all of what is left may go to a state that files a claim to be paid back for Medicaid, after funeral and burial costs and other qualified expenses are paid. Some states limit this payback.", "src": ["ssa-able"]}
+   ]
+  },
+  {
+   "id": "open",
+   "title": "How to open an account",
+   "icon": "document",
+   "lead": "ABLE accounts are run by state programs, and most let you open an account online.",
+   "lead_src": ["ablenrc-faq"],
+   "steps_title": "Steps to open an ABLE account",
+   "steps": [
+    {"text": "Look at your own state’s plan first: it may give you a state tax credit or deduction.", "src": ["ablenrc-what"]},
+    {"text": "If another state’s plan suits you better, most plans let people from other states open an account. Some states require you to live there.", "src": ["ablenrc-what", "ablenrc-faq"]},
+    {"text": "Have proof that you get SSI or SSDI, or a disability certification signed by a licensed physician.", "src": ["ablenrc-what", "ablenrc-faq"]},
+    {"text": "Open the account on the plan’s website. Some plans also take paper applications.", "src": ["ablenrc-faq"]}
+   ],
+   "cards": [
+    {"id": "ablenrc-card", "name": "ABLE National Resource Center", "org": "ABLE National Resource Center", "text": "Explains how ABLE accounts work and answers common questions, including how to qualify and how state plans differ.", "next": "Read the questions and answers, then compare your state’s plan with others.", "links": [{"label": "What are ABLE accounts?", "href": "https://www.ablenrc.org/what-is-able/what-are-able-accounts/"}, {"label": "ABLE questions and answers", "href": "https://www.ablenrc.org/frequently-asked-questions/"}], "src": ["ablenrc-what", "ablenrc-faq"]},
+    {"id": "ssa-able-card", "name": "How SSI treats an ABLE account", "org": "Social Security Administration", "text": "Social Security’s own explanation of the $100,000 rule, housing expenses and what happens to Medicaid.", "links": [{"label": "Social Security’s ABLE spotlight", "href": "https://www.ssa.gov/ssi/spotlights/spot-able.html"}], "src": ["ssa-able"]}
+   ],
+   "after": "<p class=\"meta\">Free benefits counseling, which can help you plan around SSI and Medicaid, is listed under <a href=\"local-help.html?category=benefits\">benefits and health coverage</a> in the directory and on <a href=\"states/index.html\">your state’s page</a>.</p><p>Veterans and their families: our sister guide, the <a href=\"https://guide.vethomeguard.org/\">Veteran Resource Guide</a>, lists VA and state veteran help in every state.</p>"
+  }
+ ],
+ "faq": [
+  {"q": "What is the age limit for an ABLE account in 2026?", "a": "Starting January 1, 2026, your disability or blindness must have begun before age 46. Before 2026 it had to begin before age 26.", "src": ["irs-able", "ssa-able"]},
+  {"q": "How much can I put in an ABLE account in 2026?", "a": "Total contributions are generally limited to $20,000 for 2026. If you work, you may be able to put in more from your own pay.", "src": ["irs-able"]},
+  {"q": "Will an ABLE account affect my SSI?", "a": "Social Security does not count the first $100,000. Above that, SSI payments are suspended until your countable resources are back under the limit, and Medicaid continues.", "src": ["ssa-able"]},
+  {"q": "Do I have to be on SSI or SSDI to open an ABLE account?", "a": "No. If your disability began before age 46, you can also qualify with a disability certification signed by a licensed physician.", "src": ["ablenrc-what"]},
+  {"q": "Can I open an ABLE account in another state?", "a": "Most plans let people from other states open an account, but look at your own state’s plan first, since it may offer a state tax credit or deduction.", "src": ["ablenrc-what"]}
+ ],
+ "related": [
+  {"icon": "benefits", "href": "social-security-disability.html", "label": "Social Security disability", "text": "applying for SSDI or SSI, and appealing"},
+  {"icon": "chart", "href": "disability-jobs.html", "label": "Jobs and work with a disability", "text": "earning money while you keep SSDI or SSI"},
+  {"icon": "benefits", "href": "medicaid-waivers.html", "label": "Medicaid waivers", "text": "care at home paid for by Medicaid"},
+  {"icon": "school", "href": "special-education.html", "label": "Special education", "text": "IEP and 504 plans for students"},
+  {"icon": "benefits", "href": "local-help.html?category=benefits", "label": "Benefits and health coverage in your state", "text": "Medicaid, ABLE programs and free benefits counseling"}
+ ]
+}

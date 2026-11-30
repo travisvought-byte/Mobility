@@ -11,6 +11,18 @@
   disability-jobs.html             data/disability-jobs.json            vocational rehab, Ticket to Work, work incentives
   disability-parking.html          data/disability-parking.json         placards and plates, other states, each state's page
 
+and the core topics a gap review found missing (November 30, 2026), with SSDI and SSI appeals merged into the Social
+Security guide's appeal section instead of a page of their own:
+
+  medicaid-waivers.html            data/medicaid-waivers.json           HCBS waivers: what they cover, who qualifies, waiting lists, applying
+  special-education.html           data/special-education.json          IEP and Section 504 plans, evaluations, disagreements, Parent Centers
+  able-accounts.html               data/able-accounts.json              ABLE accounts: who can open one (before age 46 from 2026), limits, SSI and Medicaid
+  paratransit.html                 data/paratransit.json                ADA paratransit: what it must provide, eligibility, applying, fares, complaints
+  voting-disability.html           data/voting-disability.json          accessible voting, help at the polls, voting by mail, reporting problems
+
+A section may list one line per state from the directory's own records ("directory_list": a record id pattern, the state
+page group to link and the link's words), so a by-state list never repeats or contradicts the state pages.
+
 and their Spanish versions (November 27, 2026), each built from a data file that holds only the Spanish words:
 
   vehiculos-adaptados.html         data/vehiculos-adaptados.json        (accessible-vehicles)
@@ -50,8 +62,16 @@ from site_parts import RELAY,ABOUT_LINK,tel,icon,ICON_PATHS
 ROOT=Path(__file__).resolve().parents[1]
 E=lambda s:html.escape(str(s),quote=True)
 digits=lambda s:re.sub(r'\D','',str(s or ''))[-10:]
+# state and territory names for by-state lists built from the directory (state pages are named by these, slugged)
+STATE_NAMES=dict(s.split(':',1) for s in ('AL:Alabama|AK:Alaska|AS:American Samoa|AZ:Arizona|AR:Arkansas|CA:California|CO:Colorado|CT:Connecticut|DE:Delaware|'
+  'DC:District of Columbia|FL:Florida|GA:Georgia|GU:Guam|HI:Hawaii|ID:Idaho|IL:Illinois|IN:Indiana|IA:Iowa|KS:Kansas|KY:Kentucky|LA:Louisiana|ME:Maine|'
+  'MD:Maryland|MA:Massachusetts|MI:Michigan|MN:Minnesota|MS:Mississippi|MO:Missouri|MT:Montana|NE:Nebraska|NV:Nevada|NH:New Hampshire|NJ:New Jersey|'
+  'NM:New Mexico|NY:New York|NC:North Carolina|ND:North Dakota|MP:Northern Mariana Islands|OH:Ohio|OK:Oklahoma|OR:Oregon|PA:Pennsylvania|PR:Puerto Rico|'
+  'RI:Rhode Island|SC:South Carolina|SD:South Dakota|TN:Tennessee|TX:Texas|VI:U.S. Virgin Islands|UT:Utah|VT:Vermont|VA:Virginia|WA:Washington|'
+  'WV:West Virginia|WI:Wisconsin|WY:Wyoming').split('|'))
 GUIDES=['accessible-vehicles','free-medical-equipment','social-security-disability','accessible-travel','paid-family-caregiver','home-modifications',
-        'disability-housing','disability-jobs','disability-parking']
+        'disability-housing','disability-jobs','disability-parking',
+        'medicaid-waivers','special-education','able-accounts','paratransit','voting-disability']
 ES_GUIDES=['vehiculos-adaptados','equipo-medico-gratis','incapacidad-seguro-social','cuidador-familiar-pagado','modificaciones-hogar',
            'vivienda-discapacidad','empleo-discapacidad','estacionamiento-discapacidad']
 NAV='<nav aria-label="Main"><a href="./">Home</a><a href="mobility-rights.html">Find your next step</a><a href="local-help.html">Local help &amp; programs</a><a href="know-your-rights.html">Know your rights</a><a href="ramps-home-access.html">Ramps &amp; home access</a><a href="disability-advocacy.html">Advocacy</a><a href="mobility-independence.html">Repair &amp; adapt</a></nav>'
@@ -246,6 +266,21 @@ def build(slug):
             # on a Spanish page the label is in Spanish and the state's page, which is in English, is marked as English
             body+=('<div class="statelinks"><ul>'+''.join(f'<li><strong>{E(x["state"])}:</strong> {link(x["url"],x["title"]+", "+x["agency"],lang,"en" if lang=="es" else None)}</li>'
                    for x in s['state_links'])+'</ul></div>')
+        if s.get('directory_list'):
+            # one line per state from the site's own directory records (for example every state's Parent Center), each
+            # linking that state's page at the matching group, where the same records are listed with their contacts
+            dl=s['directory_list'];pat=re.compile(dl['pattern']);by={}
+            for r in recs.values():
+                if pat.fullmatch(r['id']):by.setdefault(r['state'],[]).append(r)
+            assert len(by)>=50,f'{s["id"]}: directory list covers only {len(by)} states'
+            lis=[]
+            for code in sorted(by,key=lambda c:STATE_NAMES[c]):
+                nm=STATE_NAMES[code];sp=re.sub(r'[^a-z0-9]+','-',nm.lower()).strip('-')
+                page_html=ROOT/f'states/{sp}.html'
+                assert page_html.exists() and f'id="{dl["group"].replace("_","-")}"' in page_html.read_text(),f'{s["id"]}: {nm} page has no {dl["group"]} group'
+                orgs=sorted({r['org'] for r in by[code]})
+                lis.append(f'<li><strong>{E(nm)}:</strong> {E("; ".join(orgs))} · <a href="states/{sp}.html#{dl["group"].replace("_","-")}">{E(dl["label"].format(state=nm))}</a></li>')
+            body+=(f'<h3 id="{E(s["id"])}-list">{E(dl["title"])}</h3><div class="statelinks"><ul>'+''.join(lis)+'</ul></div>')
         if s.get('after'):
             # links to this site must point at a page that exists; a sister guide's page is checked against its own repo
             for h in re.findall(r'href="([^"#]+)',s['after']):assert h.startswith('https://') or exists(h),f'{s["id"]}: link to a missing page {h}'
