@@ -2,16 +2,16 @@
  "registry_updated_on": "2026-11-23",
  "us_summary": {
   "places": 56,
-  "listings": 3704,
+  "listings": 3782,
   "evidence": {
-   "directory_listed": 726,
+   "directory_listed": 732,
    "news_reported": 13,
-   "official_search_extract_only": 1520,
-   "official_source_reviewed": 1445
+   "official_search_extract_only": 1517,
+   "official_source_reviewed": 1520
   },
   "family_gaps": {
-   "local-transit": 55,
-   "equipment-reuse": 21,
+   "local-transit": 45,
+   "equipment-reuse": 6,
    "adrc": 5,
    "section-5310": 5,
    "nemt": 5,
@@ -35,7 +35,7 @@
  "us": {
   "AL": {
    "name": "Alabama",
-   "listings": 50,
+   "listings": 52,
    "county_listings": 13,
    "by_category": {
     "benefits": 1,
@@ -43,7 +43,7 @@
     "crisis": 2,
     "daily_living": 1,
     "dd_board": 2,
-    "equipment": 2,
+    "equipment": 4,
     "funding": 5,
     "housing": 1,
     "independent_living": 10,
@@ -63,7 +63,7 @@
     "silc": 1,
     "cil": 9,
     "at-program": 1,
-    "equipment-reuse": 1,
+    "equipment-reuse": 3,
     "ada-center": 1,
     "adrc": 1,
     "talking-book-library": 2,
@@ -75,10 +75,9 @@
     "parking-placard": 1
    },
    "missing": [
-    "equipment-reuse",
     "local-transit"
    ],
-   "score": 0.89
+   "score": 0.94
   },
   "AK": {
    "name": "Alaska",
@@ -128,15 +127,15 @@
   },
   "AZ": {
    "name": "Arizona",
-   "listings": 51,
-   "county_listings": 17,
+   "listings": 54,
+   "county_listings": 18,
    "by_category": {
     "benefits": 1,
     "children": 3,
     "crisis": 2,
     "daily_living": 1,
     "dd_board": 1,
-    "equipment": 2,
+    "equipment": 5,
     "funding": 2,
     "housing": 2,
     "independent_living": 6,
@@ -157,7 +156,7 @@
     "silc": 1,
     "cil": 5,
     "at-program": 1,
-    "equipment-reuse": 1,
+    "equipment-reuse": 4,
     "ada-center": 1,
     "adrc": 1,
     "talking-book-library": 1,
@@ -169,15 +168,14 @@
     "parking-placard": 1
    },
    "missing": [
-    "equipment-reuse",
     "local-transit"
    ],
-   "score": 0.89
+   "score": 0.94
   },
   "AR": {
    "name": "Arkansas",
-   "listings": 41,
-   "county_listings": 6,
+   "listings": 42,
+   "county_listings": 7,
    "by_category": {
     "benefits": 1,
     "children": 3,
@@ -185,10 +183,10 @@
     "daily_living": 1,
     "dd_board": 1,
     "equipment": 3,
-    "funding": 3,
+    "funding": 4,
     "housing": 1,
-    "independent_living": 6,
-    "navigation": 4,
+    "independent_living": 7,
+    "navigation": 3,
     "ramps_home": 2,
     "rights_legal": 3,
     "sensory": 6,
@@ -202,7 +200,7 @@
     "dd-council": 1,
     "ucedd": 1,
     "silc": 1,
-    "cil": 5,
+    "cil": 6,
     "at-program": 1,
     "equipment-reuse": 3,
     "ada-center": 1,
@@ -361,15 +359,15 @@
   },
   "DE": {
    "name": "Delaware",
-   "listings": 43,
-   "county_listings": 7,
+   "listings": 45,
+   "county_listings": 8,
    "by_category": {
     "benefits": 1,
     "children": 3,
     "crisis": 2,
     "daily_living": 1,
     "dd_board": 4,
-    "equipment": 3,
+    "equipment": 5,
     "funding": 2,
     "housing": 2,
     "independent_living": 4,
@@ -390,7 +388,7 @@
     "silc": 1,
     "cil": 3,
     "at-program": 1,
-    "equipment-reuse": 1,
+    "equipment-reuse": 3,
     "ada-center": 1,
     "adrc": 1,
     "talking-book-library": 1,
@@ -402,22 +400,21 @@
     "parking-placard": 1
    },
    "missing": [
-    "equipment-reuse",
     "local-transit"
    ],
-   "score": 0.89
+   "score": 0.94
   },
   "DC": {
    "name": "District of Columbia",
-   "listings": 34,
-   "county_listings": 2,
+   "listings": 37,
+   "county_listings": 5,
    "by_category": {
     "benefits": 1,
     "children": 3,
     "crisis": 2,
     "daily_living": 1,
     "dd_board": 1,
-    "equipment": 2,
+    "equipment": 3,
     "funding": 1,
     "housing": 2,
     "independent_living": 3,
@@ -425,7 +422,7 @@
     "ramps_home": 2,
     "rights_legal": 3,
     "sensory": 4,
-    "transportation": 3,
+    "transportation": 5,
     "work_school": 1
    },
    "families": {
@@ -437,7 +434,7 @@
     "silc": 1,
     "cil": 2,
     "at-program": 1,
-    "equipment-reuse": 1,
+    "equipment-reuse": 2,
     "ada-center": 1,
     "adrc": 1,
     "talking-book-library": 1,
@@ -445,14 +442,13 @@
     "older-blind": 1,
     "section-5310": 1,
     "nemt": 1,
-    "local-transit": 0,
+    "local-transit": 2,
     "parking-placard": 1
    },
    "missing": [
-    "equipment-reuse",
     "local-transit"
    ],
-   "score": 0.89
+   "score": 0.94
   },
   "FL": {
    "name": "Florida",
@@ -550,15 +546,15 @@
   },
   "HI": {
    "name": "Hawaii",
-   "listings": 42,
-   "county_listings": 11,
+   "listings": 44,
+   "county_listings": 12,
    "by_category": {
     "benefits": 1,
     "children": 3,
     "crisis": 2,
     "daily_living": 1,
     "dd_board": 7,
-    "equipment": 1,
+    "equipment": 3,
     "funding": 2,
     "housing": 1,
     "independent_living": 5,
@@ -578,7 +574,7 @@
     "silc": 1,
     "cil": 4,
     "at-program": 1,
-    "equipment-reuse": 1,
+    "equipment-reuse": 3,
     "ada-center": 1,
     "adrc": 1,
     "talking-book-library": 1,
@@ -590,10 +586,9 @@
     "parking-placard": 1
    },
    "missing": [
-    "equipment-reuse",
     "local-transit"
    ],
-   "score": 0.89
+   "score": 0.94
   },
   "ID": {
    "name": "Idaho",
@@ -735,15 +730,15 @@
   },
   "IA": {
    "name": "Iowa",
-   "listings": 51,
-   "county_listings": 15,
+   "listings": 54,
+   "county_listings": 17,
    "by_category": {
     "benefits": 1,
     "children": 3,
     "crisis": 2,
     "daily_living": 1,
     "dd_board": 8,
-    "equipment": 2,
+    "equipment": 5,
     "funding": 3,
     "housing": 2,
     "independent_living": 9,
@@ -763,7 +758,7 @@
     "silc": 1,
     "cil": 8,
     "at-program": 1,
-    "equipment-reuse": 1,
+    "equipment-reuse": 4,
     "ada-center": 1,
     "adrc": 1,
     "talking-book-library": 1,
@@ -775,10 +770,9 @@
     "parking-placard": 1
    },
    "missing": [
-    "equipment-reuse",
     "local-transit"
    ],
-   "score": 0.89
+   "score": 0.94
   },
   "KS": {
    "name": "Kansas",
@@ -923,8 +917,8 @@
   },
   "ME": {
    "name": "Maine",
-   "listings": 40,
-   "county_listings": 4,
+   "listings": 43,
+   "county_listings": 7,
    "by_category": {
     "benefits": 1,
     "children": 3,
@@ -940,7 +934,7 @@
     "ramps_home": 2,
     "rights_legal": 3,
     "sensory": 6,
-    "transportation": 4,
+    "transportation": 7,
     "work_school": 1
    },
    "families": {
@@ -960,13 +954,11 @@
     "older-blind": 2,
     "section-5310": 1,
     "nemt": 1,
-    "local-transit": 0,
+    "local-transit": 3,
     "parking-placard": 1
    },
-   "missing": [
-    "local-transit"
-   ],
-   "score": 0.94
+   "missing": [],
+   "score": 1.0
   },
   "MD": {
    "name": "Maryland",
@@ -1016,15 +1008,15 @@
   },
   "MA": {
    "name": "Massachusetts",
-   "listings": 84,
-   "county_listings": 46,
+   "listings": 87,
+   "county_listings": 47,
    "by_category": {
     "benefits": 1,
     "children": 3,
     "crisis": 2,
     "daily_living": 1,
     "dd_board": 24,
-    "equipment": 2,
+    "equipment": 5,
     "funding": 4,
     "housing": 2,
     "independent_living": 17,
@@ -1045,7 +1037,7 @@
     "silc": 1,
     "cil": 16,
     "at-program": 1,
-    "equipment-reuse": 1,
+    "equipment-reuse": 4,
     "ada-center": 1,
     "adrc": 1,
     "talking-book-library": 2,
@@ -1057,10 +1049,9 @@
     "parking-placard": 1
    },
    "missing": [
-    "equipment-reuse",
     "local-transit"
    ],
-   "score": 0.89
+   "score": 0.94
   },
   "MI": {
    "name": "Michigan",
@@ -1249,8 +1240,8 @@
   },
   "MT": {
    "name": "Montana",
-   "listings": 46,
-   "county_listings": 14,
+   "listings": 49,
+   "county_listings": 17,
    "by_category": {
     "benefits": 1,
     "children": 3,
@@ -1264,7 +1255,7 @@
     "navigation": 4,
     "rights_legal": 3,
     "sensory": 4,
-    "transportation": 4,
+    "transportation": 7,
     "work_school": 1
    },
    "families": {
@@ -1284,13 +1275,11 @@
     "older-blind": 1,
     "section-5310": 1,
     "nemt": 1,
-    "local-transit": 0,
+    "local-transit": 3,
     "parking-placard": 1
    },
-   "missing": [
-    "local-transit"
-   ],
-   "score": 0.94
+   "missing": [],
+   "score": 1.0
   },
   "NE": {
    "name": "Nebraska",
@@ -1340,15 +1329,15 @@
   },
   "NV": {
    "name": "Nevada",
-   "listings": 40,
-   "county_listings": 7,
+   "listings": 45,
+   "county_listings": 12,
    "by_category": {
     "benefits": 1,
     "children": 3,
     "crisis": 2,
     "daily_living": 1,
     "dd_board": 3,
-    "equipment": 2,
+    "equipment": 4,
     "funding": 3,
     "housing": 2,
     "independent_living": 4,
@@ -1356,7 +1345,7 @@
     "ramps_home": 2,
     "rights_legal": 3,
     "sensory": 6,
-    "transportation": 4,
+    "transportation": 7,
     "work_school": 1
    },
    "families": {
@@ -1368,33 +1357,30 @@
     "silc": 1,
     "cil": 3,
     "at-program": 1,
-    "equipment-reuse": 1,
-    "ada-center": 1,
+    "equipment-reuse": 3,
+    "ada-center": 2,
     "adrc": 1,
     "talking-book-library": 1,
     "phone-equipment": 2,
     "older-blind": 1,
     "section-5310": 1,
     "nemt": 1,
-    "local-transit": 0,
+    "local-transit": 3,
     "parking-placard": 1
    },
-   "missing": [
-    "equipment-reuse",
-    "local-transit"
-   ],
-   "score": 0.89
+   "missing": [],
+   "score": 1.0
   },
   "NH": {
    "name": "New Hampshire",
-   "listings": 35,
-   "county_listings": 2,
+   "listings": 41,
+   "county_listings": 5,
    "by_category": {
     "benefits": 1,
     "children": 3,
     "crisis": 2,
     "dd_board": 1,
-    "equipment": 2,
+    "equipment": 5,
     "funding": 4,
     "housing": 1,
     "independent_living": 3,
@@ -1402,7 +1388,7 @@
     "ramps_home": 1,
     "rights_legal": 3,
     "sensory": 5,
-    "transportation": 4,
+    "transportation": 7,
     "work_school": 1
    },
    "families": {
@@ -1414,7 +1400,7 @@
     "silc": 1,
     "cil": 2,
     "at-program": 1,
-    "equipment-reuse": 1,
+    "equipment-reuse": 4,
     "ada-center": 1,
     "adrc": 1,
     "talking-book-library": 1,
@@ -1422,14 +1408,11 @@
     "older-blind": 1,
     "section-5310": 1,
     "nemt": 1,
-    "local-transit": 0,
+    "local-transit": 3,
     "parking-placard": 1
    },
-   "missing": [
-    "equipment-reuse",
-    "local-transit"
-   ],
-   "score": 0.89
+   "missing": [],
+   "score": 1.0
   },
   "NJ": {
    "name": "New Jersey",
@@ -1572,14 +1555,14 @@
   },
   "NC": {
    "name": "North Carolina",
-   "listings": 51,
-   "county_listings": 14,
+   "listings": 54,
+   "county_listings": 17,
    "by_category": {
     "benefits": 1,
     "children": 3,
     "crisis": 2,
     "dd_board": 4,
-    "equipment": 2,
+    "equipment": 5,
     "funding": 4,
     "housing": 2,
     "independent_living": 9,
@@ -1600,7 +1583,7 @@
     "silc": 1,
     "cil": 7,
     "at-program": 1,
-    "equipment-reuse": 1,
+    "equipment-reuse": 4,
     "ada-center": 1,
     "adrc": 1,
     "talking-book-library": 1,
@@ -1612,15 +1595,14 @@
     "parking-placard": 1
    },
    "missing": [
-    "equipment-reuse",
     "local-transit"
    ],
-   "score": 0.89
+   "score": 0.94
   },
   "ND": {
    "name": "North Dakota",
-   "listings": 50,
-   "county_listings": 17,
+   "listings": 53,
+   "county_listings": 20,
    "by_category": {
     "benefits": 1,
     "children": 3,
@@ -1635,7 +1617,7 @@
     "ramps_home": 1,
     "rights_legal": 3,
     "sensory": 5,
-    "transportation": 4,
+    "transportation": 7,
     "work_school": 1
    },
    "families": {
@@ -1655,13 +1637,11 @@
     "older-blind": 1,
     "section-5310": 1,
     "nemt": 1,
-    "local-transit": 1,
+    "local-transit": 4,
     "parking-placard": 1
    },
-   "missing": [
-    "local-transit"
-   ],
-   "score": 0.94
+   "missing": [],
+   "score": 1.0
   },
   "OH": {
    "name": "Ohio",
@@ -1758,15 +1738,15 @@
   },
   "OR": {
    "name": "Oregon",
-   "listings": 49,
-   "county_listings": 15,
+   "listings": 52,
+   "county_listings": 18,
    "by_category": {
     "benefits": 1,
     "children": 3,
     "crisis": 2,
     "daily_living": 1,
     "dd_board": 4,
-    "equipment": 2,
+    "equipment": 5,
     "funding": 3,
     "housing": 2,
     "independent_living": 13,
@@ -1785,7 +1765,7 @@
     "silc": 1,
     "cil": 12,
     "at-program": 1,
-    "equipment-reuse": 1,
+    "equipment-reuse": 4,
     "ada-center": 1,
     "adrc": 1,
     "talking-book-library": 1,
@@ -1797,10 +1777,9 @@
     "parking-placard": 1
    },
    "missing": [
-    "equipment-reuse",
     "local-transit"
    ],
-   "score": 0.89
+   "score": 0.94
   },
   "PA": {
    "name": "Pennsylvania",
@@ -1851,7 +1830,7 @@
   },
   "RI": {
    "name": "Rhode Island",
-   "listings": 37,
+   "listings": 40,
    "county_listings": 4,
    "by_category": {
     "benefits": 1,
@@ -1859,7 +1838,7 @@
     "crisis": 2,
     "daily_living": 1,
     "dd_board": 1,
-    "equipment": 2,
+    "equipment": 3,
     "funding": 2,
     "housing": 2,
     "independent_living": 5,
@@ -1867,7 +1846,7 @@
     "ramps_home": 2,
     "rights_legal": 3,
     "sensory": 5,
-    "transportation": 3,
+    "transportation": 5,
     "work_school": 1
    },
    "families": {
@@ -1879,7 +1858,7 @@
     "silc": 1,
     "cil": 4,
     "at-program": 2,
-    "equipment-reuse": 0,
+    "equipment-reuse": 1,
     "ada-center": 1,
     "adrc": 1,
     "talking-book-library": 1,
@@ -1887,7 +1866,7 @@
     "older-blind": 1,
     "section-5310": 1,
     "nemt": 1,
-    "local-transit": 0,
+    "local-transit": 2,
     "parking-placard": 1
    },
    "missing": [
@@ -1944,22 +1923,22 @@
   },
   "SD": {
    "name": "South Dakota",
-   "listings": 47,
-   "county_listings": 12,
+   "listings": 51,
+   "county_listings": 16,
    "by_category": {
     "benefits": 1,
     "children": 3,
     "crisis": 2,
     "daily_living": 1,
     "dd_board": 2,
-    "equipment": 2,
+    "equipment": 3,
     "funding": 3,
     "housing": 1,
     "independent_living": 14,
     "navigation": 4,
     "rights_legal": 3,
     "sensory": 6,
-    "transportation": 4,
+    "transportation": 7,
     "work_school": 1
    },
    "families": {
@@ -1971,7 +1950,7 @@
     "silc": 1,
     "cil": 13,
     "at-program": 1,
-    "equipment-reuse": 1,
+    "equipment-reuse": 2,
     "ada-center": 1,
     "adrc": 1,
     "talking-book-library": 1,
@@ -1979,14 +1958,11 @@
     "older-blind": 2,
     "section-5310": 1,
     "nemt": 1,
-    "local-transit": 0,
+    "local-transit": 3,
     "parking-placard": 1
    },
-   "missing": [
-    "equipment-reuse",
-    "local-transit"
-   ],
-   "score": 0.89
+   "missing": [],
+   "score": 1.0
   },
   "TN": {
    "name": "Tennessee",
@@ -2037,15 +2013,15 @@
   },
   "TX": {
    "name": "Texas",
-   "listings": 116,
-   "county_listings": 77,
+   "listings": 118,
+   "county_listings": 79,
    "by_category": {
     "benefits": 1,
     "children": 6,
     "crisis": 2,
     "daily_living": 1,
     "dd_board": 40,
-    "equipment": 3,
+    "equipment": 5,
     "funding": 4,
     "housing": 2,
     "independent_living": 25,
@@ -2066,7 +2042,7 @@
     "silc": 1,
     "cil": 24,
     "at-program": 1,
-    "equipment-reuse": 1,
+    "equipment-reuse": 3,
     "ada-center": 1,
     "adrc": 1,
     "talking-book-library": 1,
@@ -2078,10 +2054,9 @@
     "parking-placard": 1
    },
    "missing": [
-    "equipment-reuse",
     "local-transit"
    ],
-   "score": 0.89
+   "score": 0.94
   },
   "UT": {
    "name": "Utah",
@@ -2131,8 +2106,8 @@
   },
   "VT": {
    "name": "Vermont",
-   "listings": 44,
-   "county_listings": 11,
+   "listings": 48,
+   "county_listings": 14,
    "by_category": {
     "benefits": 1,
     "children": 3,
@@ -2146,7 +2121,7 @@
     "navigation": 4,
     "rights_legal": 3,
     "sensory": 6,
-    "transportation": 4,
+    "transportation": 8,
     "work_school": 1
    },
    "families": {
@@ -2166,13 +2141,11 @@
     "older-blind": 2,
     "section-5310": 1,
     "nemt": 1,
-    "local-transit": 0,
+    "local-transit": 4,
     "parking-placard": 1
    },
-   "missing": [
-    "local-transit"
-   ],
-   "score": 0.94
+   "missing": [],
+   "score": 1.0
   },
   "VA": {
    "name": "Virginia",
@@ -2268,15 +2241,15 @@
   },
   "WV": {
    "name": "West Virginia",
-   "listings": 40,
-   "county_listings": 7,
+   "listings": 46,
+   "county_listings": 10,
    "by_category": {
     "benefits": 1,
     "children": 3,
     "crisis": 2,
     "daily_living": 1,
     "dd_board": 1,
-    "equipment": 1,
+    "equipment": 3,
     "funding": 2,
     "housing": 1,
     "independent_living": 4,
@@ -2284,7 +2257,7 @@
     "ramps_home": 1,
     "rights_legal": 3,
     "sensory": 10,
-    "transportation": 4,
+    "transportation": 8,
     "work_school": 1
    },
    "families": {
@@ -2295,8 +2268,8 @@
     "ucedd": 1,
     "silc": 1,
     "cil": 3,
-    "at-program": 1,
-    "equipment-reuse": 0,
+    "at-program": 2,
+    "equipment-reuse": 2,
     "ada-center": 1,
     "adrc": 1,
     "talking-book-library": 4,
@@ -2304,14 +2277,11 @@
     "older-blind": 2,
     "section-5310": 1,
     "nemt": 1,
-    "local-transit": 0,
+    "local-transit": 4,
     "parking-placard": 1
    },
-   "missing": [
-    "equipment-reuse",
-    "local-transit"
-   ],
-   "score": 0.89
+   "missing": [],
+   "score": 1.0
   },
   "WI": {
    "name": "Wisconsin",
@@ -2361,15 +2331,15 @@
   },
   "WY": {
    "name": "Wyoming",
-   "listings": 36,
-   "county_listings": 3,
+   "listings": 42,
+   "county_listings": 8,
    "by_category": {
     "benefits": 1,
     "children": 3,
     "crisis": 2,
     "daily_living": 1,
     "dd_board": 1,
-    "equipment": 2,
+    "equipment": 5,
     "funding": 3,
     "housing": 1,
     "independent_living": 4,
@@ -2377,7 +2347,7 @@
     "ramps_home": 1,
     "rights_legal": 3,
     "sensory": 5,
-    "transportation": 4,
+    "transportation": 7,
     "work_school": 1
    },
    "families": {
@@ -2389,7 +2359,7 @@
     "silc": 1,
     "cil": 3,
     "at-program": 1,
-    "equipment-reuse": 1,
+    "equipment-reuse": 4,
     "ada-center": 1,
     "adrc": 1,
     "talking-book-library": 1,
@@ -2397,14 +2367,11 @@
     "older-blind": 1,
     "section-5310": 1,
     "nemt": 1,
-    "local-transit": 0,
+    "local-transit": 3,
     "parking-placard": 1
    },
-   "missing": [
-    "equipment-reuse",
-    "local-transit"
-   ],
-   "score": 0.89
+   "missing": [],
+   "score": 1.0
   },
   "AS": {
    "name": "American Samoa",
@@ -2455,8 +2422,8 @@
   },
   "GU": {
    "name": "Guam",
-   "listings": 19,
-   "county_listings": 0,
+   "listings": 20,
+   "county_listings": 1,
    "by_category": {
     "benefits": 1,
     "children": 3,
@@ -2467,7 +2434,7 @@
     "navigation": 3,
     "rights_legal": 2,
     "sensory": 3,
-    "transportation": 1,
+    "transportation": 2,
     "work_school": 1
    },
    "families": {
@@ -2487,7 +2454,7 @@
     "older-blind": 1,
     "section-5310": 0,
     "nemt": 0,
-    "local-transit": 0,
+    "local-transit": 1,
     "parking-placard": 1
    },
    "missing": [
@@ -2501,8 +2468,8 @@
   },
   "MP": {
    "name": "Northern Mariana Islands",
-   "listings": 17,
-   "county_listings": 0,
+   "listings": 19,
+   "county_listings": 2,
    "by_category": {
     "benefits": 1,
     "children": 3,
@@ -2513,6 +2480,7 @@
     "navigation": 2,
     "rights_legal": 2,
     "sensory": 2,
+    "transportation": 2,
     "work_school": 1
    },
    "families": {
@@ -2532,7 +2500,7 @@
     "older-blind": 0,
     "section-5310": 0,
     "nemt": 0,
-    "local-transit": 0,
+    "local-transit": 2,
     "parking-placard": 0
    },
    "missing": [
@@ -2548,8 +2516,8 @@
   },
   "PR": {
    "name": "Puerto Rico",
-   "listings": 20,
-   "county_listings": 1,
+   "listings": 23,
+   "county_listings": 4,
    "by_category": {
     "benefits": 1,
     "children": 4,
@@ -2560,7 +2528,7 @@
     "navigation": 2,
     "rights_legal": 2,
     "sensory": 2,
-    "transportation": 1,
+    "transportation": 4,
     "work_school": 1
    },
    "families": {
@@ -2580,7 +2548,7 @@
     "older-blind": 0,
     "section-5310": 0,
     "nemt": 0,
-    "local-transit": 0,
+    "local-transit": 3,
     "parking-placard": 1
    },
    "missing": [
@@ -2588,15 +2556,14 @@
     "adrc",
     "older-blind",
     "section-5310",
-    "nemt",
-    "local-transit"
+    "nemt"
    ],
-   "score": 0.67
+   "score": 0.72
   },
   "VI": {
    "name": "U.S. Virgin Islands",
-   "listings": 18,
-   "county_listings": 1,
+   "listings": 20,
+   "county_listings": 3,
    "by_category": {
     "benefits": 1,
     "children": 3,
@@ -2607,7 +2574,7 @@
     "navigation": 2,
     "rights_legal": 2,
     "sensory": 3,
-    "transportation": 1,
+    "transportation": 3,
     "work_school": 1
    },
    "families": {
@@ -2627,7 +2594,7 @@
     "older-blind": 1,
     "section-5310": 0,
     "nemt": 0,
-    "local-transit": 0,
+    "local-transit": 2,
     "parking-placard": 1
    },
    "missing": [

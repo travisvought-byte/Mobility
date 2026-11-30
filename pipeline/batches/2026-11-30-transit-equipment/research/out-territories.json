@@ -1,0 +1,273 @@
+[
+ {
+  "place": "PR",
+  "name": "Programa Llame y Viaje (Call and Ride Program), paratransit of the Autoridad Metropolitana de Autobuses (Metropolitan Bus Authority)",
+  "org": "Autoridad Metropolitana de Autobuses (AMA), Departamento de Transportación y Obras Públicas, Government of Puerto Rico",
+  "what": "Shared-ride paratransit for people with physical or mental limitations who cannot board, ride or exit an AMA bus, in San Juan, Guaynabo, Cataño, Bayamón, Toa Baja (Levittown), Trujillo Alto and Loíza (Vía Piñones), up to 3/4 mile beyond regular bus routes. Runs Monday to Friday 5 a.m. to 9 p.m. and Saturday 5 a.m. to 8 p.m.; base fare $1.50 per trip.",
+  "next_step": "Call and ask for a Llame y Viaje registration application (solicitud de inscripción); you will need two small photos.",
+  "counties": [
+   "San Juan",
+   "Guaynabo",
+   "Cataño",
+   "Bayamón",
+   "Toa Baja",
+   "Trujillo Alto",
+   "Loíza"
+  ],
+  "phone": "(787) 294-0500",
+  "phone_note": "Also (787) 274-1032 for reservations; phone reservations Monday to Saturday 7:30 a.m. to 4 p.m.",
+  "url": "https://docs.pr.gov/files/DTOP/AMA/Llame%20y%20Viaje/Folleto%20de%20Llame%20y%20Viaje.pdf",
+  "sources": [
+   "https://docs.pr.gov/files/DTOP/AMA/Llame%20y%20Viaje/Folleto%20de%20Llame%20y%20Viaje.pdf",
+   "https://docs.pr.gov/files/ATI/Servicio%20de%20Trasportacion/Llame%20y%20Viaje/SOLICITUD%20LLAME%20Y%20VIAJE%20ESPAN%CC%83OL.pdf"
+  ],
+  "evidence_note": "AMA brochure gives eligibility, the seven-municipio service area, hours, $1.50 fare and both phones; the Spanish application confirms the phones and mailing address.",
+  "family": "local-transit",
+  "category": "transportation",
+  "reviewed_on": "2026-11-30",
+  "record_status": "official_source_reviewed"
+ },
+ {
+  "place": "PR",
+  "name": "SITRAC-ADA Paratransit Service, Municipality of Carolina",
+  "org": "Municipality of Carolina, Intermodal Transportation System (SITRAC)",
+  "what": "Free paratransit for people who cannot use SITRAC fixed-route service because of a physical, mental or visual disability, across the municipality of Carolina. Curb-to-curb, with origin-to-destination help if requested when booking; Monday to Friday 6 a.m. to 6 p.m.",
+  "next_step": "Call reservations and ask for the ADA-Paratransit application form, which you return to the SITRAC Office on the 2nd floor of Carolina City Hall.",
+  "counties": [
+   "Carolina"
+  ],
+  "phone": "(787) 757-2626",
+  "phone_note": "Reservations Ext. 8627 or 8688; SITRAC Office Ext. 8204 or 8498",
+  "url": "https://www.municipiocarolina.com/wp-content/uploads/2024/05/ADA-Paratransit-Riders-Guide-Rev-July-2023-DSG-sin-logo.pdf",
+  "sources": [
+   "https://www.municipiocarolina.com/wp-content/uploads/2024/05/ADA-Paratransit-Riders-Guide-Rev-July-2023-DSG-sin-logo.pdf"
+  ],
+  "evidence_note": "Carolina's ADA Paratransit Riders Guide (rev. July 2023) states eligibility, municipal service area, curb-to-curb service, no fare, hours and extensions.",
+  "family": "local-transit",
+  "category": "transportation",
+  "reviewed_on": "2026-11-30",
+  "record_status": "official_source_reviewed"
+ },
+ {
+  "place": "PR",
+  "name": "Paratránsito (paratransit), Departamento de Movilidad Ciudadana, Municipio Autónomo de Caguas",
+  "org": "Municipio Autónomo de Caguas, Departamento de Movilidad Ciudadana",
+  "what": "Free curb-to-curb ADA complementary paratransit for people whose disability keeps them from using Caguas fixed-route service or reaching the nearest stop, within 3/4 mile of the fixed routes. Runs Monday to Friday 6 a.m. to 6 p.m.; visitors may ride up to 21 days a year.",
+  "next_step": "Call and ask for a paratransit eligibility application; trips are booked at least a day ahead, Monday to Friday 8 a.m. to 4 p.m.",
+  "counties": [
+   "Caguas"
+  ],
+  "phone": "(787) 653-3388",
+  "phone_note": "Reservations and cancellations (787) 653-8833 ext. 1746 or 1750",
+  "email": "Servicios.Movilidad@caguas.pr.gov",
+  "url": "https://caguas.gov.pr/wp-content/uploads/2026/08/Guia-operacional-Servicio-Paratransito.pdf",
+  "sources": [
+   "https://caguas.gov.pr/wp-content/uploads/2026/08/Guia-operacional-Servicio-Paratransito.pdf"
+  ],
+  "evidence_note": "Caguas 2026 operating guide (Spanish) gives eligibility, 3/4-mile area, curb-to-curb, no fare, hours, phones, email and how to apply.",
+  "family": "local-transit",
+  "category": "transportation",
+  "reviewed_on": "2026-11-30",
+  "record_status": "official_source_reviewed"
+ },
+ {
+  "place": "GU",
+  "name": "Paratransit (ADA complementary paratransit), Guam Regional Transit Authority",
+  "org": "Guam Regional Transit Authority (GRTA)",
+  "what": "Curb-to-curb paratransit island-wide for people who cannot use the fixed-route bus because of a disability, with unconditional or conditional eligibility. Runs Monday to Saturday 5:30 a.m. to 8:30 p.m.; rides can be booked up to 14 days ahead and personal care attendants ride free.",
+  "next_step": "Call or email for an appointment to apply for paratransit eligibility (new and renewal applications are by appointment only).",
+  "counties": [
+   "Guam"
+  ],
+  "phone": "(671) 475-4686",
+  "phone_note": "Also (671) 475-4616 for eligibility; ride dispatch (671) 647-7433, 647-7434 or 647-7435",
+  "email": "ride@grta.guam.gov",
+  "url": "https://www.grta.guam.gov/services/paratransit-riders-guide/general-information",
+  "sources": [
+   "https://www.grta.guam.gov/services/paratransit-riders-guide/general-information",
+   "https://www.grta.guam.gov/services/paratransit-riders-guide/american-disabilities-ada-directives",
+   "https://grta.guam.gov/node/14"
+  ],
+  "evidence_note": "GRTA rider guide pages give eligibility types, island-wide curb-to-curb service, hours, booking window, phones and email.",
+  "family": "local-transit",
+  "category": "transportation",
+  "reviewed_on": "2026-11-30",
+  "record_status": "official_source_reviewed"
+ },
+ {
+  "place": "GU",
+  "name": "Fixed-route bus with ADA discounted fares, Guam Regional Transit Authority",
+  "org": "Guam Regional Transit Authority (GRTA)",
+  "what": "GRTA fixed-route buses carry wheelchairs and mobility devices with reserved securement areas and announce all stops. ADA-certified riders with disabilities and seniors 55 and over pay discounted fares, and certified paratransit riders ride fixed routes for $0.50 by showing their ADA Paratransit ID; buses run Monday to Saturday 5:30 a.m. to 8:30 p.m.",
+  "next_step": "Call and ask how to get ADA certification and an ADA Paratransit ID for the discounted fixed-route fare.",
+  "counties": [
+   "Guam"
+  ],
+  "phone": "(671) 475-4686",
+  "phone_note": "Also (671) 475-4616",
+  "email": "ride@grta.guam.gov",
+  "url": "https://grta.guam.gov/node/14",
+  "sources": [
+   "https://grta.guam.gov/node/14"
+  ],
+  "evidence_note": "GRTA ADA Program Policy Plan lists fixed-route accessibility, the discounted fare table ($0.50 one ride), hours and contacts.",
+  "family": "local-transit",
+  "category": "transportation",
+  "reviewed_on": "2026-11-30",
+  "record_status": "official_source_reviewed"
+ },
+ {
+  "place": "VI",
+  "name": "VITRAN Plus Paratransit (ADA paratransit), Virgin Islands Department of Public Works",
+  "org": "Virgin Islands Department of Public Works (VITRAN)",
+  "what": "Shared-ride ADA paratransit on St. Croix, St. Thomas and St. John for riders certified through an application with a medical professional's part and an in-person interview, within 3/4 mile of VITRAN fixed routes. Curb-to-curb or door-to-door; $4.00 per trip, personal care attendants ride free; book by 4:30 p.m. the day before.",
+  "next_step": "Call the Paratransit ADA Office and ask for a VITRAN Plus application and an interview appointment; free transport to the interview is available if you ask when booking.",
+  "counties": [
+   "St. Croix",
+   "St. Thomas",
+   "St. John"
+  ],
+  "phone": "(340) 773-1664",
+  "phone_note": "Paratransit ADA Office/St. Croix Ext. 4225; St. Thomas reservations (340) 774-5678; St. John (340) 774-0165 or (340) 626-4010; Relay 711",
+  "url": "https://dpw.vi.gov/apply/",
+  "sources": [
+   "https://dpw.vi.gov/apply/",
+   "https://dpw.vi.gov/wp-content/uploads/2024/07/Ride-Guide-Updated-Sept-2022.pdf",
+   "https://dpw.vi.gov/?p=11445",
+   "https://dpw.vi.gov/?p=11371"
+  ],
+  "evidence_note": "DPW Apply page gives the application steps, $4 trip fare and island reservation lines; the Ride Guide gives service type, 3/4-mile area and PCA rule.",
+  "family": "local-transit",
+  "category": "transportation",
+  "reviewed_on": "2026-11-30",
+  "record_status": "official_source_reviewed"
+ },
+ {
+  "place": "VI",
+  "name": "VITRAN fixed-route bus, Virgin Islands Department of Public Works",
+  "org": "Virgin Islands Department of Public Works (VITRAN)",
+  "what": "Public bus service on St. Thomas, St. John and St. Croix. The fixed-route fare is $2 since June 1, 2024, with discounts for Medicare cardholders and free rides for seniors.",
+  "next_step": "Call the DPW office on your island and ask about the Medicare cardholder discount and senior free-ride policy.",
+  "counties": [
+   "St. Thomas",
+   "St. John",
+   "St. Croix"
+  ],
+  "phone": "(340) 773-1290",
+  "phone_note": "St. Croix office; St. Thomas 1-340-776-4844; St. John (340) 776-6346",
+  "email": "contactdpw@dpw.vi.gov",
+  "url": "https://dpw.vi.gov/?p=11445",
+  "sources": [
+   "https://dpw.vi.gov/?p=11445",
+   "https://dpw.vi.gov/?p=11371",
+   "https://dpw.vi.gov/?p=11368"
+  ],
+  "evidence_note": "About VITRAN page lists islands and office phones; DPW fare notices give the $2 fare, Medicare discount and senior free rides.",
+  "family": "local-transit",
+  "category": "transportation",
+  "reviewed_on": "2026-11-30",
+  "record_status": "official_source_reviewed"
+ },
+ {
+  "place": "MP",
+  "name": "Call-A-Ride Saipan (CARS) Paratransit, Commonwealth Office of Transit Authority",
+  "org": "Commonwealth Office of Transit Authority (COTA, Transit CNMI)",
+  "what": "Reservation-based shared-ride service across Saipan, curb-to-curb or door-to-door, in ADA-compliant lift vehicles; paratransit riders complete an eligibility application. One-way fares: ADA complementary paratransit $2.00, paratransit $5.00, general public $7.00; book two days ahead.",
+  "next_step": "Call and ask for the Call-A-Ride Saipan/Paratransit eligibility application, then book rides two days ahead.",
+  "counties": [
+   "Saipan"
+  ],
+  "phone": "(670) 236-2682",
+  "phone_note": "TRS relay 711",
+  "url": "https://transit.cnmi.gov/services/call-a-ride-saipan-paratransit/",
+  "sources": [
+   "https://transit.cnmi.gov/services/call-a-ride-saipan-paratransit/",
+   "https://transit.cnmi.gov/?p=361",
+   "https://transit.cnmi.gov/?p=38"
+  ],
+  "evidence_note": "COTA's CARS page gives the service area, curb/door service, ADA lift vehicles, fares, hours and phone; policies page gives relay 711.",
+  "family": "local-transit",
+  "category": "transportation",
+  "reviewed_on": "2026-11-30",
+  "record_status": "official_source_reviewed"
+ },
+ {
+  "place": "MP",
+  "name": "Call-A-Ride Tinian and Call-A-Ride Rota, Commonwealth Office of Transit Authority",
+  "org": "Commonwealth Office of Transit Authority (COTA, Transit CNMI)",
+  "what": "COTA's demand-response Call-A-Ride service on Tinian and Rota, Monday to Friday 8 a.m. to 3 p.m., closed weekends and holidays. Rides are scheduled through COTA's One-Call/One-Click Transportation Resource Center.",
+  "next_step": "Call COTA's One-Call/One-Click center and ask to schedule a Call-A-Ride trip on Tinian or Rota and whether paratransit eligibility applies.",
+  "counties": [
+   "Tinian",
+   "Rota"
+  ],
+  "phone": "(670) 236-2682",
+  "phone_note": "Tinian Mayor's Office COTA update (April 2026) gives 670-236-2686 for scheduling",
+  "url": "https://transit.cnmi.gov/services/call-a-ride-saipan-paratransit/",
+  "sources": [
+   "https://transit.cnmi.gov/services/call-a-ride-saipan-paratransit/",
+   "https://tinianmayor.cnmi.gov/?p=2736"
+  ],
+  "evidence_note": "COTA Call-A-Ride page lists Tinian and Rota service and hours; an April 2026 government update confirms Call-A-Ride Rota and the One-Call line.",
+  "family": "local-transit",
+  "category": "transportation",
+  "reviewed_on": "2026-11-30",
+  "record_status": "official_source_reviewed"
+ },
+ {
+  "place": "MP",
+  "name": "Fixed Route/Bus System, Commonwealth Office of Transit Authority",
+  "org": "Commonwealth Office of Transit Authority (COTA, Transit CNMI)",
+  "what": "COTA's fixed-route bus on Saipan. People with medically approved disabilities and seniors 55 and over pay $1.00 one way or $5.00 for a day pass (general public $2.00/$10.00).",
+  "next_step": "Call and ask what proof of a medically approved disability is needed for the reduced fare.",
+  "counties": [
+   "Saipan"
+  ],
+  "phone": "(670) 236-2682",
+  "phone_note": "TRS relay 711",
+  "url": "https://transit.cnmi.gov/fixed-route/",
+  "sources": [
+   "https://transit.cnmi.gov/fixed-route/",
+   "https://transit.cnmi.gov/?p=38"
+  ],
+  "evidence_note": "COTA fixed-route page lists the fare table including the medically approved disabilities fare and the phone.",
+  "family": "local-transit",
+  "category": "transportation",
+  "reviewed_on": "2026-11-30",
+  "record_status": "official_source_reviewed"
+ },
+ {
+  "skipped": [
+   {
+    "place": "PR",
+    "what": "Tren Urbano accessibility / reduced fares (ATI)",
+    "why": "No official Tren Urbano or ATI page found to read; only news articles."
+   },
+   {
+    "place": "PR",
+    "what": "San Juan municipal 'Tu Pon en la Capital' transport",
+    "why": "Only news coverage found; no municipal own page read."
+   },
+   {
+    "place": "PR",
+    "what": "Ponce, Mayagüez and other municipal paratransit",
+    "why": "No own municipal page found describing a paratransit service."
+   },
+   {
+    "place": "MP",
+    "what": "CNMI Office on Aging (Man Amko' Centers) transportation",
+    "why": "Own page mentions transportation for seniors only; does not say it is open to disabled riders, and its only email is a personal free-mail address."
+   },
+   {
+    "place": "MP",
+    "what": "COTA Call-A-Ride email",
+    "why": "Page lists a free-mail address; left out per rules."
+   },
+   {
+    "place": "GU",
+    "what": "Guam senior center transportation (Mayors' Council / DPHSS)",
+    "why": "Own pages read do not describe a transportation service."
+   }
+  ]
+ }
+]
