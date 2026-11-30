@@ -1,0 +1,43 @@
+name: Monthly link check
+# Requests every outside link the site publishes once a month. When links are dead, it opens one issue
+# listing them (or updates the one already open) and closes it once they are fixed, so a dead end is found
+# here before a visitor finds it. Sites that block automated checks are skipped, not reported.
+on:
+  schedule:
+    - cron: '41 9 6 * *'   # the 6th of each month, early morning Eastern
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: link-check
+  cancel-in-progress: true
+jobs:
+  links:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - id: lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress --max-concurrency 8 --timeout 30 --max-retries 2
+            --accept 200..=299,403,429,999 --exclude-path node_modules
+            --exclude '^mailto:' --exclude '^tel:' './**/*.html'
+          output: report.md
+          fail: false
+      - name: Open, update or close the tracking issue
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          FOUND: ${{ steps.lychee.outputs.exit_code }}
+        run: |
+          title="Dead links to fix (automated monthly check)"
+          number=$(gh issue list --state open --search "$title in:title" --json number,title --jq ".[] | select(.title == \"$title\") | .number" | head -n1)
+          if [ "$FOUND" != "0" ]; then
+            if [ -n "$number" ]; then gh issue edit "$number" --body-file report.md
+            else gh issue create --title "$title" --body-file report.md; fi
+          elif [ -n "$number" ]; then
+            gh issue close "$number" --comment "All links answered on the latest check."
+          fi
