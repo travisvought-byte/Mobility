@@ -155,7 +155,7 @@
           "src": ["va-psas", "va-psas-about"]
         }
       ],
-      "after": "<p>¿Todavía no recibe atención médica del VA? La oficina de servicios para veteranos de su condado puede ayudarle a solicitarla. Aparece en <a href=\"states/index.html\" hreflang=\"en\">la página de su estado</a> (en inglés) y en <a href=\"local-help.html?audience=veterans\" hreflang=\"en\">ayuda para veteranos</a> (en inglés) en el directorio.</p>"
+      "after": "<p>¿Todavía no recibe atención médica del VA? La oficina de servicios para veteranos de su condado puede ayudarle a solicitarla. Aparece en <a href=\"states/index.html\" hreflang=\"en\">la página de su estado</a> (en inglés) y en <a href=\"local-help.html?audience=veterans\" hreflang=\"en\">ayuda para veteranos</a> (en inglés) en el directorio.</p><p>Veteranos y sus familias: nuestra guía hermana, la <a href=\"https://guide.vethomeguard.org/\" hreflang=\"en\">Veteran Resource Guide</a> (en inglés), reúne la ayuda del VA y de cada estado para veteranos. Vea <a href=\"https://guide.vethomeguard.org/va-locations/\" hreflang=\"en\">todas las oficinas y clínicas del VA por estado</a> (en inglés).</p>"
     },
     {
       "id": "grants",

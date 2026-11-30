@@ -30,6 +30,12 @@ for(const r of recs){if(r.scope!=='counties')continue;
  const known=new Set(json('data/geo/'+r.state+'.json').counties.flatMap(c=>[c.n].concat(c.a||[])).map(nk));
  for(const c of r.counties)if(!known.has(nk(c)))miss.add(r.state+':'+c);}
 assert.deepEqual([...miss].filter(m=>!/^VA:Falls Church( City)?$/.test(m)),[],'county names in listings match the map');
+// and they use the map's own spelling, so one county is one entry in the County menu (not "DeWitt" and "De Witt")
+const odd=new Set();
+for(const r of recs){if(r.scope!=='counties')continue;
+ const names=new Set(json('data/geo/'+r.state+'.json').counties.map(c=>c.n));
+ for(const c of r.counties)if(!names.has(c))odd.add(r.state+':'+c);}
+assert.deepEqual([...odd].filter(m=>m!=='VA:Falls Church City'),[],'county names in listings are spelled as on the map');
 
 // Leaflet is served from this site, before the map script, on both pages; no CDN
 for(const f of ['assets/vendor/leaflet.js','assets/vendor/leaflet.css'])assert(fs.statSync(f).size>10000,f);

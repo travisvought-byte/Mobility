@@ -100,7 +100,7 @@
           "src": ["va-auto", "va-rates"]
         }
       ],
-      "after": "<p>Ayuda gratuita con un reclamo del VA: la oficina de servicios para veteranos de su condado aparece en <a href=\"states/index.html\" hreflang=\"en\">la página de su estado</a> (en inglés) y en <a href=\"local-help.html?audience=veterans\" hreflang=\"en\">ayuda para veteranos</a> (en inglés) en el directorio.</p>"
+      "after": "<p>Ayuda gratuita con un reclamo del VA: la oficina de servicios para veteranos de su condado aparece en <a href=\"states/index.html\" hreflang=\"en\">la página de su estado</a> (en inglés) y en <a href=\"local-help.html?audience=veterans\" hreflang=\"en\">ayuda para veteranos</a> (en inglés) en el directorio.</p><p>Veteranos y sus familias: nuestra guía hermana, la <a href=\"https://guide.vethomeguard.org/\" hreflang=\"en\">Veteran Resource Guide</a> (en inglés), reúne la ayuda del VA y de cada estado para veteranos. Vea <a href=\"https://guide.vethomeguard.org/opportunities/\" hreflang=\"en\">programas y subvenciones para veteranos por estado</a> (en inglés).</p>"
     },
     {
       "id": "vocational-rehab",

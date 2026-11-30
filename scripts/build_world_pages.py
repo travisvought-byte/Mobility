@@ -193,6 +193,14 @@ SEARCH_HEAD = {
 }
 
 
+# The Veteran Resource Guide's country pages (guide.vethomeguard.org/world/<slug>.html), by this site's country slug.
+VHG_WORLD = {s: s for s in (
+    'argentina australia belize canada colombia costa-rica croatia denmark dominica estonia finland france germany grenada '
+    'iceland india israel japan kenya malaysia malta moldova netherlands new-zealand nigeria north-macedonia norway panama '
+    'poland portugal slovenia south-africa south-korea sweden taiwan thailand turkey uganda ukraine united-kingdom').split()}
+VHG_WORLD['czech-republic'] = 'czechia'
+
+
 def country_page(c):
     place = the(c['name'])
 
@@ -225,6 +233,11 @@ def country_page(c):
         relay += '</p>'
     # The page opens on the listings; the relay note for callers without a voice stays
     # up top; how far the listings go, how to dial and links to other countries sit in one panel after the listings (home page and country pages reordered, November 22, 2026).
+    # U.S. veterans living abroad: the Veteran Resource Guide's page for the same country, where it has one (owner direction,
+    # November 28, 2026: guides link to each other by how visitors identify). Its slugs, read from guide.vethomeguard.org/world/.
+    vhg = VHG_WORLD.get(c['slug'])
+    vets = (f'<p>A U.S. veteran living in {E(place)}? Our sister guide, the Veteran Resource Guide, has a page on '
+            f'<a href="https://guide.vethomeguard.org/world/{vhg}.html">help for U.S. veterans in {E(c["name"])}</a>, including VA help abroad.</p>') if vhg else ''
     about = (f'<p>Mobility Talk began in the United States and is now adding other countries. These are the first listings for {E(place)}: '
              f'national programs and lines, each checked against its own page or an official directory (most recently on {E(checked)}). '
              'Local and regional services are not listed yet.</p>')
@@ -235,7 +248,7 @@ def country_page(c):
     body = (f'<header>{nav("../", "world.html")}<small>{E(c["name"].upper())} · DISABILITY RESOURCES</small><h1>{E(title)}</h1>{country_lede(c)}{intro}</header>\n'
             f'<main id="main">{relay}'
             + ''.join(secs)
-            + f'<section class="panel" aria-labelledby="about-h"><h2 id="about-h">About these listings</h2>{about}'
+            + f'{vets}<section class="panel" aria-labelledby="about-h"><h2 id="about-h">About these listings</h2>{about}'
               f'<p>Numbers are written the way they are dialed inside {E(place)}. Calling from another country? Use the country code, and note that some free numbers only work inside the country.</p>'
               f'<div class="actions"><a class="button secondary" href="../world.html">Other countries</a><a class="button secondary" href="../states/index.html">United States: every state</a>'
               f'<a class="button secondary" href="../lite/{E(c["slug"])}.html">Text-only, low-data version</a></div>'

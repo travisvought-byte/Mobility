@@ -22,6 +22,7 @@
  "sections": [
   {
    "id": "va",
+   "after": "<p>Veterans and their families: our sister guide, the <a href=\"https://guide.vethomeguard.org/\">Veteran Resource Guide</a>, lists VA and state veteran help in every state. See <a href=\"https://guide.vethomeguard.org/opportunities/us/va-specially-adapted-housing-grant.html\">VA’s Specially Adapted Housing grants</a> and <a href=\"https://guide.vethomeguard.org/opportunities/us/va-hisa-grant.html\">the HISA grant</a>.</p>",
    "title": "VA: HISA and the SAH, SHA and TRA grants",
    "icon": "veterans",
    "lead": "VA has a smaller lifetime benefit for medically necessary changes to a veteran’s home, such as permanent ramps and roll-in showers, and larger grants to buy, build or change a home for veterans and service members with certain service-connected disabilities.",

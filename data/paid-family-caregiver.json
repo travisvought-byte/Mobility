@@ -92,7 +92,7 @@
     {"text": "VA pays the difference between your income for VA purposes and that maximum. Medical expenses your insurance doesn’t cover may lower your income for VA purposes.", "src": ["va-rates"]},
     {"text": "You can apply online, by mail or in person. To apply by mail, fill out VA Form 21-2680 (Examination for Housebound Status or Permanent Need for Regular Aid and Attendance).", "src": ["va-aa"]}
    ],
-   "after": "<p>Also on this site: <a href=\"caregiver-respite.html#va\">VA’s general caregiver support, respite and the support line</a>.</p>"
+   "after": "<p>Also on this site: <a href=\"caregiver-respite.html#va\">VA’s general caregiver support, respite and the support line</a>.</p><p>Veterans and their families: our sister guide, the <a href=\"https://guide.vethomeguard.org/\">Veteran Resource Guide</a>, lists VA and state veteran help in every state. See <a href=\"https://guide.vethomeguard.org/opportunities/us/va-caregiver-pcafc.html\">the VA caregiver stipend (PCAFC)</a> and <a href=\"https://guide.vethomeguard.org/va-pension-aid-attendance.html\">VA pension and Aid and Attendance</a>.</p>"
   },
   {
    "id": "insurance",

@@ -251,6 +251,8 @@ def state_page(code,name,recs,national):
           # sister guides that have a page for every state and D.C. (owner direction, November 28, 2026: guides link to each
           # other by how visitors identify). Find Bingo's Ohio page also lists senior centers; Abuse of Office covers Ohio only.
           f'<p class="meta">Native American, Alaska Native or Indigenous? <a href="https://ninas-map.com/states/{p}.html">Nina’s Map for {E(name)}</a> lists Native resources and community there. '
+          # parents (owner direction, November 28, 2026): Yoga Mom Talk's state page, at its section for a child who learns or grows differently
+          f'Raising a child with a disability? <a href="https://www.yogamomtalk.com/states/{gcode}.html#kids-differently">Yoga Mom Talk for {E(name)}</a> lists early intervention for babies and toddlers, and food, child care and health help for families. '
           +(f'Looking for a bingo game or a senior center? Try <a href="https://www.findbingo.org/{p}/">Find Bingo in {E(name)}</a>.' if code=='OH' else
             f'Looking for a bingo game? Try <a href="https://www.findbingo.org/{p}/">Find Bingo in {E(name)}</a>.')
           +(' Arrested, jailed or dealing with a court in Ohio? <a href="https://abuseofoffice.org/rights.html">Your rights when arrested or jailed in Ohio, from Abuse of Office</a>.' if code=='OH' else '')
