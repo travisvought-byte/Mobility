@@ -200,7 +200,7 @@
           "src": ["usagov-subsidized"]
         }
       ],
-      "after": "<p class=\"meta\">La página de su estado muestra su agencia de financiamiento de vivienda y, en muchos estados, un buscador estatal de alquileres que puede filtrar por unidades accesibles: <a href=\"states/index.html\" hreflang=\"en\">busque su estado</a> (en inglés).</p>"
+      "after": "<p class=\"meta\">La página de su estado muestra su agencia de financiamiento de vivienda y, en muchos estados, un buscador estatal de alquileres que puede filtrar por unidades accesibles: <a href=\"states/index.html\" hreflang=\"en\">busque su estado</a> (en inglés).</p><p>Veteranos: nuestra guía hermana, la <a href=\"https://guide.vethomeguard.org/\" hreflang=\"en\">Veteran Resource Guide</a> (en inglés), reúne la ayuda de vivienda del VA, como HUD-VASH y SSVF, en cada estado.</p>"
     },
     {
       "id": "rural",

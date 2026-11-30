@@ -97,7 +97,7 @@
           "src": ["va-auto", "va-rates"]
         }
       ],
-      "after": "<p>Free help with a VA claim: your county veterans service office is listed on <a href=\"states/index.html\">your state’s page</a> and under <a href=\"local-help.html?audience=veterans\">help for veterans</a> in the directory.</p>"
+      "after": "<p>Free help with a VA claim: your county veterans service office is listed on <a href=\"states/index.html\">your state’s page</a> and under <a href=\"local-help.html?audience=veterans\">help for veterans</a> in the directory.</p><p>Veterans and their families: our sister guide, the <a href=\"https://guide.vethomeguard.org/\">Veteran Resource Guide</a>, lists VA and state veteran help in every state. See <a href=\"https://guide.vethomeguard.org/opportunities/\">veteran programs and grants by state</a>.</p>"
     },
     {
       "id": "vocational-rehab",

@@ -45,7 +45,7 @@ for(const [f,c] of Object.entries(L)){
   if(/^https:\/\//.test(href)){const base=Object.keys(SISTERS).find(b=>href.startsWith(b));assert(base,'chooser goes outside only to a sister guide: '+href);
    const g=a.querySelector('.iam-guide');assert(g&&g.textContent.replace(/[()]/g,'').replace(/'/g,'’')===SISTERS[base],'chooser names the sister guide it opens: '+href);continue;}
   const h=href.split('?')[0];assert(fs.existsSync(h),'chooser link '+h);}
- for(const want of [['Native American','https://ninas-map.com/'],['Ohio','https://abuseofoffice.org/rights.html'],['cannabis','https://the-reefer.com/'],['bingo','https://www.findbingo.org/']])
+ for(const want of [['Native American','https://ninas-map.com/'],['Ohio','https://abuseofoffice.org/rights.html'],['cannabis','https://the-reefer.com/'],['bingo','https://www.findbingo.org/'],['Veteran','https://guide.vethomeguard.org/']])
   assert(links.some(a=>a.textContent.includes(want[0])&&a.getAttribute('href')===want[1]),'chooser sends '+want[0]+' visitors to '+want[1]);
  for(const want of ['Wheelchair','Blind','Deaf','caregiver','Parent','Veteran','discrimination'])assert(links.some(a=>a.textContent.includes(want)),'chooser offers '+want);
  const aud=JSON.parse(fs.readFileSync('data/local-programs.json','utf8'));

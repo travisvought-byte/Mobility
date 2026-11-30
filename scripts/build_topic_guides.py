@@ -247,7 +247,8 @@ def build(slug):
             body+=('<div class="statelinks"><ul>'+''.join(f'<li><strong>{E(x["state"])}:</strong> {link(x["url"],x["title"]+", "+x["agency"],lang,"en" if lang=="es" else None)}</li>'
                    for x in s['state_links'])+'</ul></div>')
         if s.get('after'):
-            for h in re.findall(r'href="([^"#]+)',s['after']):assert exists(h),f'{s["id"]}: link to a missing page {h}'
+            # links to this site must point at a page that exists; a sister guide's page is checked against its own repo
+            for h in re.findall(r'href="([^"#]+)',s['after']):assert h.startswith('https://') or exists(h),f'{s["id"]}: link to a missing page {h}'
             body+=s['after']
         secs.append(body+'</section>')
     # where to start: one line per kind of visitor, each pointing at the section that answers them (no new facts here)

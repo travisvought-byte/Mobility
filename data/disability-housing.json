@@ -450,7 +450,7 @@
      ]
     }
    ],
-   "after": "<p class=\"meta\">Your state’s page lists its housing finance agency and, in many states, a statewide rental search that can filter for accessible units: <a href=\"states/index.html\">find your state</a>.</p>"
+   "after": "<p class=\"meta\">Your state’s page lists its housing finance agency and, in many states, a statewide rental search that can filter for accessible units: <a href=\"states/index.html\">find your state</a>.</p><p>Veterans: our sister guide, the <a href=\"https://guide.vethomeguard.org/\">Veteran Resource Guide</a>, lists VA housing help, such as HUD-VASH and SSVF, in every state.</p>"
   },
   {
    "id": "rural",

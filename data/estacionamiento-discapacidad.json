@@ -342,6 +342,7 @@
   },
   {
    "id": "veterans",
+   "after": "<p>Veteranos y sus familias: nuestra guía hermana, la <a href=\"https://guide.vethomeguard.org/\" hreflang=\"en\">Veteran Resource Guide</a> (en inglés), reúne la ayuda del VA y de cada estado para veteranos. Vea <a href=\"https://guide.vethomeguard.org/opportunities/\" hreflang=\"en\">programas y subvenciones para veteranos por estado</a> (en inglés).</p>",
    "title": "Placas para veteranos discapacitados",
    "icon": "veterans",
    "lead": "Muchos estados ofrecen placas para veteranos discapacitados. Son un programa aparte, y una placa de veterano discapacitado no siempre le permite estacionarse en los espacios accesibles.",

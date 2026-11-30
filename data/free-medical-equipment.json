@@ -149,7 +149,7 @@
           "src": ["va-psas", "va-psas-about"]
         }
       ],
-      "after": "<p>Not yet in VA health care? Your county veterans service office can help you apply. It is on <a href=\"states/index.html\">your state’s page</a> and under <a href=\"local-help.html?audience=veterans\">help for veterans</a> in the directory.</p>"
+      "after": "<p>Not yet in VA health care? Your county veterans service office can help you apply. It is on <a href=\"states/index.html\">your state’s page</a> and under <a href=\"local-help.html?audience=veterans\">help for veterans</a> in the directory.</p><p>Veterans and their families: our sister guide, the <a href=\"https://guide.vethomeguard.org/\">Veteran Resource Guide</a>, lists VA and state veteran help in every state. See <a href=\"https://guide.vethomeguard.org/va-locations/\">every VA location by state</a>.</p>"
     },
     {
       "id": "grants",

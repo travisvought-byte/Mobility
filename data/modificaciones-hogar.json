@@ -38,6 +38,7 @@
   "sections": [
     {
       "id": "va",
+      "after": "<p>Veteranos y sus familias: nuestra guía hermana, la <a href=\"https://guide.vethomeguard.org/\" hreflang=\"en\">Veteran Resource Guide</a> (en inglés), reúne la ayuda del VA y de cada estado para veteranos. Vea <a href=\"https://guide.vethomeguard.org/opportunities/us/va-specially-adapted-housing-grant.html\" hreflang=\"en\">las subvenciones SAH del VA</a> (en inglés) y <a href=\"https://guide.vethomeguard.org/opportunities/us/va-hisa-grant.html\" hreflang=\"en\">la subvención HISA</a> (en inglés).</p>",
       "title": "El VA: HISA y las subvenciones SAH, SHA y TRA",
       "icon": "veterans",
       "lead": "El VA tiene un beneficio más pequeño, de por vida, para cambios médicamente necesarios en la casa de un veterano, como rampas permanentes y duchas sin escalón, y subvenciones más grandes para comprar, construir o cambiar una casa para veteranos y miembros del servicio con ciertas discapacidades relacionadas con el servicio.",

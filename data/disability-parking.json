@@ -286,6 +286,7 @@
   },
   {
    "id": "veterans",
+   "after": "<p>Veterans and their families: our sister guide, the <a href=\"https://guide.vethomeguard.org/\">Veteran Resource Guide</a>, lists VA and state veteran help in every state. See <a href=\"https://guide.vethomeguard.org/opportunities/\">veteran programs and grants by state</a>.</p>",
    "title": "Disabled veteran plates",
    "icon": "veterans",
    "lead": "Many states offer disabled veteran license plates. They are a separate program, and a disabled veteran plate does not always let you park in accessible spaces.",
