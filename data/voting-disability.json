@@ -1,0 +1,114 @@
+{
+ "note": "Voting with a disability in U.S. elections, national. Every statement names the Vote.gov, ADA.gov or U.S. Election Assistance Commission page it comes from (sources below), each read on the date in checked. Each state runs its own elections, so state-by-state rules on mail voting and ballot return are left to the state election offices, which the EAC lists for every state and territory. General information, not legal advice.",
+ "page": "voting-disability.html",
+ "title": "Voting with a disability: accessible voting, help at the polls and voting by mail",
+ "h1": "Voting with a disability: your rights and your options",
+ "description": "Your rights as a voter with a disability: accessible polling places and machines, bringing a helper, curbside voting, voting by mail and reporting a problem.",
+ "eyebrow": "VOTING · ACCESSIBLE BALLOTS · HELP AT THE POLLS · VOTING BY MAIL",
+ "correction_subject": "Voting with a disability page",
+ "footer_note": "This is general information, not legal advice.",
+ "checked_on": "2026-11-30",
+ "checked_label": "November 30, 2026",
+ "start": "Federal law protects your right to vote privately and independently, in person or by mail. Tell your election office what you need before Election Day.",
+ "start_paths": [
+  {"icon": "ballot", "who": "Voting in person?", "text": "what every polling place must have.", "href": "#rights"},
+  {"icon": "independent_living", "who": "Need someone to help you vote?", "text": "who you can bring and who you cannot.", "href": "#help"},
+  {"icon": "document", "who": "Voting by mail?", "text": "accessible ballots and other ways to return them.", "href": "#by-mail"},
+  {"icon": "rights_legal", "who": "Turned away or had a problem?", "text": "who to call.", "href": "#problems"}
+ ],
+ "sources": {
+  "vote-gov": {"title": "Voting with a disability", "publisher": "Vote.gov", "url": "https://vote.gov/guide-to-voting/disability", "page_date": "no date shown on the page", "checked": "2026-11-30"},
+  "ada-voting": {"title": "The Americans with Disabilities Act and Other Federal Laws Protecting the Rights of Voters with Disabilities", "publisher": "U.S. Department of Justice, Civil Rights Division (ADA.gov)", "url": "https://www.ada.gov/resources/protecting-voter-rights/", "page_date": "dated April 18, 2024", "checked": "2026-11-30"},
+  "eac-rights": {"title": "What are my rights as a voter?", "publisher": "U.S. Election Assistance Commission", "url": "https://www.eac.gov/what-are-my-rights-as-a-voter", "page_date": "dated December 23, 2025", "checked": "2026-11-30"},
+  "eac-states": {"title": "Register And Vote in Your State", "publisher": "U.S. Election Assistance Commission", "url": "https://www.eac.gov/voters/register-and-vote-in-your-state", "page_date": "dated December 23, 2025", "checked": "2026-11-30"}
+ },
+ "sections": [
+  {
+   "id": "rights",
+   "title": "Your rights at the polling place",
+   "icon": "ballot",
+   "lead": "Voters with disabilities have the right to vote privately and independently, at an accessible polling place with voting machines for voters with disabilities.",
+   "lead_src": ["eac-rights"],
+   "points": [
+    {"text": "In federal elections, every polling place must have at least one accessible voting system for people with disabilities, under the Help America Vote Act.", "src": ["ada-voting"]},
+    {"text": "Polling places must be accessible inside and outside, including entrances and doorways at least 32 inches wide.", "src": ["vote-gov"]},
+    {"text": "Poll workers can help you use the accessible voting machine.", "src": ["vote-gov", "eac-rights"]},
+    {"text": "The ADA requires state and local governments to give people with disabilities a full and equal opportunity to vote, from registering to casting a ballot, including election websites.", "src": ["ada-voting"]},
+    {"text": "A state cannot keep people with intellectual or mental health disabilities from registering or voting just because of their disability or because they are under guardianship.", "src": ["ada-voting"]},
+    {"text": "If you are not on the voter list at your polling place, ask for a provisional ballot.", "src": ["eac-rights"]}
+   ]
+  },
+  {
+   "id": "help",
+   "title": "Getting help to vote",
+   "icon": "independent_living",
+   "lead": "You can bring someone to help you vote.",
+   "lead_src": ["eac-rights", "vote-gov"],
+   "points": [
+    {"text": "Your helper can be anyone you choose except your employer or someone acting for your employer, or an officer or agent of your union.", "src": ["ada-voting", "vote-gov"]},
+    {"text": "You do not have to use an election worker as your helper.", "src": ["ada-voting"]},
+    {"text": "If the polling place is not accessible to you, you can vote curbside, where a poll worker brings everything you need to your car, or at a different voting location that is accessible.", "src": ["vote-gov"]},
+    {"text": "In federal elections, if no accessible polling place is available, you must be given another way to vote on Election Day.", "src": ["ada-voting"]}
+   ]
+  },
+  {
+   "id": "by-mail",
+   "title": "Voting by mail or absentee",
+   "icon": "document",
+   "lead": "In many states you can choose to vote absentee if your voting location is not accessible for you. Ask for an absentee ballot in your state.",
+   "lead_src": ["vote-gov"],
+   "points": [
+    {"text": "You can ask for voting materials in another format, such as large print or audio.", "src": ["vote-gov"]},
+    {"text": "Ask about an accessible remote ballot marking system, which lets you mark your ballot on a device, print it and return it.", "src": ["vote-gov"]},
+    {"text": "You may be able to sign another way, such as by typing your signature.", "src": ["vote-gov"]},
+    {"text": "Depending on your state, you can return the ballot by mail, at a drop box or by having someone return it for you.", "src": ["vote-gov"]}
+   ]
+  },
+  {
+   "id": "register",
+   "title": "Registering to vote",
+   "icon": "yes",
+   "lead": "Most states let you register to vote, or update your registration, online.",
+   "lead_src": ["vote-gov"],
+   "points": [
+    {"text": "In most states you can also use the National Mail Voter Registration Form: download it, print it and send it in.", "src": ["vote-gov"]},
+    {"text": "There is no national registration deadline, so check your state’s.", "src": ["vote-gov"]},
+    {"text": "You can bring someone to help you register.", "src": ["vote-gov"]},
+    {"text": "The National Voter Registration Act requires some public assistance offices and offices that serve people with disabilities to offer voter registration.", "src": ["ada-voting"]}
+   ],
+   "cards": [
+    {"id": "eac-states-card", "name": "Register and vote in your state", "org": "U.S. Election Assistance Commission", "text": "Each state and territory runs its elections differently. The EAC sums up each one’s rules from the state’s own website.", "next": "Choose your state, then contact your state or local election office before Election Day and say exactly what you need.", "links": [{"label": "Register and vote in your state (EAC)", "href": "https://www.eac.gov/voters/register-and-vote-in-your-state"}, {"label": "Voting with a disability (Vote.gov)", "href": "https://vote.gov/guide-to-voting/disability"}], "src": ["eac-states", "vote-gov"]}
+   ]
+  },
+  {
+   "id": "problems",
+   "title": "If something goes wrong",
+   "icon": "rights_legal",
+   "lead": "Contact your state or local election office before Election Day to ask for what you need.",
+   "lead_src": ["vote-gov"],
+   "points": [
+    {"text": "If you believe you were discriminated against because of your disability when voting, report it to the U.S. Department of Justice.", "src": ["vote-gov", "ada-voting"]},
+    {"text": "You can ask the election office about voting aids, voting assistance and absentee ballot procedures.", "src": ["eac-rights"]}
+   ],
+   "cards": [
+    {"id": "doj-voting-card", "name": "Department of Justice Voting Section", "org": "U.S. Department of Justice, Civil Rights Division", "text": "Takes complaints about voting rights, including a voter with a disability denied help or an accessible way to vote.", "next": "Write down the date, the polling place and what happened, then call or report it online.", "phone": "800-253-3931", "phone_on_source": "800-253-3931", "phone_src": "ada-voting", "links": [{"label": "Federal laws protecting voters with disabilities, and how to report", "href": "https://www.ada.gov/resources/protecting-voter-rights/"}], "src": ["ada-voting"]},
+    {"id": "eac-card", "name": "U.S. Election Assistance Commission", "org": "U.S. Election Assistance Commission", "text": "Explains your rights as a voter, including the rights of voters with disabilities.", "record": "us-voting-accessibility", "phone": "866-747-1471", "phone_on_source": "866-747-1471", "phone_src": "eac-rights", "links": [{"label": "What are my rights as a voter?", "href": "https://www.eac.gov/what-are-my-rights-as-a-voter"}], "src": ["eac-rights"]}
+   ],
+   "after": "<p class=\"meta\">If you are turned away, your state Protection and Advocacy agency can help: find it on <a href=\"states/index.html\">your state’s page</a>. The <a href=\"know-your-rights.html#voting\">voting</a> steps on Know your rights say who handles what.</p><p>Veterans and their families: our sister guide, the <a href=\"https://guide.vethomeguard.org/\">Veteran Resource Guide</a>, lists VA and state veteran help in every state.</p>"
+  }
+ ],
+ "faq": [
+  {"q": "What are my rights as a voter with a disability?", "a": "You have the right to vote privately and independently, at an accessible polling place with voting machines for voters with disabilities, and to bring someone to help you vote.", "src": ["eac-rights"]},
+  {"q": "Who can help me vote?", "a": "Anyone you choose except your employer or someone acting for your employer, or an officer or agent of your union.", "src": ["ada-voting"]},
+  {"q": "What if my polling place is not accessible?", "a": "You can vote curbside, where a poll worker brings everything to your car, vote at another accessible location, or in many states vote absentee.", "src": ["vote-gov"]},
+  {"q": "Can I get an accessible absentee ballot?", "a": "You can ask for voting materials in large print or audio, and ask about an accessible remote ballot marking system, which lets you mark the ballot on a device, print it and return it.", "src": ["vote-gov"]},
+  {"q": "Can a person under guardianship vote?", "a": "The ADA does not let a state keep people from registering or voting just because they have an intellectual or mental health disability or are under guardianship.", "src": ["ada-voting"]},
+  {"q": "Where do I report disability discrimination when voting?", "a": "Report it to the U.S. Department of Justice. Its Voting Section takes calls at 800-253-3931.", "src": ["ada-voting", "vote-gov"]}
+ ],
+ "related": [
+  {"icon": "rights_legal", "href": "know-your-rights.html#voting", "label": "Know your rights: voting", "text": "first steps and who to contact"},
+  {"icon": "transportation", "href": "paratransit.html", "label": "ADA paratransit", "text": "rides to the polls and everywhere else when you cannot use the bus"},
+  {"icon": "rights_legal", "href": "local-help.html?category=rights_legal", "label": "Legal help in your state", "text": "Protection and Advocacy agencies and legal aid"},
+  {"icon": "ballot", "href": "disability-advocacy.html", "label": "Ask lawmakers for change", "text": "send a message to your state or federal lawmakers"}
+ ]
+}

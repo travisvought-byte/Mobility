@@ -225,6 +225,11 @@ def state_page(code,name,recs,national):
                 +'<a href="../disability-parking.html">Disability parking placards and plates</a></p>')
         if k in ('ramps_home','funding'):s+='<p class="meta">Current limits for VA home grants, USDA repair loans and grants, Medicaid waivers and the tax rules: <a href="../home-modifications.html">Help paying for home modifications</a></p>'
         if k=='benefits':s+='<p class="meta">Applying for SSDI or SSI, step by step, and appealing a denial: <a href="../social-security-disability.html">How to apply for Social Security disability</a></p>'
+        # core topics added November 30, 2026: Medicaid waivers, ABLE accounts, special education, paratransit and voting
+        if k=='benefits':s+='<p class="meta">Care at home paid for by Medicaid, waiting lists and how to apply: <a href="../medicaid-waivers.html">Medicaid waivers</a> · Saving without losing SSI or Medicaid: <a href="../able-accounts.html">ABLE accounts</a></p>'
+        if k=='children':s+='<p class="meta">IEP and 504 plans, asking the school for an evaluation and what to do when you disagree: <a href="../special-education.html">Special education rights</a></p>'
+        if k=='transportation':s+='<p class="meta">Who qualifies for ADA paratransit, applying, fares and complaints: <a href="../paratransit.html">ADA paratransit rights</a></p>'
+        if k=='rights_legal':s+='<p class="meta">Accessible polling places, help at the polls and voting by mail: <a href="../voting-disability.html">Voting with a disability</a></p>'
         if k=='rights_legal':s+='<p class="meta">Service animal rights in public places, housing and air travel, and where to get a trained dog: <a href="../service-animals.html">Service animals and your rights</a></p>'
         if k=='housing':s+='<p class="meta">Section 8 and disability, Mainstream vouchers, Section 811, public housing accommodations and fair housing complaints: <a href="../disability-housing.html">Housing help for people with disabilities</a></p>'
         if k=='work_school':s+='<p class="meta">What vocational rehabilitation pays for, Ticket to Work and keeping SSDI or SSI while you work: <a href="../disability-jobs.html">Jobs and work with a disability</a></p>'

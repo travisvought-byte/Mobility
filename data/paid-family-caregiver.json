@@ -159,7 +159,7 @@
  ],
  "related": [
   {"icon": "daily_living", "href": "caregiver-respite.html", "label": "Caregiver and respite help", "text": "finding a break, VA caregiver support and the Eldercare Locator"},
-  {"icon": "ramps_home", "href": "home-modifications.html", "label": "Help paying for home modifications", "text": "ramps, stairlifts, bathroom changes and wider doors"},
+  {"icon": "benefits", "href": "medicaid-waivers.html", "label": "Medicaid waivers", "text": "what waivers pay for, who qualifies, waiting lists and how to apply"}, {"icon": "ramps_home", "href": "home-modifications.html", "label": "Help paying for home modifications", "text": "ramps, stairlifts, bathroom changes and wider doors"},
   {"icon": "benefits", "href": "social-security-disability.html", "label": "How to apply for Social Security disability", "text": "SSDI or SSI, step by step, and appealing a denial"},
   {"icon": "map_pin", "href": "local-help.html?category=daily_living", "label": "In-home help in your state", "text": "state and local programs in the directory"}
  ],

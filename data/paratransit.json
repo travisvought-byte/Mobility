@@ -1,0 +1,108 @@
+{
+ "note": "ADA complementary paratransit, national. Every statement names the Federal Transit Administration page it comes from (sources below), each read on the date in checked. FTA's question-and-answer page was last updated in 2015 and its paratransit training slides are dated 2016; both explain rules in 49 CFR Part 37 that still apply. Local transit agencies and their paratransit lines are in the directory and on the state pages, not repeated here. General information, not legal advice.",
+ "page": "paratransit.html",
+ "title": "ADA paratransit: your rights, who qualifies and how to apply",
+ "h1": "ADA paratransit: rides when you cannot use the bus or train",
+ "description": "ADA paratransit rights: who qualifies, how to apply, the 21-day decision rule, fares capped at twice the bus fare, free rides for an attendant, and complaints.",
+ "eyebrow": "PARATRANSIT · ADA RIDES · ELIGIBILITY · FARES · COMPLAINTS",
+ "correction_subject": "ADA paratransit page",
+ "footer_note": "This is general information, not legal advice.",
+ "checked_on": "2026-11-30",
+ "checked_label": "November 30, 2026",
+ "start": "ADA paratransit is the ride service that runs alongside a public transit agency’s buses and trains, for people whose disability keeps them from using those routes. You apply to your local transit agency.",
+ "start_paths": [
+  {"icon": "transportation", "who": "What will I get?", "text": "the service paratransit must provide.", "href": "#what"},
+  {"icon": "yes", "who": "Do I qualify?", "text": "it depends on whether you can use the bus or train, not on a diagnosis.", "href": "#who-qualifies"},
+  {"icon": "document", "who": "Ready to apply?", "text": "the steps, the 21-day rule and appeals.", "href": "#apply"},
+  {"icon": "rights_legal", "who": "Having problems?", "text": "complain to the transit agency, then to FTA.", "href": "#complaints"}
+ ],
+ "sources": {
+  "fta-faq": {"title": "Frequently Asked Questions", "publisher": "Federal Transit Administration, Office of Civil Rights", "url": "https://www.transit.dot.gov/regulations-and-guidance/civil-rights-ada/frequently-asked-questions", "page_date": "page last updated August 21, 2015", "checked": "2026-11-30"},
+  "fta-circular": {"title": "ADA Paratransit Service and Eligibility Requirements: FTA Circular 4710.1 (training slides on chapters 8 and 9)", "publisher": "Federal Transit Administration, Office of Civil Rights", "url": "https://www.transit.dot.gov/sites/fta.dot.gov/files/docs/ADA_Circular_webinar_series_2_(Ch._8_9)_0.pdf", "page_date": "dated February 3, 2016", "checked": "2026-11-30"},
+  "fta-o2d": {"title": "Origin-to-Destination Service", "publisher": "Federal Transit Administration, Office of Civil Rights", "url": "https://www.transit.dot.gov/regulations-and-guidance/civil-rights-ada/origin-destination-service", "page_date": "guidance dated September 1, 2005; page last updated September 1, 2015", "checked": "2026-11-30"},
+  "fta-complaint": {"title": "File a Complaint with FTA", "publisher": "Federal Transit Administration, Office of Civil Rights", "url": "https://www.transit.dot.gov/regulations-and-guidance/civil-rights-ada/file-complaint-fta", "page_date": "page last updated July 2, 2026", "checked": "2026-11-30"}
+ },
+ "sections": [
+  {
+   "id": "what",
+   "title": "What ADA paratransit must provide",
+   "icon": "transportation",
+   "lead": "ADA paratransit must be comparable to the fixed-route bus or rail system, and a trip should take about as long as the same trip on the fixed route.",
+   "lead_src": ["fta-faq"],
+   "points": [
+    {"text": "It must serve trips that start and end within three-quarters of a mile on each side of a fixed route.", "src": ["fta-faq"]},
+    {"text": "It is origin-to-destination service: it takes you from where you start to where you are going. Where the basic service is curb to curb, the provider may need to help you beyond the curb, decided case by case.", "src": ["fta-o2d"]},
+    {"text": "You can book a ride the day before. The agency may negotiate your pickup time, but only within one hour of the time you asked for.", "src": ["fta-circular", "fta-faq"]},
+    {"text": "The agency cannot limit rides by trip purpose.", "src": ["fta-circular"]},
+    {"text": "It cannot run the service in a way that significantly limits it, such as a pattern of trip denials or waiting lists.", "src": ["fta-circular"]}
+   ]
+  },
+  {
+   "id": "who-qualifies",
+   "title": "Who qualifies",
+   "icon": "yes",
+   "lead": "Having a disability does not by itself make you eligible. The question is whether your disability keeps you from using the fixed-route system.",
+   "lead_src": ["fta-faq"],
+   "points": [
+    {"text": "Eligibility can be unconditional, conditional (for some trips) or temporary.", "src": ["fta-circular"]},
+    {"text": "Visiting another area? The transit agency there must serve visitors who show they are ADA paratransit eligible where they live. It does not have to serve a visitor for more than 21 days in a 365-day period.", "src": ["fta-faq"]}
+   ]
+  },
+  {
+   "id": "apply",
+   "title": "How to apply and appeal",
+   "icon": "document",
+   "lead": "Apply to the transit agency that runs the buses or trains where you live.",
+   "lead_src": ["fta-faq"],
+   "steps_title": "From application to decision",
+   "steps": [
+    {"text": "Ask your transit agency for its ADA paratransit application. If it asks you to come in for an assessment, you cannot be made to pay for the ride there and back.", "src": ["fta-faq"]},
+    {"text": "The agency should decide within 21 days of getting your complete application. If it has not, it must treat you as eligible from day 22 until it decides.", "src": ["fta-circular"]},
+    {"text": "A denial, or eligibility for only some trips, must come with the specific reasons and how to appeal.", "src": ["fta-circular"]},
+    {"text": "You have 60 days to ask for an appeal. You have the right to be heard in person, and the agency cannot require the appeal in writing.", "src": ["fta-circular", "fta-faq"]},
+    {"text": "If the appeal is not decided within 30 days, you are treated as eligible until it is.", "src": ["fta-circular"]}
+   ],
+   "after": "<p class=\"meta\">Paratransit and other ride services near you, with phone numbers: <a href=\"local-help.html?category=transportation\">rides and transportation in the directory</a>, or the transportation group on <a href=\"states/index.html\">your state’s page</a>. Traveling farther? <a href=\"accessible-travel.html\">Amtrak, intercity buses and air travel</a>.</p>"
+  },
+  {
+   "id": "fares",
+   "title": "Fares and who can ride with you",
+   "icon": "chart",
+   "lead": "The fare can be no more than twice the full fare for a trip of similar length on the fixed route.",
+   "lead_src": ["fta-faq"],
+   "points": [
+    {"text": "A personal care attendant rides free.", "src": ["fta-faq", "fta-circular"]},
+    {"text": "The agency may ask whether you travel with a personal care attendant, but it cannot require you to bring one.", "src": ["fta-faq"]},
+    {"text": "A companion pays the same fare as you.", "src": ["fta-circular"]}
+   ]
+  },
+  {
+   "id": "complaints",
+   "title": "If you have problems",
+   "icon": "rights_legal",
+   "lead": "Complain to your transit agency first: under the ADA it must have a local complaint process.",
+   "lead_src": ["fta-complaint"],
+   "points": [
+    {"text": "If the agency does not fix it, file a complaint with the Federal Transit Administration’s Office of Civil Rights within 180 days of the problem, online or with a large-print or other alternate form.", "src": ["fta-complaint", "fta-faq"]}
+   ],
+   "cards": [
+    {"id": "fta-ocr-card", "name": "FTA Office of Civil Rights", "org": "Federal Transit Administration", "text": "Takes complaints that a public transit agency, including its paratransit service, is not following the ADA.", "next": "Write down dates, trip times and who you spoke with, then file within 180 days.", "record": "us-ada-paratransit-rights", "phone": "888-446-4511", "phone_on_source": "(888) 446-4511", "phone_label": "FTA’s toll-free civil rights hotline. Deaf, hard of hearing or a speech disability: dial 711", "phone_src": "fta-complaint", "links": [{"label": "File a complaint with FTA", "href": "https://www.transit.dot.gov/regulations-and-guidance/civil-rights-ada/file-complaint-fta"}, {"label": "FTA’s ADA questions and answers", "href": "https://www.transit.dot.gov/regulations-and-guidance/civil-rights-ada/frequently-asked-questions"}], "src": ["fta-complaint"]}
+   ],
+   "after": "<p class=\"meta\">Free legal help and your state Protection and Advocacy agency are on <a href=\"states/index.html\">your state’s page</a>. The <a href=\"know-your-rights.html#transit\">buses, trains and paratransit</a> steps on Know your rights list who to call.</p><p>Veterans and their families: our sister guide, the <a href=\"https://guide.vethomeguard.org/\">Veteran Resource Guide</a>, lists VA and state veteran help in every state.</p>"
+  }
+ ],
+ "faq": [
+  {"q": "Who qualifies for ADA paratransit?", "a": "Having a disability does not by itself make you eligible. The transit agency looks at whether your disability keeps you from using the fixed-route bus or train system.", "src": ["fta-faq"]},
+  {"q": "How long does the transit agency have to decide my paratransit application?", "a": "21 days from getting your complete application. If it has not decided by then, it must treat you as eligible from day 22 until it does.", "src": ["fta-circular"]},
+  {"q": "How much can ADA paratransit cost?", "a": "No more than twice the full fixed-route fare for a trip of similar length. A personal care attendant rides free.", "src": ["fta-faq"]},
+  {"q": "Can I use paratransit when I visit another city?", "a": "Yes. The transit agency there must serve visitors who show they are ADA paratransit eligible at home, though it does not have to for more than 21 days in a 365-day period.", "src": ["fta-faq"]},
+  {"q": "Where do I complain about paratransit?", "a": "To your transit agency first. If that does not fix it, file a complaint with the Federal Transit Administration’s Office of Civil Rights within 180 days.", "src": ["fta-complaint"]}
+ ],
+ "related": [
+  {"icon": "transportation", "href": "local-help.html?category=transportation", "label": "Rides and transportation in your state", "text": "paratransit, dial-a-ride and Medicaid rides"},
+  {"icon": "plane", "href": "accessible-travel.html", "label": "Accessible travel", "text": "Amtrak, intercity buses and flying with a wheelchair"},
+  {"icon": "transportation", "href": "accessible-vehicles.html", "label": "Help paying for an accessible vehicle", "text": "vans, hand controls and lifts"},
+  {"icon": "transportation", "href": "disability-parking.html", "label": "Disability parking", "text": "placards and plates in every state"},
+  {"icon": "rights_legal", "href": "know-your-rights.html#transit", "label": "Know your rights: buses, trains and paratransit", "text": "who handles a complaint"}
+ ]
+}

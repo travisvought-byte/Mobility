@@ -1,0 +1,106 @@
+{
+ "note": "Medicaid home and community-based services (HCBS) waivers, national. Every statement names the Medicaid.gov page it comes from (sources below), each read on the date in checked. No state waiver is listed by name: each state runs its own, and Medicaid.gov's State Waivers List and each state Medicaid agency (on the state pages) are the places to look them up. Waiting list numbers are left out: Medicaid.gov does not publish one national count. General information, not legal advice.",
+ "page": "medicaid-waivers.html",
+ "title": "Medicaid waivers for care at home: HCBS, waiting lists and how to apply",
+ "h1": "Medicaid waivers: care at home instead of a nursing home",
+ "description": "How Medicaid home and community-based services waivers pay for care at home: who qualifies, what they cover, waiting lists, and how to apply in your state.",
+ "eyebrow": "MEDICAID · HCBS WAIVERS · CARE AT HOME · EVERY STATE",
+ "correction_subject": "Medicaid waivers page",
+ "footer_note": "This is general information, not legal advice.",
+ "checked_on": "2026-11-30",
+ "checked_label": "November 30, 2026",
+ "start": "A Medicaid waiver can pay for help at home that Medicaid would otherwise pay for only in a nursing home or other institution. Each state runs its own waivers, so the first call is to your state Medicaid agency.",
+ "start_paths": [
+  {"icon": "benefits", "who": "New to waivers?", "text": "what they are and what they pay for.", "href": "#what"},
+  {"icon": "medical", "who": "Wondering if you qualify?", "text": "the level of care rule and the other Medicaid options.", "href": "#who-qualifies"},
+  {"icon": "clock", "who": "Told there is a waiting list?", "text": "why lists exist and what is changing.", "href": "#waiting-lists"},
+  {"icon": "document", "who": "Ready to apply?", "text": "who to call and what to ask.", "href": "#apply"}
+ ],
+ "sources": {
+  "mcd-1915c": {"title": "Home & Community-Based Services 1915(c)", "publisher": "Centers for Medicare & Medicaid Services, Medicaid.gov", "url": "https://www.medicaid.gov/medicaid/home-community-based-services/home-community-based-services-authorities/home-community-based-services-1915c", "page_date": "no date shown on the page", "checked": "2026-11-30"},
+  "mcd-authorities": {"title": "Home & Community Based Services Authorities", "publisher": "Centers for Medicare & Medicaid Services, Medicaid.gov", "url": "https://www.medicaid.gov/medicaid/home-community-based-services/home-community-based-services-authorities", "page_date": "no date shown on the page", "checked": "2026-11-30"},
+  "mcd-1915i": {"title": "Home & Community Based Services 1915(i)", "publisher": "Centers for Medicare & Medicaid Services, Medicaid.gov", "url": "https://www.medicaid.gov/medicaid/home-community-based-services/home-community-based-services-authorities/home-community-based-services-1915i", "page_date": "no date shown on the page", "checked": "2026-11-30"},
+  "mcd-selfdir": {"title": "Self-Directed Services", "publisher": "Centers for Medicare & Medicaid Services, Medicaid.gov", "url": "https://www.medicaid.gov/medicaid/long-term-services-supports/self-directed-services", "page_date": "no date shown on the page", "checked": "2026-11-30"},
+  "mcd-access": {"title": "Home and Community-Based Services (HCBS) Provisions", "publisher": "Centers for Medicare & Medicaid Services, Medicaid.gov", "url": "https://www.medicaid.gov/medicaid/access-care/home-and-community-based-services-provisions", "page_date": "no date shown on the page", "checked": "2026-11-30"},
+  "mcd-1915c11": {"title": "Fundamentals of the Working Families Tax Cut Legislation: Section 1915(c)(11) Home and Community-Based Services Waiver Authority", "publisher": "Centers for Medicare & Medicaid Services, Medicaid.gov", "url": "https://www.medicaid.gov/home-community-based-services/downloads/1915c-11-fndmntls-train-deck-07202026.pdf", "page_date": "training slides with no date shown; the file name is dated July 20, 2026", "checked": "2026-11-30"},
+  "mcd-waiver-list": {"title": "State Waivers List", "publisher": "Centers for Medicare & Medicaid Services, Medicaid.gov", "url": "https://www.medicaid.gov/medicaid/section-1115-demo/demonstration-and-waiver-list", "page_date": "no date shown on the page", "checked": "2026-11-30"},
+  "mcd-help": {"title": "Where Can People Get Help With Medicaid & CHIP?", "publisher": "Centers for Medicare & Medicaid Services, Medicaid.gov", "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip", "page_date": "no date shown on the page", "checked": "2026-11-30"}
+ },
+ "sections": [
+  {
+   "id": "what",
+   "title": "What a Medicaid waiver is",
+   "icon": "benefits",
+   "lead": "Within broad federal rules, states can set up home and community-based services waivers, so people can get long-term care at home or in the community instead of in an institution.",
+   "lead_src": ["mcd-1915c", "mcd-authorities"],
+   "points": [
+    {"text": "A waiver lets a state set aside some of the Medicaid rules that govern institutional care.", "src": ["mcd-authorities"]},
+    {"text": "Each waiver can be aimed at a particular group, by age or by diagnosis, such as autism, epilepsy, cerebral palsy, traumatic brain injury or HIV/AIDS.", "src": ["mcd-1915c"]},
+    {"text": "Standard services include case management, homemaker, home health aide, personal care, adult day health, day and residential habilitation, and respite care.", "src": ["mcd-1915c"]},
+    {"text": "States can also offer other services that help people move out of an institution, or stay out of one, and live at home or in the community.", "src": ["mcd-1915c"]},
+    {"text": "In self-directed services, you or your representative can recruit, hire, train and supervise your own workers (employer authority), and may decide how the Medicaid money in a budget is spent (budget authority).", "src": ["mcd-selfdir"]}
+   ]
+  },
+  {
+   "id": "who-qualifies",
+   "title": "Who qualifies",
+   "icon": "medical",
+   "lead": "To get services through a 1915(c) waiver, you must need a level of care that would meet your state’s rules for care in an institution, such as a nursing home.",
+   "lead_src": ["mcd-1915c"],
+   "points": [
+    {"text": "You also have to be eligible for Medicaid in your state, and fit the group the waiver serves.", "src": ["mcd-1915c", "mcd-help"]},
+    {"text": "States can also offer home and community-based services through their regular Medicaid plan, called 1915(i). People must meet criteria the state sets based on need, and states can offer it to older or disabled people with specific needs and risk factors.", "src": ["mcd-1915i"]},
+    {"text": "Other Medicaid options for care at home include Community First Choice (1915(k)) and self-directed personal assistance services (1915(j)). Ask your state which ones it has.", "src": ["mcd-authorities"]}
+   ]
+  },
+  {
+   "id": "waiting-lists",
+   "title": "Waiting lists",
+   "icon": "clock",
+   "lead": "Each state chooses the most people a waiver will serve. When a waiver is full, new applicants may wait.",
+   "lead_src": ["mcd-1915c"],
+   "points": [
+    {"text": "Federal rules now require states to report on waiting lists in their waiver programs, and on how quickly certain home and community-based services start.", "src": ["mcd-access"]},
+    {"text": "A new kind of waiver, under Section 1915(c)(11), will not require an institutional level of care. CMS can start approving these waivers on July 1, 2028.", "src": ["mcd-1915c11"]},
+    {"text": "CMS names people with intellectual and developmental disabilities who are on waiting lists, with needs below an institutional level of care, among those the new waivers could serve.", "src": ["mcd-1915c11"]},
+    {"text": "A state using the new waiver must show it will not cause a material increase in the average wait for people who do need an institutional level of care.", "src": ["mcd-1915c11"]}
+   ]
+  },
+  {
+   "id": "apply",
+   "title": "How to apply",
+   "icon": "document",
+   "lead": "You apply through your state Medicaid agency.",
+   "lead_src": ["mcd-help"],
+   "steps_title": "Steps to ask for waiver services",
+   "steps": [
+    {"text": "Find your state Medicaid agency on Medicaid.gov, which lists each state’s contacts and its eligibility and enrollment pages.", "src": ["mcd-help"]},
+    {"text": "Ask which home and community-based services waivers or programs fit your age and disability.", "src": ["mcd-1915c", "mcd-authorities"]},
+    {"text": "Ask for an assessment of the level of care you need.", "src": ["mcd-1915c"]},
+    {"text": "Ask whether the waiver is full and, if it is, how to get on the waiting list.", "src": ["mcd-1915c"]}
+   ],
+   "points": [
+    {"text": "Medicaid.gov’s State Waivers List can be searched and sorted by state, and filtered to 1915(c) waivers, to see what your state has approved.", "src": ["mcd-waiver-list"]}
+   ],
+   "cards": [
+    {"id": "state-medicaid-card", "name": "Find your state Medicaid agency", "org": "Medicaid.gov", "text": "Choose your state for the agency’s contacts and its eligibility and enrollment pages.", "next": "Call and ask which home and community-based services waivers you might qualify for, and whether there is a wait.", "links": [{"label": "Where to get help with Medicaid, by state", "href": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip"}], "src": ["mcd-help"]},
+    {"id": "waiver-list-card", "name": "State Waivers List", "org": "Medicaid.gov", "text": "Every current and past state waiver Medicaid.gov lists, with filters for the 1915(c) authority and approval status.", "next": "Sort by state and filter to 1915(c) to see your state’s home and community-based services waivers.", "links": [{"label": "State Waivers List on Medicaid.gov", "href": "https://www.medicaid.gov/medicaid/section-1115-demo/demonstration-and-waiver-list"}], "src": ["mcd-waiver-list"]}
+   ],
+   "after": "<p class=\"meta\">Your state’s Medicaid agency, aging and disability resource center and free benefits counseling are on <a href=\"states/index.html\">your state’s page</a> and under <a href=\"local-help.html?category=benefits\">benefits and health coverage</a> in the directory. If Medicaid says no, <a href=\"know-your-rights.html#benefit-denials\">Know your rights</a> says who can help you appeal.</p><p>Veterans and their families: our sister guide, the <a href=\"https://guide.vethomeguard.org/\">Veteran Resource Guide</a>, lists VA and state veteran help in every state. Native American, Alaska Native and Indigenous readers: <a href=\"https://ninas-map.com/help.html\">Nina’s Map</a> lists help for Native people with health, housing and legal problems.</p>"
+  }
+ ],
+ "faq": [
+  {"q": "What is a Medicaid waiver?", "a": "A home and community-based services waiver lets a state pay for long-term care at home or in the community, such as personal care, homemaker help, adult day health and respite, for people who would otherwise need care in an institution.", "src": ["mcd-1915c"]},
+  {"q": "Who qualifies for a Medicaid waiver?", "a": "You must be eligible for Medicaid, fit the group the waiver serves, and need a level of care that would meet your state’s rules for care in an institution.", "src": ["mcd-1915c"]},
+  {"q": "Why is there a waiting list for Medicaid waivers?", "a": "Each state chooses the most people a waiver will serve. When it is full, new applicants may wait. Federal rules now require states to report on waiver waiting lists.", "src": ["mcd-1915c", "mcd-access"]},
+  {"q": "Can I hire a family member through a Medicaid waiver?", "a": "In self-directed services you can recruit, hire, train and supervise your own workers. Whether a family member can be paid depends on your state’s program, so ask your state Medicaid agency.", "src": ["mcd-selfdir"]},
+  {"q": "How do I apply for a Medicaid waiver?", "a": "Contact your state Medicaid agency, which Medicaid.gov lists by state. Ask which waivers fit you, ask for a level of care assessment, and ask whether there is a waiting list.", "src": ["mcd-help", "mcd-1915c"]}
+ ],
+ "related": [
+  {"icon": "daily_living", "href": "paid-family-caregiver.html", "label": "Getting paid as a family caregiver", "text": "self-directed care, Structured Family Caregiving and the VA stipend"},
+  {"icon": "ramps_home", "href": "home-modifications.html", "label": "Help paying for home modifications", "text": "including what waivers pay for ramps and bathrooms"},
+  {"icon": "benefits", "href": "able-accounts.html", "label": "ABLE accounts", "text": "save money without losing SSI or Medicaid"},
+  {"icon": "benefits", "href": "social-security-disability.html", "label": "Social Security disability", "text": "if you get SSI, you may also get Medicaid"},
+  {"icon": "benefits", "href": "local-help.html?category=benefits", "label": "Benefits and health coverage in your state", "text": "your state Medicaid agency and free benefits counseling"}
+ ]
+}
