@@ -79,7 +79,8 @@ for p in sorted(glob.glob(str(GUIDE/'data/public/*-county-veterans-offices.json'
         st=o.get('state') or fallback
         if not isinstance(o,dict) or not o.get('county') or not st:continue
         org=o.get('organization') or (o['county']+' County veterans service office')
-        statewide=o['county'].lower().startswith('all ') or o['county'].lower()=='statewide'
+        # a territory's single office is listed under the territory's own name, so it covers the whole territory
+        statewide=o['county'].lower().startswith('all ') or o['county'].lower()=='statewide' or (st,o['county']) in {('AS','American Samoa'),('MP','Northern Mariana Islands'),('PR','Puerto Rico'),('VI','U.S. Virgin Islands')}
         name=org if statewide or o['county'].lower() in org.lower() else org+' ('+o['county']+' County)'
         slugc=re.sub(r'[^a-z0-9]+','-',o['county'].lower()).strip('-')
         add({'id':'vso-'+st.lower()+'-'+slugc,'name':name,'org':org,'state':st,'scope':'statewide' if statewide else 'counties','counties':[] if statewide else [o['county']],'category':'veterans','description':'Free help for veterans and survivors with VA claims and housing-adaptation grants such as SAH, SHA and HISA.','next_step':'Call and ask for help applying for a VA home adaptation grant or equipment benefit.','constraints':[],'phone':o.get('phone'),'phone_note':None,'email':o.get('email'),'web':o.get('website'),'url':o.get('source_url'),'reviewed_on':o.get('reviewed_on'),'record_status':o.get('contact_status'),'origin':'data/public/'+Path(p).name})
@@ -188,6 +189,14 @@ def audience(r):
     if re.search(r'\bals\b|muscular dystrophy|multiple sclerosis|\bms society|parkinson|epilepsy|alzheimer',n): a.add('chronic')
     if re.search(r'\bchild(ren)?\b|\byouth\b|\bkids\b|pediatric|toddler|\bparents?\b|early intervention',n): a.add('children')
     if re.search(r'\baging\b|older (adult|blind|individual|pennsylvan)|\bseniors?\b|\belder(ly|care)?\b|ageline|\bage 55|\b60\+',n): a.add('older')
+    # The record's own description, read only for wording that says who the program serves or what it hands out.
+    # General mentions (a department's name, a list of emergencies) are left alone, so a tag never narrows a program by accident.
+    d=r.get('description') or '';dl=d.lower()
+    if re.search(r'^(ky-cmhc|mi-cmhsp|va-csb|la-lge|nc-lme-mco|pa-mhid)-',i) or re.search(r'community mental health (center|agency|services program)',dl): a.add('mental_health')
+    if re.search(r'(intellectual disabilit\w*|developmental disabilit\w*|injur\w*)( and |/)autism|autism (services|waiver)',dl): a.add('autism')
+    if re.search(r'head or spinal cord injur|serves [^.]*brain injury',dl): a.add('brain_injury')
+    if re.search(r'spinal cord injur|wheelchair|power chair|scooter|rollator|mobility (aids?|devices?|equipment|challenges)|\bamput',dl) or (c=='equipment' and re.search(r'\bwalkers?\b',d)): a.add('mobility')
+    if re.search(r'\bolder (adults?|people|individuals)\b|\bseniors\b|\bsenior\b(?! (center|services))|\belderly\b|\belders\b',dl): a.add('older')
     return sorted(a)
 for r in out.values(): r['audience']=audience(r)
 recs=sorted(out.values(),key=lambda r:(r['state']!='US',r['state'],r['category'],r['name']))

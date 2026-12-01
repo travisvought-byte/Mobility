@@ -2,19 +2,19 @@
  "registry_updated_on": "2026-11-23",
  "us_summary": {
   "places": 56,
-  "listings": 3782,
+  "listings": 3784,
   "evidence": {
    "directory_listed": 732,
    "news_reported": 13,
    "official_search_extract_only": 1517,
-   "official_source_reviewed": 1520
+   "official_source_reviewed": 1522
   },
   "family_gaps": {
    "local-transit": 45,
    "equipment-reuse": 6,
-   "adrc": 5,
    "section-5310": 5,
    "nemt": 5,
+   "adrc": 4,
    "older-blind": 3,
    "cil": 2,
    "parking-placard": 2,
@@ -2422,7 +2422,7 @@
   },
   "GU": {
    "name": "Guam",
-   "listings": 20,
+   "listings": 21,
    "county_listings": 1,
    "by_category": {
     "benefits": 1,
@@ -2431,7 +2431,7 @@
     "equipment": 1,
     "housing": 1,
     "independent_living": 1,
-    "navigation": 3,
+    "navigation": 4,
     "rights_legal": 2,
     "sensory": 3,
     "transportation": 2,
@@ -2448,7 +2448,7 @@
     "at-program": 1,
     "equipment-reuse": 0,
     "ada-center": 1,
-    "adrc": 1,
+    "adrc": 2,
     "talking-book-library": 1,
     "phone-equipment": 1,
     "older-blind": 1,
@@ -2562,7 +2562,7 @@
   },
   "VI": {
    "name": "U.S. Virgin Islands",
-   "listings": 20,
+   "listings": 21,
    "county_listings": 3,
    "by_category": {
     "benefits": 1,
@@ -2571,7 +2571,7 @@
     "equipment": 1,
     "housing": 1,
     "independent_living": 2,
-    "navigation": 2,
+    "navigation": 3,
     "rights_legal": 2,
     "sensory": 3,
     "transportation": 3,
@@ -2588,7 +2588,7 @@
     "at-program": 1,
     "equipment-reuse": 0,
     "ada-center": 1,
-    "adrc": 0,
+    "adrc": 1,
     "talking-book-library": 1,
     "phone-equipment": 1,
     "older-blind": 1,
@@ -2599,12 +2599,11 @@
    },
    "missing": [
     "equipment-reuse",
-    "adrc",
     "section-5310",
     "nemt",
     "local-transit"
    ],
-   "score": 0.72
+   "score": 0.78
   }
  },
  "countries": {
