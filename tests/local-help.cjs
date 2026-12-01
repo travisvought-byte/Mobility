@@ -68,8 +68,11 @@ async function load(query=''){
   for(const st of covered){assert(main.records.some(r=>r.id===st.toLowerCase()+'-medicaid-agency'),st+' Medicaid agency');assert(main.records.some(r=>r.id===st.toLowerCase()+'-aps-report'),st+' abuse reporting line');assert(main.records.some(r=>r.state===st&&r.category==='work_school'),st+' vocational rehabilitation');}
   // Pennsylvania statewide programs are no longer filed under a county called Pennsylvania
   assert(!main.records.some(r=>r.state==='PA'&&r.counties.includes('Pennsylvania')));const pa=await load('?state=PA&county=Allegheny&category=rights_legal');assert(pa.text().includes('Disability Rights Pennsylvania'),'state P&A stays when a county is chosen');
-  const b=await load('?state=TX&audience=blind');assert.equal(b.$('f-aud').value,'blind');const cards=[...b.$('results').querySelectorAll('article.card')];assert(cards.length>=4);for(const c of cards)assert(/For: .*Blind or low vision/.test(c.querySelector('.badge.who').textContent));
-  assert(b.$('status').textContent.includes('Blind or low vision')&&b.$('status').textContent.includes('Any disability'));assert(new URL(b.w.location.href).searchParams.get('audience')==='blind');
+  const b=await load('?state=TX&audience=blind');assert.equal(b.$('f-aud').value,'blind');const anyH=b.$('any-disability');assert(anyH&&/Also for people with any disability \(\d+\)/.test(anyH.textContent),'any-disability programs follow the group');
+  const kids=[...b.$('results').children],cut=kids.indexOf(anyH),cards=kids.slice(0,cut).flatMap(n=>[...n.querySelectorAll('article.card')]),rest=kids.slice(cut).flatMap(n=>[...n.querySelectorAll('article.card')]);
+  assert(cards.length>=4&&rest.length>=4);for(const c of cards)assert(/For: .*Blind or low vision/.test(c.querySelector('.badge.who').textContent));
+  for(const c of rest)assert(!c.querySelector('.badge.who'),'general programs carry no group badge');
+  assert(b.$('status').textContent.includes('Blind or low vision')&&/come first; \d+ for people with any disability follow/.test(b.$('status').textContent));assert(new URL(b.w.location.href).searchParams.get('audience')==='blind');
   assert([...b.$('needs').querySelectorAll('button')].some(x=>x.disabled),'needs with nothing for this group are switched off');
   b.$('f-clear').click();assert.equal(b.$('f-aud').value,'');
   const cr=await load('?state=OH&category=crisis');const names=[...cr.$('results').querySelectorAll('article.card h4')].map(h=>h.textContent);

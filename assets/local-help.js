@@ -39,6 +39,8 @@ function matches(r,s){
   if(s.q){const h=low([r.name,r.org,r.description,r.next_step,(r.counties||[]).join(' ')].join(' '));if(!s.q.split(/\s+/).every(w=>h.includes(w)))return false;}
   return true;
 }
+// With a group chosen, programs made for any disability (no group tag) are listed too, below the group's own
+function general(r,s){return !!s.audience&&!(r.audience||[]).length&&matches(r,{...s,audience:''});}
 const rank=r=>r.scope==='counties'?0:r.scope==='statewide'?1:2;
 const pin=r=>r.sort==null?999:r.sort;
 const LINK_LABEL={official:'Official page',gov:'Government page',directory:'Directory listing',news:'News article',rule:'Rule text',social:'Facebook page',source:'Source page'};
@@ -91,7 +93,7 @@ function prep(k){
 function drawNeeds(s){
   const box=$('needs');box.textContent='';
   for(const [k,label] of NEEDS){
-    const n=all().filter(r=>matches(r,{...s,category:k,q:s.q})).length;
+    const t={...s,category:k,q:s.q},n=all().filter(r=>matches(r,t)||general(r,t)).length;
     const b=el('button',label+(k?' ('+n+')':''),'need');b.type='button';if(ICONS.has(k))b.prepend(needIcon(k));b.setAttribute('aria-pressed',String(s.category===k));
     if(k&&!n&&s.category!==k)b.disabled=true;
     b.addEventListener('click',()=>{$('f-cat').value=k;render();toResults();});box.append(b);
@@ -130,22 +132,27 @@ function drawMap(s){
 }
 function render(){
   const s=sel(),out=$('results');out.textContent='';
-  const found=all().filter(r=>matches(r,s));
+  const found=all().filter(r=>matches(r,s)),also=all().filter(r=>general(r,s));
   const name=STATES[s.state]||s.state,terr=TERRITORIES.has(s.state);
-  const groups={},jump=[];for(const r of found)(groups[r.category]=groups[r.category]||[]).push(r);
-  for(const k of ORDER){const g=groups[k];if(!g)continue;g.sort((a,b)=>pin(a)-pin(b)||rank(a)-rank(b)||direct(b)-direct(a)||a.name.localeCompare(b.name));
-    const head=el('div',null,'cat-head');head.id='cat-'+k;jump.push([k,(cats[k]||k),g.length]);head.append(el('h3',(cats[k]||k)+' ('+g.length+')'),el('p',(GUIDES[k]&&GUIDES[k].blurb)||''));
-    const pr=prep(k);if(pr)head.append(pr);
-    const list=el('div',null,'list');for(const r of g)list.append(card(r,s));out.append(head,list);}
-  const nav=$('jump');nav.textContent='';nav.hidden=jump.length<2;if(jump.length>1){nav.append(el('span','Jump to: '));for(const [k,n,c] of jump){const a=el('a',n+' ('+c+')');a.href='#cat-'+k;nav.append(a);}}
+  const jump=[];
+  const draw=(recs,pre,lvl)=>{const groups={};for(const r of recs)(groups[r.category]=groups[r.category]||[]).push(r);
+    for(const k of ORDER){const g=groups[k];if(!g)continue;g.sort((a,b)=>pin(a)-pin(b)||rank(a)-rank(b)||direct(b)-direct(a)||a.name.localeCompare(b.name));
+      const head=el('div',null,'cat-head');head.id=pre+k;if(!pre.startsWith('any'))jump.push([pre+k,(cats[k]||k),g.length]);head.append(el(lvl,(cats[k]||k)+' ('+g.length+')'),el('p',(GUIDES[k]&&GUIDES[k].blurb)||''));
+      const pr=prep(k);if(pr)head.append(pr);
+      const list=el('div',null,'list');for(const r of g)list.append(card(r,s));out.append(head,list);}};
+  draw(found,'cat-','h3');
+  if(also.length){const h=el('h3','Also for people with any disability ('+also.length+')','any-head');h.id='any-disability';
+    out.append(h,el('p','These programs serve people with any disability, including '+(auds[s.audience]||'this group').toLowerCase()+'.','any-note'));
+    draw(also,'any-cat-','h4');jump.push(['any-disability','Any disability',also.length]);}
+  const nav=$('jump');nav.textContent='';nav.hidden=jump.length<2;if(jump.length>1){nav.append(el('span','Jump to: '));for(const [k,n,c] of jump){const a=el('a',n+' ('+c+')');a.href='#'+k;nav.append(a);}}
   drawNeeds(s);drawMap(s);
   const luul=$('featured-state-wa');if(luul)luul.hidden=s.state!=='WA';
   const who=s.audience&&auds[s.audience]?auds[s.audience]:'';
   let msg;
-  if(!s.state)msg=(found.length?'Showing '+found.length+' national '+(found.length===1?'resource':'resources')+' that work in every state. ':'No national resources match these choices. ')+'Choose your state to add local programs.';
-  else if(found.length)msg='Showing '+found.length+(found.length===1?' program':' programs')+' for '+name+(s.county?', '+s.county+' County':'')+'.'+(s.county?' '+countyNote(found,s):'');
+  if(!s.state)msg=(found.length+also.length?'Showing '+(found.length+also.length)+' national '+(found.length+also.length===1?'resource':'resources')+' that work in every state. ':'No national resources match these choices. ')+'Choose your state to add local programs.';
+  else if(found.length||also.length)msg='Showing '+(found.length+also.length)+(found.length+also.length===1?' program':' programs')+' for '+name+(s.county?', '+s.county+' County':'')+'.'+(s.county?' '+countyNote(found,s):'');
   else msg='No programs match these choices yet for '+name+'. Try All counties, a different type of help or Any disability.';
-  if(who&&found.length)msg+=' These are made for this group: '+who+'. Programs for people with any disability can help too; choose Any disability to see them.';
+  if(who&&(found.length||also.length))msg+=' '+found.length+' made for '+who+' come first; '+also.length+' for people with any disability follow.';
   if(terr&&found.length)msg+=' This list covers the main public agencies for '+name+'; fewer community programs are listed than for the states. The DIAL database under Aging and disability navigation lists more, and national lines are shown too; ask each one whether it serves '+name+'.';
   if(s.state&&!terr&&!s.county&&!s.category&&(!s.audience||s.audience==='veterans')&&vso.some(r=>r.state===s.state))msg+=' Choose a county to also see its veterans service office.';
   if(!mainOk)msg='The directory could not load. Please reload, or browse the plain list of every state.';
