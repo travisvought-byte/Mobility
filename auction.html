@@ -29,8 +29,8 @@
 <h2 id="bid-h">Place a bid</h2>
 <dl class="facts"><dt>Opening bid</dt><dd>$100</dd><dt>Raise by</dt><dd>$10 or more</dd><dt>Bidding closes</dt><dd>Tuesday, December 1, 2026, 11:59 p.m. Eastern</dd><dt>Delivery</dt><dd>Free pickup near Marengo, Ohio, or shipped anywhere in the U.S.</dd></dl>
 <p class="label">CURRENT HIGH BID</p>
-<p class="high" id="high">No bids yet — $100 opens</p>
-<p class="small">Updated by hand as bids come in. Last updated <span id="updated">November 19, 2026</span>.</p>
+<p class="high" id="high">$100 — Guy H.</p>
+<p class="small">Updated by hand as bids come in. Last updated <span id="updated">December 1, 2026, 5:44 p.m. Eastern</span>. Next bid must be $110 or more.</p>
 <p class="countdown" id="countdown" aria-live="polite"></p>
 <form class="bidform" id="bidform" novalidate>
 <label for="b-amt">Your bid (U.S. dollars)</label><input id="b-amt" name="amount" type="number" inputmode="numeric" min="100" step="1" required>
@@ -57,7 +57,7 @@
 </main>
 <script>
 (function(){
-var END=new Date('2026-12-01T23:59:59-05:00'),HIGH=0,OPEN=100,STEP=10;
+var END=new Date('2026-12-01T23:59:59-05:00'),HIGH=100,OPEN=100,STEP=10;
 var cd=document.getElementById('countdown'),form=document.getElementById('bidform'),err=document.getElementById('b-err');
 function tick(){var ms=END-new Date();if(ms<=0){cd.textContent='Bidding has closed. Thank you to everyone who bid.';form.hidden=true;return}
 var d=Math.floor(ms/864e5),h=Math.floor(ms/36e5)%24,m=Math.floor(ms/6e4)%60;cd.textContent='Closes in '+d+' day'+(d===1?'':'s')+', '+h+' hour'+(h===1?'':'s')+' and '+m+' minute'+(m===1?'':'s')+'.';}
