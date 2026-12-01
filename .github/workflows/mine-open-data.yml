@@ -1,0 +1,42 @@
+name: Mine open transit data
+# Quarterly run of scripts/mining/fetch_open_data.py (docs/DATA-PIPELINE.md). It reads the FTA National Transit
+# Database reporter list, places each agency in its county, and stages the agencies as leads in
+# pipeline/batches/<date>-open-data/ with decision "review". Nothing is published: a lead reaches the site only
+# after someone reads the provider's own page and promotes it with scripts/mining/promote.py.
+# The cloud assistant sessions cannot reach data.transportation.gov; GitHub's runners can, so the fetch lives here.
+# The NTD list changes about once a year, so four runs a year are enough; run it by hand any time.
+on:
+  schedule:
+    - cron: '43 10 3 1,4,7,10 *'   # the 3rd of January, April, July and October, about 5:43 a.m. Eastern
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: mine-open-data
+  cancel-in-progress: false
+jobs:
+  mine:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+      - name: Fetch the NTD reporter list and stage leads for review
+        run: python3 scripts/mining/fetch_open_data.py
+      - name: Rebuild the coverage report
+        run: python3 scripts/mining/coverage.py
+      - name: Summarize
+        run: |
+          for f in pipeline/batches/*-open-data/candidates.csv; do
+            [ -f "$f" ] || continue
+            echo "### $f" >> "$GITHUB_STEP_SUMMARY"
+            python3 -c "import csv,sys,collections;print(dict(collections.Counter(r['decision'] for r in csv.DictReader(open(sys.argv[1])))))" "$f" >> "$GITHUB_STEP_SUMMARY"
+          done
+      - name: Commit the staged leads to main when anything changed
+        run: |
+          git add pipeline docs/COVERAGE.md
+          if git diff --cached --quiet; then echo 'Nothing changed.' >> "$GITHUB_STEP_SUMMARY"; exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Open data leads for review $(date -u +%Y-%m-%d) (NTD reporters)"
+          git pull --rebase origin main
+          git push origin HEAD:main
