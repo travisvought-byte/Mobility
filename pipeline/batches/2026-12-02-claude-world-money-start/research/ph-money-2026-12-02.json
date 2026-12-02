@@ -1,0 +1,19 @@
+[
+ {
+  "place": "PH",
+  "family": "world-money",
+  "section": "money",
+  "name": "Disability Benefit",
+  "org": "Social Security System (SSS)",
+  "what": "A cash benefit paid as a monthly pension or a lump sum to an SSS member who becomes permanently disabled, either totally or partially. Pensioners also receive additional benefits such as a P1,000 additional benefit, a P500 supplemental disability allowance, and a 13th month pension.",
+  "how": "A member files a disability claim application with the required documents at any SSS branch within ten years of the disability, or through a representative or branch dropbox where allowed.",
+  "phone": "",
+  "url": "https://www.sss.gov.ph/disability-benefit/",
+  "sources": [
+   "https://www.sss.gov.ph/disability-benefit/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on sss.gov.ph by the Claude mobility job; the name checked against the page text."
+ }
+]

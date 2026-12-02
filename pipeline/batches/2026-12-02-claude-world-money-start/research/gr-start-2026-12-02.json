@@ -1,0 +1,36 @@
+[
+ {
+  "place": "GR",
+  "family": "world-start",
+  "section": "start",
+  "name": "National Confederation of Disabled People (ESAmeA)",
+  "org": "National Confederation of Disabled People (ESAmeA)",
+  "what": "The page lists the central office of the National Confederation of Disabled People in Ilioupoli, Attica, as the place to get more information about the organization. It gives the office address, an email contact and a phone number.",
+  "how": "A person can contact the central office by phone at 2109949837, by email, or at the office at Eleftheriou Venizelou 236, Ilioupoli.",
+  "phone": "2109949837",
+  "url": "https://www.esamea.gr/en/contact",
+  "sources": [
+   "https://www.esamea.gr/en/contact"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on esamea.gr by the Claude mobility job; the name and phone checked against the page text."
+ },
+ {
+  "place": "GR",
+  "family": "world-start",
+  "section": "start",
+  "name": "OPEKA contact page and free call centre",
+  "org": "Organization for Welfare Benefits and Social Solidarity (OPEKA)",
+  "what": "OPEKA is the national welfare benefits and social solidarity organization, and this page gives its contact details. It runs a free telephone centre open 24 hours a day, 7 days a week, and also offers a contact form and in-person service at its Athens office.",
+  "how": "A person can call the free number 1555 from anywhere in Greece, use the contact form on the page, or visit the office at Patision 30, Athens (Monday to Friday, 08:00-14:00).",
+  "phone": "1555",
+  "url": "https://opeka.gov.gr/epikoinonia/",
+  "sources": [
+   "https://opeka.gov.gr/epikoinonia/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on opeka.gov.gr by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

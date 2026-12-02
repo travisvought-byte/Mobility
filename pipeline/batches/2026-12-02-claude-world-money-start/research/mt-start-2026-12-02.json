@@ -1,0 +1,36 @@
+[
+ {
+  "place": "MT",
+  "family": "world-start",
+  "section": "start",
+  "name": "Aġenzija Sapport",
+  "org": "Aġenzija Sapport (national service provider for the disability sector in Malta and Gozo)",
+  "what": "Aġenzija Sapport is the national service provider for the disability sector in Malta and Gozo. It issues the EU Disability Card and Blue Badges and provides personal assistance services, sign language interpretation and day services.",
+  "how": "Call 2256 8000 or freephone 153 and press 5 to request information and/or services, or email sapport@gov.mt.",
+  "phone": "2256 8000",
+  "url": "https://www.crpd.org.mt/resources/faqs/",
+  "sources": [
+   "https://www.crpd.org.mt/resources/faqs/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on crpd.org.mt by the Claude mobility job; the name and phone checked against the page text."
+ },
+ {
+  "place": "MT",
+  "family": "world-start",
+  "section": "start",
+  "name": "Commission for the Rights of Persons with Disability (CRPD)",
+  "org": "Commission for the Rights of Persons with Disability",
+  "what": "CRPD is the national regulatory equality body for disability in Malta and Gozo, which a person can contact about disability-based discrimination, Blue Badge abuse and similar issues.",
+  "how": "Call 2226 7600, email helpdesk@crpd.org.mt, or send an SMS to 7978 8555 (for hearing impaired and Deaf people), or visit the G5 Offices on Psaila Street, Birkirkara.",
+  "phone": "2226 7600",
+  "url": "https://www.crpd.org.mt/contact/",
+  "sources": [
+   "https://www.crpd.org.mt/contact/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on crpd.org.mt by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

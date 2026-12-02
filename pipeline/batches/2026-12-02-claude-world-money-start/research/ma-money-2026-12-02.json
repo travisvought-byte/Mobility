@@ -1,0 +1,19 @@
+[
+ {
+  "place": "MA",
+  "family": "world-money",
+  "section": "money",
+  "name": "Direct Social Assistance (support for families with children with severe disabilities)",
+  "org": "National Agency for Social Support (ANSS)",
+  "what": "Monthly direct social assistance for vulnerable families, with reinforced support for families and widowed mothers without a pension who have children with severe disabilities.",
+  "how": "Families apply for direct social assistance through the portal www.asd.ma, after registering in the National Population Registry and the Unified Social Registry, and can track the application there.",
+  "phone": "",
+  "url": "https://www.anss.gov.ma/en/asd-sociales-directes",
+  "sources": [
+   "https://www.anss.gov.ma/en/asd-sociales-directes"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on anss.gov.ma by the Claude mobility job; the name checked against the page text."
+ }
+]

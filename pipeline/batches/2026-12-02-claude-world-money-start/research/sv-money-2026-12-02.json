@@ -1,0 +1,36 @@
+[
+ {
+  "place": "SV",
+  "family": "world-money",
+  "section": "money",
+  "name": "Processing of disability pension for common risk",
+  "org": "Salvadoran Social Security Institute (ISSS), Pensions Unit",
+  "what": "A cash benefit for members of the Public Pension System who suffer a permanent loss of capacity to work because of illness, a common accident, or weakened physical or intellectual strength. The person must first be declared disabled by the CCI, with total disability set at 66.66% loss of work capacity and partial disability at 50% to 66.65%.",
+  "how": "The page says to request the service at the Pensions Unit, 3ra. Calle Poniente # 4048 between 77ª and 79ª Avenida Norte, Colonia Escalón, San Salvador, from 8:00 a.m. to 4:00 p.m., or to call 2202-4777.",
+  "phone": "2202-4777",
+  "url": "https://www.isss.gob.sv/servicios/tramite-de-pension-por-invalidez-por-riesgo-comun/",
+  "sources": [
+   "https://www.isss.gob.sv/servicios/tramite-de-pension-por-invalidez-por-riesgo-comun/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on isss.gob.sv by the Claude mobility job; the name and phone checked against the page text."
+ },
+ {
+  "place": "SV",
+  "family": "world-money",
+  "section": "money",
+  "name": "Processing of disability pension for occupational risk",
+  "org": "Salvadoran Social Security Institute (ISSS)",
+  "what": "A monthly cash benefit for insured people whose work accident or permanent injury prevents them from doing their work normally.",
+  "how": "The page says to request it at the ISSS Central Administrative Office in San Salvador (phones 2591-3260/3261, email given on the page) or at the listed administrative agencies and offices.",
+  "phone": "2591-3260",
+  "url": "https://www.isss.gob.sv/servicios/tramite-de-pension-por-invalidez-por-riesgo-profesional/",
+  "sources": [
+   "https://www.isss.gob.sv/servicios/tramite-de-pension-por-invalidez-por-riesgo-profesional/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on isss.gob.sv by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

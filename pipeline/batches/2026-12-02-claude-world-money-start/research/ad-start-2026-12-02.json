@@ -1,0 +1,19 @@
+[
+ {
+  "place": "AD",
+  "family": "world-start",
+  "section": "start",
+  "name": "National Assessment Commission (CONAVA)",
+  "org": "Government of Andorra, Ministry of Social Affairs and Public Service",
+  "what": "CONAVA is the national technical public body that assesses people who may have a disability and decides their access to programmes, services and benefits for people with disabilities. A person who is assessed with a degree of impairment of 33% or more obtains the status of a person with disability.",
+  "how": "A person applies through the Government's Servei de Tràmits (Government Procedures Service) with the corresponding request, and the page gives the Ministry's phone number.",
+  "phone": "874 800",
+  "url": "https://www.govern.ad/ca/tematiques/familia-collectius-i-assumptes-socials/collectius/persones-amb-discapacitat",
+  "sources": [
+   "https://www.govern.ad/ca/tematiques/familia-collectius-i-assumptes-socials/collectius/persones-amb-discapacitat"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on govern.ad by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

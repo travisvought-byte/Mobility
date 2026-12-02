@@ -1,0 +1,11 @@
+[
+ {
+  "skipped": [
+   {
+    "place": "BY",
+    "section": "start",
+    "why": "did not load (TimeoutError)"
+   }
+  ]
+ }
+]

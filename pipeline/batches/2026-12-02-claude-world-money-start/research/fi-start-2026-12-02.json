@@ -1,0 +1,19 @@
+[
+ {
+  "place": "FI",
+  "family": "world-start",
+  "section": "start",
+  "name": "Kela phone service in English (disability matters)",
+  "org": "Kela (Finnish Social Insurance Institution)",
+  "what": "Kela can be called in English, Monday to Friday 9.00 to 16.00, to handle Kela-related matters. Matters concerning disability, the Kela card, rehabilitation, sickness and pensioners are handled through the number 020 635 3500.",
+  "how": "Call 020 635 3500 for disability-related matters (calls in English are taken Monday to Friday 9.00 to 16.00), or write to Kela, PL 10, 00056 KELA.",
+  "phone": "020 635 3500",
+  "url": "https://www.kela.fi/documents/d/guest/pocket-guide-call-kela",
+  "sources": [
+   "https://www.kela.fi/documents/d/guest/pocket-guide-call-kela"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on kela.fi by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

@@ -1,0 +1,19 @@
+[
+ {
+  "place": "HU",
+  "family": "world-start",
+  "section": "start",
+  "name": "Ministry of Interior Customer Service Department (information on benefits and services for disabled people)",
+  "org": "Ministry of Interior",
+  "what": "The department publishes a guide to the benefits and services linked to disability and impaired health, including allowances, social services and travel and parking concessions. It serves as the contact point for the information in this guide.",
+  "how": "The page gives a phone number, an email address, a street address in Budapest and a postal address for reaching the Customer Service Department.",
+  "phone": "+36-1-441-1769",
+  "url": "https://cdn.kormany.hu/uploads/document/6/64/64e/64ea233aad7f3dffd53222a792013c2a019e9885.pdf",
+  "sources": [
+   "https://cdn.kormany.hu/uploads/document/6/64/64e/64ea233aad7f3dffd53222a792013c2a019e9885.pdf"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on cdn.kormany.hu by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

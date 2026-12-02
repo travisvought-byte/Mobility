@@ -1,0 +1,36 @@
+[
+ {
+  "place": "RS",
+  "family": "world-start",
+  "section": "start",
+  "name": "National Organization of Persons with Disabilities of Serbia (NOOIS)",
+  "org": "National Organization of Persons with Disabilities of Serbia",
+  "what": "NOOIS is the umbrella organization of the disability movement in Serbia, representing the interests and needs of over 800,000 persons with disabilities and their legal representatives. Its activities include a telephone centre giving psychological first aid, information and psychosocial support to persons with disabilities.",
+  "how": "A person can call NOOIS on +381 11 24 14 328, email nacionalnaorg@mts.rs, or visit its office at Mutapova 12, 11000 Belgrade.",
+  "phone": "",
+  "url": "https://www.noois.rs",
+  "sources": [
+   "https://www.noois.rs"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on noois.rs by the Claude mobility job; the name checked against the page text."
+ },
+ {
+  "place": "RS",
+  "family": "world-start",
+  "section": "start",
+  "name": "Sector for the Protection of Persons with Disabilities, Ministry of Labour, Employment, Veteran and Social Affairs",
+  "org": "Ministry of Labour, Employment, Veteran and Social Affairs",
+  "what": "The Sector works to protect and improve the position of persons with disabilities through cooperation with disability organizations and directly with persons with disabilities. The Ministry's guide to the rights of persons with disabilities sets out their rights and how to exercise them across social protection, health, education, employment, pension and disability insurance and other systems.",
+  "how": "The Informator on the Ministry's work lists the Sector's phone 011/2642-063 and email osobesainvaliditetom@minrzs.gov.rs.",
+  "phone": "",
+  "url": "https://www.minrzs.gov.rs/sites/default/files/2021-02/Vodic%20kroz%20prava%20osoba%20sa%20invaliditetom.pdf",
+  "sources": [
+   "https://www.minrzs.gov.rs/sites/default/files/2021-02/Vodic%20kroz%20prava%20osoba%20sa%20invaliditetom.pdf"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on minrzs.gov.rs by the Claude mobility job; the name checked against the page text."
+ }
+]

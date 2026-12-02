@@ -1,0 +1,19 @@
+[
+ {
+  "place": "ME",
+  "family": "world-money",
+  "section": "money",
+  "name": "Personal disability allowance (request form)",
+  "org": "Public Institution Centres for Social Work (Montenegro)",
+  "what": "The page lists downloadable request forms (PDF and Word) for claiming the right to a personal disability allowance, alongside a form for a care and assistance supplement. It gives no details on amounts or eligibility.",
+  "how": "The page offers the request form for download and lists the regional Centres for Social Work (e.g. Podgorica, Zeta and Tuzi; Bar and Ulcinj; Nikšić, Šavnik and Plužine) and an e-Socijala link, but it states no phone, email or specific application procedure.",
+  "phone": "",
+  "url": "https://csrcg.me/propisi/obrasci-zahtjeva",
+  "sources": [
+   "https://csrcg.me/propisi/obrasci-zahtjeva"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on csrcg.me by the Claude mobility job; the name checked against the page text."
+ }
+]

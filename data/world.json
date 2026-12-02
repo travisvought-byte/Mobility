@@ -215,6 +215,34 @@
       "https://halton.cioc.ca/record/IMP0143?PrintMd=on"
      ],
      "reviewed_on": "2026-11-19"
+    },
+    {
+     "id": "ca-world-start-service-canada",
+     "section": "start",
+     "name": "Canada Disability Benefit general inquiries line (Service Canada)",
+     "org": "Service Canada",
+     "what": "Service Canada representatives answer general questions about the Canada Disability Benefit and how it works, by phone, TTY, video relay service, callback request or in person at Service Canada offices.",
+     "how": "Call 1-833-486-3007 (8:30 to 16:30 local time, Monday to Friday), use the TTY line, request a callback online, or visit a Service Canada office.",
+     "phone": "1-833-486-3007",
+     "dial": "18334863007",
+     "url": "https://www.canada.ca/fr/services/prestations/handicap/prestation-canadienne-personnes-situation-handicap/contact.html",
+     "sources": [
+      "https://www.canada.ca/fr/services/prestations/handicap/prestation-canadienne-personnes-situation-handicap/contact.html"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "ca-world-start-disability-benefit-navigation",
+     "section": "start",
+     "name": "Disability Benefit Navigation program",
+     "org": "Employment and Social Development Canada (ESDC)",
+     "what": "The program funds not-for-profit organizations that give accessible, one-to-one help with disability benefits such as the Disability Tax Credit and the Canada Disability Benefit, for persons with disabilities and their families and caregivers.",
+     "how": "Contact any of the listed national organizations from any province or territory, for example Inclusion Canada by phone at 1-855-661-9611 (listed on the page as toll-free).",
+     "url": "https://www.canada.ca/en/employment-social-development/programs/social-development-partnerships/disabilities/organizations-benefits.html",
+     "sources": [
+      "https://www.canada.ca/en/employment-social-development/programs/social-development-partnerships/disabilities/organizations-benefits.html"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -597,6 +625,19 @@
       "https://chr-observatories.uwazi.io/page/bm6wdiujhw9"
      ],
      "reviewed_on": "2026-11-20"
+    },
+    {
+     "id": "ph-world-money-disability-benefit",
+     "section": "money",
+     "name": "Disability Benefit",
+     "org": "Social Security System (SSS)",
+     "what": "A cash benefit paid as a monthly pension or a lump sum to an SSS member who becomes permanently disabled, either totally or partially. Pensioners also receive additional benefits such as a P1,000 additional benefit, a P500 supplemental disability allowance, and a 13th month pension.",
+     "how": "A member files a disability claim application with the required documents at any SSS branch within ten years of the disability, or through a representative or branch dropbox where allowed.",
+     "url": "https://www.sss.gov.ph/disability-benefit/",
+     "sources": [
+      "https://www.sss.gov.ph/disability-benefit/"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -680,6 +721,21 @@
       "https://sahrc.org.za/index.php/focus-areas/disability-older-persons/disability"
      ],
      "reviewed_on": "2026-11-19"
+    },
+    {
+     "id": "za-world-start-department-of-women-youth-and",
+     "section": "start",
+     "name": "Department of Women, Youth and Persons with Disabilities",
+     "org": "Department of Women, Youth and Persons with Disabilities",
+     "what": "The national department leads on the empowerment and participation of women, youth and persons with disabilities through mainstreaming, advocacy, monitoring and evaluation. The page also lists an SMS help line for persons with disabilities.",
+     "how": "Call the switchboard on 012 359 0000 (Mon-Fri 8.00 am-16.30 pm), email media@dwypd.gov.za, or visit the head office at 268 Lillian Ngoyi Street, Fedsure Building, 1st Floor, Pretoria.",
+     "phone": "012 359 0000",
+     "dial": "0123590000",
+     "url": "https://dwypd.gov.za/contact-us/",
+     "sources": [
+      "https://dwypd.gov.za/contact-us/"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -880,6 +936,19 @@
       "https://jamaica-gleaner.com/article/news/20260909/disabilities-act-yet-break-down-barriers-few-successes-recorded-tribunal"
      ],
      "reviewed_on": "2026-11-20"
+    },
+    {
+     "id": "jm-world-money-ministry-of-labour-and-social",
+     "section": "money",
+     "name": "Programme of Advancement Through Health and Education (PATH)",
+     "org": "Ministry of Labour and Social Security",
+     "what": "A cash grant programme for vulnerable households, with a benefit category for family members certified by a doctor or the Jamaica Council for Persons with Disabilities as having a permanent disability. Payments are made in six bi-monthly cycles each year by cheque, NCB Keycard Cash, or electronic transfer.",
+     "how": "Applicants visit the Ministry of Labour and Social Security's office in their parish of residence to apply, and the process may also be done at designated centres, communities or within the homes of persons with disabilities.",
+     "url": "https://mlss.gov.jm/departments/path/",
+     "sources": [
+      "https://mlss.gov.jm/departments/path/"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -1608,6 +1677,19 @@
       "https://www.ncpd.go.ug/jobs-careers"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "ug-world-start-national-council-for-persons-w",
+     "section": "start",
+     "name": "National Council for Persons With Disabilities (NCPD)",
+     "org": "National Council for Persons With Disabilities",
+     "what": "A national public body that monitors how well government, civil society and the private sector include persons with disabilities, and promotes their rights through coordination and advocacy. It also establishes programmes for support, counseling and other assistance to persons with disabilities and their parents, guardians and caregivers.",
+     "how": "The page gives a contact form to send a message, a phone number, an email address and an office address at Plot 119, Block 232 Kireka Namugongo Road, Kampala.",
+     "url": "https://www.ncpd.go.ug/index.php/contact-us",
+     "sources": [
+      "https://www.ncpd.go.ug/index.php/contact-us"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -1830,6 +1912,19 @@
      "org": "Department of Disability Affairs, Ministry of Public Service, Labour and Social Welfare",
      "what": "Provides financial capital to persons with disabilities below the poverty line who want to start businesses. Loans and special grants are available for individuals or groups of 5 to 10 persons with disabilities.",
      "how": "Services can be accessed by applying through the Department of Social Welfare district offices spread throughout the country, with a birth certificate, national identity card and proof of disability from a government hospital.",
+     "url": "https://mpslsw.gov.zw/?page_id=4460",
+     "sources": [
+      "https://mpslsw.gov.zw/?page_id=4460"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "zw-world-money-ministry-of-public-service-lab",
+     "section": "money",
+     "name": "Disability Affairs Department social protection programmes for persons with disabilities",
+     "org": "Ministry of Public Service, Labour and Social Welfare, Department of Disability Affairs",
+     "what": "The Department implements national social protection programmes for persons with disabilities, including medical assistance (AMTO vouchers), vocational training support, a disability empowerment loan and grant facility, school fees support under BEAM, and purchase of assistive technologies such as wheelchairs and crutches.",
+     "how": "Apply through the Department of Social Welfare district offices spread throughout the country, bringing a birth certificate, national identity card and proof of disability from a government hospital; parents or guardians can apply for children.",
      "url": "https://mpslsw.gov.zw/?page_id=4460",
      "sources": [
       "https://mpslsw.gov.zw/?page_id=4460"
@@ -2064,6 +2159,21 @@
       "https://www.labour.gov.tt/employment/nes"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "tt-world-start-disability-affairs-unit",
+     "section": "start",
+     "name": "Disability Affairs Unit",
+     "org": "Ministry of Social Development and Family Services",
+     "what": "The Unit is a resource and referral center on disability matters. It provides technical support and referral for persons with disabilities, their families and others, advocates for their rights, and collects and shares information on disability.",
+     "how": "A person can phone 623-2608 Ext 1153 or 1155-1158, email disabilityaffairs@social.gov.tt, or visit the Nahous Building, 45A-C St. Vincent Street.",
+     "phone": "623-2608",
+     "dial": "6232608",
+     "url": "https://www.social.gov.tt/disability-affairs-unit/",
+     "sources": [
+      "https://www.social.gov.tt/disability-affairs-unit/"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -2121,6 +2231,19 @@
       "https://barbadosdisabled.org.bb/?p=8558"
      ],
      "reviewed_on": "2026-11-21"
+    },
+    {
+     "id": "bb-world-money-invalidity-benefit",
+     "section": "money",
+     "name": "Invalidity Benefit",
+     "org": "National Insurance and Social Security Service (NISSS), Barbados",
+     "what": "The page lists Invalidity Benefit (or Grant) among the benefits paid under the Barbados National Insurance Scheme, which covers working people who are self-employed or employed under a contract of service. Benefits are paid by cheque, bank lodgement or banker's draft.",
+     "how": "A person can claim at the National Insurance Office, Frank Walcott Building, Culloden Road, St. Michael, whose Customer Service section is on the ground floor, or phone the NIS at 431-7400 or 467-4647.",
+     "url": "https://www.nis.gov.bb/wp-content/uploads/2023/05/A-Guide-to-Benefits-2023.pdf",
+     "sources": [
+      "https://www.nis.gov.bb/wp-content/uploads/2023/05/A-Guide-to-Benefits-2023.pdf"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -2314,6 +2437,19 @@
      "url": "https://www.arbeitsagentur.de/menschen-mit-behinderungen/persoenliche-beratung",
      "sources": [
       "https://www.arbeitsagentur.de/menschen-mit-behinderungen/persoenliche-beratung"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "de-world-money-german-pension-insurance-deuts",
+     "section": "money",
+     "name": "Pension application (including reduced earning capacity pension)",
+     "org": "German Pension Insurance (Deutsche Rentenversicherung)",
+     "what": "The page explains how to apply for pensions from the statutory pension insurance, including a reduced earning capacity pension (Erwerbsminderungsrente), which is only paid on application. It lists the documents needed, such as a list of health impairments and details of treating doctors, and notes that severely disabled people should submit their disability card and assessment notice for old-age pensions.",
+     "how": "A person can apply online from their computer, or fill in the forms themselves and hand them in or mail them, or get help and have applications accepted at the pension insurance's information and advice offices, insurance advisers, insurance offices and municipal administrations.",
+     "url": "https://www.deutsche-rentenversicherung.de/DRV/DE/Rente/Kurz-vor-der-Rente/Wie-beantrage-ich-meine-Rente/Wie-beantrage-ich-meine-Rente_detailseite?nn=6a097dc7ca84ce5471c18e0e",
+     "sources": [
+      "https://www.deutsche-rentenversicherung.de/DRV/DE/Rente/Kurz-vor-der-Rente/Wie-beantrage-ich-meine-Rente/Wie-beantrage-ich-meine-Rente_detailseite?nn=6a097dc7ca84ce5471c18e0e"
      ],
      "reviewed_on": "2026-12-02"
     }
@@ -2793,6 +2929,19 @@
       "https://samorzad.gov.pl/web/powiat-hajnowski/skorzystaj-z-infolinii-obywatelskiej-rzecznika-praw-obywatelskich"
      ],
      "reviewed_on": "2026-11-21"
+    },
+    {
+     "id": "pl-world-money-disability-pension-for-incapac",
+     "section": "money",
+     "name": "Disability pension for incapacity for work",
+     "org": "Social Insurance Institution (ZUS)",
+     "what": "Pays a disability pension to people certified by a ZUS doctor as completely or partially unable to work who meet the insurance period requirements. Depending on the decision it may be a permanent pension, a pension for a definite period, or a training benefit if you need to change profession.",
+     "how": "Submit the application (form ERN) and supporting documents at the ZUS branch for your place of residence, by post, or online through the ZUS Electronic Services Platform (PUE ZUS).",
+     "url": "https://www.gov.pl/web/your-europe/get-a-disability-pension-for-incapacity-for-work",
+     "sources": [
+      "https://www.gov.pl/web/your-europe/get-a-disability-pension-for-incapacity-for-work"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -2875,6 +3024,21 @@
       "https://www.gov.br/mdh/pt-br/servicos/denunciar-violacao-de-direitos-humanos-disque-100"
      ],
      "reviewed_on": "2026-11-21"
+    },
+    {
+     "id": "br-world-start-human-rights-hotline-dial-100",
+     "section": "start",
+     "name": "Human Rights Hotline - Dial 100",
+     "org": "Ministry of Human Rights and Citizenship",
+     "what": "A public-utility service that receives, analyzes and forwards reports of human rights violations, including those against people with disabilities, and shares information on rights and protection services. It runs every day, 24 hours, and anyone can report a violation they suffer or know about.",
+     "how": "Dial 100 free of charge from any landline or mobile phone anywhere in Brazil, or use the website chat with Libras video calls, WhatsApp, Telegram, or the email ouvidoria@mdh.gov.br.",
+     "phone": "100",
+     "dial": "100",
+     "url": "https://www.gov.br/pt-br/servicos/denunciar-violacao-de-direitos-humanos",
+     "sources": [
+      "https://www.gov.br/pt-br/servicos/denunciar-violacao-de-direitos-humanos"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -3017,6 +3181,21 @@
       "https://www.defensoria.gov.co/documents/20123/1259129/Protocolo+de+Servicios+de+la+Defensoria+del+Pueblo.pdf"
      ],
      "reviewed_on": "2026-11-21"
+    },
+    {
+     "id": "co-world-money-colpensiones-colombian-public",
+     "section": "money",
+     "name": "Disability and invalidity pension procedures (incapacity subsidy, disability rating, invalidity status review)",
+     "org": "Colpensiones (Colombian public pension administrator)",
+     "what": "Colpensiones recognizes the incapacity subsidy for temporary incapacities of common origin between days 181 and 540. It also issues disability (loss of work capacity) ratings for common illness or accident, reviews invalidity status, and handles objections sent to the invalidity rating boards. These procedures are free and need no lawyer.",
+     "how": "Log in or register on the Portal de Trámites (Procedures Portal) and file the request there, ask at a Colpensiones Service Point (PAC), or call the free national line 018000 41 09 09.",
+     "phone": "018000 41 09 09",
+     "dial": "018000410909",
+     "url": "https://www.colpensiones.gov.co/PubEspeciales2/repositorio/20210813_volante_PensionInvalidez.pdf",
+     "sources": [
+      "https://www.colpensiones.gov.co/PubEspeciales2/repositorio/20210813_volante_PensionInvalidez.pdf"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -3083,6 +3262,21 @@
      "url": "https://sence.gob.cl/personas/discapacidad",
      "sources": [
       "https://sence.gob.cl/personas/discapacidad"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "cl-world-money-basic-solidarity-disability-pe",
+     "section": "money",
+     "name": "Basic Solidarity Disability Pension (PBSI)",
+     "org": "Social Security Institute (IPS)",
+     "what": "A monthly payment of $250.275 for people aged 18 to 64 who cannot work because of physical or mental conditions and have no right to a pension in any pension system, among other requirements. It is paid until the last day of the month in which the person turns 65.",
+     "how": "Apply through a ChileAtiende video-attention session, on the ChileAtiende website with your ClaveÚnica, or at a ChileAtiende branch office, or call the ChileAtiende call center at 101.",
+     "phone": "101",
+     "dial": "101",
+     "url": "https://www.chileatiende.gob.cl/fichas/5178-pension-basica-solidaria-de-invalidez-pbsi",
+     "sources": [
+      "https://www.chileatiende.gob.cl/fichas/5178-pension-basica-solidaria-de-invalidez-pbsi"
      ],
      "reviewed_on": "2026-12-02"
     }
@@ -3345,6 +3539,21 @@
       "https://www.vdab.be/orienteren/werken-beperking-gezondheidsprobleem/geen-job"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "be-world-start-federal-public-service-social",
+     "section": "start",
+     "name": "Directorate-General for Persons with Disabilities (My Handicap and contact service)",
+     "org": "Federal Public Service Social Security",
+     "what": "The federal disability directorate lets people submit a disability allowance application, view their file and report changes through the My Handicap platform, and answers questions about procedures and personal files.",
+     "how": "People can use the online contact form or the My Handicap platform, call 02/202 02 02, or go to their municipality, CPAS, health insurance fund, a disability recognition centre or a social worker's office hours.",
+     "phone": "02/202 02 02",
+     "dial": "022020202",
+     "url": "https://handicap.belgium.be/fr/contact",
+     "sources": [
+      "https://handicap.belgium.be/fr/contact"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -3448,6 +3657,19 @@
       "https://arbetsformedlingen.se/other-languages/english-engelska/additional-support/support-a-z/support-person-sius"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "se-world-start-swedish-agency-for-participati",
+     "section": "start",
+     "name": "Swedish Agency for Participation",
+     "org": "Swedish Agency for Participation (MFD)",
+     "what": "A national expert agency that promotes disability policy work, develops and spreads information about obstacles to participation, and supports public-sector bodies. It also collects the experiences of people who face obstacles in society.",
+     "how": "People can contact the agency by email at info@mfd.se or by calling its switchboard, or write or visit at Rosterigränd 12, Stockholm.",
+     "url": "https://www.mfd.se/other-languages/",
+     "sources": [
+      "https://www.mfd.se/other-languages/"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -3547,6 +3769,34 @@
       "https://www.nav.no/komme-i-jobb"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "no-world-start-norwegian-labour-and-welfare-a",
+     "section": "start",
+     "name": "Nav assistive technology and accommodation (Nav hjelpemidler og tilrettelegging)",
+     "org": "Norwegian Labour and Welfare Administration (Nav)",
+     "what": "Gives information on who can get assistive aids, how to apply, and accommodation at work, in education, in kindergarten and school, and at home. People with reduced functional ability can ask questions through chat, written messages or phone.",
+     "how": "Call 55 55 11 11 on weekdays 9-11.15 and 12.15-14.30, use the chatbot, or send a written question through nav.no.",
+     "phone": "55 55 11 11",
+     "dial": "55551111",
+     "url": "https://www.nav.no/hjelpemidler",
+     "sources": [
+      "https://www.nav.no/hjelpemidler"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "no-world-start-norwegian-labour-and-welfare-a-2",
+     "section": "start",
+     "name": "Nav assistive technology centre (Nav hjelpemiddelsentral)",
+     "org": "Norwegian Labour and Welfare Administration (Nav)",
+     "what": "People with permanently reduced functional ability can borrow assistive aids and get advice on accommodation at work, kindergarten, school and daily life. It also offers guide dogs, reading and secretary help, interpreting and support for cars.",
+     "how": "You apply to Nav, can get help from the assistive technology centre in your region to fill in the application, and can log in at nav.no to check your case.",
+     "url": "https://www.nav.no/om-hjelpemidler",
+     "sources": [
+      "https://www.nav.no/om-hjelpemidler"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -3642,6 +3892,21 @@
      "url": "https://www.borger.dk/handicap/uddannelse--job-og-handicap/fortrinsadgang-til-job-hvis-du-har-handicap",
      "sources": [
       "https://www.borger.dk/handicap/uddannelse--job-og-handicap/fortrinsadgang-til-job-hvis-du-har-handicap"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "dk-world-start-viso-counselling-for-citizens",
+     "section": "start",
+     "name": "VISO counselling for citizens",
+     "org": "Social- og Boligstyrelsen (Danish Agency for Social Services and Housing), VISO",
+     "what": "Citizens can seek counselling from VISO on social issues, for example how to handle everyday life with a disability, about their own situation or as a close relative of a child or adult. The counselling consists of at most three meetings, online or at the person's home, and ends with a report of recommendations for what the person can do themselves.",
+     "how": "A person can call VISO on 72 42 40 00 on Monday, Tuesday, Thursday or Friday 9-11.30 for a non-binding conversation, and request a counselling course through the digital inquiry form.",
+     "phone": "72 42 40 00",
+     "dial": "72424000",
+     "url": "https://www.sbst.dk/viso/om-visos-raadgivning/raadgivning-til-borgere",
+     "sources": [
+      "https://www.sbst.dk/viso/om-visos-raadgivning/raadgivning-til-borgere"
      ],
      "reviewed_on": "2026-12-02"
     }
@@ -3880,6 +4145,32 @@
      "url": "https://www.jeed.go.jp/english/disability/promotion.html",
      "sources": [
       "https://www.jeed.go.jp/english/disability/promotion.html"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "jp-world-money-japan-pension-service",
+     "section": "money",
+     "name": "Disability Employees' Pension / Disability Allowance",
+     "org": "Japan Pension Service",
+     "what": "Pays a Disability Employees' Pension (Grades 1 to 3) in addition to the Disability Basic Pension for people whose first medical examination was while covered by Employees' Pension Insurance. It also pays a lump-sum Disability Allowance to people who recovered within five years but still have a disability lighter than Grade 3.",
+     "how": "File the 'Application for Pension: Disability Benefits under National Pension / Employees' Pension Insurance' at your nearest JPS branch office or pension consultation center.",
+     "url": "https://www.nenkin.go.jp/international/english/japanese-system/benefit/disability_employee.html",
+     "sources": [
+      "https://www.nenkin.go.jp/international/english/japanese-system/benefit/disability_employee.html"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "jp-world-money-disability-basic-pension",
+     "section": "money",
+     "name": "Disability Basic Pension",
+     "org": "Japan Pension Service",
+     "what": "Pays an annual pension to people with a Grade 1 or Grade 2 disability who meet the coverage and contribution requirements, with additional amounts for eligible dependent children.",
+     "how": "File the 'Application for Pension: Disability Basic Pension under National Pension' at the municipal office of your place of residence, or at the nearest JPS branch office or pension consultation center if your first medical examination fell in the Category III insured period.",
+     "url": "https://www.nenkin.go.jp/international/english/japanese-system/benefit/disability_basic.html",
+     "sources": [
+      "https://www.nenkin.go.jp/international/english/japanese-system/benefit/disability_basic.html"
      ],
      "reviewed_on": "2026-12-02"
     }
@@ -4228,6 +4519,19 @@
       "https://www.mtss.go.cr/prensa/comunicados/2016/abril/Empleate-ofrece-oportunidades-capacitacion-tecnica-ocupacional.html"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "cr-world-money-costa-rican-social-security-fu",
+     "section": "money",
+     "name": "Non-Contributory Pension Scheme (disability pension under Law 7125 as reformed by Law 8769)",
+     "org": "Costa Rican Social Security Fund (CCSS)",
+     "what": "A pension application for people with conditions such as profound cerebral palsy, autism, myelomeningocele or similar conditions. The page says the person must be in poverty status in SINIRUBE and that the process is free.",
+     "how": "Submit the completed application form with the required documents to the responsible administrative unit or digitally, including by email to RNC-Servicios@ccss.sa.cr.",
+     "url": "https://pensiones.ccss.sa.cr/wappivm/(S(1penlzfrc11202w5wx4wuhsx))/Public/Formularios/RNC/Solicitud%20de%20Pension%20Ley%208769.pdf",
+     "sources": [
+      "https://pensiones.ccss.sa.cr/wappivm/(S(1penlzfrc11202w5wx4wuhsx))/Public/Formularios/RNC/Solicitud%20de%20Pension%20Ley%208769.pdf"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -4314,6 +4618,21 @@
       "https://tyomarkkinatori.fi/lisatietoa-palveluista/todistus-osatyokykyiselle-tyonhakijalle"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "fi-world-start-kela-finnish-social-insurance",
+     "section": "start",
+     "name": "Kela phone service in English (disability matters)",
+     "org": "Kela (Finnish Social Insurance Institution)",
+     "what": "Kela can be called in English, Monday to Friday 9.00 to 16.00, to handle Kela-related matters. Matters concerning disability, the Kela card, rehabilitation, sickness and pensioners are handled through the number 020 635 3500.",
+     "how": "Call 020 635 3500 for disability-related matters (calls in English are taken Monday to Friday 9.00 to 16.00), or write to Kela, PL 10, 00056 KELA.",
+     "phone": "020 635 3500",
+     "dial": "0206353500",
+     "url": "https://www.kela.fi/documents/d/guest/pocket-guide-call-kela",
+     "sources": [
+      "https://www.kela.fi/documents/d/guest/pocket-guide-call-kela"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -4371,6 +4690,36 @@
       "https://mitos.gov.gr/index.php/%CE%94%CE%94:%CE%A7%CE%BF%CF%81%CE%AE%CE%B3%CE%B7%CF%83%CE%B7_%CE%B5%CF%80%CE%B9%CE%B4%CF%8C%CE%BC%CE%B1%CF%84%CE%BF%CF%82_%CE%BA%CE%AF%CE%BD%CE%B7%CF%83%CE%B7%CF%82_%CF%83%CE%B5_%CF%80%CE%B1%CF%81%CE%B1%CF%80%CE%BB%CE%B7%CE%B3%CE%B9%CE%BA%CE%BF%CF%8D%CF%82%2C_%CF%84%CE%B5%CF%84%CF%81%CE%B1%CF%80%CE%BB%CE%B7%CE%B3%CE%B9%CE%BA%CE%BF%CF%8D%CF%82_%CE%BA%CE%B1%CE%B9_%CE%B1%CE%BA%CF%81%CF%89%CF%84%CE%B7%CF%81%CE%B9%CE%B1%CF%83%CE%BC%CE%AD%CE%BD%CE%BF%CF%85%CF%82"
      ],
      "reviewed_on": "2026-11-21"
+    },
+    {
+     "id": "gr-world-start-national-confederation-of-disa",
+     "section": "start",
+     "name": "National Confederation of Disabled People (ESAmeA)",
+     "org": "National Confederation of Disabled People (ESAmeA)",
+     "what": "The page lists the central office of the National Confederation of Disabled People in Ilioupoli, Attica, as the place to get more information about the organization. It gives the office address, an email contact and a phone number.",
+     "how": "A person can contact the central office by phone at 2109949837, by email, or at the office at Eleftheriou Venizelou 236, Ilioupoli.",
+     "phone": "2109949837",
+     "dial": "2109949837",
+     "url": "https://www.esamea.gr/en/contact",
+     "sources": [
+      "https://www.esamea.gr/en/contact"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "gr-world-start-opeka-contact-page-and-free-ca",
+     "section": "start",
+     "name": "OPEKA contact page and free call centre",
+     "org": "Organization for Welfare Benefits and Social Solidarity (OPEKA)",
+     "what": "OPEKA is the national welfare benefits and social solidarity organization, and this page gives its contact details. It runs a free telephone centre open 24 hours a day, 7 days a week, and also offers a contact form and in-person service at its Athens office.",
+     "how": "A person can call the free number 1555 from anywhere in Greece, use the contact form on the page, or visit the office at Patision 30, Athens (Monday to Friday, 08:00-14:00).",
+     "phone": "1555",
+     "dial": "1555",
+     "url": "https://opeka.gov.gr/epikoinonia/",
+     "sources": [
+      "https://opeka.gov.gr/epikoinonia/"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -4441,6 +4790,36 @@
      "url": "https://up.gov.cz/podpora-zamestnanosti-osob-se-zdravotnim-postizenim-ozp-",
      "sources": [
       "https://up.gov.cz/podpora-zamestnanosti-osob-se-zdravotnim-postizenim-ozp-"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "cz-world-start-czech-national-disability-coun",
+     "section": "start",
+     "name": "Czech National Disability Council",
+     "org": "Czech National Disability Council (CNDC)",
+     "what": "A national umbrella organization that advocates for the rights, interests and needs of disabled people regardless of type or extent of impairment, and informs the public about disability issues. It also runs a Counselling Centre for Persons with Disabilities, including counselling for the Deaf.",
+     "how": "A person can phone the CNDC office, email nrzpcr@nrzp.cz, or contact it at Partyzánská 1/7, 170 00 Praha 7.",
+     "phone": "230 234 954",
+     "dial": "230234954",
+     "url": "https://nrzp.cz/contacts/",
+     "sources": [
+      "https://nrzp.cz/contacts/"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "cz-world-start-government-of-the-czech-republ",
+     "section": "start",
+     "name": "Government Council for Persons with Disabilities",
+     "org": "Government of the Czech Republic (secretariat provided by the Ministry of Labour and Social Affairs, Department of the Rights of Persons with Disabilities)",
+     "what": "A permanent coordinating, initiating and advisory body of the Czech government on supporting persons with disabilities, helping to create equal opportunities in all areas of life. It comments on laws and policy and points out problems affecting disabled people.",
+     "how": "The page gives a contact address, phone and email for the Ministry of Labour and Social Affairs department that runs the Council's work (opozp@mpsv.gov.cz).",
+     "phone": "950 193 214",
+     "dial": "950193214",
+     "url": "https://vlada.gov.cz/cz/ppov/vvozp/uvod-vvozp-17734",
+     "sources": [
+      "https://vlada.gov.cz/cz/ppov/vvozp/uvod-vvozp-17734"
      ],
      "reviewed_on": "2026-12-02"
     }
@@ -4578,6 +4957,21 @@
       "https://engelsiz.iskur.gov.tr/"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "tr-world-start-ministry-of-family-and-social",
+     "section": "start",
+     "name": "General Directorate of Services for Persons with Disabilities and Older Persons",
+     "org": "Ministry of Family and Social Services",
+     "what": "The national directorate whose departments handle matters such as disability ID cards, education, employment and social security rights, health rights, accessibility, and home care assistance for disabled people.",
+     "how": "Contact the General Directorate by its switchboard at (0312) 705 70 09, by email at bilgiedinme.eyhgm@aile.gov.tr, or at its Ankara address (Eskişehir Yolu Söğütözü Mah. 2177. Sok. No: 10/A Kat: 14-15-16, Çankaya).",
+     "phone": "(0312) 705 70 09",
+     "dial": "03127057009",
+     "url": "https://www.aile.gov.tr/eyhgm/iletisim/",
+     "sources": [
+      "https://www.aile.gov.tr/eyhgm/iletisim/"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -4708,6 +5102,19 @@
       "https://www.moss.gov.eg/%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA/%D8%A7%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A7%D8%B9%D8%A7%D9%82%D8%A9/%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%AC%D9%8A%D9%87-%D8%AB%D8%A7%D9%85%D9%86-%D8%A7-%D8%A7%D9%84%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D8%AA%D9%88%D9%81%D9%8A%D8%B1-%D9%81%D8%B1%D8%B5%D8%A9-%D8%B9%D9%85%D9%84/"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "eg-world-money-ministry-of-social-solidarity",
+     "section": "money",
+     "name": "Conditional Cash Support Program (Takaful and Karama) - Karama for persons with disabilities",
+     "org": "Ministry of Social Solidarity - General Administration for Cash Support",
+     "what": "Monthly cash assistance under the Karama category for persons with disabilities who have a disability of 50% or more that prevents regular work, certified by the medical commission, and whose household is below the poverty line.",
+     "how": "Go to the social unit that covers your place of residence with the required documents, including your national ID and the disability assessment code from the medical committees.",
+     "url": "https://www.moss.gov.eg/%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA/%D8%A7%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D9%86%D9%82%D8%AF%D9%8A-%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B7-%D8%AA%D9%83%D8%A7%D9%81%D9%84-%D9%88%D9%83%D8%B1%D8%A7%D9%85%D8%A9-%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D9%86%D9%82%D8%AF%D9%8A/",
+     "sources": [
+      "https://www.moss.gov.eg/%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA/%D8%A7%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D9%86%D9%82%D8%AF%D9%8A-%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B7-%D8%AA%D9%83%D8%A7%D9%81%D9%84-%D9%88%D9%83%D8%B1%D8%A7%D9%85%D8%A9-%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D9%86%D9%82%D8%AF%D9%8A/"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -4765,6 +5172,19 @@
       "https://pengaduan.komnasham.go.id/"
      ],
      "reviewed_on": "2026-11-23"
+    },
+    {
+     "id": "id-world-money-ministry-of-social-affairs-dir",
+     "section": "money",
+     "name": "Social Rehabilitation Assistance (ATENSI) for Persons with Disabilities",
+     "org": "Ministry of Social Affairs, Directorate of Social Rehabilitation for Persons with Disabilities",
+     "what": "ATENSI provides social rehabilitation for disabled people, including support for a decent standard of living, social care, family support, physical and psychosocial therapy, vocational training, and assistive devices. It is run through 31 integrated centers (sentra) across Indonesia and 6 training centers.",
+     "how": "People can visit in person or contact the nearest technical implementation unit (sentra) or the one covering their area.",
+     "url": "https://kemensos.go.id/index.php/berita-terkini/direktorat-jenderal-rehabilitasi-sosial/menembus-batas-program-kementerian-sosial-untuk-penyandang-disabilitas",
+     "sources": [
+      "https://kemensos.go.id/index.php/berita-terkini/direktorat-jenderal-rehabilitasi-sosial/menembus-batas-program-kementerian-sosial-untuk-penyandang-disabilitas"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -5075,6 +5495,19 @@
       "https://www.meosz.hu/wp-content/uploads/2022/05/fogyatekossagi-tamogataas-menekulteknek_hu.docx.pdf"
      ],
      "reviewed_on": "2026-11-23"
+    },
+    {
+     "id": "hu-world-start-ministry-of-interior",
+     "section": "start",
+     "name": "Ministry of Interior Customer Service Department (information on benefits and services for disabled people)",
+     "org": "Ministry of Interior",
+     "what": "The department publishes a guide to the benefits and services linked to disability and impaired health, including allowances, social services and travel and parking concessions. It serves as the contact point for the information in this guide.",
+     "how": "The page gives a phone number, an email address, a street address in Budapest and a postal address for reaching the Customer Service Department.",
+     "url": "https://cdn.kormany.hu/uploads/document/6/64/64e/64ea233aad7f3dffd53222a792013c2a019e9885.pdf",
+     "sources": [
+      "https://cdn.kormany.hu/uploads/document/6/64/64e/64ea233aad7f3dffd53222a792013c2a019e9885.pdf"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -5145,6 +5578,34 @@
       "https://www.hzz.hr/usluge/upis-u-evidenciju-nezaposlenih/"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "hr-world-start-ombudsperson-for-persons-with",
+     "section": "start",
+     "name": "Ombudsperson for Persons with Disabilities (Central Office, Zagreb)",
+     "org": "Ombudsperson for Persons with Disabilities",
+     "what": "Any citizen of Croatia can submit comments, questions, proposals and complaints on protecting the rights and interests of persons with disabilities and children with developmental difficulties. If the office is not competent, it advises which body could help.",
+     "how": "Contact the central office at Savska cesta 41/3, Zagreb by phone or email at ured@posi.hr, open every working day from 09:00 to 16:00.",
+     "url": "https://posi.hr/ured-zagreb/",
+     "sources": [
+      "https://posi.hr/ured-zagreb/"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "hr-world-start-croatian-union-of-associations",
+     "section": "start",
+     "name": "Croatian Union of Associations of Persons with Disabilities (SOIH)",
+     "org": "Croatian Union of Associations of Persons with Disabilities (SOIH)",
+     "what": "The page gives only contact details for this umbrella organization of disability associations and does not describe its services.",
+     "how": "Contact them at Savska cesta 3, Zagreb, by phone or by email at soih@soih.hr.",
+     "phone": "01 48 29 394",
+     "dial": "014829394",
+     "url": "https://www.soih.hr/soih-kontakt",
+     "sources": [
+      "https://www.soih.hr/soih-kontakt"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -5205,6 +5666,21 @@
       "https://ombudsman.gov.ua/en/news/tags/osoba-z-invalidnistyu"
      ],
      "reviewed_on": "2026-11-21"
+    },
+    {
+     "id": "ua-world-start-ministry-of-social-policy-of-u",
+     "section": "start",
+     "name": "Hotline 1539 (with sign language interpreter service)",
+     "org": "Ministry of Social Policy of Ukraine",
+     "what": "The official communication channel for consulting people with disabilities. People with hearing impairments can use it with the help of a sign language interpreter.",
+     "how": "Call the 1539 hotline, or submit a request in sign language through the Ministry of Social Policy's 1539 page.",
+     "phone": "1539",
+     "dial": "1539",
+     "url": "https://www.kmu.gov.ua/news/dlya-gromadyan-z-porushennyam-sluhu-zabezpechena-mozhlivist-zvernutisya-na-garyachu-liniyu-1539-z-dopomogoyu-poslugi-surdoperekladacha",
+     "sources": [
+      "https://www.kmu.gov.ua/news/dlya-gromadyan-z-porushennyam-sluhu-zabezpechena-mozhlivist-zvernutisya-na-garyachu-liniyu-1539-z-dopomogoyu-poslugi-surdoperekladacha"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -5258,6 +5734,19 @@
       "https://www.hrsd.gov.sa/empowering-people-special-needs"
      ],
      "reviewed_on": "2026-11-21"
+    },
+    {
+     "id": "sa-world-start-disability-authority-apd-conta",
+     "section": "start",
+     "name": "Disability Authority (APD) contact channels",
+     "org": "Disability Rights Authority",
+     "what": "The Authority's contact page lists its Riyadh address, an inquiry form, an email address, a social media list, a frequently asked questions page, and a video-call support centre (Amer) for deaf beneficiaries. It also lists the Amer beneficiary interaction centre for general inquiries about government e-services.",
+     "how": "A person can write to info@apd.gov.sa or use the contact form, available Sunday to Thursday from 8:00 to 16:00 with a response time of 5 working days.",
+     "url": "https://apd.gov.sa/en/get-in-touch",
+     "sources": [
+      "https://apd.gov.sa/en/get-in-touch"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -5390,6 +5879,32 @@
       "https://nspd.gov.lk/index.php/news/events/204-next-dream-the-government-s-program-to-employ-people-with-disabilities-begins"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "lk-world-money-national-secretariat-for-perso",
+     "section": "money",
+     "name": "Rs.10,000 monthly living assistance for disabled persons",
+     "org": "National Secretariat for Persons with Disabilities",
+     "what": "A monthly living allowance of Rs. 10,000 for disabled persons and their families, increased from Rs. 3,000 from April 2025. Applicants need a government doctor's recommendation of disability and a monthly family income below Rs. 16,191.",
+     "how": "Meet the social service officer of your local divisional secretariat to complete the application forms and register.",
+     "url": "https://www.nspd.gov.lk/index.php/services",
+     "sources": [
+      "https://www.nspd.gov.lk/index.php/services"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "lk-world-start-national-secretariat-for-perso",
+     "section": "start",
+     "name": "National Secretariat for Persons with Disabilities",
+     "org": "National Secretariat for Persons with Disabilities",
+     "what": "The page says it acts as the main focal point for promoting the rights of the disabled community in Sri Lanka and for empowering that community. Its listed services include medical aid, education aid, a Rs 10000 allowance and an employment program.",
+     "how": "Call the head office on +94 112 806 706, email mssnspd@gmail.com, or visit the head office at 1st Floor, Sethsiripaya 2nd Stage, Baththaramulla.",
+     "url": "https://www.nspd.gov.lk/",
+     "sources": [
+      "https://www.nspd.gov.lk/"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -5432,6 +5947,19 @@
       "https://nfdn.org.np/"
      ],
      "reviewed_on": "2026-11-21"
+    },
+    {
+     "id": "np-world-start-national-disabled-fund",
+     "section": "start",
+     "name": "National Disabled Fund",
+     "org": "Social Welfare Council",
+     "what": "Provides physical rehabilitation services including physiotherapy, prosthetics and orthotics, and assistive devices such as wheelchairs and crutches. It also offers counseling, scholarships, vocational training and mobile camps for people in remote areas.",
+     "how": "Contact the office at Bhrikutimandap, Kathmandu, by phone at 01-4224968 or 01-4239586 or by email at info@ndfund.org.np.",
+     "url": "https://www.ndfund.org.np/assets/brochure.pdf",
+     "sources": [
+      "https://www.ndfund.org.np/assets/brochure.pdf"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -5561,6 +6089,21 @@
       "https://employment.gov.sk/sk/ministerstvo/rada-vlady-slovenskej-republiky-prava-seniorov-prisposobovanie-verejnych-politik-procesu-starnutia-populacie/urad-komisara-osoby-so-zdravotnym-postihom.html"
      ],
      "reviewed_on": "2026-11-21"
+    },
+    {
+     "id": "sk-world-start-ministry-of-labour-social-affa",
+     "section": "start",
+     "name": "Main Contact Point for the Rights of Persons with Disabilities",
+     "org": "Ministry of Labour, Social Affairs and Family of the Slovak Republic, Department of Integration of Persons with Disabilities",
+     "what": "The contact point serves public administration and civil society and coordinates implementation of the UN Convention on the Rights of Persons with Disabilities. People with questions about implementing the Convention can contact it.",
+     "how": "Contact the Department of Integration of Persons with Disabilities at the Ministry in Bratislava (Špitálska 4,6,8) by phone on 02/20461007.",
+     "phone": "02/20461007",
+     "dial": "0220461007",
+     "url": "https://www.mpsvr.sk/sk/rodina-socialna-pomoc/tazke-zdravotne-postihnutie/kontaktne-miesto-prava-osob-so-zdravotnym-postihnutim/",
+     "sources": [
+      "https://www.mpsvr.sk/sk/rodina-socialna-pomoc/tazke-zdravotne-postihnutie/kontaktne-miesto-prava-osob-so-zdravotnym-postihnutim/"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -5618,6 +6161,34 @@
       "https://ombudsman.bg/en/p/rights-of-people-with-disabilities-22"
      ],
      "reviewed_on": "2026-11-21"
+    },
+    {
+     "id": "bg-world-money-social-assistance-agency",
+     "section": "money",
+     "name": "Monthly financial support for people with disabilities",
+     "org": "Social Assistance Agency",
+     "what": "Monthly financial support for people over 18 with permanent disabilities, paid as a percentage of the poverty line depending on the degree of disability (for 2026, from 27.34 € for 50-70.99% up to 222.66 € for the highest category). It is granted on the basis of an individual needs assessment.",
+     "how": "The page gives the Agency's address (Sofia, 2 Triaditsa St.), the email ok@asp.government.bg and the administrative service phone, and lists the application-declaration and self-assessment forms.",
+     "phone": "(02) 935 05 18",
+     "dial": "029350518",
+     "url": "https://asp.government.bg/bg/deynosti/podkrepa-na-horata-s-uvrezhdaniya/pravo-na-mesechna-finansova-podkrepa/",
+     "sources": [
+      "https://asp.government.bg/bg/deynosti/podkrepa-na-horata-s-uvrezhdaniya/pravo-na-mesechna-finansova-podkrepa/"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "bg-world-money-disability-pension-due-to-gene",
+     "section": "money",
+     "name": "Disability pension due to general illness",
+     "org": "National Social Security Institute",
+     "what": "A pension for insured people who have fully or partially lost working capacity, with 50% or more permanently reduced working capacity, subject to insurance-record conditions. The page explains how the pension amount and its minimum are calculated.",
+     "how": "The page points to a contact form with the National Social Security Institute and the form UP-1 application for granting a pension and supplement.",
+     "url": "https://nssi.bg/fizicheski-lica/pensii-bg/trudova-deinost-pridobivane-pravo/pensii-za-invalidnost/",
+     "sources": [
+      "https://nssi.bg/fizicheski-lica/pensii-bg/trudova-deinost-pridobivane-pravo/pensii-za-invalidnost/"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -5746,6 +6317,32 @@
      "url": "https://www.nsz.gov.rs/nsz/procena-radne-sposobnosti-i-mogucnosti-zaposlenja-ili-odrzanja-zaposlenja/4179",
      "sources": [
       "https://www.nsz.gov.rs/nsz/procena-radne-sposobnosti-i-mogucnosti-zaposlenja-ili-odrzanja-zaposlenja/4179"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "rs-world-start-national-organization-of-perso",
+     "section": "start",
+     "name": "National Organization of Persons with Disabilities of Serbia (NOOIS)",
+     "org": "National Organization of Persons with Disabilities of Serbia",
+     "what": "NOOIS is the umbrella organization of the disability movement in Serbia, representing the interests and needs of over 800,000 persons with disabilities and their legal representatives. Its activities include a telephone centre giving psychological first aid, information and psychosocial support to persons with disabilities.",
+     "how": "A person can call NOOIS on +381 11 24 14 328, email nacionalnaorg@mts.rs, or visit its office at Mutapova 12, 11000 Belgrade.",
+     "url": "https://www.noois.rs",
+     "sources": [
+      "https://www.noois.rs"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "rs-world-start-ministry-of-labour-employment",
+     "section": "start",
+     "name": "Sector for the Protection of Persons with Disabilities, Ministry of Labour, Employment, Veteran and Social Affairs",
+     "org": "Ministry of Labour, Employment, Veteran and Social Affairs",
+     "what": "The Sector works to protect and improve the position of persons with disabilities through cooperation with disability organizations and directly with persons with disabilities. The Ministry's guide to the rights of persons with disabilities sets out their rights and how to exercise them across social protection, health, education, employment, pension and disability insurance and other systems.",
+     "how": "The Informator on the Ministry's work lists the Sector's phone 011/2642-063 and email osobesainvaliditetom@minrzs.gov.rs.",
+     "url": "https://www.minrzs.gov.rs/sites/default/files/2021-02/Vodic%20kroz%20prava%20osoba%20sa%20invaliditetom.pdf",
+     "sources": [
+      "https://www.minrzs.gov.rs/sites/default/files/2021-02/Vodic%20kroz%20prava%20osoba%20sa%20invaliditetom.pdf"
      ],
      "reviewed_on": "2026-12-02"
     }
@@ -5893,6 +6490,21 @@
      "url": "https://www2.jobs.gov.hk/0/en/information/ourservices/spd/",
      "sources": [
       "https://www2.jobs.gov.hk/0/en/information/ourservices/spd/"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "hk-world-money-social-welfare-department-2",
+     "section": "money",
+     "name": "Social Security Allowance Scheme Application Guidance (Disability Allowance)",
+     "org": "Social Welfare Department",
+     "what": "Gives monthly cash Disability Allowance (Normal and Higher) to Hong Kong residents certified as severely disabled, with no means test.",
+     "how": "Applicants can apply in person at the Social Security Field Unit for their home address, or by phone, fax, email, online form or post, or through a referral from a government department or NGO.",
+     "phone": "2343 2255",
+     "dial": "23432255",
+     "url": "https://www.swd.gov.hk/oala/doc/2026/online_swd675a_ssa_guidance_notes_chi_3_2026.pdf",
+     "sources": [
+      "https://www.swd.gov.hk/oala/doc/2026/online_swd675a_ssa_guidance_notes_chi_3_2026.pdf"
      ],
      "reviewed_on": "2026-12-02"
     }
@@ -6179,6 +6791,21 @@
       "https://www.mtps.gob.sv/programas/programa-oportunidades/"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "sv-world-money-salvadoran-social-security-ins",
+     "section": "money",
+     "name": "Processing of disability pension for common risk",
+     "org": "Salvadoran Social Security Institute (ISSS), Pensions Unit",
+     "what": "A cash benefit for members of the Public Pension System who suffer a permanent loss of capacity to work because of illness, a common accident, or weakened physical or intellectual strength. The person must first be declared disabled by the CCI, with total disability set at 66.66% loss of work capacity and partial disability at 50% to 66.65%.",
+     "how": "The page says to request the service at the Pensions Unit, 3ra. Calle Poniente # 4048 between 77ª and 79ª Avenida Norte, Colonia Escalón, San Salvador, from 8:00 a.m. to 4:00 p.m., or to call 2202-4777.",
+     "phone": "2202-4777",
+     "dial": "22024777",
+     "url": "https://www.isss.gob.sv/servicios/tramite-de-pension-por-invalidez-por-riesgo-comun/",
+     "sources": [
+      "https://www.isss.gob.sv/servicios/tramite-de-pension-por-invalidez-por-riesgo-comun/"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -6253,6 +6880,19 @@
       "https://www.volinik.ee/en/sul-huvi/equal-treatment"
      ],
      "reviewed_on": "2026-11-21"
+    },
+    {
+     "id": "ee-world-start-social-insurance-board",
+     "section": "start",
+     "name": "Determination of disabilities (Social Insurance Board)",
+     "org": "Social Insurance Board",
+     "what": "Determines the severity of a person's disability and issues a disability card. Disabled people can then receive monthly social benefits and discounts on services such as public transport, ferries, museums and theatres.",
+     "how": "Apply to the Social Insurance Board through the online self-service, by emailing a digitally signed application, by post to Paldiski mnt 80, 15092 Tallinn, or at the Board's customer service.",
+     "url": "https://sotsiaalkindlustusamet.ee/en/disability-and-welfare-services/determination-disabilities",
+     "sources": [
+      "https://sotsiaalkindlustusamet.ee/en/disability-and-welfare-services/determination-disabilities"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -6397,6 +7037,21 @@
       "https://www.ess.gov.si/iskalci-zaposlitve/programi-za-zaposlovanje/zaposlovanje-invalidov/"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "si-world-start-ministry-of-demography-family",
+     "section": "start",
+     "name": "Council for Disabled Persons of the Republic of Slovenia",
+     "org": "Ministry of Demography, Family and Social Affairs",
+     "what": "An independent tripartite body of disability organizations, expert institutions and government representatives that serves as the mandatory consultative forum on disability policy. It monitors disability programs, comments on laws, and gives initiatives and recommendations to the Government.",
+     "how": "The page lists the Council's contact point at the Ministry of Demography, Family and Social Affairs, Štukljeva cesta 44, Ljubljana, phone 01 369 77 59.",
+     "phone": "01 369 77 59",
+     "dial": "013697759",
+     "url": "https://www.gov.si/zbirke/delovna-telesa/svet-za-invalide-republike-slovenije/",
+     "sources": [
+      "https://www.gov.si/zbirke/delovna-telesa/svet-za-invalide-republike-slovenije/"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -6468,6 +7123,36 @@
      "url": "https://island.is/atvinna-med-studningi",
      "sources": [
       "https://island.is/atvinna-med-studningi"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "is-world-start-b-disability-rights-alliance",
+     "section": "start",
+     "name": "ÖBÍ Disability Rights Alliance",
+     "org": "ÖBÍ Disability Rights Alliance (The Icelandic Disability Alliance)",
+     "what": "A rights organization whose stated purpose is to fight for the rights of disabled people. The page describes it as a force for change that works for a better life for disabled people and is there when their rights are neglected.",
+     "how": "The page gives a phone number, an email address and an office at Sigtún 42, 105 Reykjavík, open Monday to Thursday 9:30-15:00 and Friday 9:30-14:00.",
+     "phone": "530 6700",
+     "dial": "5306700",
+     "url": "https://www.obi.is/frettir-og-vidburdir/frett/oryrkjabandalag-islands-verdur-formlega-obi-rettindasamtok/",
+     "sources": [
+      "https://www.obi.is/frettir-og-vidburdir/frett/oryrkjabandalag-islands-verdur-formlega-obi-rettindasamtok/"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "is-world-start-rights-protection-for-disabled",
+     "section": "start",
+     "name": "Rights protection for disabled people",
+     "org": "Icelandic Human Rights Centre",
+     "what": "Helps disabled people secure their rights when those rights are not guaranteed or are violated, for example by giving guidance on remedies, helping prepare complaints and attending meetings or police and court hearings with them.",
+     "how": "A person can phone 520-8802 between 9 and 16 on weekdays (messages can be left outside those hours) or email rettindagaesla@mannrettindi.is.",
+     "phone": "520-8802",
+     "dial": "5208802",
+     "url": "https://island.is/rettindagaesla-fyrir-fatlad-folk",
+     "sources": [
+      "https://island.is/rettindagaesla-fyrir-fatlad-folk"
      ],
      "reviewed_on": "2026-12-02"
     }
@@ -6544,6 +7229,21 @@
       "https://adem.public.lu/en/demandeurs-demploi/handicap/acquerir-statut-backup.html"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "lu-world-start-info-handicap-info-conseil-adv",
+     "section": "start",
+     "name": "Info-Handicap Info-Conseil advice service",
+     "org": "Info-Handicap – National Council of Disabled People",
+     "what": "A free advice and information service that answers questions on disability, including work, the status of employees with disabilities, inclusive work workshops, reclassification, school, guardianship, transport and accessibility. It listens, explains and looks for solutions with the person, who then decides what to do.",
+     "how": "Call 366 466, write to info@iha.lu, or make an appointment by phone or email to visit the office at 65, Avenue de la Gare, L-1611 Luxembourg, open Monday to Friday 9:00-12:00 and 14:00-16:30.",
+     "phone": "366 466",
+     "dial": "366466",
+     "url": "https://info-handicap.lu/fr/le-info-conseil/",
+     "sources": [
+      "https://info-handicap.lu/fr/le-info-conseil/"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -6610,6 +7310,21 @@
      "url": "https://www.crpd.org.mt/mt/directory/jobsplus/",
      "sources": [
       "https://www.crpd.org.mt/mt/directory/jobsplus/"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "mt-world-start-a-enzija-sapport",
+     "section": "start",
+     "name": "Aġenzija Sapport",
+     "org": "Aġenzija Sapport (national service provider for the disability sector in Malta and Gozo)",
+     "what": "Aġenzija Sapport is the national service provider for the disability sector in Malta and Gozo. It issues the EU Disability Card and Blue Badges and provides personal assistance services, sign language interpretation and day services.",
+     "how": "Call 2256 8000 or freephone 153 and press 5 to request information and/or services, or email sapport@gov.mt.",
+     "phone": "2256 8000",
+     "dial": "22568000",
+     "url": "https://www.crpd.org.mt/resources/faqs/",
+     "sources": [
+      "https://www.crpd.org.mt/resources/faqs/"
      ],
      "reviewed_on": "2026-12-02"
     }
@@ -6903,6 +7618,34 @@
       "https://www.ombuds.am/en_us/site/ApplyTeamAddress"
      ],
      "reviewed_on": "2026-11-21"
+    },
+    {
+     "id": "am-world-start-e-disability-functional-assess",
+     "section": "start",
+     "name": "e-disability functional assessment service",
+     "org": "Unified Social Service, Ministry of Labor and Social Affairs of Armenia",
+     "what": "Carries out the functional assessment of a person through the online \"e-disability\" system to determine disability. The assessment decision is issued within 3 working days of the application.",
+     "how": "After getting a referral from a doctor, the person or their legal representative applies online at e-disability.am or in person by booking an appointment in advance, with a service hotline at 114.",
+     "phone": "114",
+     "dial": "114",
+     "url": "https://english.hartak.am/services/5d54fd96-b756-4961-b963-cfe457733d29/online/",
+     "sources": [
+      "https://english.hartak.am/services/5d54fd96-b756-4961-b963-cfe457733d29/online/"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "am-world-start-unified-social-service-ministr",
+     "section": "start",
+     "name": "Unified Social Service (functional assessment and assistive device certificates)",
+     "org": "Unified Social Service, Ministry of Labor and Social Affairs of Armenia",
+     "what": "Receives applications for functional assessment of a person and for state certificates to obtain assistive devices for people with disabilities.",
+     "how": "The application can be submitted online, by post, by email or in person to the Unified Social Service or any of its territorial centers.",
+     "url": "https://welfare.gov.am/disability-issues-faq",
+     "sources": [
+      "https://welfare.gov.am/disability-issues-faq"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -7188,6 +7931,19 @@
       "https://www.zzzcg.me/wp-content/uploads/2016/11/Vodic-lica-sa-invaditetom.pdf"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "me-world-money-personal-disability-allowance",
+     "section": "money",
+     "name": "Personal disability allowance (request form)",
+     "org": "Public Institution Centres for Social Work (Montenegro)",
+     "what": "The page lists downloadable request forms (PDF and Word) for claiming the right to a personal disability allowance, alongside a form for a care and assistance supplement. It gives no details on amounts or eligibility.",
+     "how": "The page offers the request form to download, lists the regional Centres for Social Work, and links to the e-Socijala online service.",
+     "url": "https://csrcg.me/propisi/obrasci-zahtjeva",
+     "sources": [
+      "https://csrcg.me/propisi/obrasci-zahtjeva"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -7269,6 +8025,32 @@
      "url": "https://anofm.md/ro/node/20048",
      "sources": [
       "https://anofm.md/ro/node/20048"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "md-world-money-disability-pension",
+     "section": "money",
+     "name": "Disability pension",
+     "org": "National Social Insurance House (CNAS)",
+     "what": "A pension for people with a medium, marked or severe disability who have the required contribution period for their age. The page also covers reviewing the pension amount.",
+     "how": "People with an e-signature or mobile signature can apply online through the link on the page, and a pension review can be submitted to the territorial social insurance office of the person's residence or online via the government portal or the CNAS website.",
+     "url": "https://cnas.gov.md/en/services/services/pensions/disability-pension",
+     "sources": [
+      "https://cnas.gov.md/en/services/services/pensions/disability-pension"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "md-world-money-state-social-allowances",
+     "section": "money",
+     "name": "State social allowances",
+     "org": "National Social Insurance House (CNAS)",
+     "what": "Allowances for people with severe, marked or moderate disabilities (including from childhood) and children with disabilities who do not meet the conditions for a state social security pension, plus care, support and supervision allowances in some cases.",
+     "how": "The application is submitted in person, or through a representative with a proxy or e-signature power of attorney, to the territorial social insurance office of the person's place of residence.",
+     "url": "https://cnas.gov.md/en/servicii/servicii/alocatii/state-social-allowances",
+     "sources": [
+      "https://cnas.gov.md/en/servicii/servicii/alocatii/state-social-allowances"
      ],
      "reviewed_on": "2026-12-02"
     }
@@ -7567,6 +8349,21 @@
       "https://www.pressoffice.gov.bz/?p=18442"
      ],
      "reviewed_on": "2026-11-21"
+    },
+    {
+     "id": "bz-world-start-disability-desk",
+     "section": "start",
+     "name": "Disability Desk",
+     "org": "Ministry of Human Development, Families & Indigenous People's Affairs",
+     "what": "The page names this desk as the contact point for more information about the Belize Disability Act, which protects the rights of persons with disabilities, including protection from discrimination and access to education, employment, healthcare and accessibility.",
+     "how": "The page gives the phone numbers 227-7397 and 227-3888 for the Disability Desk.",
+     "phone": "227-7397",
+     "dial": "2277397",
+     "url": "https://www.pressoffice.gov.bz/governor-general-of-belize-signs-landmark-disability-act-on-international-day-of-persons-with-disabilities/",
+     "sources": [
+      "https://www.pressoffice.gov.bz/governor-general-of-belize-signs-landmark-disability-act-on-international-day-of-persons-with-disabilities/"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -7778,6 +8575,21 @@
       "https://dost.gov.az/en/page/elillikle-bagli-umumi-melumatlar"
      ],
      "reviewed_on": "2026-11-21"
+    },
+    {
+     "id": "az-world-start-dost-call-center-142",
+     "section": "start",
+     "name": "DOST Call Center 142",
+     "org": "Agency for Sustainable and Operative Social Provision (DOST)",
+     "what": "The call center takes citizens' information requests, inquiries and complaints on social security, disability determination, medical-social expertise and rehabilitation, employment and related electronic services, and answers them or routes them to the right body.",
+     "how": "A person can call 142, or write to dost_info@sosial.gov.az.",
+     "phone": "142",
+     "dial": "142",
+     "url": "https://dost.gov.az/en/contact",
+     "sources": [
+      "https://dost.gov.az/en/contact"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -7959,6 +8771,21 @@
       "https://dpobhutan.org/?p=59"
      ],
      "reviewed_on": "2026-11-23"
+    },
+    {
+     "id": "bt-world-money-national-pension-and-provident",
+     "section": "money",
+     "name": "National Pension and Provident Fund (NPPF) permanent disability claim",
+     "org": "National Pension and Provident Fund (NPPF)",
+     "what": "NPPF members can claim pension and provident fund benefits on grounds of permanent disability using this claim form. The Fund also provides extended benefits for disability, surviving spouses, orphans and dependent parents.",
+     "how": "Complete the claim form with the listed documents and submit it to the nearest NPPF office.",
+     "phone": "1039",
+     "dial": "1039",
+     "url": "https://www.nppf.org.bt/wp-content/uploads/2024/09/PF-claim-form.cleaned.pdf",
+     "sources": [
+      "https://www.nppf.org.bt/wp-content/uploads/2024/09/PF-claim-form.cleaned.pdf"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -8085,6 +8912,21 @@
       "https://portal.gov.gy/services/national-job-bank-registration-job-seekers-and-employers"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "gy-world-start-national-commission-on-disabil",
+     "section": "start",
+     "name": "National Commission on Disability",
+     "org": "National Commission on Disability (part of the Ministry of Health)",
+     "what": "The national focal point on disability matters in Guyana, it protects and promotes the rights of persons with disabilities, helps them obtain redress when their rights are breached, and provides information and referral. Persons with disabilities and their organisations register with it as required by the Persons with Disabilities Act.",
+     "how": "A person can phone (592) 226-4566 or visit the office at 49 Croal Street, Georgetown.",
+     "phone": "226-4566",
+     "dial": "2264566",
+     "url": "https://portal.gov.gy/agencies/national-commission-on-disability",
+     "sources": [
+      "https://portal.gov.gy/agencies/national-commission-on-disability"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -8143,6 +8985,21 @@
       "https://en.wikipedia.org/wiki/China_Disabled_Persons%27_Federation"
      ],
      "reviewed_on": "2026-11-23"
+    },
+    {
+     "id": "cn-world-start-china-disabled-persons-federat",
+     "section": "start",
+     "name": "National Disabled Persons' Service Hotline 12385",
+     "org": "China Disabled Persons' Federation",
+     "what": "The page presents 12385 as the national service hotline for disabled people, run by the China Disabled Persons' Federation. It also gives the Federation's postal address in Beijing.",
+     "how": "Call the national disabled persons' service hotline 12385, which the page prints as the Federation's service hotline.",
+     "phone": "12385",
+     "dial": "12385",
+     "url": "https://www.cdpf.org.cn/lxwm/index.htm",
+     "sources": [
+      "https://www.cdpf.org.cn/lxwm/index.htm"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -8197,6 +9054,34 @@
       "https://www.voi.ru/"
      ],
      "reviewed_on": "2026-11-23"
+    },
+    {
+     "id": "ru-world-money-insurance-disability-pension",
+     "section": "money",
+     "name": "Insurance disability pension",
+     "org": "Social Fund of Russia (SFR)",
+     "what": "A monthly insurance pension for people with group I, II or III disability, made up of an insurance pension plus a fixed payment. It is normally assigned automatically without an application, from the day disability is recognized.",
+     "how": "No application is needed in the usual case, but a person can apply for it, or decline it, online through the personal account on the Unified Portal of State and Municipal Services, at any SFR client service office, or through an MFC.",
+     "url": "https://sfr.gov.ru/grazhdanam/invalidam/pensions/strah_pens_inv/",
+     "sources": [
+      "https://sfr.gov.ru/grazhdanam/invalidam/pensions/strah_pens_inv/"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "ru-world-start-ministry-of-labour-and-social",
+     "section": "start",
+     "name": "Unified Contact Center for citizen interaction on social issues",
+     "org": "Ministry of Labour and Social Protection of the Russian Federation",
+     "what": "Citizens can ask general questions or get personal consultations on matters handled by the Social Fund of Russia, medical and social expertise bodies, social protection authorities, and labour relations. Consultation is also available by text message through a service on the ministry's website.",
+     "how": "Call the toll-free number 8 800 1 000 001, or send a text message through the service in the lower right corner of the Ministry's website.",
+     "phone": "8 800 1 000 001",
+     "dial": "88001000001",
+     "url": "https://mintrud.gov.ru/ministry/contacts",
+     "sources": [
+      "https://mintrud.gov.ru/ministry/contacts"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -8238,6 +9123,19 @@
       "https://gomelisp.gov.by/tehnicheskie-sredstva-socialnoj-reabilitacii/?print=pdf"
      ],
      "reviewed_on": "2026-11-21"
+    },
+    {
+     "id": "by-world-money-disability-pension",
+     "section": "money",
+     "name": "Disability pension",
+     "org": "District (city) department/office for labour, employment and social protection at the applicant's place of registration (residence)",
+     "what": "A pension paid for the period of disability set by the medical-rehabilitation expert commission (MRÉK), at 75% (group I), 65% (group II) or 40% (group III) of average monthly earnings, subject to minimum amounts. It is free of charge and the application is to be decided within 10 days of receiving all required documents.",
+     "how": "The person applies to the labour, employment and social protection body at their place of residence (registration) with an application, passport, work record and other required documents.",
+     "url": "https://psz.gov.by/benefits/36",
+     "sources": [
+      "https://psz.gov.by/benefits/36"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -8505,6 +9403,21 @@
       "https://www.govern.ad/ca/tematiques/ocupacio-i-treball/servei-d-ocupacio/persones"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "ad-world-start-national-assessment-commission",
+     "section": "start",
+     "name": "National Assessment Commission (CONAVA)",
+     "org": "Government of Andorra, Ministry of Social Affairs and Public Service",
+     "what": "CONAVA is the national technical public body that assesses people who may have a disability and decides their access to programmes, services and benefits for people with disabilities. A person who is assessed with a degree of impairment of 33% or more obtains the status of a person with disability.",
+     "how": "A person applies through the Government's Servei de Tràmits (Government Procedures Service) with the corresponding request, and the page gives the Ministry's phone number.",
+     "phone": "874 800",
+     "dial": "874800",
+     "url": "https://www.govern.ad/ca/tematiques/familia-collectius-i-assumptes-socials/collectius/persones-amb-discapacitat",
+     "sources": [
+      "https://www.govern.ad/ca/tematiques/familia-collectius-i-assumptes-socials/collectius/persones-amb-discapacitat"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -8578,6 +9491,21 @@
      "url": "https://www.ahv.li/fileadmin/user_upload/Dokumente/Online-Schalter/MB/AHV-IV-FAK-MB-3-01--Leistungen_IV.pdf",
      "sources": [
       "https://www.ahv.li/fileadmin/user_upload/Dokumente/Online-Schalter/MB/AHV-IV-FAK-MB-3-01--Leistungen_IV.pdf"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "li-world-start-disability-monitoring-office-m",
+     "section": "start",
+     "name": "Disability Monitoring Office (MOBE)",
+     "org": "Association for Human Rights in Liechtenstein (VMR)",
+     "what": "The independent monitoring body that oversees how the UN Convention on the Rights of Persons with Disabilities is implemented in Liechtenstein. The page invites people with questions about human rights or rights violations to contact the VMR.",
+     "how": "A person can phone the VMR's equality department at +423 230 22 35, write an email, or use the complaint form on the page.",
+     "phone": "230 22 35",
+     "dial": "2302235",
+     "url": "https://www.menschenrechte.li/menschenrechte/behinderung",
+     "sources": [
+      "https://www.menschenrechte.li/menschenrechte/behinderung"
      ],
      "reviewed_on": "2026-12-02"
     }
@@ -8746,6 +9674,21 @@
       "https://www.gov.kn/office-of-the-ombudsman-about-us/"
      ],
      "reviewed_on": "2026-11-23"
+    },
+    {
+     "id": "kn-world-start-government-of-st-kitts-and-nev",
+     "section": "start",
+     "name": "Ministry of Education, Youth, Social Development, Gender Affairs, Aging and Disabilities",
+     "org": "Government of St. Kitts and Nevis",
+     "what": "The ministry is responsible for aging and disabilities, among other portfolios, and the page lists its contact details and its Permanent Secretary.",
+     "how": "A person can phone the ministry at (869) 467-1112 / 1107, email moeskn@moe.edu.kn, or visit The Cable Building, Cayon Street, Basseterre, St. Kitts.",
+     "phone": "467-1112",
+     "dial": "4671112",
+     "url": "https://directory.gov.kn/ministry-of-education-youth-social-development-gender-affairs-aging-and-disabilities/",
+     "sources": [
+      "https://directory.gov.kn/ministry-of-education-youth-social-development-gender-affairs-aging-and-disabilities/"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -9216,6 +10159,19 @@
       "https://national-cases.acerwc.africa/fr/node/822"
      ],
      "reviewed_on": "2026-11-23"
+    },
+    {
+     "id": "cd-world-money-national-social-security-fund",
+     "section": "money",
+     "name": "National Social Security Fund - Pensions (including invalidity)",
+     "org": "National Social Security Fund (CNSS)",
+     "what": "The CNSS offers pensions covering old age, invalidity and survivors, along with work accident and occupational illness benefits. The page says its information, services and procedures are organized by branch, with downloadable documents for administrative steps.",
+     "how": "The page gives a phone line to call the CNSS, +243 996 030 210, and says documents for administrative procedures can be downloaded from the site.",
+     "url": "https://cnss.inss.cd/",
+     "sources": [
+      "https://cnss.inss.cd/"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -9423,6 +10379,36 @@
       "https://www.iss.sm/on-line/home/dipartimento-socio-sanitario/fragilita-tutela-infanzia-adolescenza-famiglia/uoc-disabilita-e-servizio-di-supporto-sociale.html"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "sm-world-money-institute-for-social-security",
+     "section": "money",
+     "name": "Pension Office (disability pension and other pensions)",
+     "org": "Institute for Social Security (ISS)",
+     "what": "Handles applications for all types of pension; the pages state that a disability (invalidity) pension is granted for permanent incapacity of at least 65% with at least seven years of contributions, assessed by an ISS medical commission. The pension application forms are not downloadable and must be arranged through the office.",
+     "how": "Contact the Pension Office by phone at 0549 994427 or by email at infopensioni@iss.sm, and the office will call applicants back with guidance on the procedure.",
+     "phone": "0549 994427",
+     "dial": "0549994427",
+     "url": "https://www.iss.sm/on-line/home/menudestra/area-modulistica/modulistica-ufficio-pensioni.html",
+     "sources": [
+      "https://www.iss.sm/on-line/home/menudestra/area-modulistica/modulistica-ufficio-pensioni.html"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "sm-world-money-institute-for-social-security-2",
+     "section": "money",
+     "name": "Disability Space (information and support for disability pension and attendance allowance applications)",
+     "org": "Institute for Social Security (ISS)",
+     "what": "A help desk that informs and supports disabled people and their families, including help starting and completing applications for the disability pension and the attendance allowance.",
+     "how": "Call 0549/994113 to make an appointment (open Monday to Thursday 8:00-17:30 and Friday 8:00-14:00), or visit the office at Casa La Rosa, via A. Saffi n.6, Borgo Maggiore.",
+     "phone": "0549 994113",
+     "dial": "0549994113",
+     "url": "https://www.iss.sm/on-line/home/dedicato-a/articolo49007025.html",
+     "sources": [
+      "https://www.iss.sm/on-line/home/dedicato-a/articolo49007025.html"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -9622,6 +10608,19 @@
      ],
      "reviewed_on": "2026-11-22",
      "record_status": "directory_listed"
+    },
+    {
+     "id": "lr-world-money-national-social-security-welfa",
+     "section": "money",
+     "name": "National Pension Scheme invalidity pension and Employment Injury Scheme disablement benefits",
+     "org": "National Social Security & Welfare Corporation (NASSCORP)",
+     "what": "The National Pension Scheme gives cash benefits to people who are incapable of work as a result of illness or disablement. The Employment Injury Scheme pays temporary and permanent disablement benefits, medical materials such as wheelchairs and prostheses, and an allowance for a personal attendant to people disabled by job-related accidents or disease.",
+     "how": "A person reports a job-related injury to their employer, who reports it to the nearest NASSCORP Regional Office, and a person who is not invited to a Medical Board examination can write to the nearest Regional Office to request one.",
+     "url": "https://www.nasscorp.org.lr/wp-content/uploads/2020/07/EMPLOYEE-GUIDE-TO-NASSCORP-SCHEMES1.pdf",
+     "sources": [
+      "https://www.nasscorp.org.lr/wp-content/uploads/2020/07/EMPLOYEE-GUIDE-TO-NASSCORP-SCHEMES1.pdf"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -9693,6 +10692,21 @@
      "url": "https://metfp.gov.mg/organigramme",
      "sources": [
       "https://metfp.gov.mg/organigramme"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "mg-world-money-national-social-security-fund",
+     "section": "money",
+     "name": "Early retirement pension for invalidity (National Social Security Fund)",
+     "org": "National Social Security Fund (CNaPS)",
+     "what": "The CNaPS pays pensions to private-sector workers, including early retirement for invalidity as part of its retirement scheme. It also pays work-accident compensation (daily allowances and, where there are lasting after-effects, annuities) to victims of workplace accidents.",
+     "how": "The page says workers can contact or visit their local CNaPS agency, and gives a national head-office phone line (20 22 205 20) and a network of 24 agencies across the island, plus the E-CNaPS online portal.",
+     "phone": "20 22 205 20",
+     "dial": "202220520",
+     "url": "https://www.cnaps.mg/",
+     "sources": [
+      "https://www.cnaps.mg/"
      ],
      "reviewed_on": "2026-12-02"
     }
@@ -9991,6 +11005,36 @@
      ],
      "reviewed_on": "2026-11-22",
      "record_status": "directory_listed"
+    },
+    {
+     "id": "tg-world-money-national-social-security-fund",
+     "section": "money",
+     "name": "Application for an old-age or disability pension",
+     "org": "National Social Security Fund (CNSS)",
+     "what": "Old-age and disability pensions are replacement income equal to a share of the worker's salary, compensating for inactivity due to age or disability. An insured person who becomes disabled before age 60 and has at least 120 months of insurance (including 6 of the last 12 months) is entitled to a disability pension.",
+     "how": "The page says this procedure is not yet online and the person must go to the CNSS physical counter (Route d'Atakpamé, Lomé), or call the number given.",
+     "phone": "22 25 96 96",
+     "dial": "22259696",
+     "url": "https://service-public.gouv.tg/service/62197bd433c0179346497a21/sante-protection-sociale/demande-dune-pension-de-vieillesse-ou-dinvalidite-2",
+     "sources": [
+      "https://service-public.gouv.tg/service/62197bd433c0179346497a21/sante-protection-sociale/demande-dune-pension-de-vieillesse-ou-dinvalidite-2"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "tg-world-start-togolese-federation-of-associa",
+     "section": "start",
+     "name": "Togolese Federation of Associations of Persons with Disabilities (FETAPH)",
+     "org": "Togolese Federation of Associations of Persons with Disabilities",
+     "what": "The page lists FETAPH as the national federation of disability associations in Togo, with a directory of its member associations across the country. It gives contact details for FETAPH and for each member association.",
+     "how": "The page gives FETAPH's telephone number +228 22507458 and its email fetaph2002@yahoo.fr, with its location in Lomé.",
+     "phone": "22507458",
+     "dial": "22507458",
+     "url": "https://togofetaph.org/membres/",
+     "sources": [
+      "https://togofetaph.org/membres/"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -10090,6 +11134,19 @@
      ],
      "reviewed_on": "2026-11-22",
      "record_status": "directory_listed"
+    },
+    {
+     "id": "tj-world-start-ministry-of-health-and-social",
+     "section": "start",
+     "name": "State Service for Medical and Social Expertise",
+     "org": "Ministry of Health and Social Protection of the Population of the Republic of Tajikistan",
+     "what": "Determines disability status, group and cause of disability, and the ability to work for citizens. It also recommends wheelchairs, technical aids, suitable work conditions, and vocational training or retraining for disabled people.",
+     "how": "Apply with an application, a copy of an ID, a VTEK conclusion, an outpatient card and Form No. 88; the page lists a consultation line open Monday to Friday, 08:00-17:00.",
+     "url": "https://moh.tj/ru/gosudarstvennaya-sluzhba-mediko-sotsialnoj-ekspertizy/",
+     "sources": [
+      "https://moh.tj/ru/gosudarstvennaya-sluzhba-mediko-sotsialnoj-ekspertizy/"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -10286,6 +11343,19 @@
      ],
      "reviewed_on": "2026-11-22",
      "record_status": "directory_listed"
+    },
+    {
+     "id": "ga-world-start-ministry-of-social-affairs-and",
+     "section": "start",
+     "name": "Ministry of Social Affairs and Inclusion",
+     "org": "Ministry of Social Affairs and Inclusion",
+     "what": "The ministry runs the annual permanent relief payment of 75,000 FCFA to people with disabilities and is building a Single Social Registry (RSU) to record needs and target aid. The payment operation continues until 16 January 2026.",
+     "how": "The page says beneficiaries can present themselves with supporting documents at the capital or at the local Social Affairs and Inclusion directorates in the provinces, and lists the contact as the Ministry in Libreville.",
+     "url": "https://www.famille.gouv.ga/273-presse/274-actualites/1953-gabon-lancement-du-secours-permanent-2025-aux-personnes-handicapees/",
+     "sources": [
+      "https://www.famille.gouv.ga/273-presse/274-actualites/1953-gabon-lancement-du-secours-permanent-2025-aux-personnes-handicapees/"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -10704,6 +11774,19 @@
       "https://mosal.gov.sy/%D8%A7%D9%84%D8%A7%D8%B9%D8%A7%D9%82%D8%A9/"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "sy-world-start-ministry-of-social-affairs-and",
+     "section": "start",
+     "name": "Ministry of Social Affairs and Labour services for people with disabilities (via provincial directorates and the ministry app)",
+     "org": "Ministry of Social Affairs and Labour",
+     "what": "The ministry provides care, education and rehabilitation services for people with disabilities through its social care institutions, and provincial directorates offer services such as issuing a disability card, job placement mediation and a cerebral palsy allowance for poor families.",
+     "how": "The page says all of the ministry's services can be applied for through the ministry's smartphone app (Apple App Store or Google Play) and through provincial social affairs and labour directorates, and a mobile 'Tawseel' service brings services to people with disabilities.",
+     "url": "https://mosal.gov.sy/services/",
+     "sources": [
+      "https://mosal.gov.sy/services/"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -11069,6 +12152,19 @@
       "https://cndh.ma/ar/contacter-le-cndh"
      ],
      "reviewed_on": "2026-11-23"
+    },
+    {
+     "id": "ma-world-money-national-agency-for-social-sup",
+     "section": "money",
+     "name": "Direct Social Assistance (support for families with children with severe disabilities)",
+     "org": "National Agency for Social Support (ANSS)",
+     "what": "Monthly direct social assistance for vulnerable families, with reinforced support for families and widowed mothers without a pension who have children with severe disabilities.",
+     "how": "Families apply for direct social assistance through the portal www.asd.ma, after registering in the National Population Registry and the Unified Social Registry, and can track the application there.",
+     "url": "https://www.anss.gov.ma/en/asd-sociales-directes",
+     "sources": [
+      "https://www.anss.gov.ma/en/asd-sociales-directes"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },

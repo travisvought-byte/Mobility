@@ -1,0 +1,19 @@
+[
+ {
+  "place": "MX",
+  "family": "world-start",
+  "section": "start",
+  "name": "Toll-free citizen service number",
+  "org": "National Council for the Development and Inclusion of Persons with Disabilities (CONADIS)",
+  "what": "The page announces a toll-free number for citizen service run by the national disability council. It gives no further detail on what the line offers.",
+  "how": "Call the toll-free number 01 800 007 3705.",
+  "phone": "01 800 007 3705",
+  "url": "https://www.gob.mx/conadis/fr/articulos/numero-gratuito-para-atencion-ciudadana-01-800-007-3705",
+  "sources": [
+   "https://www.gob.mx/conadis/fr/articulos/numero-gratuito-para-atencion-ciudadana-01-800-007-3705"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on gob.mx by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

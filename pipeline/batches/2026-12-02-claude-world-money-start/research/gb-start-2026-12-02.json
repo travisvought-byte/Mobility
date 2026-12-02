@@ -1,0 +1,36 @@
+[
+ {
+  "place": "GB",
+  "family": "world-start",
+  "section": "start",
+  "name": "Disability Service Centre",
+  "org": "Department for Work and Pensions",
+  "what": "Gives advice or information about a claim you have already made for Personal Independence Payment, Disability Living Allowance or Attendance Allowance. Alternative formats such as braille, large print or audio CD are available on request.",
+  "how": "Call the Personal Independence Payment line on 0800 121 4433 (Monday to Friday, 9am to 5pm), use Relay UK or the BSL video relay service, or write to the freepost addresses on the page.",
+  "phone": "0800 121 4433",
+  "url": "https://www.gov.uk/disability-service-centre",
+  "sources": [
+   "https://www.gov.uk/disability-service-centre"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on gov.uk by the Claude mobility job; the name and phone checked against the page text."
+ },
+ {
+  "place": "GB",
+  "family": "world-start",
+  "section": "start",
+  "name": "Equality Advisory and Support Service helpline",
+  "org": "Equality Advisory and Support Service",
+  "what": "The EASS helpline can be contacted by freephone, freepost or live chat. BSL interpretation is available on request.",
+  "how": "Call the freephone number (open Monday to Friday 9am to 7pm and Saturday 10am to 2pm), use live chat (9am-5pm Monday to Friday), or write to the freepost address.",
+  "phone": "0808 800 0082",
+  "url": "https://www.equalityadvisoryservice.com/app/contact-us",
+  "sources": [
+   "https://www.equalityadvisoryservice.com/app/contact-us"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on equalityadvisoryservice.com by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

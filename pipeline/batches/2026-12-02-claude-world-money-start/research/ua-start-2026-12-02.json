@@ -1,0 +1,19 @@
+[
+ {
+  "place": "UA",
+  "family": "world-start",
+  "section": "start",
+  "name": "Hotline 1539 (with sign language interpreter service)",
+  "org": "Ministry of Social Policy of Ukraine",
+  "what": "The official communication channel for consulting people with disabilities. People with hearing impairments can use it with the help of a sign language interpreter.",
+  "how": "Call the 1539 hotline, or to submit a request in sign language, go to the page https://www.msp.gov.ua/content/1539-pochuy-mene.html and click the crossed-out ear icon in the bottom right corner of the screen.",
+  "phone": "1539",
+  "url": "https://www.kmu.gov.ua/news/dlya-gromadyan-z-porushennyam-sluhu-zabezpechena-mozhlivist-zvernutisya-na-garyachu-liniyu-1539-z-dopomogoyu-poslugi-surdoperekladacha",
+  "sources": [
+   "https://www.kmu.gov.ua/news/dlya-gromadyan-z-porushennyam-sluhu-zabezpechena-mozhlivist-zvernutisya-na-garyachu-liniyu-1539-z-dopomogoyu-poslugi-surdoperekladacha"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on kmu.gov.ua by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

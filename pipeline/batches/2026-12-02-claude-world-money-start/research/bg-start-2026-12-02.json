@@ -1,0 +1,36 @@
+[
+ {
+  "place": "BG",
+  "family": "world-start",
+  "section": "start",
+  "name": "Agency for People with Disabilities",
+  "org": "Agency for People with Disabilities, under the Minister of Labour and Social Policy",
+  "what": "The national agency for disability policy, which funds programmes for people with disabilities, such as adapting workplaces and creating sheltered employment centres. Its website publishes news, reports and plans on the rights of people with disabilities.",
+  "how": "A person can phone 02 931 80 95 or 02 832 90 73, email ahu@mlsp.government.bg, or visit the office at 104-106 Sofroniy Vrachanski Street, Sofia, Monday to Friday 09.00 to 17.30.",
+  "phone": "02 931 80 95",
+  "url": "https://ahu.mlsp.government.bg/home/",
+  "sources": [
+   "https://ahu.mlsp.government.bg/home/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on ahu.mlsp.government.bg by the Claude mobility job; the name and phone checked against the page text."
+ },
+ {
+  "place": "BG",
+  "family": "world-start",
+  "section": "start",
+  "name": "Administrative Service Centre of the Agency for People with Disabilities",
+  "org": "Agency for People with Disabilities",
+  "what": "The agency's service desk in Sofia, which takes signals and complaints about administrative service and has a Questions section on the website where questions can be asked and answered publicly. The agency also has 5 remote work places in other settlements.",
+  "how": "A person can visit 104-106 Sofroniy Vrachanski Street, Sofia, on any working day from 09.00 to 17.30, phone 02 931 80 95, or email ahu@mlsp.government.bg.",
+  "phone": "02 931 80 95",
+  "url": "https://ahu.mlsp.government.bg/portal/page/101",
+  "sources": [
+   "https://ahu.mlsp.government.bg/portal/page/101"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on ahu.mlsp.government.bg by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

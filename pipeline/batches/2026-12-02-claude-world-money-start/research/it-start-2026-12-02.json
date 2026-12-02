@@ -1,0 +1,11 @@
+[
+ {
+  "skipped": [
+   {
+    "place": "IT",
+    "section": "start",
+    "why": "held: the page does not print the name or organization Claude gave"
+   }
+  ]
+ }
+]

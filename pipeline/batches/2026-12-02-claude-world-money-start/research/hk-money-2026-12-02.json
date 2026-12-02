@@ -1,0 +1,36 @@
+[
+ {
+  "place": "HK",
+  "family": "world-money",
+  "section": "money",
+  "name": "Social Security Allowance Scheme (Normal and Higher Disability Allowance)",
+  "org": "Social Welfare Department",
+  "what": "Provides a monthly, non-means-tested allowance to severely disabled Hong Kong residents (Normal Disability Allowance and Higher Disability Allowance) to meet special needs arising from disability.",
+  "how": "The page offers an online application form and a downloadable application form, and lists the addresses and telephone numbers of Social Security Field Units.",
+  "phone": "",
+  "url": "https://www.swd.gov.hk/en/pubsvc/socsecu/ssallowance/",
+  "sources": [
+   "https://www.swd.gov.hk/en/pubsvc/socsecu/ssallowance/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on swd.gov.hk by the Claude mobility job; the name checked against the page text."
+ },
+ {
+  "place": "HK",
+  "family": "world-money",
+  "section": "money",
+  "name": "Social Security Allowance Scheme Application Guidance (Disability Allowance)",
+  "org": "Social Welfare Department",
+  "what": "Gives monthly cash Disability Allowance (Normal and Higher) to Hong Kong residents certified as severely disabled, with no means test.",
+  "how": "Applicants can apply in person at the Social Security Field Unit for their home address, or by phone, fax, email, online form or post, or through a referral from a government department or NGO.",
+  "phone": "2343 2255",
+  "url": "https://www.swd.gov.hk/oala/doc/2026/online_swd675a_ssa_guidance_notes_chi_3_2026.pdf",
+  "sources": [
+   "https://www.swd.gov.hk/oala/doc/2026/online_swd675a_ssa_guidance_notes_chi_3_2026.pdf"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on swd.gov.hk by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

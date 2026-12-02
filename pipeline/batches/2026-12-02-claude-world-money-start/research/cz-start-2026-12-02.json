@@ -1,0 +1,36 @@
+[
+ {
+  "place": "CZ",
+  "family": "world-start",
+  "section": "start",
+  "name": "Czech National Disability Council",
+  "org": "Czech National Disability Council (CNDC)",
+  "what": "A national umbrella organization that advocates for the rights, interests and needs of disabled people regardless of type or extent of impairment, and informs the public about disability issues. It also runs a Counselling Centre for Persons with Disabilities, including counselling for the Deaf.",
+  "how": "A person can phone the CNDC office, email nrzpcr@nrzp.cz, or contact it at Partyzánská 1/7, 170 00 Praha 7.",
+  "phone": "230 234 954",
+  "url": "https://nrzp.cz/contacts/",
+  "sources": [
+   "https://nrzp.cz/contacts/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on nrzp.cz by the Claude mobility job; the name and phone checked against the page text."
+ },
+ {
+  "place": "CZ",
+  "family": "world-start",
+  "section": "start",
+  "name": "Government Council for Persons with Disabilities",
+  "org": "Government of the Czech Republic (secretariat provided by the Ministry of Labour and Social Affairs, Department of the Rights of Persons with Disabilities)",
+  "what": "A permanent coordinating, initiating and advisory body of the Czech government on supporting persons with disabilities, helping to create equal opportunities in all areas of life. It comments on laws and policy and points out problems affecting disabled people.",
+  "how": "The page gives a contact address, phone and email for the Ministry of Labour and Social Affairs department that runs the Council's work (opozp@mpsv.gov.cz).",
+  "phone": "950 193 214",
+  "url": "https://vlada.gov.cz/cz/ppov/vvozp/uvod-vvozp-17734",
+  "sources": [
+   "https://vlada.gov.cz/cz/ppov/vvozp/uvod-vvozp-17734"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on vlada.gov.cz by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

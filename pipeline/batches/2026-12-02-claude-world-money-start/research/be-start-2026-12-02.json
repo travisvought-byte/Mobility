@@ -1,0 +1,19 @@
+[
+ {
+  "place": "BE",
+  "family": "world-start",
+  "section": "start",
+  "name": "Directorate-General for Persons with Disabilities (My Handicap and contact service)",
+  "org": "Federal Public Service Social Security",
+  "what": "The federal disability directorate lets people submit a disability allowance application, view their file and report changes through the My Handicap platform, and answers questions about procedures and personal files.",
+  "how": "People can use the online contact form or the My Handicap platform, call 02/202 02 02, or go to their municipality, CPAS, health insurance fund, a disability recognition centre or a social worker's office hours.",
+  "phone": "02/202 02 02",
+  "url": "https://handicap.belgium.be/fr/contact",
+  "sources": [
+   "https://handicap.belgium.be/fr/contact"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on handicap.belgium.be by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

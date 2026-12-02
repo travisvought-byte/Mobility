@@ -1,0 +1,19 @@
+[
+ {
+  "place": "PL",
+  "family": "world-money",
+  "section": "money",
+  "name": "Disability pension for incapacity for work",
+  "org": "Social Insurance Institution (ZUS)",
+  "what": "Pays a disability pension to people certified by a ZUS doctor as completely or partially unable to work who meet the insurance period requirements. Depending on the decision it may be a permanent pension, a pension for a definite period, or a training benefit if you need to change profession.",
+  "how": "Submit the application (form ERN) and supporting documents at the ZUS branch for your place of residence, by post, or online through the ZUS Electronic Services Platform (PUE ZUS).",
+  "phone": "",
+  "url": "https://www.gov.pl/web/your-europe/get-a-disability-pension-for-incapacity-for-work",
+  "sources": [
+   "https://www.gov.pl/web/your-europe/get-a-disability-pension-for-incapacity-for-work"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on gov.pl by the Claude mobility job; the name checked against the page text."
+ }
+]
