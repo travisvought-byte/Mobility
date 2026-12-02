@@ -1,0 +1,36 @@
+[
+ {
+  "place": "IR",
+  "family": "world-work",
+  "section": "work",
+  "name": "Job Search System (Ministry of Welfare)",
+  "org": "Ministry of Cooperatives, Labour and Social Welfare (Ministry of Welfare)",
+  "what": "The page says this is currently the only valid job portal accepted by the State Welfare Organization (Behzisti). Welfare clients, ordinary members of the public and employers seeking workers can register on it.",
+  "how": "Register on the system at https://shoghl.mcls.gov.ir.",
+  "phone": "",
+  "url": "https://www.behzisti.ir/news/83856/%D9%85%D8%B9%D9%84%D9%88%D9%84%D8%A7%D9%86-%D9%88-%D9%85%D8%AF%D8%AF%D8%AC%D9%88%DB%8C%D8%A7%D9%86-%D8%A8%DB%8C%DA%A9%D8%A7%D8%B1-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%85%D8%A7%D9%86%D9%87-%D8%AC%D8%B3%D8%AA%D8%AC%D9%88%DB%8C-%D8%B4%D8%BA%D9%84-%D8%AB%D8%A8%D8%AA-%D9%86%D8%A7%D9%85-%DA%A9%D9%86%D9%86%D8%AF",
+  "sources": [
+   "https://www.behzisti.ir/news/83856/%D9%85%D8%B9%D9%84%D9%88%D9%84%D8%A7%D9%86-%D9%88-%D9%85%D8%AF%D8%AF%D8%AC%D9%88%DB%8C%D8%A7%D9%86-%D8%A8%DB%8C%DA%A9%D8%A7%D8%B1-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%85%D8%A7%D9%86%D9%87-%D8%AC%D8%B3%D8%AA%D8%AC%D9%88%DB%8C-%D8%B4%D8%BA%D9%84-%D8%AB%D8%A8%D8%AA-%D9%86%D8%A7%D9%85-%DA%A9%D9%86%D9%86%D8%AF"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on behzisti.ir by the Claude mobility job; the name checked against the page text."
+ },
+ {
+  "place": "IR",
+  "family": "world-work",
+  "section": "work",
+  "name": "Employment Registration System for Welfare Clients",
+  "org": "State Welfare Organization of Iran (Behzisti)",
+  "what": "People with disabilities covered by the State Welfare Organization can submit their employment request through this system.",
+  "how": "Enter the registration system through the link on the page, available to people with disabilities covered by the State Welfare Organization.",
+  "phone": "",
+  "url": "https://www.behzisti.ir/news/73580/%D8%B3%D8%A7%D9%85%D8%A7%D9%86%D9%87-%D8%AB%D8%A8%D8%AA-%D9%86%D8%A7%D9%85-%D8%A7%D8%B4%D8%AA%D8%BA%D8%A7%D9%84-%D9%85%D8%AF%D8%AF%D8%AC%D9%88%DB%8C%D8%A7%D9%86",
+  "sources": [
+   "https://www.behzisti.ir/news/73580/%D8%B3%D8%A7%D9%85%D8%A7%D9%86%D9%87-%D8%AB%D8%A8%D8%AA-%D9%86%D8%A7%D9%85-%D8%A7%D8%B4%D8%AA%D8%BA%D8%A7%D9%84-%D9%85%D8%AF%D8%AF%D8%AC%D9%88%DB%8C%D8%A7%D9%86"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on behzisti.ir by the Claude mobility job; the name checked against the page text."
+ }
+]

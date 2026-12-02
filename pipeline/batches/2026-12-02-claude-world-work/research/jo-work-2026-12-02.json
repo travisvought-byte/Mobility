@@ -1,0 +1,11 @@
+[
+ {
+  "skipped": [
+   {
+    "place": "JO",
+    "section": "work",
+    "why": "did not load (URLError); no readable text"
+   }
+  ]
+ }
+]

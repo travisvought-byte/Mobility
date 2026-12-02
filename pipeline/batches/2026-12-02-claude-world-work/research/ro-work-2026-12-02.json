@@ -1,0 +1,19 @@
+[
+ {
+  "place": "RO",
+  "family": "world-work",
+  "section": "work",
+  "name": "Employment mediation (job-matching services)",
+  "org": "National Agency for Employment (ANOFM) and its county employment agencies",
+  "what": "Employment agencies give job seekers free information on vacancies, electronic matching of job requests and offers, and preselection of candidates according to their training, skills, experience and interests. Each job seeker gets an individual mediation plan.",
+  "how": "A person submits a request to an employment agency to be registered for mediation (a request form for registration and one for mediation services are provided on the page); unemployed people without benefits must renew the request every 6 months.",
+  "phone": "",
+  "url": "https://www.anofm.ro/medierea-muncii/",
+  "sources": [
+   "https://www.anofm.ro/medierea-muncii/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on anofm.ro by the Claude mobility job; the name checked against the page text."
+ }
+]

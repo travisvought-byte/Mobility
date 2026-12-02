@@ -1,0 +1,36 @@
+[
+ {
+  "place": "KZ",
+  "family": "world-work",
+  "section": "work",
+  "name": "Electronic Labor Exchange (Enbek.kz)",
+  "org": "Government of Kazakhstan (public employment service)",
+  "what": "A free national online job platform where people can post a CV, look for a job, contact employers directly and register as a job seeker. It also gives access to state-subsidized jobs and employment support measures, including social jobs for socially vulnerable categories.",
+  "how": "A person can use the free Enbek.kz platform from anywhere in Kazakhstan, including through a personal account on the site.",
+  "phone": "",
+  "url": "https://www.gov.kz/article/64596?lang=en",
+  "sources": [
+   "https://www.gov.kz/article/64596?lang=en"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on gov.kz by the Claude mobility job; the name checked against the page text."
+ },
+ {
+  "place": "KZ",
+  "family": "world-work",
+  "section": "work",
+  "name": "Employment centers",
+  "org": "Public employment service system of Kazakhstan",
+  "what": "Employment centers help citizens find a job, provide employment-related consulting and organize occupational training and retraining. The page lists jobs for people with disabilities and employment quotas for persons with disabilities among the support measures.",
+  "how": "A person can contact an employment center at their place of residence, or reach employment center services through Enbek.kz.",
+  "phone": "",
+  "url": "https://www.gov.kz/article/64596?lang=en",
+  "sources": [
+   "https://www.gov.kz/article/64596?lang=en"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on gov.kz by the Claude mobility job; the name checked against the page text."
+ }
+]

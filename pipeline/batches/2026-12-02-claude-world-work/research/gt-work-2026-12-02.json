@@ -1,0 +1,19 @@
+[
+ {
+  "place": "GT",
+  "family": "world-work",
+  "section": "work",
+  "name": "National Employment Service",
+  "org": "Ministry of Labor and Social Welfare",
+  "what": "A free public service offering job guidance, technical training referrals and job matching through employment kiosks and fairs, with a focus on vulnerable groups including people with disabilities. It helps with registering on the 'Tu Empleo' platform, preparing a CV and interviews, and linking to job and training opportunities.",
+  "how": "Register through the 'Registrate aquí' link on the page, or contact the central office at 7A Avenida 3-33, Zona 9, Guatemala City, Monday to Friday 9:00 to 17:00.",
+  "phone": "2422-2500",
+  "url": "https://mintrabajo.gob.gt/servicio-nacional-de-empleo/",
+  "sources": [
+   "https://mintrabajo.gob.gt/servicio-nacional-de-empleo/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on mintrabajo.gob.gt by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

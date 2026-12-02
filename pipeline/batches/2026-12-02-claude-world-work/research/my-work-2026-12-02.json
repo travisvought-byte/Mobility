@@ -1,0 +1,36 @@
+[
+ {
+  "place": "MY",
+  "family": "world-work",
+  "section": "work",
+  "name": "MYFutureJobs Persons with Disabilities (PWD) employment services",
+  "org": "MYFutureJobs (PERKESO)",
+  "what": "The page describes inclusive employment services designed to empower persons with disabilities, with tailored support and a list of available support services such as case management, career carnivals and vacancies for PWD.",
+  "how": "The page lists support services and available vacancies for persons with disabilities on the MYFutureJobs website, but does not state a specific application step or phone number.",
+  "phone": "",
+  "url": "https://myfuturejobs.gov.my/persons-with-disabilities-pwd/",
+  "sources": [
+   "https://myfuturejobs.gov.my/persons-with-disabilities-pwd/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on myfuturejobs.gov.my by the Claude mobility job; the name checked against the page text."
+ },
+ {
+  "place": "MY",
+  "family": "world-work",
+  "section": "work",
+  "name": "Re-Employment Placement Programme",
+  "org": "MYFutureJobs (PERKESO)",
+  "what": "Offers personalised case management by Employment Service Officers for retrenched workers, the public and persons with disabilities, including job placement assessment, career counseling, job search, job matching and placement, employability programmes and vocational training.",
+  "how": "A person with a disability can apply through the 'Apply Now' option under the Vulnerable Groups category, which includes Persons with Disabilities.",
+  "phone": "",
+  "url": "https://myfuturejobs.gov.my/re-employment-placement-programme/",
+  "sources": [
+   "https://myfuturejobs.gov.my/re-employment-placement-programme/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on myfuturejobs.gov.my by the Claude mobility job; the name checked against the page text."
+ }
+]

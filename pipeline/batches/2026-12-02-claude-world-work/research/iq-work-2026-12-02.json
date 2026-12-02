@@ -1,0 +1,11 @@
+[
+ {
+  "skipped": [
+   {
+    "place": "IQ",
+    "section": "work",
+    "why": "HTTP 403; did not load (URLError)"
+   }
+  ]
+ }
+]

@@ -1,0 +1,36 @@
+[
+ {
+  "place": "KR",
+  "family": "world-work",
+  "section": "work",
+  "name": "Inter-ministry Employment Support Program",
+  "org": "Korea Employment Agency for the Disabled (KEAD)",
+  "what": "Unifies the fragmented job-support delivery systems of government ministries, local governments and affiliated bodies so that job-seeking disabled people can be managed systematically and receive services on time. Job seekers can request KEAD's employment support services through local administrative welfare centers or the government portal Government24.",
+  "how": "Registered disabled people, or students eligible for special education when applying through the student program, can apply at a nearby administrative welfare center or on Government24, or ask the nearest KEAD branch for details at 1588-1519.",
+  "phone": "1588-1519",
+  "url": "https://www.kead.or.kr/emplyprjc/cntntsPage.do?menuId=MENU0177",
+  "sources": [
+   "https://www.kead.or.kr/emplyprjc/cntntsPage.do?menuId=MENU0177"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on kead.or.kr by the Claude mobility job; the name and phone checked against the page text."
+ },
+ {
+  "place": "KR",
+  "family": "world-work",
+  "section": "work",
+  "name": "Employment Success Package",
+  "org": "Korea Employment Agency for the Disabled (KEAD)",
+  "what": "A staged employment support program that first identifies a person's job-seeking desire and capabilities, then builds their vocational competence, and then provides intensive job placement. Participants receive allowances for participation activities and for successful employment.",
+  "how": "The page gives no contact or application method for this program.",
+  "phone": "",
+  "url": "https://www.kead.or.kr/en/empscspckg/cntntsPage.do?menuId=MENU1380",
+  "sources": [
+   "https://www.kead.or.kr/en/empscspckg/cntntsPage.do?menuId=MENU1380"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on kead.or.kr by the Claude mobility job; the name checked against the page text."
+ }
+]

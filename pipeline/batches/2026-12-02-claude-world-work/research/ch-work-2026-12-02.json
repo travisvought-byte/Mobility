@@ -1,0 +1,19 @@
+[
+ {
+  "place": "CH",
+  "family": "world-work",
+  "section": "work",
+  "name": "Invalidity Insurance (IV/AI) occupational measures",
+  "org": "Invalidity Insurance (IV/AI), Federal Social Insurance Office",
+  "what": "The IV/AI offers vocational guidance counselling, first-time vocational training, professional continuing education, retraining, work placements, work experience, temporary recruitment services and capital grants so that health-impaired people can remain in or return to work. Insured people receive a daily allowance during rehabilitation measures, and travel expenses are reimbursed in certain cases.",
+  "how": "The page points to the Information Center OASI/DI list of DI office addresses for contacting an IV office, but gives no specific contact details or application steps itself.",
+  "phone": "",
+  "url": "https://www.bsv.admin.ch/en/occupational-measures",
+  "sources": [
+   "https://www.bsv.admin.ch/en/occupational-measures"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on bsv.admin.ch by the Claude mobility job; the name checked against the page text."
+ }
+]

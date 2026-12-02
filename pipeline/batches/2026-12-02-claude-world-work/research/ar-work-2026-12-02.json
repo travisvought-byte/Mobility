@@ -1,0 +1,36 @@
+[
+ {
+  "place": "AR",
+  "family": "world-work",
+  "section": "work",
+  "name": "Promover Program for Equal Employment Opportunities",
+  "org": "Ministry of Human Capital, Secretariat of Labor, Employment and Social Security (Support for Workers with Disabilities area)",
+  "what": "Accompanies workers with disabilities over 18 in their training and job placement, offering a variety of activities, and is compatible with the non-contributory disability pension.",
+  "how": "A person can register for the Promover program through the page's 'Inscribirse al programa Promover' link, or by calling the contact line 0800-222-2220.",
+  "phone": "0800-222-2220",
+  "url": "https://www.argentina.gob.ar/trabajo/discapacidad",
+  "sources": [
+   "https://www.argentina.gob.ar/trabajo/discapacidad"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on argentina.gob.ar by the Claude mobility job; the name and phone checked against the page text."
+ },
+ {
+  "place": "AR",
+  "family": "world-work",
+  "section": "work",
+  "name": "PROMOVER Program (employment benefits for people with disabilities)",
+  "org": "Ministry of Human Capital, Labor, Employment and Social Security",
+  "what": "Offers a job search support workshop, professional training, the Independent Employment program, work training in the public sector and non-profit institutions, and a labor inclusion program in the public and private sectors. It accepts disability certificates other than the CUD.",
+  "how": "Registration is done at the Territorial Agencies or Employment Offices, and questions can be made by calling 0800 222 2220.",
+  "phone": "0800 222 2220",
+  "url": "https://www.argentina.gob.ar/trabajo/orientacion/discapacidad",
+  "sources": [
+   "https://www.argentina.gob.ar/trabajo/orientacion/discapacidad"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on argentina.gob.ar by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

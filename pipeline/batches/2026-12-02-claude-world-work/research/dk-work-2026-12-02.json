@@ -1,0 +1,36 @@
+[
+ {
+  "place": "DK",
+  "family": "world-work",
+  "section": "work",
+  "name": "Personal assistance for work",
+  "org": "Your municipality (information from the Danish Agency for Labour Market and Recruitment on borger.dk)",
+  "what": "If a lasting disability creates barriers at work, a personal assistant supports you in the work tasks you cannot do yourself because of your disability, through practical help, interpreting or personal support. It can also be granted for continuing education if you are not entitled to special educational support.",
+  "how": "Contact your municipality, or use the self-service form on the page, to apply for personal assistance for disabled people at work.",
+  "phone": "",
+  "url": "https://www.borger.dk/handicap/uddannelse--job-og-handicap/personlig-assistance-til-job--hvis-du-har-handicap",
+  "sources": [
+   "https://www.borger.dk/handicap/uddannelse--job-og-handicap/personlig-assistance-til-job--hvis-du-har-handicap"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on borger.dk by the Claude mobility job; the name checked against the page text."
+ },
+ {
+  "place": "DK",
+  "family": "world-work",
+  "section": "work",
+  "name": "Priority access to jobs",
+  "org": "Your municipality (information from the Danish Agency for Labour Market and Recruitment on borger.dk)",
+  "what": "If you have a disability and find it hard to get a job, you can apply for advertised public-sector jobs with priority access, which obliges the employer to invite you to an interview if you meet the formal education requirements. It also applies to stall and kiosk licences and taxi licences.",
+  "how": "You can apply for jobs with priority access either through your municipality or directly, by stating in your job application that you are applying with priority access because of your disability.",
+  "phone": "",
+  "url": "https://www.borger.dk/handicap/uddannelse--job-og-handicap/fortrinsadgang-til-job-hvis-du-har-handicap",
+  "sources": [
+   "https://www.borger.dk/handicap/uddannelse--job-og-handicap/fortrinsadgang-til-job-hvis-du-har-handicap"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on borger.dk by the Claude mobility job; the name checked against the page text."
+ }
+]

@@ -1,0 +1,19 @@
+[
+ {
+  "place": "HR",
+  "family": "world-work",
+  "section": "work",
+  "name": "Unemployment register and employment counselling",
+  "org": "Croatian Employment Service (HZZ)",
+  "what": "Registered job seekers get information on vacancies, help defining their work potential and employability, labour market information, workshops on writing a CV and presenting to employers, legal advice, and help with self-assessment and choosing education programmes, including determining remaining work capacity.",
+  "how": "A person registers in person at the office for their place of residence or online (using a bank token, e-ID card or FINA credential), and can then contact their employment counsellor in person, by phone, e-mail, chat or online inquiry, or reach HZZ at hzz@hzz.hr.",
+  "phone": "",
+  "url": "https://www.hzz.hr/usluge/upis-u-evidenciju-nezaposlenih/",
+  "sources": [
+   "https://www.hzz.hr/usluge/upis-u-evidenciju-nezaposlenih/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on hzz.hr by the Claude mobility job; the name checked against the page text."
+ }
+]

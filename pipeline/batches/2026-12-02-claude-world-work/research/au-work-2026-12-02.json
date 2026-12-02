@@ -1,0 +1,11 @@
+[
+ {
+  "skipped": [
+   {
+    "place": "AU",
+    "section": "work",
+    "why": "HTTP 403; did not load (TimeoutError)"
+   }
+  ]
+ }
+]
