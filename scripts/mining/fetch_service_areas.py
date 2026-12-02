@@ -52,6 +52,8 @@ def counties():
 
 def main():
     geo = counties()
+    n = get({'where': "ntd_id IS NOT NULL AND ntd_id <> ''", 'returnCountOnly': 'true', 'f': 'json'}).get('count')
+    print('stops in layer', n, file=sys.stderr)
     found, seen, offset, total = {}, set(), 0, 0
     while True:
         d = get({'where': "ntd_id IS NOT NULL AND ntd_id <> ''", 'outFields': 'ntd_id,stop_lat,stop_lon',
@@ -70,7 +72,7 @@ def main():
                     s = found.setdefault(str(a['ntd_id']), {}); s[name] = s.get(name, 0) + 1
                     break
         total += len(feats); offset += len(feats)
-        if not feats or not d.get('exceededTransferLimit'): break
+        if not feats or (n and offset >= n): break
         if offset % 50000 < 2000: print('read', offset, file=sys.stderr)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     json.dump({'source': 'https://www.arcgis.com/home/item.html?id=NTAD_National_Transit_Map_Stops',
