@@ -22,6 +22,8 @@ jobs:
       - uses: actions/checkout@v6
       - name: Fetch the NTD reporter list and stage leads for review
         run: python3 scripts/mining/fetch_open_data.py
+      - name: Refresh the counties each agency serves from its published stops
+        run: python3 scripts/mining/fetch_service_areas.py
       - name: Rebuild the coverage report
         run: python3 scripts/mining/coverage.py
       - name: Summarize
