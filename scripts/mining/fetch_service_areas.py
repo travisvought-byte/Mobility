@@ -54,14 +54,14 @@ def main():
     geo = counties()
     n = get({'where': "ntd_id IS NOT NULL AND ntd_id <> ''", 'returnCountOnly': 'true', 'f': 'json'}).get('count')
     print('stops in layer', n, file=sys.stderr)
-    found, seen, offset, total = {}, set(), 0, 0
+    found, seen, offset, total, last = {}, set(), 0, 0, -1
     while True:
-        d = get({'where': "ntd_id IS NOT NULL AND ntd_id <> ''", 'outFields': 'ntd_id,stop_lat,stop_lon',
-                 'returnGeometry': 'false', 'orderByFields': 'OBJECTID', 'resultOffset': offset,
-                 'resultRecordCount': 2000, 'f': 'json'})
+        d = get({'where': f"OBJECTID > {last} AND ntd_id IS NOT NULL AND ntd_id <> ''",
+                 'outFields': 'OBJECTID,ntd_id,stop_lat,stop_lon', 'returnGeometry': 'false',
+                 'orderByFields': 'OBJECTID', 'resultRecordCount': 2000, 'f': 'json'})
         feats = d.get('features', [])
         for ft in feats:
-            a = ft['attributes']
+            a = ft['attributes']; last = max(last, a['OBJECTID'])
             try: x, y = float(a['stop_lon']), float(a['stop_lat'])
             except (TypeError, ValueError): continue
             key = (a['ntd_id'], round(x, 3), round(y, 3))
@@ -72,7 +72,7 @@ def main():
                     s = found.setdefault(str(a['ntd_id']), {}); s[name] = s.get(name, 0) + 1
                     break
         total += len(feats); offset += len(feats)
-        if not feats or (n and offset >= n): break
+        if not feats: break
         if offset % 50000 < 2000: print('read', offset, file=sys.stderr)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     json.dump({'source': 'https://www.arcgis.com/home/item.html?id=NTAD_National_Transit_Map_Stops',
