@@ -1,0 +1,5097 @@
+{
+"agencies": {
+"00001": {
+"WA|King": 3743,
+"WA|Pierce": 4,
+"WA|Snohomish": 16
+},
+"00002": {
+"WA|Spokane": 1000
+},
+"00003": {
+"WA|King": 50,
+"WA|Pierce": 1070
+},
+"00004": {
+"WA|Ferry": 5,
+"WA|Okanogan": 4,
+"WA|Stevens": 1
+},
+"00005": {
+"WA|Snohomish": 314
+},
+"00006": {
+"WA|Kittitas": 3,
+"WA|Yakima": 345
+},
+"00007": {
+"OR|Lane": 767
+},
+"00008": {
+"OR|Clackamas": 503,
+"OR|Multnomah": 2129,
+"OR|Washington": 827
+},
+"00010": {
+"OR|Klamath": 9
+},
+"00011": {
+"ID|Ada": 323,
+"ID|Canyon": 34
+},
+"00012": {
+"AK|Anchorage": 465
+},
+"00014": {
+"AK|Sitka": 40
+},
+"00016": {
+"WA|Clark": 1,
+"WA|Cowlitz": 164
+},
+"00018": {
+"WA|Benton": 384,
+"WA|Franklin": 181
+},
+"00019": {
+"WA|Pierce": 3,
+"WA|Thurston": 679
+},
+"00020": {
+"WA|Kitsap": 764
+},
+"00021": {
+"WA|Skagit": 3,
+"WA|Whatcom": 536
+},
+"00022": {
+"ID|Bannock": 179,
+"ID|Power": 3
+},
+"00023": {
+"WA|King": 2
+},
+"00024": {
+"OR|Multnomah": 20,
+"WA|Clark": 537
+},
+"00025": {
+"OR|Clackamas": 1,
+"OR|Linn": 2,
+"OR|Marion": 430,
+"OR|Polk": 63
+},
+"00028": {
+"WA|Pierce": 2
+},
+"00029": {
+"WA|King": 28,
+"WA|Snohomish": 997
+},
+"00033": {
+"WA|Skagit": 1,
+"WA|Snohomish": 8
+},
+"00034": {
+"OR|Jackson": 350
+},
+"00035": {
+"WA|King": 2,
+"WA|Kitsap": 2,
+"WA|San Juan": 4,
+"WA|Snohomish": 1
+},
+"00036": {
+"WA|Clallam": 10
+},
+"00040": {
+"WA|King": 247,
+"WA|Pierce": 34,
+"WA|Snohomish": 32
+},
+"00041": {
+"AK|Anchorage": 2,
+"AK|Denali": 1,
+"AK|Kenai Peninsula": 4,
+"AK|Matanuska-Susitna": 7,
+"AK|Yukon-Koyukuk": 1
+},
+"00043": {
+"WA|Chelan": 283,
+"WA|Douglas": 118
+},
+"00044": {
+"WA|Skagit": 322,
+"WA|Snohomish": 4,
+"WA|Whatcom": 1
+},
+"00045": {
+"AK|Fairbanks North Star": 283
+},
+"00046": {
+"OR|Clackamas": 85,
+"OR|Marion": 8,
+"OR|Washington": 5
+},
+"00047": {
+"OR|Benton": 179
+},
+"00048": {
+"ID|Nez Perce": 19
+},
+"00051": {
+"ID|Nez Perce": 7,
+"WA|Asotin": 31,
+"WA|Whitman": 1
+},
+"00053": {
+"ID|Kootenai": 55
+},
+"00057": {
+"OR|Crook": 3,
+"OR|Deschutes": 176,
+"OR|Jefferson": 20,
+"OR|Wasco": 2
+},
+"00058": {
+"OR|Multnomah": 50
+},
+"00059": {
+"OR|Jackson": 3,
+"OR|Josephine": 93
+},
+"00061": {
+"OR|Benton": 7,
+"OR|Linn": 68
+},
+"00064": {
+"WA|Walla Walla": 111
+},
+"00065": {
+"OR|Benton": 36,
+"OR|Lincoln": 4,
+"OR|Linn": 3
+},
+"00085": {
+"AK|Anchorage": 1,
+"AK|Matanuska-Susitna": 2,
+"AK|Valdez-Cordova": 14
+},
+"00095": {
+"WA|Whatcom": 29
+},
+"00103": {
+"WA|Grays Harbor": 2,
+"WA|Mason": 4
+},
+"00111": {
+"WA|Klickitat": 3,
+"WA|Yakima": 22
+},
+"00119": {
+"OR|Morrow": 4,
+"OR|Umatilla": 63,
+"OR|Union": 3,
+"WA|Walla Walla": 5
+},
+"00135": {
+"ID|Clearwater": 6,
+"ID|Idaho": 3,
+"ID|Lewis": 1,
+"ID|Nez Perce": 10
+},
+"00199": {
+"AK|Kenai Peninsula": 1
+},
+"00207": {
+"WA|Stevens": 5
+},
+"00285": {
+"WA|Grays Harbor": 2,
+"WA|Lewis": 7,
+"WA|Thurston": 29
+},
+"00286": {
+"WA|Stevens": 9
+},
+"00287": {
+"WA|Adams": 8,
+"WA|Benton": 4,
+"WA|Franklin": 2,
+"WA|Grant": 7,
+"WA|Lincoln": 2,
+"WA|Okanogan": 1
+},
+"00294": {
+"WA|Whitman": 98
+},
+"00296": {
+"OR|Clatsop": 3,
+"OR|Lincoln": 3,
+"OR|Marion": 2,
+"OR|Multnomah": 1,
+"OR|Polk": 2,
+"OR|Tillamook": 49,
+"OR|Washington": 2
+},
+"00297": {
+"WA|Benton": 1,
+"WA|Yakima": 16
+},
+"00298": {
+"WA|Island": 245,
+"WA|Skagit": 2,
+"WA|Snohomish": 30
+},
+"00299": {
+"OR|Hood River": 5,
+"OR|Multnomah": 1,
+"OR|Wasco": 4,
+"WA|Franklin": 1,
+"WA|Klickitat": 37,
+"WA|Yakima": 1
+},
+"00301": {
+"OR|Clackamas": 62
+},
+"00303": {
+"WA|Clallam": 205,
+"WA|Jefferson": 2,
+"WA|Kitsap": 3
+},
+"00307": {
+"OR|Coos": 97,
+"OR|Douglas": 12,
+"OR|Lane": 1
+},
+"00308": {
+"CA|Del Norte": 2,
+"OR|Coos": 2,
+"OR|Curry": 5
+},
+"00309": {
+"WA|Grant": 145
+},
+"00310": {
+"OR|Benton": 6,
+"OR|Lincoln": 88,
+"OR|Linn": 1
+},
+"00311": {
+"ID|Blaine": 92
+},
+"00312": {
+"WA|Kittitas": 26
+},
+"00313": {
+"ID|Payette": 1,
+"OR|Baker": 4,
+"OR|Crook": 2,
+"OR|Deschutes": 4,
+"OR|Grant": 52,
+"OR|Harney": 4,
+"OR|Malheur": 8,
+"OR|Umatilla": 7,
+"OR|Wheeler": 2
+},
+"00314": {
+"WA|Grays Harbor": 210,
+"WA|Lewis": 1,
+"WA|Thurston": 18
+},
+"00315": {
+"WA|Grays Harbor": 1,
+"WA|Jefferson": 1,
+"WA|Kitsap": 3,
+"WA|Mason": 69,
+"WA|Thurston": 4
+},
+"00316": {
+"WA|Clallam": 6,
+"WA|Grays Harbor": 1,
+"WA|Jefferson": 148,
+"WA|Kitsap": 1
+},
+"00319": {
+"OR|Hood River": 14,
+"OR|Multnomah": 1,
+"WA|Skamania": 2
+},
+"00321": {
+"OR|Polk": 7,
+"OR|Washington": 13,
+"OR|Yamhill": 100
+},
+"00322": {
+"OR|Clatsop": 1,
+"WA|Grays Harbor": 4,
+"WA|Pacific": 22
+},
+"00323": {
+"ID|Payette": 1,
+"OR|Malheur": 18
+},
+"00327": {
+"AK|Anchorage": 1,
+"AK|Matanuska-Susitna": 2
+},
+"00330": {
+"OR|Clackamas": 40,
+"OR|Marion": 7
+},
+"00331": {
+"OR|Clatsop": 50,
+"OR|Columbia": 4,
+"OR|Multnomah": 1
+},
+"00332": {
+"WA|Okanogan": 7
+},
+"00336": {
+"OR|Hood River": 1,
+"WA|Clark": 2,
+"WA|Skamania": 7
+},
+"00339": {
+"OR|Deschutes": 2,
+"OR|Klamath": 151
+},
+"00341": {
+"ID|Bonner": 38
+},
+"00343": {
+"OR|Baker": 12,
+"OR|Union": 34,
+"OR|Wallowa": 14
+},
+"00345": {
+"AK|Anchorage": 14
+},
+"00347": {
+"ID|Latah": 35
+},
+"00348": {
+"OR|Linn": 48
+},
+"00358": {
+"AK|Ketchikan Gateway": 83
+},
+"00359": {
+"OR|Umatilla": 33
+},
+"00360": {
+"OR|Marion": 40
+},
+"00363": {
+"OR|Clackamas": 94
+},
+"00364": {
+"WA|Cowlitz": 1,
+"WA|Lewis": 62,
+"WA|Thurston": 4
+},
+"00368": {
+"WA|Clark": 1,
+"WA|Cowlitz": 4
+},
+"00371": {
+"WA|Cowlitz": 8,
+"WA|Wahkiakum": 23
+},
+"00373": {
+"ID|Adams": 2,
+"ID|Elmore": 14,
+"ID|Payette": 12,
+"ID|Valley": 19,
+"OR|Malheur": 1
+},
+"00374": {
+"OR|Deschutes": 1,
+"OR|Harney": 18
+},
+"00375": {
+"OR|Columbia": 3,
+"OR|Multnomah": 2
+},
+"00376": {
+"OR|Washington": 96
+},
+"00377": {
+"OR|Linn": 2
+},
+"00382": {
+"AK|Ketchikan Gateway": 1,
+"AK|Prince of Wales-Hyder": 1
+},
+"00386": {
+"WA|Adams": 2,
+"WA|Lincoln": 4,
+"WA|Spokane": 6
+},
+"00387": {
+"AK|Bethel": 24
+},
+"00389": {
+"OR|Clackamas": 98,
+"OR|Multnomah": 8
+},
+"00391": {
+"AK|Juneau": 88
+},
+"00396": {
+"OR|Hood River": 3,
+"OR|Wasco": 27
+},
+"00400": {
+"AK|Yukon-Koyukuk": 8
+},
+"00401": {
+"WA|Clallam": 6
+},
+"00404": {
+"ID|Shoshone": 33
+},
+"00405": {
+"WA|Chelan": 1,
+"WA|Okanogan": 56
+},
+"00407": {
+"WA|King": 43
+},
+"00409": {
+"OR|Morrow": 57,
+"OR|Umatilla": 4
+},
+"00414": {
+"AK|Kenai Peninsula": 5
+},
+"00416": {
+"ID|Ada": 40
+},
+"00459": {
+"OR|Douglas": 171
+},
+"00460": {
+"AK|Prince of Wales-Hyder": 16
+},
+"00464": {
+"OR|Lane": 7,
+"OR|Lincoln": 1
+},
+"10001": {
+"MA|Bristol": 7,
+"MA|Worcester": 1,
+"RI|Bristol": 72,
+"RI|Kent": 333,
+"RI|Newport": 201,
+"RI|Providence": 1296,
+"RI|Washington": 182
+},
+"10002": {
+"NH|Hillsborough": 339,
+"NH|Merrimack": 8,
+"NH|Rockingham": 15
+},
+"10003": {
+"MA|Barnstable": 3,
+"MA|Bristol": 15,
+"MA|Essex": 540,
+"MA|Middlesex": 1423,
+"MA|Norfolk": 826,
+"MA|Plymouth": 63,
+"MA|Suffolk": 1449,
+"MA|Worcester": 9,
+"RI|Kent": 2,
+"RI|Providence": 3,
+"RI|Washington": 2
+},
+"10004": {
+"MA|Bristol": 6,
+"MA|Norfolk": 119,
+"MA|Plymouth": 333,
+"MA|Suffolk": 17
+},
+"10005": {
+"MA|Essex": 9,
+"MA|Middlesex": 547,
+"MA|Suffolk": 4
+},
+"10006": {
+"MA|Bristol": 561,
+"MA|Plymouth": 3,
+"RI|Newport": 2
+},
+"10007": {
+"MA|Berkshire": 124,
+"MA|Franklin": 2,
+"MA|Hampshire": 7
+},
+"10008": {
+"CT|Hartford": 5,
+"MA|Berkshire": 6,
+"MA|Franklin": 18,
+"MA|Hampden": 867,
+"MA|Hampshire": 266,
+"MA|Worcester": 7
+},
+"10013": {
+"MA|Essex": 456,
+"MA|Middlesex": 8,
+"NH|Rockingham": 5
+},
+"10014": {
+"MA|Worcester": 865
+},
+"10015": {
+"ME|Androscoggin": 180
+},
+"10016": {
+"ME|Cumberland": 502,
+"ME|Sagadahoc": 1
+},
+"10040": {
+"CT|New London": 417
+},
+"10045": {
+"CT|Hartford": 118,
+"CT|Litchfield": 6,
+"CT|Middlesex": 12,
+"CT|New Haven": 5
+},
+"10048": {
+"CT|Hartford": 2139,
+"CT|Middlesex": 52,
+"CT|New London": 1,
+"CT|Tolland": 46
+},
+"10050": {
+"CT|Fairfield": 696,
+"CT|New Haven": 46
+},
+"10051": {
+"CT|Fairfield": 295,
+"CT|Litchfield": 44,
+"NY|Putnam": 11,
+"NY|Westchester": 8
+},
+"10053": {
+"MA|Essex": 67
+},
+"10055": {
+"CT|Fairfield": 2,
+"CT|New Haven": 1564
+},
+"10056": {
+"CT|Fairfield": 488,
+"NY|Westchester": 33
+},
+"10057": {
+"CT|Fairfield": 167,
+"CT|New Haven": 4
+},
+"10061": {
+"MA|Franklin": 6,
+"MA|Middlesex": 1,
+"MA|Worcester": 124
+},
+"10064": {
+"MA|Barnstable": 2,
+"MA|Bristol": 131,
+"MA|Norfolk": 8,
+"MA|Plymouth": 77,
+"RI|Providence": 1
+},
+"10066": {
+"VT|Addison": 8,
+"VT|Caledonia": 1,
+"VT|Chittenden": 491,
+"VT|Franklin": 49,
+"VT|Grand Isle": 1,
+"VT|Lamoille": 34,
+"VT|Orange": 1,
+"VT|Washington": 174
+},
+"10086": {
+"ME|York": 6,
+"NH|Rockingham": 69,
+"NH|Strafford": 140
+},
+"10087": {
+"NH|Hillsborough": 264
+},
+"10088": {
+"ME|Cumberland": 7
+},
+"10096": {
+"ME|Penobscot": 269
+},
+"10098": {
+"ME|Androscoggin": 15,
+"ME|Cumberland": 18,
+"ME|Franklin": 54,
+"ME|Oxford": 19,
+"ME|Sagadahoc": 23
+},
+"10102": {
+"CT|Hartford": 22,
+"CT|New Haven": 7,
+"CT|Tolland": 11,
+"CT|Windham": 3,
+"RI|Providence": 1
+},
+"10105": {
+"MA|Barnstable": 147
+},
+"10107": {
+"CT|New Haven": 11
+},
+"10112": {
+"ME|Cumberland": 101
+},
+"10114": {
+"ME|Cumberland": 37,
+"ME|York": 90
+},
+"10115": {
+"MA|Essex": 1,
+"MA|Middlesex": 1,
+"MA|Suffolk": 1,
+"ME|Cumberland": 3,
+"ME|York": 1,
+"NH|Rockingham": 1,
+"NH|Strafford": 1
+},
+"10118": {
+"MA|Middlesex": 77,
+"MA|Norfolk": 5,
+"MA|Worcester": 15
+},
+"10119": {
+"NH|Rockingham": 33,
+"NH|Strafford": 84
+},
+"10122": {
+"MA|Suffolk": 1,
+"NH|Rockingham": 2
+},
+"10128": {
+"CT|Hartford": 5,
+"CT|Litchfield": 65,
+"CT|New Haven": 677
+},
+"10130": {
+"CT|Hartford": 359,
+"CT|Middlesex": 2,
+"CT|New Haven": 23
+},
+"10131": {
+"CT|Litchfield": 34
+},
+"10133": {
+"MA|Middlesex": 1,
+"MA|Suffolk": 2,
+"NH|Rockingham": 1
+},
+"10137": {
+"NH|Grafton": 96,
+"VT|Windsor": 44
+},
+"10140": {
+"CT|Middlesex": 412,
+"CT|New Haven": 18,
+"CT|New London": 44
+},
+"10143": {
+"NH|Grafton": 14,
+"VT|Addison": 69,
+"VT|Chittenden": 29,
+"VT|Orange": 43,
+"VT|Rutland": 8,
+"VT|Washington": 138,
+"VT|Windsor": 25
+},
+"10144": {
+"NH|Cheshire": 14,
+"NH|Grafton": 16,
+"VT|Bennington": 14,
+"VT|Windham": 125,
+"VT|Windsor": 43
+},
+"10145": {
+"MA|Dukes": 70
+},
+"10148": {
+"NH|Grafton": 8,
+"VT|Caledonia": 37,
+"VT|Chittenden": 4,
+"VT|Essex": 2,
+"VT|Franklin": 19,
+"VT|Grand Isle": 1,
+"VT|Lamoille": 58,
+"VT|Orleans": 17,
+"VT|Washington": 19
+},
+"10149": {
+"CT|New London": 13,
+"CT|Tolland": 69,
+"CT|Windham": 52
+},
+"10151": {
+"MA|Berkshire": 4,
+"VT|Bennington": 75,
+"VT|Windham": 1
+},
+"10154": {
+"VT|Addison": 6,
+"VT|Bennington": 4,
+"VT|Rutland": 189,
+"VT|Windsor": 5
+},
+"10156": {
+"CT|New London": 1,
+"CT|Windham": 36
+},
+"10159": {
+"NH|Cheshire": 16
+},
+"10161": {
+"NH|Merrimack": 61
+},
+"10162": {
+"MA|Nantucket": 132
+},
+"10167": {
+"ME|Hancock": 1,
+"ME|Knox": 2
+},
+"10169": {
+"ME|Knox": 6,
+"ME|Waldo": 9
+},
+"10172": {
+"NH|Coos": 16,
+"NH|Grafton": 2
+},
+"10173": {
+"MA|Franklin": 113,
+"MA|Hampshire": 12,
+"MA|Worcester": 2
+},
+"10175": {
+"ME|Hancock": 44
+},
+"10177": {
+"ME|Hancock": 4,
+"ME|Penobscot": 2,
+"ME|Washington": 11
+},
+"10179": {
+"MA|Essex": 16
+},
+"10181": {
+"MA|Middlesex": 88
+},
+"10182": {
+"MA|Suffolk": 14
+},
+"10183": {
+"MA|Barnstable": 1,
+"MA|Dukes": 1,
+"MA|Nantucket": 2
+},
+"11147": {
+"RI|Bristol": 1,
+"RI|Providence": 1
+},
+"11152": {
+"CT|New London": 12
+},
+"11156": {
+"NH|Grafton": 2,
+"NH|Sullivan": 17
+},
+"11235": {
+"ME|Knox": 3
+},
+"11239": {
+"MA|Barnstable": 1,
+"MA|Nantucket": 1
+},
+"20002": {
+"NY|Albany": 753,
+"NY|Montgomery": 77,
+"NY|Rensselaer": 274,
+"NY|Saratoga": 112,
+"NY|Schenectady": 289,
+"NY|Warren": 125,
+"NY|Washington": 41
+},
+"20003": {
+"NY|Broome": 471
+},
+"20004": {
+"NY|Erie": 1849,
+"NY|Niagara": 265
+},
+"20005": {
+"NY|Chemung": 44,
+"NY|Schuyler": 1,
+"NY|Steuben": 2,
+"NY|Tioga": 7,
+"NY|Tompkins": 3
+},
+"20006": {
+"NY|Nassau": 41
+},
+"20008": {
+"NJ|Hudson": 1,
+"NJ|Union": 1,
+"NY|Bronx": 941,
+"NY|Kings": 2349,
+"NY|Nassau": 24,
+"NY|New York": 1238,
+"NY|Queens": 1141,
+"NY|Richmond": 1011,
+"NY|Westchester": 9
+},
+"20010": {
+"NY|Dutchess": 213
+},
+"20018": {
+"NY|Cayuga": 171,
+"NY|Herkimer": 5,
+"NY|Oneida": 560,
+"NY|Onondaga": 1929,
+"NY|Oswego": 240
+},
+"20071": {
+"NY|Nassau": 1,
+"NY|Suffolk": 431
+},
+"20072": {
+"NY|Suffolk": 1307
+},
+"20075": {
+"NJ|Camden": 2,
+"PA|Philadelphia": 4
+},
+"20076": {
+"NY|Bronx": 62,
+"NY|New York": 16,
+"NY|Putnam": 3,
+"NY|Westchester": 1522
+},
+"20078": {
+"CT|Fairfield": 21,
+"CT|New Haven": 7,
+"NY|Bronx": 26,
+"NY|Dutchess": 5,
+"NY|New York": 4,
+"NY|Putnam": 5,
+"NY|Westchester": 33
+},
+"20080": {
+"DE|New Castle": 4,
+"NJ|Atlantic": 425,
+"NJ|Bergen": 1353,
+"NJ|Burlington": 357,
+"NJ|Camden": 885,
+"NJ|Cape May": 129,
+"NJ|Cumberland": 141,
+"NJ|Essex": 1306,
+"NJ|Gloucester": 372,
+"NJ|Hudson": 883,
+"NJ|Hunterdon": 3,
+"NJ|Mercer": 571,
+"NJ|Middlesex": 700,
+"NJ|Monmouth": 454,
+"NJ|Morris": 339,
+"NJ|Ocean": 207,
+"NJ|Passaic": 693,
+"NJ|Salem": 81,
+"NJ|Somerset": 66,
+"NJ|Sussex": 1,
+"NJ|Union": 846,
+"NJ|Warren": 42,
+"NY|New York": 12,
+"NY|Orange": 26,
+"NY|Richmond": 9,
+"NY|Rockland": 3,
+"PA|Northampton": 1,
+"PA|Philadelphia": 18
+},
+"20082": {
+"NY|New York": 1,
+"NY|Richmond": 1
+},
+"20084": {
+"NY|Rockland": 69
+},
+"20085": {
+"NY|Rockland": 24
+},
+"20096": {
+"NY|Dutchess": 3,
+"NY|Putnam": 128,
+"NY|Westchester": 3
+},
+"20098": {
+"NJ|Essex": 2,
+"NJ|Hudson": 5,
+"NY|New York": 6
+},
+"20099": {
+"NY|Richmond": 21
+},
+"20100": {
+"NY|Kings": 3,
+"NY|Nassau": 40,
+"NY|New York": 2,
+"NY|Queens": 17,
+"NY|Suffolk": 30
+},
+"20113": {
+"NY|Monroe": 1079,
+"NY|Wayne": 5
+},
+"20122": {
+"NJ|Burlington": 1,
+"NJ|Hudson": 5,
+"NJ|Mercer": 2,
+"NJ|Middlesex": 23,
+"NJ|Monmouth": 265,
+"NJ|Ocean": 27,
+"NY|New York": 11
+},
+"20145": {
+"NY|Tompkins": 373
+},
+"20148": {
+"NY|Dutchess": 3,
+"NY|Orange": 6
+},
+"20163": {
+"NJ|Essex": 5,
+"NJ|Morris": 36,
+"NJ|Somerset": 11,
+"NJ|Sussex": 6,
+"NJ|Union": 12,
+"NY|New York": 9
+},
+"20169": {
+"NJ|Essex": 1,
+"NJ|Hunterdon": 4,
+"NJ|Somerset": 1,
+"NY|New York": 13,
+"PA|Bucks": 3,
+"PA|Lehigh": 1,
+"PA|Northampton": 3
+},
+"20175": {
+"NY|Kings": 13
+},
+"20176": {
+"NY|Rockland": 1,
+"NY|Sullivan": 1
+},
+"20177": {
+"NJ|Bergen": 1,
+"NJ|Essex": 1,
+"NY|Albany": 2,
+"NY|Broome": 1,
+"NY|Chemung": 1,
+"NY|Clinton": 1,
+"NY|Delaware": 11,
+"NY|Erie": 1,
+"NY|Essex": 3,
+"NY|Franklin": 2,
+"NY|Genesee": 1,
+"NY|Greene": 6,
+"NY|Herkimer": 2,
+"NY|Jefferson": 3,
+"NY|Livingston": 3,
+"NY|Montgomery": 2,
+"NY|New York": 1,
+"NY|Oneida": 1,
+"NY|Onondaga": 2,
+"NY|Ontario": 1,
+"NY|Oswego": 1,
+"NY|Otsego": 3,
+"NY|Queens": 1,
+"NY|Rensselaer": 1,
+"NY|Saratoga": 1,
+"NY|Schenectady": 1,
+"NY|Schoharie": 2,
+"NY|St. Lawrence": 5,
+"NY|Steuben": 2,
+"NY|Tompkins": 1,
+"NY|Ulster": 14,
+"NY|Warren": 3
+},
+"20178": {
+"NY|Dutchess": 2,
+"NY|Ulster": 92
+},
+"20179": {
+"NY|Dutchess": 2,
+"NY|Westchester": 13
+},
+"20183": {
+"NY|Orange": 31
+},
+"20187": {
+"NY|Orange": 37
+},
+"20188": {
+"NY|Bronx": 161,
+"NY|Kings": 197,
+"NY|Nassau": 56,
+"NY|New York": 168,
+"NY|Queens": 1013,
+"NY|Westchester": 9
+},
+"20190": {
+"NJ|Bergen": 3,
+"NJ|Hudson": 25,
+"NJ|Middlesex": 20,
+"NY|New York": 48,
+"NY|Westchester": 1
+},
+"20192": {
+"NJ|Bergen": 6
+},
+"20195": {
+"NJ|Gloucester": 4
+},
+"20199": {
+"NJ|Atlantic": 37
+},
+"20200": {
+"NJ|Burlington": 5,
+"NJ|Camden": 2,
+"NJ|Cumberland": 1,
+"NJ|Gloucester": 13
+},
+"20201": {
+"NJ|Cumberland": 23,
+"NJ|Salem": 2
+},
+"20206": {
+"NY|Nassau": 1370,
+"NY|Queens": 74,
+"NY|Suffolk": 18
+},
+"20208": {
+"NJ|Burlington": 17
+},
+"20209": {
+"NJ|Middlesex": 3,
+"NJ|Somerset": 69
+},
+"20212": {
+"NJ|Hunterdon": 36
+},
+"20213": {
+"NY|Saratoga": 8
+},
+"20214": {
+"NY|Orange": 49
+},
+"20215": {
+"NY|Jefferson": 42
+},
+"20216": {
+"NY|Orange": 18
+},
+"20217": {
+"NY|New York": 14,
+"NY|Queens": 2,
+"NY|Suffolk": 33
+},
+"20220": {
+"NJ|Hudson": 34,
+"NY|Richmond": 6
+},
+"20223": {
+"DE|Sussex": 1
+},
+"20226": {
+"MA|Bristol": 1,
+"NJ|Monmouth": 1,
+"NY|New York": 3,
+"RI|Newport": 1,
+"RI|Providence": 1
+},
+"20227": {
+"NY|Orange": 53
+},
+"20230": {
+"NJ|Ocean": 1
+},
+"20925": {
+"NY|Jefferson": 42,
+"NY|Lewis": 32,
+"NY|Oneida": 15
+},
+"20926": {
+"NY|Albany": 5,
+"NY|Schenectady": 2,
+"NY|Schoharie": 34
+},
+"20928": {
+"NJ|Morris": 1,
+"NJ|Warren": 20
+},
+"20931": {
+"NY|Columbia": 4,
+"NY|Greene": 96,
+"NY|Ulster": 1
+},
+"20932": {
+"NY|Essex": 40
+},
+"20934": {
+"NY|Genesee": 4,
+"NY|Monroe": 1,
+"NY|Orleans": 19
+},
+"20935": {
+"NY|Chenango": 41,
+"NY|Delaware": 1,
+"NY|Otsego": 1
+},
+"20937": {
+"NY|Sullivan": 80
+},
+"20938": {
+"NY|Ontario": 1,
+"NY|Seneca": 11
+},
+"20939": {
+"NY|Clinton": 79,
+"NY|Essex": 6
+},
+"20940": {
+"NY|Chenango": 2,
+"NY|Madison": 40,
+"NY|Onondaga": 1
+},
+"20941": {
+"NY|Steuben": 28
+},
+"20942": {
+"NY|Oswego": 23
+},
+"20945": {
+"NY|Chemung": 9,
+"NY|Schuyler": 25
+},
+"20946": {
+"NY|Chemung": 1,
+"NY|Steuben": 14
+},
+"20947": {
+"NY|Genesee": 19
+},
+"20950": {
+"NJ|Morris": 1,
+"NJ|Sussex": 44
+},
+"20951": {
+"NY|Allegany": 53,
+"NY|Cattaraugus": 8
+},
+"20953": {
+"NY|Allegany": 7,
+"NY|Livingston": 1,
+"NY|Steuben": 25
+},
+"20957": {
+"NY|Erie": 1,
+"NY|Niagara": 43
+},
+"20958": {
+"NY|Cortland": 79,
+"NY|Tompkins": 1
+},
+"20959": {
+"NY|Chautauqua": 69
+},
+"20960": {
+"NY|Otsego": 41
+},
+"20967": {
+"NY|Ontario": 33
+},
+"20968": {
+"NY|Albany": 4,
+"NY|Rensselaer": 5,
+"VT|Bennington": 1
+},
+"20975": {
+"NY|Cattaraugus": 59
+},
+"20980": {
+"NY|Cattaraugus": 1,
+"NY|Wyoming": 37
+},
+"20981": {
+"NY|Fulton": 30,
+"NY|Montgomery": 7
+},
+"20983": {
+"NY|Monroe": 1,
+"NY|Ontario": 3,
+"NY|Wayne": 53
+},
+"20991": {
+"NY|Franklin": 2,
+"NY|St. Lawrence": 94
+},
+"20992": {
+"NY|Clinton": 6,
+"NY|Essex": 4,
+"NY|Franklin": 34
+},
+"20998": {
+"NY|Chenango": 1,
+"NY|Delaware": 2,
+"NY|Herkimer": 1,
+"NY|Otsego": 38
+},
+"20999": {
+"NY|Albany": 4,
+"NY|Columbia": 52,
+"NY|Rensselaer": 6
+},
+"21000": {
+"NY|Ontario": 8,
+"NY|Schuyler": 1,
+"NY|Seneca": 1,
+"NY|Steuben": 1,
+"NY|Yates": 63
+},
+"22929": {
+"NY|Cattaraugus": 18,
+"NY|Erie": 10
+},
+"22930": {
+"NY|Bronx": 2,
+"NY|Kings": 4,
+"NY|New York": 9,
+"NY|Queens": 17,
+"NY|Richmond": 1
+},
+"30001": {
+"WV|Kanawha": 440,
+"WV|Putnam": 9
+},
+"30002": {
+"WV|Cabell": 82,
+"WV|Wayne": 9
+},
+"30003": {
+"WV|Wood": 52
+},
+"30006": {
+"VA|Chesterfield": 64,
+"VA|Goochland": 4,
+"VA|Henrico": 247,
+"VA|Richmond City": 681
+},
+"30007": {
+"VA|Montgomery": 9,
+"VA|Roanoke": 23,
+"VA|Roanoke City": 403,
+"VA|Salem City": 28
+},
+"30008": {
+"VA|Amherst": 22,
+"VA|Campbell": 7,
+"VA|Lynchburg City": 405
+},
+"30009": {
+"VA|Chesterfield": 17,
+"VA|Colonial Heights City": 16,
+"VA|Dinwiddie": 11,
+"VA|Hopewell City": 18,
+"VA|Petersburg City": 259,
+"VA|Prince George": 20,
+"VA|Richmond City": 4
+},
+"30010": {
+"PA|Carbon": 51,
+"PA|Lehigh": 708,
+"PA|Northampton": 493
+},
+"30011": {
+"PA|Blair": 324
+},
+"30012": {
+"PA|Blair": 1,
+"PA|Cambria": 324,
+"PA|Somerset": 6
+},
+"30013": {
+"PA|Erie": 765,
+"PA|Warren": 1
+},
+"30015": {
+"PA|Lackawanna": 7,
+"PA|Luzerne": 427
+},
+"30019": {
+"DE|New Castle": 3,
+"NJ|Mercer": 10,
+"PA|Bucks": 529,
+"PA|Chester": 385,
+"PA|Delaware": 1197,
+"PA|Montgomery": 1150,
+"PA|Philadelphia": 4248
+},
+"30022": {
+"PA|Allegheny": 3544,
+"PA|Beaver": 8,
+"PA|Westmoreland": 10
+},
+"30023": {
+"PA|Allegheny": 13,
+"PA|Beaver": 124
+},
+"30025": {
+"PA|Lackawanna": 757,
+"PA|Luzerne": 42
+},
+"30030": {
+"DC|District of Columbia": 1422,
+"MD|Montgomery": 574,
+"MD|Prince George's": 1385,
+"VA|Alexandria City": 215,
+"VA|Arlington": 297,
+"VA|Fairfax": 640,
+"VA|Fairfax City": 36,
+"VA|Loudoun": 11
+},
+"30034": {
+"DC|District of Columbia": 88,
+"MD|Anne Arundel": 188,
+"MD|Baltimore": 757,
+"MD|Baltimore City": 1588,
+"MD|Calvert": 5,
+"MD|Cecil": 1,
+"MD|Charles": 5,
+"MD|Frederick": 6,
+"MD|Harford": 36,
+"MD|Howard": 72,
+"MD|Montgomery": 25,
+"MD|Prince George's": 16,
+"MD|Queen Anne's": 2,
+"MD|St. Mary's": 3,
+"MD|Washington": 1,
+"WV|Berkeley": 1,
+"WV|Jefferson": 2
+},
+"30035": {
+"OH|Belmont": 72,
+"OH|Jefferson": 10,
+"WV|Marshall": 27,
+"WV|Ohio": 168
+},
+"30036": {
+"VA|Albemarle": 77,
+"VA|Charlottesville City": 143
+},
+"30040": {
+"MD|Anne Arundel": 103
+},
+"30041": {
+"MD|Allegany": 42
+},
+"30042": {
+"MD|Washington": 29
+},
+"30044": {
+"PA|Allegheny": 46,
+"PA|Armstrong": 17,
+"PA|Cambria": 1,
+"PA|Indiana": 7,
+"PA|Westmoreland": 526
+},
+"30045": {
+"VA|Albemarle": 2,
+"VA|Charlottesville City": 5
+},
+"30051": {
+"DC|District of Columbia": 4,
+"MD|Howard": 6,
+"MD|Montgomery": 2574,
+"MD|Prince George's": 36
+},
+"30053": {
+"TN|Sullivan": 1,
+"VA|Bristol City": 17,
+"VA|Washington": 2
+},
+"30054": {
+"PA|Centre": 201
+},
+"30055": {
+"OH|Trumbull": 3,
+"PA|Mercer": 100
+},
+"30057": {
+"NJ|Essex": 1,
+"NJ|Mercer": 1,
+"NJ|Middlesex": 2,
+"NY|New York": 1,
+"PA|Bucks": 1,
+"PA|Chester": 5,
+"PA|Dauphin": 2,
+"PA|Lancaster": 1,
+"PA|Philadelphia": 1
+},
+"30058": {
+"VA|Fairfax": 44,
+"VA|Fairfax City": 73
+},
+"30061": {
+"PA|Allegheny": 34,
+"PA|Fayette": 7,
+"PA|Washington": 96,
+"PA|Westmoreland": 30
+},
+"30068": {
+"DC|District of Columbia": 9,
+"MD|Montgomery": 4,
+"MD|Prince George's": 4,
+"VA|Alexandria City": 8,
+"VA|Arlington": 9,
+"VA|Fairfax": 1781,
+"VA|Fairfax City": 16,
+"VA|Loudoun": 3
+},
+"30069": {
+"VA|Danville City": 189,
+"VA|Pittsylvania": 7
+},
+"30070": {
+"DC|District of Columbia": 27,
+"VA|Arlington": 9,
+"VA|Fairfax": 3,
+"VA|Fauquier": 1,
+"VA|Manassas City": 16,
+"VA|Prince William": 275,
+"VA|Spotsylvania": 1,
+"VA|Stafford": 3,
+"VA|Warren": 1
+},
+"30071": {
+"VA|Alexandria City": 286,
+"VA|Arlington": 8,
+"VA|Fairfax": 7
+},
+"30072": {
+"MD|Frederick": 256
+},
+"30073": {
+"DC|District of Columbia": 2,
+"VA|Alexandria City": 1,
+"VA|Arlington": 1,
+"VA|Fairfax": 5,
+"VA|Fredericksburg City": 1,
+"VA|Manassas City": 1,
+"VA|Prince William": 5,
+"VA|Spotsylvania": 1,
+"VA|Stafford": 2
+},
+"30074": {
+"MD|Cecil": 14,
+"MD|Harford": 189
+},
+"30075": {
+"DE|Kent": 219,
+"DE|New Castle": 1044,
+"DE|Sussex": 176,
+"MD|Wicomico": 1,
+"MD|Worcester": 1,
+"PA|Delaware": 1
+},
+"30076": {
+"VA|James City": 132,
+"VA|Newport News City": 5,
+"VA|Williamsburg City": 76,
+"VA|York": 30
+},
+"30077": {
+"PA|Montgomery": 33
+},
+"30079": {
+"VA|Fredericksburg City": 72,
+"VA|Spotsylvania": 65,
+"VA|Stafford": 63
+},
+"30080": {
+"VA|Alexandria City": 1,
+"VA|Arlington": 341
+},
+"30081": {
+"DC|District of Columbia": 23,
+"MD|Frederick": 1,
+"VA|Arlington": 5,
+"VA|Fairfax": 1,
+"VA|Loudoun": 299,
+"VA|Prince William": 1
+},
+"30083": {
+"VA|Chesapeake City": 168,
+"VA|Hampton City": 236,
+"VA|Isle of Wight": 1,
+"VA|Newport News City": 287,
+"VA|Norfolk City": 422,
+"VA|Portsmouth City": 161,
+"VA|Suffolk City": 2,
+"VA|Virginia Beach City": 356,
+"VA|Williamsburg City": 2
+},
+"30085": {
+"MD|Montgomery": 1,
+"MD|Prince George's": 960
+},
+"30087": {
+"PA|Allegheny": 9,
+"PA|Fayette": 95,
+"PA|Washington": 1
+},
+"30088": {
+"MD|Charles": 234,
+"MD|Prince George's": 2,
+"MD|St. Mary's": 1
+},
+"30089": {
+"PA|Allegheny": 1,
+"PA|Greene": 1,
+"PA|Washington": 1,
+"WV|Harrison": 2,
+"WV|Monongalia": 133
+},
+"30090": {
+"WV|Berkeley": 40,
+"WV|Jefferson": 17
+},
+"30091": {
+"VA|Montgomery": 173
+},
+"30092": {
+"MD|Carroll": 21
+},
+"30093": {
+"PA|Carbon": 12,
+"PA|Luzerne": 55,
+"PA|Schuylkill": 1
+},
+"30094": {
+"VA|Harrisonburg City": 155,
+"VA|Rockingham": 17
+},
+"30095": {
+"PA|Dauphin": 12,
+"PA|Lancaster": 2,
+"PA|Lebanon": 96
+},
+"30096": {
+"MD|Somerset": 12,
+"MD|Wicomico": 21,
+"MD|Worcester": 16
+},
+"30099": {
+"VA|Frederick": 42,
+"VA|Winchester City": 96
+},
+"30107": {
+"WV|Monongalia": 2
+},
+"30108": {
+"DE|New Castle": 13,
+"MD|Cecil": 63
+},
+"30109": {
+"MD|Charles": 1,
+"MD|St. Mary's": 74
+},
+"30111": {
+"PA|Allegheny": 7,
+"PA|Washington": 83
+},
+"30114": {
+"VA|Accomack": 84,
+"VA|Northampton": 44
+},
+"30115": {
+"VA|Montgomery": 1,
+"VA|Pulaski": 42
+},
+"30116": {
+"PA|Northumberland": 41,
+"PA|Schuylkill": 1,
+"PA|Snyder": 3
+},
+"30118": {
+"VA|Charlottesville City": 2,
+"VA|Culpeper": 34,
+"VA|Fauquier": 25,
+"VA|Greene": 1,
+"VA|Loudoun": 7,
+"VA|Madison": 1,
+"VA|Orange": 38,
+"VA|Shenandoah": 26,
+"VA|Warren": 34
+},
+"30119": {
+"WV|Doddridge": 1,
+"WV|Harrison": 58
+},
+"30121": {
+"VA|Tazewell": 4,
+"WV|McDowell": 22,
+"WV|Mercer": 67
+},
+"30122": {
+"WV|Randolph": 31,
+"WV|Upshur": 22
+},
+"30123": {
+"VA|Bland": 2,
+"VA|Bristol City": 1,
+"VA|Carroll": 5,
+"VA|Galax City": 7,
+"VA|Grayson": 3,
+"VA|Smyth": 14,
+"VA|Tazewell": 1,
+"VA|Washington": 20,
+"VA|Wythe": 9
+},
+"30124": {
+"PA|Warren": 43
+},
+"30127": {
+"PA|Schuylkill": 227
+},
+"30129": {
+"MD|Anne Arundel": 248,
+"MD|Baltimore City": 1
+},
+"30130": {
+"MD|Baltimore": 29
+},
+"30131": {
+"MD|Calvert": 101,
+"MD|St. Mary's": 1
+},
+"30135": {
+"MD|Allegany": 7,
+"VA|Frederick": 3,
+"WV|Grant": 3,
+"WV|Hampshire": 13,
+"WV|Hardy": 8,
+"WV|Mineral": 7
+},
+"30137": {
+"PA|Monroe": 132
+},
+"30138": {
+"WV|Barbour": 5
+},
+"30140": {
+"VA|Giles": 1,
+"WV|Braxton": 6,
+"WV|Clay": 7,
+"WV|Fayette": 11,
+"WV|Greenbrier": 14,
+"WV|Kanawha": 1,
+"WV|Mercer": 1,
+"WV|Monroe": 8,
+"WV|Nicholas": 3,
+"WV|Pocahontas": 5,
+"WV|Webster": 5
+},
+"30141": {
+"PA|Allegheny": 6,
+"PA|Butler": 130
+},
+"30147": {
+"VA|Accomack": 8
+},
+"30149": {
+"WV|Harrison": 3,
+"WV|Marion": 60,
+"WV|Monongalia": 1
+},
+"30151": {
+"PA|Allegheny": 1,
+"PA|Beaver": 1,
+"PA|Butler": 4,
+"PA|Lawrence": 77,
+"PA|Mercer": 3
+},
+"30155": {
+"MD|Worcester": 76
+},
+"30157": {
+"VA|Campbell": 19,
+"VA|Pittsylvania": 7
+},
+"30164": {
+"VA|Tazewell": 18,
+"WV|Mercer": 3
+},
+"30165": {
+"VA|Appomattox": 1,
+"VA|Cumberland": 2,
+"VA|Lunenburg": 3,
+"VA|Prince Edward": 65
+},
+"30170": {
+"PA|Bradford": 46,
+"PA|Sullivan": 8,
+"PA|Tioga": 42
+},
+"30172": {
+"VA|Essex": 22,
+"VA|Gloucester": 26,
+"VA|King William": 11,
+"VA|Lancaster": 13,
+"VA|Middlesex": 9,
+"VA|Northumberland": 1,
+"VA|Richmond": 7,
+"VA|Westmoreland": 9
+},
+"30174": {
+"VA|Buchanan": 28,
+"VA|Dickenson": 30,
+"VA|Roanoke City": 1,
+"VA|Russell": 21,
+"VA|Tazewell": 53,
+"VA|Wise": 4
+},
+"30177": {
+"PA|Indiana": 170,
+"PA|Jefferson": 1,
+"PA|Westmoreland": 4
+},
+"30178": {
+"VA|Alleghany": 18,
+"VA|Buena Vista City": 11,
+"VA|Covington City": 5,
+"VA|Franklin": 3,
+"VA|Henry": 14,
+"VA|Lexington City": 4,
+"VA|Martinsville City": 18,
+"VA|Roanoke City": 1,
+"VA|Rockbridge": 7
+},
+"30183": {
+"WV|Boone": 15,
+"WV|Cabell": 5,
+"WV|Kanawha": 4,
+"WV|Lincoln": 12,
+"WV|Logan": 18,
+"WV|Mason": 12,
+"WV|Putnam": 3,
+"WV|Wayne": 9
+},
+"30184": {
+"VA|Amelia": 11,
+"VA|Brunswick": 16,
+"VA|Buckingham": 5,
+"VA|Charlotte": 1,
+"VA|Cumberland": 7,
+"VA|Dinwiddie": 11,
+"VA|Lunenburg": 12,
+"VA|Nottoway": 39,
+"VA|Prince Edward": 5
+},
+"30185": {
+"PA|Crawford": 139,
+"PA|Venango": 58
+},
+"30190": {
+"WV|Monongalia": 7,
+"WV|Preston": 21
+},
+"30192": {
+"MD|Anne Arundel": 2,
+"MD|Queen Anne's": 18,
+"MD|Talbot": 2
+},
+"30194": {
+"PA|Armstrong": 24
+},
+"30196": {
+"PA|Cameron": 3,
+"PA|Clarion": 11,
+"PA|Clearfield": 47,
+"PA|Elk": 23,
+"PA|Jefferson": 27,
+"PA|McKean": 30
+},
+"30198": {
+"VA|Chesapeake City": 1,
+"VA|Isle of Wight": 3,
+"VA|Portsmouth City": 4,
+"VA|Suffolk City": 141
+},
+"30199": {
+"WV|Fayette": 11,
+"WV|Raleigh": 34,
+"WV|Wyoming": 3
+},
+"30200": {
+"VA|Montgomery": 13,
+"VA|Pulaski": 6,
+"VA|Radford City": 71
+},
+"30201": {
+"MD|Baltimore City": 8
+},
+"30202": {
+"PA|Berks": 549,
+"PA|Lancaster": 816
+},
+"30203": {
+"VA|York": 10
+},
+"30205": {
+"MD|Anne Arundel": 20,
+"MD|Baltimore": 5,
+"MD|Howard": 333,
+"MD|Prince George's": 117,
+"MD|Queen Anne's": 2
+},
+"30206": {
+"MD|Baltimore": 15,
+"PA|Adams": 59,
+"PA|Cumberland": 271,
+"PA|Dauphin": 573,
+"PA|Franklin": 1,
+"PA|Lancaster": 3,
+"PA|York": 406
+},
+"30207": {
+"PA|Lycoming": 679
+},
+"30208": {
+"MD|Anne Arundel": 1,
+"MD|Howard": 1,
+"MD|Montgomery": 19,
+"MD|Prince George's": 197
+},
+"30209": {
+"WV|Brooke": 4,
+"WV|Hancock": 11
+},
+"30571": {
+"MD|Caroline": 18,
+"MD|Dorchester": 81,
+"MD|Kent": 6,
+"MD|Queen Anne's": 6,
+"MD|Talbot": 47,
+"MD|Wicomico": 2
+},
+"30989": {
+"VA|Albemarle": 2,
+"VA|Augusta": 29,
+"VA|Charlottesville City": 4,
+"VA|Rockingham": 4,
+"VA|Staunton City": 53,
+"VA|Waynesboro City": 27
+},
+"31025": {
+"VA|Emporia City": 7,
+"VA|Greensville": 2
+},
+"40001": {
+"GA|Walker": 1,
+"TN|Hamilton": 591
+},
+"40002": {
+"TN|Knox": 439
+},
+"40003": {
+"TN|Shelby": 2744
+},
+"40004": {
+"TN|Davidson": 949
+},
+"40005": {
+"NC|Buncombe": 398,
+"NC|Henderson": 3
+},
+"40006": {
+"NC|New Hanover": 279
+},
+"40007": {
+"NC|Wake": 913
+},
+"40008": {
+"NC|Gaston": 2,
+"NC|Mecklenburg": 1777,
+"SC|York": 3
+},
+"40009": {
+"NC|Cumberland": 380
+},
+"40011": {
+"NC|Guilford": 319,
+"NC|Randolph": 1
+},
+"40012": {
+"NC|Forsyth": 566
+},
+"40014": {
+"MS|Harrison": 225,
+"MS|Jackson": 35
+},
+"40015": {
+"MS|Hinds": 606,
+"MS|Madison": 9
+},
+"40016": {
+"KY|Boyd": 139,
+"KY|Greenup": 2
+},
+"40017": {
+"KY|Fayette": 561
+},
+"40018": {
+"IN|Clark": 62,
+"IN|Floyd": 36,
+"KY|Jefferson": 755
+},
+"40019": {
+"KY|Boone": 87,
+"KY|Campbell": 153,
+"KY|Kenton": 233,
+"OH|Hamilton": 6
+},
+"40020": {
+"KY|Daviess": 213
+},
+"40021": {
+"GA|Dougherty": 70
+},
+"40022": {
+"GA|Clayton": 425,
+"GA|Cobb": 6,
+"GA|DeKalb": 1555,
+"GA|Fulton": 2142,
+"GA|Gwinnett": 12,
+"GA|Henry": 4
+},
+"40023": {
+"GA|Columbia": 1,
+"GA|Richmond": 387
+},
+"40024": {
+"GA|Chattahoochee": 4,
+"GA|Muscogee": 543
+},
+"40025": {
+"GA|Chatham": 710
+},
+"40026": {
+"FL|Manatee": 558,
+"FL|Pinellas": 5,
+"FL|Sarasota": 25
+},
+"40027": {
+"FL|Hillsborough": 45,
+"FL|Pinellas": 2403
+},
+"40028": {
+"FL|Collier": 3,
+"FL|Lee": 972
+},
+"40029": {
+"FL|Broward": 2884,
+"FL|Miami-Dade": 67,
+"FL|Palm Beach": 14
+},
+"40030": {
+"FL|Alachua": 589
+},
+"40031": {
+"FL|Lake": 1,
+"FL|Orange": 1,
+"FL|Osceola": 6,
+"FL|Polk": 732
+},
+"40032": {
+"FL|Volusia": 841
+},
+"40034": {
+"FL|Broward": 15,
+"FL|Miami-Dade": 4140,
+"FL|Monroe": 5
+},
+"40035": {
+"FL|Lake": 4,
+"FL|Orange": 1875,
+"FL|Osceola": 300,
+"FL|Polk": 17,
+"FL|Seminole": 79
+},
+"40036": {
+"FL|Leon": 594
+},
+"40037": {
+"FL|Palm Beach": 1687,
+"FL|St. Lucie": 1
+},
+"40038": {
+"FL|Escambia": 796,
+"FL|Santa Rosa": 5
+},
+"40040": {
+"FL|Alachua": 2,
+"FL|Baker": 3,
+"FL|Clay": 61,
+"FL|Duval": 1481,
+"FL|Nassau": 1,
+"FL|St. Johns": 2
+},
+"40041": {
+"FL|Hillsborough": 1364,
+"FL|Pasco": 2
+},
+"40042": {
+"AL|Jefferson": 758,
+"AL|Shelby": 6
+},
+"40043": {
+"AL|Mobile": 548
+},
+"40044": {
+"AL|Montgomery": 1094
+},
+"40045": {
+"AL|Tuscaloosa": 168
+},
+"40046": {
+"FL|Manatee": 75,
+"FL|Sarasota": 690
+},
+"40047": {
+"GA|Clarke": 345,
+"GA|Madison": 2
+},
+"40049": {
+"AL|Etowah": 80
+},
+"40051": {
+"NC|Chatham": 1,
+"NC|Durham": 3,
+"NC|Orange": 306
+},
+"40053": {
+"SC|Greenville": 398
+},
+"40054": {
+"TN|Carter": 5,
+"TN|Washington": 252
+},
+"40055": {
+"TN|Sullivan": 57,
+"VA|Bristol City": 1
+},
+"40056": {
+"SC|Chesterfield": 70,
+"SC|Darlington": 99,
+"SC|Dillon": 46,
+"SC|Florence": 238,
+"SC|Horry": 40,
+"SC|Marion": 27,
+"SC|Marlboro": 24,
+"SC|Williamsburg": 1
+},
+"40057": {
+"TN|Madison": 302
+},
+"40058": {
+"GA|Floyd": 85
+},
+"40060": {
+"MS|Forrest": 114,
+"MS|Lamar": 13
+},
+"40063": {
+"FL|Brevard": 699
+},
+"40064": {
+"AL|Calhoun": 97
+},
+"40071": {
+"AL|Madison": 241
+},
+"40073": {
+"AL|Russell": 42,
+"GA|Muscogee": 4
+},
+"40074": {
+"FL|Pasco": 601,
+"FL|Pinellas": 14
+},
+"40077": {
+"FL|Broward": 8,
+"FL|Miami-Dade": 2,
+"FL|Palm Beach": 6
+},
+"40078": {
+"GA|Cobb": 411,
+"GA|Fulton": 6
+},
+"40080": {
+"TN|Hawkins": 10,
+"TN|Sullivan": 112
+},
+"40081": {
+"SC|Anderson": 197
+},
+"40082": {
+"GA|Douglas": 15
+},
+"40086;40094": {
+"PR|Bayam\u00f3n": 91,
+"PR|Caguas": 6,
+"PR|Can\u00f3vanas": 16,
+"PR|Carolina": 155,
+"PR|Cata\u00f1o": 27,
+"PR|Guaynabo": 36,
+"PR|Lo\u00edza": 19,
+"PR|San Juan": 468,
+"PR|Toa Baja": 28,
+"PR|Trujillo Alto": 6
+},
+"40087": {
+"NC|Durham": 500,
+"NC|Wake": 6
+},
+"40092": {
+"KY|Christian": 10,
+"TN|Montgomery": 436
+},
+"40093": {
+"NC|Guilford": 624
+},
+"40095": {
+"NC|Pitt": 174
+},
+"40096": {
+"NC|Edgecombe": 85,
+"NC|Nash": 117
+},
+"40100": {
+"SC|Calhoun": 5,
+"SC|Lee": 39,
+"SC|Orangeburg": 50,
+"SC|Richland": 4,
+"SC|Sumter": 88
+},
+"40101": {
+"SC|Spartanburg": 36
+},
+"40102": {
+"SC|Georgetown": 56,
+"SC|Horry": 254
+},
+"40104": {
+"FL|Indian River": 272,
+"FL|St. Lucie": 3
+},
+"40108": {
+"NC|Alamance": 1,
+"NC|Durham": 98,
+"NC|Orange": 51,
+"NC|Wake": 159
+},
+"40110": {
+"SC|Berkeley": 52,
+"SC|Charleston": 622,
+"SC|Dorchester": 24,
+"SC|Orangeburg": 1
+},
+"40112": {
+"PR|Guaynabo": 1,
+"PR|San Juan": 145
+},
+"40114": {
+"PR|Aguada": 6
+},
+"40115": {
+"PR|Caguas": 142,
+"PR|Gurabo": 1
+},
+"40117": {
+"PR|Morovis": 4,
+"PR|Vega Alta": 9,
+"PR|Vega Baja": 82
+},
+"40120": {
+"FL|Marion": 224
+},
+"40121": {
+"PR|Hormigueros": 12,
+"PR|Mayag\u00fcez": 1
+},
+"40122": {
+"PR|Cayey": 17
+},
+"40123": {
+"PR|Gurabo": 28,
+"PR|San Lorenzo": 1
+},
+"40124": {
+"PR|Cidra": 10
+},
+"40125": {
+"PR|Can\u00f3vanas": 1,
+"PR|Carolina": 253,
+"PR|San Juan": 2
+},
+"40126": {
+"PR|Humacao": 14
+},
+"40128": {
+"FL|Okaloosa": 103,
+"FL|Walton": 1
+},
+"40130": {
+"GA|Bibb": 506
+},
+"40131": {
+"NC|Davidson": 93
+},
+"40132": {
+"NC|Wayne": 155
+},
+"40137": {
+"PR|Bayam\u00f3n": 71,
+"PR|Guaynabo": 2,
+"PR|Naranjito": 3
+},
+"40138": {
+"GA|DeKalb": 10,
+"GA|Gwinnett": 553
+},
+"40140": {
+"FL|Collier": 458
+},
+"40141": {
+"SC|Lexington": 115,
+"SC|Richland": 695,
+"SC|Sumter": 4
+},
+"40143": {
+"NC|Wake": 167
+},
+"40144": {
+"GA|Hall": 33
+},
+"40145": {
+"PR|Manat\u00ed": 26
+},
+"40146": {
+"FL|Hernando": 221,
+"FL|Pasco": 7
+},
+"40147": {
+"NC|Wake": 78
+},
+"40150": {
+"PR|Barceloneta": 70
+},
+"40151": {
+"PR|Hatillo": 6
+},
+"40155": {
+"FL|St. Johns": 41
+},
+"40156": {
+"SC|Aiken": 56
+},
+"40158": {
+"FL|Lake": 335,
+"FL|Marion": 1,
+"FL|Orange": 7,
+"FL|Osceola": 3
+},
+"40159": {
+"TN|Cheatham": 1,
+"TN|Davidson": 78,
+"TN|Maury": 1,
+"TN|Montgomery": 1,
+"TN|Robertson": 2,
+"TN|Rutherford": 12,
+"TN|Williamson": 2,
+"TN|Wilson": 1
+},
+"40160": {
+"PR|Camuy": 54,
+"PR|Lares": 1
+},
+"40162": {
+"TN|Williamson": 92
+},
+"40163": {
+"PR|Bayam\u00f3n": 7,
+"PR|Cata\u00f1o": 43,
+"PR|Toa Baja": 1
+},
+"40164": {
+"PR|Fajardo": 50
+},
+"40165": {
+"PR|Can\u00f3vanas": 1,
+"PR|Juncos": 87,
+"PR|Las Piedras": 3,
+"PR|San Lorenzo": 4
+},
+"40166": {
+"NC|Onslow": 118
+},
+"40167": {
+"NC|Cabarrus": 183,
+"NC|Mecklenburg": 6,
+"NC|Rowan": 14
+},
+"40170": {
+"TN|Bradley": 40
+},
+"40172": {
+"NC|Alexander": 26,
+"NC|Burke": 37,
+"NC|Catawba": 162
+},
+"40173": {
+"NC|Alamance": 3,
+"NC|Forsyth": 14,
+"NC|Guilford": 35,
+"NC|Orange": 7,
+"NC|Randolph": 7
+},
+"40174": {
+"PR|Guayanilla": 3,
+"PR|Maricao": 4,
+"PR|Yauco": 110
+},
+"40175": {
+"PR|Cata\u00f1o": 1,
+"PR|Culebra": 1,
+"PR|San Juan": 1
+},
+"40180": {
+"GA|Clarke": 104
+},
+"40182": {
+"PR|Bayam\u00f3n": 1,
+"PR|Cata\u00f1o": 1,
+"PR|Dorado": 2,
+"PR|Toa Baja": 88
+},
+"40183": {
+"PR|San Sebasti\u00e1n": 10
+},
+"40184": {
+"KY|Warren": 104
+},
+"40185": {
+"FL|Bay": 150
+},
+"40186": {
+"TN|Rutherford": 105
+},
+"40188": {
+"VI|St. Croix": 147,
+"VI|St. John": 43,
+"VI|St. Thomas": 81
+},
+"40190": {
+"TN|Hamblen": 66
+},
+"40192": {
+"FL|Martin": 55,
+"FL|Palm Beach": 6,
+"FL|St. Lucie": 1
+},
+"40193": {
+"GA|Liberty": 60
+},
+"40194": {
+"PR|A\u00f1asco": 2,
+"PR|Mayag\u00fcez": 88
+},
+"40195": {
+"PR|Juncos": 1,
+"PR|San Lorenzo": 92
+},
+"40198": {
+"PR|Dorado": 44,
+"PR|Vega Alta": 2
+},
+"40199": {
+"PR|Vega Alta": 75
+},
+"40201": {
+"PR|Aguas Buenas": 3,
+"PR|Bayam\u00f3n": 10,
+"PR|Cata\u00f1o": 5,
+"PR|Guaynabo": 128,
+"PR|San Juan": 18
+},
+"40205": {
+"NC|Iredell": 56,
+"NC|Mecklenburg": 4
+},
+"40206": {
+"SC|Berkeley": 59,
+"SC|Charleston": 605,
+"SC|Dorchester": 24,
+"SC|Orangeburg": 1
+},
+"40208": {
+"SC|Anderson": 14,
+"SC|Oconee": 7,
+"SC|Pickens": 72
+},
+"40210": {
+"NC|Craven": 17
+},
+"40218": {
+"KY|Oldham": 8
+},
+"40221": {
+"NC|Gaston": 7
+},
+"40224": {
+"NC|Buncombe": 30
+},
+"40226": {
+"NC|Haywood": 21
+},
+"40229": {
+"NC|Henderson": 80
+},
+"40231": {
+"NC|Alamance": 8,
+"NC|Orange": 40
+},
+"40232": {
+"FL|Orange": 5,
+"FL|Osceola": 2,
+"FL|Seminole": 1,
+"FL|Volusia": 2
+},
+"40233": {
+"NC|Rowan": 143
+},
+"40234": {
+"PR|Ponce": 168
+},
+"40238": {
+"FL|Broward": 128
+},
+"40239": {
+"FL|Broward": 54,
+"FL|Palm Beach": 1
+},
+"40240": {
+"FL|Broward": 40
+},
+"40241": {
+"FL|Broward": 113,
+"FL|Miami-Dade": 4
+},
+"40248": {
+"FL|Broward": 29
+},
+"40249": {
+"FL|Broward": 91,
+"FL|Miami-Dade": 4
+},
+"40250": {
+"FL|Broward": 62
+},
+"40251": {
+"FL|Broward": 100
+},
+"40252": {
+"NC|Alamance": 111,
+"NC|Guilford": 5
+},
+"40253": {
+"FL|Broward": 73
+},
+"40254": {
+"FL|Broward": 133
+},
+"40255": {
+"FL|Broward": 86
+},
+"40256": {
+"FL|Broward": 139
+},
+"40257": {
+"FL|Broward": 22
+},
+"40261": {
+"FL|Broward": 65
+},
+"40262": {
+"FL|Broward": 144
+},
+"40269": {
+"PR|A\u00f1asco": 16
+},
+"40270": {
+"SC|York": 34
+},
+"40275": {
+"FL|Broward": 35
+},
+"40277": {
+"NC|Wake": 34
+},
+"40278": {
+"PR|Cabo Rojo": 82,
+"PR|Mayag\u00fcez": 1
+},
+"40279": {
+"PR|Can\u00f3vanas": 48,
+"PR|Carolina": 14,
+"PR|R\u00edo Grande": 1
+},
+"40280": {
+"PR|Corozal": 17
+},
+"40918": {
+"NC|Wilkes": 18
+},
+"40920": {
+"FL|Alachua": 6,
+"FL|Clay": 8,
+"FL|Putnam": 27,
+"FL|St. Johns": 3
+},
+"40929": {
+"NC|Rockingham": 49
+},
+"40948": {
+"KY|Boyle": 22,
+"KY|Fayette": 3,
+"KY|Jessamine": 33,
+"KY|Scott": 21
+},
+"40952": {
+"SC|Georgetown": 1,
+"SC|Horry": 3,
+"SC|Williamsburg": 42
+},
+"40953": {
+"KY|Christian": 42
+},
+"40954": {
+"TN|Maury": 43
+},
+"40958": {
+"PR|Orocovis": 5
+},
+"40978": {
+"TN|Cumberland": 26,
+"TN|Putnam": 41,
+"TN|Warren": 17
+},
+"40979": {
+"KY|Clark": 26,
+"KY|Madison": 42
+},
+"40983": {
+"NC|Rutherford": 19
+},
+"40989": {
+"TN|McMinn": 10
+},
+"40991": {
+"PR|Utuado": 27
+},
+"40999": {
+"FL|Sumter": 18
+},
+"41003": {
+"SC|Fairfield": 4,
+"SC|Richland": 1
+},
+"41010": {
+"NC|Person": 13
+},
+"41013": {
+"KY|McCracken": 92
+},
+"41028": {
+"NC|Scotland": 42
+},
+"41029": {
+"NC|Ashe": 6
+},
+"41030": {
+"MS|Oktibbeha": 67
+},
+"41032": {
+"KY|Mason": 10
+},
+"41043": {
+"NC|Mitchell": 6
+},
+"41048": {
+"NC|Granville": 12,
+"NC|Vance": 31
+},
+"41052": {
+"MS|Lafayette": 146
+},
+"41053": {
+"KY|Calloway": 20
+},
+"41060": {
+"FL|Monroe": 77
+},
+"41069": {
+"NC|Cherokee": 11
+},
+"41082": {
+"NC|Cleveland": 19
+},
+"41083": {
+"KY|Barren": 14
+},
+"41092": {
+"SC|Allendale": 1,
+"SC|Beaufort": 159,
+"SC|Colleton": 24,
+"SC|Hampton": 29,
+"SC|Jasper": 37
+},
+"41102": {
+"TN|Sevier": 65
+},
+"41115": {
+"NC|Transylvania": 19
+},
+"41118": {
+"AL|Shelby": 7
+},
+"41120": {
+"KY|Franklin": 100
+},
+"41127": {
+"NC|Watauga": 84
+},
+"41136": {
+"TN|Sevier": 96
+},
+"41153": {
+"FL|Gadsden": 26,
+"FL|Jefferson": 2,
+"FL|Leon": 4,
+"FL|Madison": 19,
+"FL|Taylor": 15
+},
+"41157": {
+"FL|Citrus": 67
+},
+"41167": {
+"NC|Jackson": 6
+},
+"41170": {
+"FL|Baker": 6,
+"FL|Columbia": 2,
+"FL|Duval": 9
+},
+"41191": {
+"NC|Macon": 6
+},
+"41199": {
+"FL|Indian River": 1,
+"FL|Martin": 1,
+"FL|St. Lucie": 133
+},
+"42000": {
+"GA|Clayton": 1,
+"GA|Cobb": 2,
+"GA|Coweta": 1,
+"GA|DeKalb": 9,
+"GA|Douglas": 8,
+"GA|Forsyth": 1,
+"GA|Fulton": 34,
+"GA|Gwinnett": 6,
+"GA|Henry": 1,
+"GA|Paulding": 1,
+"GA|Rockdale": 1
+},
+"44913": {
+"NC|Jackson": 7,
+"NC|Swain": 16
+},
+"44929": {
+"FL|Broward": 157
+},
+"44932": {
+"FL|Broward": 79
+},
+"44938": {
+"FL|DeSoto": 7
+},
+"44941": {
+"PR|Caguas": 1,
+"PR|Jayuya": 34,
+"PR|Ponce": 1,
+"PR|Utuado": 2
+},
+"44942": {
+"PR|Coamo": 4
+},
+"44943": {
+"PR|Vieques": 12
+},
+"44944": {
+"KY|Allen": 19
+},
+"44947": {
+"NC|Hyde": 8
+},
+"44958": {
+"NC|Beaufort": 1,
+"NC|Currituck": 1,
+"NC|Dare": 1,
+"NC|Pamlico": 1
+},
+"44976": {
+"PR|Patillas": 70
+},
+"44980": {
+"FL|Glades": 4,
+"FL|Hendry": 27,
+"FL|Palm Beach": 2
+},
+"44984": {
+"KY|Henderson": 51
+},
+"50001": {
+"WI|Calumet": 24,
+"WI|Outagamie": 411,
+"WI|Winnebago": 148
+},
+"50002": {
+"WI|Brown": 583
+},
+"50003": {
+"WI|Kenosha": 388
+},
+"50004": {
+"MN|Houston": 9,
+"WI|La Crosse": 289
+},
+"50005": {
+"WI|Dane": 996
+},
+"50006": {
+"WI|Kenosha": 3,
+"WI|Milwaukee": 4,
+"WI|Racine": 437
+},
+"50007": {
+"MI|Chippewa": 6
+},
+"50008": {
+"WI|Milwaukee": 2073,
+"WI|Waukesha": 7
+},
+"50009": {
+"WI|Winnebago": 173
+},
+"50010": {
+"OH|Cuyahoga": 40,
+"OH|Portage": 4,
+"OH|Summit": 1060
+},
+"50011": {
+"OH|Mahoning": 3,
+"OH|Stark": 862,
+"OH|Summit": 2
+},
+"50012": {
+"KY|Boone": 2,
+"KY|Kenton": 18,
+"OH|Butler": 1,
+"OH|Clermont": 12,
+"OH|Hamilton": 2005,
+"OH|Warren": 4
+},
+"50015": {
+"OH|Cuyahoga": 3099,
+"OH|Lake": 6
+},
+"50016": {
+"OH|Delaware": 21,
+"OH|Franklin": 1800,
+"OH|Licking": 3
+},
+"50017": {
+"OH|Greene": 22,
+"OH|Miami": 1,
+"OH|Montgomery": 1572
+},
+"50019": {
+"OH|Butler": 178,
+"OH|Warren": 14
+},
+"50020": {
+"OH|Clark": 68
+},
+"50021": {
+"OH|Cuyahoga": 11,
+"OH|Portage": 272,
+"OH|Summit": 23
+},
+"50022": {
+"OH|Lucas": 947,
+"OH|Wood": 20
+},
+"50024": {
+"OH|Mahoning": 536,
+"OH|Trumbull": 70
+},
+"50025": {
+"MN|St. Louis": 356,
+"WI|Douglas": 93
+},
+"50026": {
+"MN|Clay": 140,
+"ND|Cass": 3
+},
+"50027": {
+"MN|Anoka": 126,
+"MN|Dakota": 160,
+"MN|Hennepin": 1933,
+"MN|Ramsey": 682,
+"MN|Sherburne": 1,
+"MN|Washington": 86
+},
+"50028": {
+"MN|Benton": 112,
+"MN|Sherburne": 39,
+"MN|Stearns": 302
+},
+"50029": {
+"MI|Bay": 61,
+"MI|Saginaw": 1
+},
+"50030": {
+"MI|Calhoun": 252,
+"MI|Kalamazoo": 1
+},
+"50031": {
+"MI|Macomb": 963,
+"MI|Oakland": 1399,
+"MI|Wayne": 1166
+},
+"50032": {
+"MI|Genesee": 728,
+"MI|Livingston": 8
+},
+"50033": {
+"MI|Kent": 906,
+"MI|Mecosta": 2,
+"MI|Ottawa": 16
+},
+"50034": {
+"MI|Jackson": 198
+},
+"50035": {
+"MI|Kalamazoo": 467
+},
+"50037": {
+"MI|Muskegon": 177
+},
+"50038": {
+"IN|Kosciusko": 12
+},
+"50039": {
+"MI|Saginaw": 347
+},
+"50040": {
+"MI|Ingham": 1,
+"MI|Livingston": 1,
+"MI|Washtenaw": 655,
+"MI|Wayne": 3
+},
+"50042": {
+"IN|Lake": 24
+},
+"50043": {
+"IN|Vanderburgh": 490,
+"IN|Warrick": 2
+},
+"50044": {
+"IN|Allen": 490
+},
+"50045": {
+"IN|Lake": 194
+},
+"50047": {
+"IL|McLean": 282
+},
+"50050": {
+"IN|Johnson": 7,
+"IN|Marion": 1415
+},
+"50051": {
+"IN|Tippecanoe": 377
+},
+"50052": {
+"IN|Elkhart": 21,
+"IN|St. Joseph": 556
+},
+"50053": {
+"IN|Vigo": 115
+},
+"50054": {
+"IN|Delaware": 472
+},
+"50056": {
+"IL|Peoria": 444,
+"IL|Tazewell": 102
+},
+"50057": {
+"IL|Henry": 6,
+"IL|Rock Island": 659
+},
+"50058": {
+"IL|Winnebago": 784
+},
+"50059": {
+"IL|Sangamon": 647
+},
+"50060": {
+"IL|Champaign": 1006
+},
+"50061": {
+"IL|Macon": 532
+},
+"50066": {
+"IL|Cook": 5707
+},
+"50088": {
+"WI|Sheboygan": 439
+},
+"50090": {
+"OH|Richland": 114
+},
+"50091": {
+"WI|Marathon": 339
+},
+"50092": {
+"MN|Olmsted": 516
+},
+"50093": {
+"OH|Allen": 221,
+"OH|Hancock": 1
+},
+"50095": {
+"OH|Lorain": 86
+},
+"50096": {
+"WI|Milwaukee": 21,
+"WI|Waukesha": 212
+},
+"50098": {
+"IN|LaPorte": 78
+},
+"50099": {
+"WI|Chippewa": 22,
+"WI|Eau Claire": 426
+},
+"50104": {
+"IL|Cook": 5,
+"IN|LaPorte": 2,
+"IN|Lake": 8,
+"IN|Porter": 2,
+"IN|St. Joseph": 1
+},
+"50108": {
+"WI|Rock": 210
+},
+"50109": {
+"IL|Winnebago": 1,
+"WI|Rock": 227
+},
+"50110": {
+"IN|Monroe": 312
+},
+"50113": {
+"IL|Cook": 4585,
+"IL|DuPage": 725,
+"IL|Kane": 585,
+"IL|Lake": 925,
+"IL|McHenry": 306,
+"IL|Will": 674,
+"IN|Lake": 1
+},
+"50117": {
+"OH|Cuyahoga": 56,
+"OH|Lake": 430
+},
+"50118": {
+"IL|Cook": 121,
+"IL|DuPage": 20,
+"IL|Kane": 6,
+"IL|Lake": 20,
+"IL|McHenry": 5,
+"IL|Will": 9
+},
+"50119": {
+"MI|Macomb": 48,
+"MI|Oakland": 88,
+"MI|Wayne": 3000
+},
+"50132": {
+"MI|Berrien": 19
+},
+"50141": {
+"MI|Wayne": 19
+},
+"50142": {
+"OH|Jefferson": 81,
+"PA|Allegheny": 2,
+"WV|Hancock": 1
+},
+"50145": {
+"IN|Howard": 156
+},
+"50146": {
+"IL|Madison": 643,
+"IL|St. Clair": 22,
+"MO|St. Louis City": 21
+},
+"50148": {
+"MI|Macomb": 6,
+"MI|St. Clair": 201
+},
+"50149": {
+"IN|Elkhart": 185,
+"IN|St. Joseph": 63
+},
+"50154": {
+"MN|Anoka": 184,
+"MN|Dakota": 94,
+"MN|Hennepin": 763,
+"MN|Ramsey": 713,
+"MN|Washington": 31
+},
+"50157": {
+"OH|Butler": 138,
+"OH|Hamilton": 13,
+"OH|Warren": 1
+},
+"50158": {
+"MI|Washtenaw": 76
+},
+"50159": {
+"IL|Cook": 1,
+"IL|Kankakee": 207
+},
+"50163": {
+"OH|Licking": 90
+},
+"50164": {
+"OH|Erie": 65
+},
+"50166": {
+"OH|Clermont": 29,
+"OH|Hamilton": 3
+},
+"50171": {
+"WI|Fond du Lac": 27
+},
+"50174": {
+"IL|Champaign": 7,
+"IL|Vermilion": 282
+},
+"50176": {
+"IL|DeKalb": 128,
+"IL|Kane": 1
+},
+"50177": {
+"IN|Bartholomew": 148
+},
+"50183": {
+"IL|Cook": 4,
+"IN|Porter": 98
+},
+"50184": {
+"MI|Allegan": 25,
+"MI|Ottawa": 168
+},
+"50186": {
+"KY|Boyd": 3,
+"KY|Greenup": 1,
+"OH|Lawrence": 7,
+"WV|Cabell": 5
+},
+"50196": {
+"MI|Muskegon": 2,
+"MI|Ottawa": 12
+},
+"50204": {
+"IL|Jackson": 38
+},
+"50205": {
+"MN|Blue Earth": 59,
+"MN|Nicollet": 5
+},
+"50209": {
+"IN|Boone": 10,
+"IN|Hendricks": 16,
+"IN|Marion": 3
+},
+"50211": {
+"IL|Crawford": 10,
+"IL|Edgar": 9,
+"IL|Jackson": 3,
+"IL|Richland": 11,
+"IL|Saline": 11,
+"IL|Wabash": 10,
+"IL|Williamson": 16
+},
+"50213": {
+"MI|Wayne": 13
+},
+"50226": {
+"WI|Dunn": 13
+},
+"50232": {
+"IL|McDonough": 108
+},
+"50241": {
+"MI|Chippewa": 14
+},
+"50244": {
+"MI|Isabella": 27
+},
+"50249": {
+"IN|Wayne": 54
+},
+"50256": {
+"IN|Johnson": 21
+},
+"50258": {
+"IL|Adams": 107
+},
+"50260": {
+"MI|Clinton": 12,
+"MI|Eaton": 46,
+"MI|Ingham": 844
+},
+"50269": {
+"IL|Champaign": 45
+},
+"50275": {
+"OH|Knox": 10
+},
+"50276": {
+"IN|Warrick": 31
+},
+"50278": {
+"OH|Athens": 71
+},
+"50281": {
+"IN|Cass": 7
+},
+"50282": {
+"MI|Grand Traverse": 3,
+"MI|Kalkaska": 13
+},
+"50295": {
+"WI|Rusk": 6
+},
+"50302": {
+"IN|Daviess": 12
+},
+"50308": {
+"IN|Putnam": 13
+},
+"50315": {
+"IL|Alexander": 1,
+"IL|Jackson": 1,
+"IL|Massac": 8,
+"IL|Pulaski": 4,
+"IL|Union": 14,
+"KY|McCracken": 2
+},
+"50327": {
+"IL|Clinton": 6,
+"IL|Franklin": 10,
+"IL|Jefferson": 25,
+"IL|Marion": 23,
+"IL|Perry": 11,
+"IL|Randolph": 3,
+"IL|Washington": 4,
+"IL|Williamson": 1
+},
+"50337": {
+"MI|Branch": 7
+},
+"50341": {
+"OH|Muskingum": 28
+},
+"50343": {
+"OH|Perry": 9
+},
+"50347": {
+"IN|Crawford": 1,
+"IN|Harrison": 4
+},
+"50349": {
+"MN|Winona": 27,
+"WI|Buffalo": 1
+},
+"50359": {
+"WI|Portage": 218
+},
+"50383": {
+"MI|Van Buren": 36
+},
+"50384": {
+"MN|Brown": 14
+},
+"50386": {
+"MI|Houghton": 10
+},
+"50390": {
+"OH|Ashtabula": 17
+},
+"50401": {
+"WI|Ashland": 18,
+"WI|Bayfield": 8,
+"WI|Oneida": 1,
+"WI|Price": 2
+},
+"50406": {
+"OH|Fairfield": 78,
+"OH|Franklin": 2
+},
+"50410": {
+"OH|Fayette": 5
+},
+"50413": {
+"MI|Grand Traverse": 125,
+"MI|Leelanau": 11
+},
+"50427": {
+"MI|Marquette": 41
+},
+"50429": {
+"OH|Ross": 57
+},
+"50431": {
+"WI|Grant": 8
+},
+"50433": {
+"OH|Sandusky": 13
+},
+"50434": {
+"OH|Franklin": 1,
+"OH|Pickaway": 6
+},
+"50436": {
+"MI|St. Joseph": 14
+},
+"50437": {
+"MI|Mecosta": 9
+},
+"50438": {
+"OH|Hocking": 3
+},
+"50440": {
+"OH|Seneca": 19
+},
+"50442": {
+"WI|Crawford": 5,
+"WI|La Crosse": 9,
+"WI|Monroe": 2,
+"WI|Vernon": 2
+},
+"50447": {
+"IL|Coles": 13
+},
+"50450": {
+"MN|Freeborn": 10,
+"MN|Mower": 22,
+"MN|Steele": 9,
+"MN|Waseca": 17
+},
+"50461": {
+"WI|Manitowoc": 205
+},
+"50464": {
+"OH|Pike": 3
+},
+"50471": {
+"MN|Nobles": 13
+},
+"50474": {
+"MN|Benton": 1,
+"MN|Mille Lacs": 2,
+"MN|Morrison": 1,
+"MN|Sherburne": 2,
+"MN|Stearns": 5
+},
+"50476": {
+"MI|Lake": 11,
+"MI|Mason": 1,
+"MI|Mecosta": 1
+},
+"50485": {
+"IN|Grant": 20
+},
+"50487": {
+"MI|Chippewa": 16
+},
+"50493": {
+"IN|Clay": 11
+},
+"50502": {
+"IL|Knox": 79
+},
+"50507": {
+"WI|Sawyer": 4
+},
+"50510": {
+"MN|Goodhue": 21,
+"MN|Rice": 57
+},
+"50515": {
+"MN|Hennepin": 27,
+"MN|Ramsey": 13
+},
+"50516": {
+"MN|Hennepin": 236
+},
+"50518": {
+"MN|Carver": 1,
+"MN|Hennepin": 58
+},
+"50519": {
+"MN|Dakota": 285,
+"MN|Hennepin": 25,
+"MN|Ramsey": 10,
+"MN|Scott": 56
+},
+"50520": {
+"MN|Aitkin": 6,
+"MN|Beltrami": 1,
+"MN|Carlton": 2,
+"MN|Chisago": 9,
+"MN|Cook": 11,
+"MN|Isanti": 8,
+"MN|Itasca": 1,
+"MN|Kanabec": 1,
+"MN|Koochiching": 5,
+"MN|Lake": 7,
+"MN|Pine": 1,
+"MN|St. Louis": 34
+},
+"50521": {
+"IL|Cook": 5
+},
+"50522": {
+"MI|Monroe": 74
+},
+"50560": {
+"IL|Cook": 22
+},
+"50561": {
+"IL|Cook": 1
+},
+"50571": {
+"MI|Ingham": 1,
+"MI|Livingston": 1,
+"MI|Washtenaw": 1,
+"MI|Wayne": 21
+},
+"55228": {
+"WI|Brown": 4,
+"WI|Menominee": 17,
+"WI|Shawano": 8
+},
+"55246": {
+"MN|Carlton": 7,
+"MN|St. Louis": 5
+},
+"55252": {
+"MN|St. Louis": 2
+},
+"55258": {
+"MN|Beltrami": 4,
+"MN|Cass": 2,
+"MN|Itasca": 4
+},
+"55270": {
+"MN|Becker": 21,
+"MN|Clearwater": 3,
+"MN|Mahnomen": 35,
+"MN|Pope": 1
+},
+"55282": {
+"WI|Ashland": 14
+},
+"55311": {
+"OH|Hamilton": 9
+},
+"55312": {
+"WI|Milwaukee": 15
+},
+"55314": {
+"MN|Kandiyohi": 18,
+"MN|Meeker": 8,
+"MN|Renville": 1
+},
+"55319": {
+"WI|Oneida": 4,
+"WI|Vilas": 5
+},
+"55320": {
+"MN|Faribault": 2,
+"MN|Martin": 5
+},
+"55322": {
+"MI|Washtenaw": 23
+},
+"55326": {
+"MN|Lyon": 26,
+"MN|Redwood": 10
+},
+"55681": {
+"OH|Wayne": 16
+},
+"60001": {
+"TX|Potter": 149,
+"TX|Randall": 51
+},
+"60006": {
+"NM|Do\u00f1a Ana": 1,
+"TX|El Paso": 1150
+},
+"60007": {
+"TX|Dallas": 8,
+"TX|Tarrant": 992
+},
+"60008": {
+"TX|Fort Bend": 30,
+"TX|Harris": 5227
+},
+"60009": {
+"TX|Webb": 682
+},
+"60010": {
+"TX|Lubbock": 423
+},
+"60011": {
+"TX|Bexar": 3445
+},
+"60012": {
+"TX|McLennan": 101
+},
+"60013": {
+"TX|Jefferson": 196
+},
+"60014": {
+"TX|Cameron": 406
+},
+"60015": {
+"TX|Galveston": 187
+},
+"60016": {
+"TX|Jefferson": 396
+},
+"60017": {
+"OK|Cleveland": 28,
+"OK|Oklahoma": 866
+},
+"60018": {
+"OK|Osage": 14,
+"OK|Tulsa": 722
+},
+"60019": {
+"NM|Bernalillo": 1083
+},
+"60022": {
+"LA|East Baton Rouge": 855
+},
+"60023": {
+"LA|Calcasieu": 129
+},
+"60024": {
+"LA|Bossier": 40,
+"LA|Caddo": 475
+},
+"60025": {
+"LA|Rapides": 40
+},
+"60026": {
+"LA|Ouachita": 307
+},
+"60032": {
+"LA|Jefferson": 40,
+"LA|Orleans": 1097,
+"LA|St. Bernard": 26
+},
+"60033": {
+"AR|Pulaski": 839
+},
+"60034": {
+"AR|Jefferson": 33
+},
+"60035": {
+"TX|Wichita": 205
+},
+"60038": {
+"LA|Lafayette": 402
+},
+"60040": {
+"TX|Taylor": 275
+},
+"60048": {
+"TX|Bastrop": 2,
+"TX|Travis": 1345,
+"TX|Williamson": 28
+},
+"60049": {
+"NM|Do\u00f1a Ana": 200
+},
+"60051": {
+"TX|Nueces": 1024,
+"TX|San Patricio": 2
+},
+"60056": {
+"TX|Collin": 300,
+"TX|Dallas": 3725,
+"TX|Denton": 71,
+"TX|Tarrant": 10
+},
+"60058": {
+"LA|St. Bernard": 69
+},
+"60059": {
+"TX|Angelina": 100,
+"TX|Brazos": 240,
+"TX|Liberty": 108,
+"TX|Nacogdoches": 135
+},
+"60062": {
+"AR|Washington": 125
+},
+"60072": {
+"AR|Benton": 148,
+"AR|Washington": 306
+},
+"60077": {
+"NM|Santa Fe": 259
+},
+"60080": {
+"LA|Lafourche": 43,
+"LA|Terrebonne": 217
+},
+"60081": {
+"TX|Gregg": 81,
+"TX|Harrison": 1
+},
+"60086": {
+"AR|Sebastian": 235
+},
+"60088": {
+"LA|Jefferson": 576,
+"LA|Orleans": 57
+},
+"60089": {
+"TX|Smith": 114
+},
+"60090": {
+"TX|Cameron": 27,
+"TX|Hidalgo": 39,
+"TX|Starr": 14,
+"TX|Willacy": 3,
+"TX|Zapata": 1
+},
+"60091": {
+"TX|Bell": 9,
+"TX|Coryell": 4,
+"TX|Milam": 2
+},
+"60093": {
+"AR|Miller": 48,
+"TX|Bowie": 93
+},
+"60094": {
+"OK|Comanche": 60
+},
+"60095": {
+"TX|Victoria": 90
+},
+"60097": {
+"TX|Ector": 181,
+"TX|Midland": 201
+},
+"60099": {
+"TX|Hidalgo": 237
+},
+"60100": {
+"NM|San Juan": 93
+},
+"60101": {
+"TX|Dallas": 1,
+"TX|Denton": 96
+},
+"60102": {
+"TX|Tom Green": 115
+},
+"60103": {
+"TX|Fort Bend": 3,
+"TX|Harris": 27
+},
+"60104": {
+"AR|Craighead": 137
+},
+"60105": {
+"AR|Garland": 112
+},
+"60108": {
+"TX|Harris": 273
+},
+"60111": {
+"NM|Bernalillo": 14,
+"NM|Sandoval": 38,
+"NM|Santa Fe": 4,
+"NM|Valencia": 10
+},
+"60113": {
+"TX|Johnson": 2,
+"TX|Tarrant": 2
+},
+"60114": {
+"TX|Dallas": 48,
+"TX|Kaufman": 34
+},
+"60118": {
+"OK|Oklahoma": 103
+},
+"60125": {
+"TX|Travis": 13,
+"TX|Williamson": 24
+},
+"60129": {
+"TX|Montgomery": 68
+},
+"60130": {
+"TX|Atascosa": 12,
+"TX|Bandera": 8,
+"TX|Guadalupe": 10,
+"TX|Karnes": 9,
+"TX|Wilson": 8
+},
+"60133": {
+"TX|Dallas": 26
+},
+"60134": {
+"TX|Harris": 35,
+"TX|Montgomery": 20
+},
+"60138": {
+"NM|Los Alamos": 5,
+"NM|Mora": 4,
+"NM|Rio Arriba": 90,
+"NM|San Miguel": 3,
+"NM|Santa Fe": 56,
+"NM|Taos": 66,
+"NM|Torrance": 1
+},
+"60145": {
+"TX|Lamar": 63
+},
+"60147": {
+"TX|Kleberg": 8
+},
+"60151": {
+"NM|Grant": 39,
+"NM|Luna": 35
+},
+"60152": {
+"TX|Val Verde": 13
+},
+"60159": {
+"TX|Hockley": 1,
+"TX|Lubbock": 2,
+"TX|Parmer": 1
+},
+"60160": {
+"OK|Payne": 103
+},
+"60161": {
+"AR|Carroll": 77
+},
+"60167": {
+"NM|Chaves": 48
+},
+"60173": {
+"TX|Cameron": 34
+},
+"60179": {
+"TX|El Paso": 142
+},
+"60184": {
+"NM|Eddy": 25
+},
+"60185": {
+"TX|Webb": 54
+},
+"60186": {
+"TX|Harrison": 20
+},
+"60190": {
+"NM|Lea": 22
+},
+"60196": {
+"LA|Tangipahoa": 43
+},
+"60203": {
+"OK|Muskogee": 26
+},
+"60206": {
+"NM|Do\u00f1a Ana": 12,
+"NM|Lincoln": 24,
+"NM|Otero": 66
+},
+"60214": {
+"OK|Logan": 6,
+"OK|Payne": 2
+},
+"60215": {
+"NM|Los Alamos": 116,
+"NM|Sandoval": 1
+},
+"60224": {
+"NM|McKinley": 38
+},
+"60238": {
+"TX|Austin": 9,
+"TX|Colorado": 7,
+"TX|Waller": 6,
+"TX|Wharton": 5
+},
+"60256": {
+"TX|Maverick": 10
+},
+"60269": {
+"TX|Hays": 31
+},
+"60273": {
+"TX|Cameron": 6,
+"TX|Hidalgo": 23
+},
+"60274": {
+"TX|Hidalgo": 2
+},
+"60275": {
+"TX|Brazoria": 314,
+"TX|Galveston": 426,
+"TX|Harris": 1
+},
+"60278": {
+"TX|Brazos": 112
+},
+"66170": {
+"OK|Okmulgee": 11
+},
+"66194": {
+"OK|Blaine": 4,
+"OK|Canadian": 2,
+"OK|Custer": 3,
+"OK|Oklahoma": 1
+},
+"66242": {
+"NM|McKinley": 42
+},
+"66271": {
+"TX|Bastrop": 3,
+"TX|Caldwell": 1,
+"TX|Hays": 1,
+"TX|Travis": 22,
+"TX|Williamson": 2
+},
+"66276": {
+"TX|McLennan": 5
+},
+"66283": {
+"NM|Do\u00f1a Ana": 88,
+"NM|Otero": 3,
+"NM|Sierra": 8,
+"TX|El Paso": 9
+},
+"66341": {
+"OK|Cleveland": 83
+},
+"66343": {
+"TX|Guadalupe": 2,
+"TX|Hays": 61
+},
+"70001": {
+"NE|Lancaster": 450
+},
+"70002": {
+"IA|Pottawattamie": 57,
+"NE|Douglas": 1044,
+"NE|Sarpy": 15
+},
+"70003": {
+"MO|Greene": 418
+},
+"70004": {
+"IA|Woodbury": 2,
+"NE|Dakota": 1
+},
+"70005": {
+"KS|Wyandotte": 6,
+"MO|Clay": 106,
+"MO|Jackson": 856,
+"MO|Platte": 47
+},
+"70006": {
+"IL|Madison": 7,
+"IL|St. Clair": 732,
+"MO|St. Louis": 1123,
+"MO|St. Louis City": 957
+},
+"70007": {
+"IA|Scott": 94,
+"IL|Rock Island": 4
+},
+"70008": {
+"IA|Linn": 380
+},
+"70009": {
+"IA|Scott": 313,
+"IL|Rock Island": 2
+},
+"70010": {
+"IA|Dallas": 24,
+"IA|Polk": 506
+},
+"70011": {
+"IA|Dubuque": 172
+},
+"70012": {
+"IA|Woodbury": 330,
+"NE|Dakota": 33,
+"SD|Union": 5
+},
+"70013": {
+"IA|Black Hawk": 169
+},
+"70014": {
+"KS|Shawnee": 346
+},
+"70015": {
+"KS|Sedgwick": 664
+},
+"70016": {
+"MO|Boone": 163
+},
+"70018": {
+"IA|Johnson": 227
+},
+"70030": {
+"IA|Johnson": 60
+},
+"70032": {
+"MO|Andrew": 4,
+"MO|Buchanan": 172
+},
+"70035": {
+"KS|Douglas": 2,
+"KS|Johnson": 269,
+"KS|Wyandotte": 37,
+"MO|Jackson": 57
+},
+"70040": {
+"MO|Jasper": 32,
+"MO|Newton": 7
+},
+"70041": {
+"IA|Story": 207
+},
+"70043": {
+"MO|Cole": 193
+},
+"70044;70048": {
+"KS|Douglas": 265
+},
+"70046": {
+"MO|Jackson": 59
+},
+"70047": {
+"KS|Wyandotte": 203
+},
+"70050": {
+"IL|Alexander": 1,
+"MO|Cape Girardeau": 14
+},
+"70051": {
+"MO|Cape Girardeau": 28
+},
+"70053": {
+"KS|Geary": 50,
+"KS|Pottawatomie": 1,
+"KS|Riley": 46
+},
+"70057": {
+"MO|St. Louis": 2,
+"MO|St. Louis City": 4
+},
+"70060": {
+"KS|Ellis": 1
+},
+"70070": {
+"KS|Finney": 28
+},
+"70078": {
+"KS|Crawford": 16
+},
+"70092": {
+"IA|Marshall": 285
+},
+"70101": {
+"IA|Muscatine": 113
+},
+"70108": {
+"IA|Webster": 95
+},
+"70111": {
+"IA|Des Moines": 202
+},
+"70138": {
+"IA|Johnson": 2,
+"IA|Linn": 1
+},
+"70139": {
+"KS|Ford": 34
+},
+"70145": {
+"KS|Cloud": 5,
+"KS|Dickinson": 1,
+"KS|Ottawa": 2,
+"KS|Republic": 2,
+"KS|Saline": 107
+},
+"70162": {
+"MO|Clay": 6,
+"MO|Ray": 1
+},
+"70173": {
+"IA|Clinton": 146
+},
+"70180": {
+"KS|Reno": 32
+},
+"70183": {
+"NE|Scotts Bluff": 81
+},
+"70200": {
+"CO|Denver": 3,
+"CO|Morgan": 1,
+"NE|Cheyenne": 6,
+"NE|Kimball": 24,
+"NE|Scotts Bluff": 8,
+"WY|Laramie": 4
+},
+"70227": {
+"KS|Seward": 40
+},
+"70242": {
+"IA|Mahaska": 42,
+"IA|Wapello": 58
+},
+"70248": {
+"KS|Lyon": 11
+},
+"70260": {
+"IA|Cerro Gordo": 53
+},
+"70271": {
+"MO|Jackson": 23
+},
+"77086": {
+"MO|Ste. Genevieve": 2
+},
+"80001": {
+"UT|Box Elder": 68,
+"UT|Davis": 375,
+"UT|Salt Lake": 1872,
+"UT|Tooele": 19,
+"UT|Utah": 380,
+"UT|Weber": 403
+},
+"80002": {
+"SD|Minnehaha": 188
+},
+"80003": {
+"ND|Cass": 269
+},
+"80004": {
+"MT|Yellowstone": 281
+},
+"80005": {
+"CO|El Paso": 565
+},
+"80006": {
+"CO|Adams": 693,
+"CO|Arapahoe": 738,
+"CO|Boulder": 592,
+"CO|Broomfield": 33,
+"CO|Denver": 1469,
+"CO|Douglas": 125,
+"CO|Jefferson": 711,
+"CO|Weld": 1
+},
+"80007": {
+"CO|Pueblo": 240
+},
+"80008": {
+"MN|Polk": 20,
+"ND|Grand Forks": 123
+},
+"80009": {
+"MT|Missoula": 213
+},
+"80010": {
+"CO|Larimer": 3,
+"CO|Weld": 135
+},
+"80011": {
+"CO|Boulder": 5,
+"CO|Larimer": 265
+},
+"80012": {
+"MT|Cascade": 85
+},
+"80013": {
+"WY|Natrona": 80
+},
+"80014": {
+"SD|Pennington": 178
+},
+"80016": {
+"CO|Mesa": 252
+},
+"80018": {
+"MT|Roosevelt": 21,
+"MT|Valley": 3
+},
+"80019": {
+"ND|Burleigh": 27,
+"ND|Morton": 8
+},
+"80020": {
+"WY|Laramie": 37
+},
+"80025": {
+"CO|Larimer": 128
+},
+"80026": {
+"UT|Washington": 112
+},
+"80028": {
+"ID|Franklin": 2,
+"UT|Cache": 189
+},
+"80107": {
+"MT|Missoula": 9
+},
+"80119": {
+"CO|Gilpin": 11
+},
+"80121": {
+"WY|Fremont": 19
+},
+"80140": {
+"WY|Albany": 14
+},
+"80150": {
+"CO|Gunnison": 16
+},
+"80159": {
+"CO|Gunnison": 16
+},
+"80161": {
+"CO|Lake": 6,
+"CO|Park": 8,
+"CO|Summit": 82
+},
+"80169": {
+"MT|Cascade": 2,
+"MT|Flathead": 2,
+"MT|Glacier": 5,
+"MT|Pondera": 2,
+"MT|Toole": 4
+},
+"80170": {
+"CO|Summit": 74
+},
+"80174": {
+"MT|Silver Bow": 99
+},
+"80186": {
+"CO|Moffat": 13,
+"CO|Routt": 77
+},
+"80188": {
+"ID|Teton": 4,
+"WY|Lincoln": 3,
+"WY|Teton": 41
+},
+"80189": {
+"CO|Alamosa": 2,
+"CO|Chaffee": 4,
+"CO|Clear Creek": 2,
+"CO|Delta": 1,
+"CO|Denver": 2,
+"CO|Dolores": 1,
+"CO|El Paso": 1,
+"CO|Fremont": 3,
+"CO|Grand": 4,
+"CO|Gunnison": 3,
+"CO|Huerfano": 1,
+"CO|Jefferson": 1,
+"CO|La Plata": 17,
+"CO|Las Animas": 1,
+"CO|Logan": 1,
+"CO|Mesa": 1,
+"CO|Moffat": 1,
+"CO|Montezuma": 3,
+"CO|Montrose": 2,
+"CO|Morgan": 2,
+"CO|Otero": 4,
+"CO|Ouray": 1,
+"CO|Park": 1,
+"CO|Prowers": 1,
+"CO|Pueblo": 2,
+"CO|Routt": 3,
+"CO|Saguache": 1,
+"CO|San Miguel": 1,
+"CO|Weld": 1
+},
+"80193": {
+"WY|Sheridan": 27
+},
+"80204": {
+"MT|Blaine": 4,
+"MT|Cascade": 3,
+"MT|Chouteau": 2,
+"MT|Hill": 6
+},
+"80206": {
+"CO|La Plata": 69
+},
+"80221": {
+"CO|Logan": 10
+},
+"80235": {
+"MT|Gallatin": 101
+},
+"80248": {
+"UT|Iron": 30
+},
+"80255": {
+"MT|Gallatin": 14,
+"MT|Madison": 5
+},
+"80256": {
+"CO|San Miguel": 2
+},
+"80258": {
+"CO|Garfield": 13
+},
+"80260": {
+"UT|Duchesne": 16,
+"UT|Uintah": 28
+},
+"80263": {
+"CO|Pitkin": 16
+},
+"80275": {
+"CO|El Paso": 1,
+"CO|Teller": 12
+},
+"80280": {
+"CO|Archuleta": 16,
+"CO|La Plata": 5
+},
+"80284": {
+"UT|Summit": 122
+},
+"80285": {
+"CO|Boulder": 118
+},
+"80289": {
+"CO|Eagle": 9,
+"CO|Garfield": 35,
+"CO|Pitkin": 80
+},
+"80303": {
+"ND|Ward": 152
+},
+"88116": {
+"MT|Big Horn": 7,
+"MT|Rosebud": 24
+},
+"88122": {
+"SD|Bennett": 3,
+"SD|Jackson": 4,
+"SD|Oglala Lakota": 21,
+"SD|Pennington": 3
+},
+"88134": {
+"MT|Flathead": 2,
+"MT|Lake": 15,
+"MT|Missoula": 1,
+"MT|Sanders": 2
+},
+"88164": {
+"MT|Chouteau": 4,
+"MT|Hill": 6
+},
+"88170": {
+"MT|Blaine": 4
+},
+"88188": {
+"MT|Big Horn": 7,
+"MT|Yellowstone": 5
+},
+"88194": {
+"SD|Charles Mix": 10
+},
+"88200": {
+"UT|Duchesne": 5,
+"UT|Uintah": 25
+},
+"88215": {
+"CO|Delta": 13,
+"CO|Montrose": 61,
+"CO|Ouray": 4,
+"CO|San Miguel": 3
+},
+"88225": {
+"CO|Grand": 80
+},
+"88226": {
+"CO|San Miguel": 9
+},
+"88228": {
+"CO|Eagle": 16
+},
+"88230": {
+"CO|El Paso": 1,
+"CO|Teller": 10
+},
+"88239": {
+"UT|Salt Lake": 6,
+"UT|Summit": 78,
+"UT|Wasatch": 8
+},
+"88281": {
+"CO|Larimer": 42
+},
+"88288": {
+"CO|El Paso": 27
+},
+"88293": {
+"MT|Park": 13
+},
+"88294": {
+"CO|Dolores": 1,
+"CO|Montrose": 4,
+"CO|Ouray": 1,
+"CO|San Miguel": 23
+},
+"88298": {
+"CO|Eagle": 59
+},
+"88299": {
+"CO|Clear Creek": 30,
+"CO|Jefferson": 1
+},
+"88305": {
+"CO|Eagle": 53,
+"CO|Lake": 5
+},
+"88306": {
+"UT|Grand": 10
+},
+"90001": {
+"NV|Carson City": 6,
+"NV|Washoe": 489
+},
+"90002": {
+"HI|Honolulu": 2031
+},
+"90003": {
+"CA|Alameda": 40,
+"CA|Contra Costa": 18,
+"CA|San Francisco": 25,
+"CA|San Mateo": 8,
+"CA|Santa Clara": 3
+},
+"90004": {
+"CA|Kern": 634
+},
+"90005": {
+"AZ|Apache": 34,
+"AZ|Navajo": 3,
+"NM|McKinley": 15,
+"NM|San Juan": 13
+},
+"90006": {
+"CA|Santa Clara": 7,
+"CA|Santa Cruz": 436
+},
+"90008": {
+"CA|Los Angeles": 497
+},
+"90009": {
+"CA|San Francisco": 29,
+"CA|San Mateo": 991,
+"CA|Santa Clara": 30
+},
+"90010": {
+"CA|Los Angeles": 440
+},
+"90011": {
+"NV|Washoe": 9
+},
+"90012": {
+"CA|Alameda": 1,
+"CA|Sacramento": 3,
+"CA|San Joaquin": 534
+},
+"90013": {
+"CA|Santa Clara": 1910
+},
+"90014": {
+"CA|Alameda": 2116,
+"CA|Contra Costa": 395,
+"CA|San Francisco": 7,
+"CA|Santa Clara": 20
+},
+"90015": {
+"CA|San Francisco": 1556,
+"CA|San Mateo": 8
+},
+"90016": {
+"CA|Contra Costa": 8,
+"CA|Marin": 101,
+"CA|San Francisco": 44,
+"CA|Sonoma": 16
+},
+"90017": {
+"CA|Sonoma": 244
+},
+"90019": {
+"CA|Placer": 2,
+"CA|Sacramento": 1918,
+"CA|Yolo": 9
+},
+"90020": {
+"CA|Santa Barbara": 366
+},
+"90022": {
+"CA|Los Angeles": 251,
+"CA|Orange": 3
+},
+"90023": {
+"CA|Los Angeles": 1008,
+"CA|Orange": 7
+},
+"90026": {
+"CA|San Diego": 2387
+},
+"90027": {
+"CA|Fresno": 867,
+"CA|Madera": 1
+},
+"90029": {
+"CA|Los Angeles": 12,
+"CA|Riverside": 4,
+"CA|San Bernardino": 1309
+},
+"90030": {
+"CA|San Diego": 1000
+},
+"90031": {
+"CA|Orange": 4,
+"CA|Riverside": 1356,
+"CA|San Bernardino": 9
+},
+"90032;90034;90131;90136;90209": {
+"AZ|Maricopa": 4836
+},
+"90033": {
+"AZ|Pima": 1209
+},
+"90035": {
+"CA|Ventura": 392
+},
+"90036": {
+"CA|Los Angeles": 68,
+"CA|Orange": 3063
+},
+"90039": {
+"CA|Los Angeles": 234
+},
+"90041": {
+"CA|Los Angeles": 471
+},
+"90042": {
+"CA|Los Angeles": 266
+},
+"90043": {
+"CA|Los Angeles": 106
+},
+"90044": {
+"CA|Los Angeles": 45
+},
+"90045": {
+"NV|Clark": 2358
+},
+"90050": {
+"CA|Los Angeles": 2,
+"CA|Ventura": 128
+},
+"90052": {
+"CA|Riverside": 101
+},
+"90061": {
+"CA|Sacramento": 7,
+"CA|Sutter": 72,
+"CA|Yuba": 89
+},
+"90062": {
+"CA|Monterey": 533,
+"CA|San Luis Obispo": 2,
+"CA|Santa Clara": 1,
+"CA|Santa Cruz": 7
+},
+"90078": {
+"CA|Alameda": 11,
+"CA|Contra Costa": 700
+},
+"90079": {
+"CA|Riverside": 342,
+"CA|San Bernardino": 2
+},
+"90087": {
+"CA|San Luis Obispo": 1,
+"CA|Santa Barbara": 177
+},
+"90088": {
+"CA|Contra Costa": 1,
+"CA|Napa": 197,
+"CA|Solano": 11
+},
+"90089": {
+"CA|Marin": 1,
+"CA|Sonoma": 639
+},
+"90090": {
+"CA|Sacramento": 33,
+"CA|Solano": 1,
+"CA|Yolo": 197
+},
+"90091": {
+"CA|Fresno": 2,
+"CA|Tulare": 306
+},
+"90092": {
+"CA|Contra Costa": 2,
+"CA|Sacramento": 5,
+"CA|Solano": 161
+},
+"90093": {
+"CA|Glenn": 1,
+"CA|Sacramento": 1,
+"CA|Shasta": 183,
+"CA|Tehama": 1
+},
+"90119": {
+"CA|Orange": 36
+},
+"90121": {
+"CA|Los Angeles": 507
+},
+"90134": {
+"CA|San Francisco": 4,
+"CA|San Mateo": 18,
+"CA|Santa Clara": 26
+},
+"90142": {
+"CA|Sacramento": 1,
+"CA|Yolo": 174
+},
+"90144": {
+"CA|Alameda": 387,
+"CA|Contra Costa": 5
+},
+"90146": {
+"CA|Los Angeles": 961,
+"CA|Orange": 7,
+"CA|San Bernardino": 10
+},
+"90147": {
+"CA|Los Angeles": 1433,
+"CA|Ventura": 15
+},
+"90148": {
+"CA|San Bernardino": 640
+},
+"90149": {
+"CA|Santa Barbara": 47
+},
+"90151": {
+"CA|Los Angeles": 18,
+"CA|Orange": 7,
+"CA|Riverside": 6,
+"CA|San Bernardino": 7,
+"CA|San Diego": 1,
+"CA|Ventura": 3
+},
+"90154": {
+"CA|Los Angeles": 6388,
+"CA|Orange": 27,
+"CA|Ventura": 15
+},
+"90155": {
+"CA|Solano": 115
+},
+"90156": {
+"CA|San Luis Obispo": 92
+},
+"90159": {
+"CA|Contra Costa": 140,
+"CA|San Francisco": 1
+},
+"90161": {
+"CA|Alameda": 94
+},
+"90162": {
+"CA|Contra Costa": 241
+},
+"90163": {
+"CA|Ventura": 20
+},
+"90164": {
+"CA|Los Angeles": 4,
+"CA|Santa Barbara": 29,
+"CA|Ventura": 40
+},
+"90165": {
+"CA|Los Angeles": 4,
+"CA|Ventura": 75
+},
+"90168": {
+"CA|Placer": 106,
+"CA|Sacramento": 11
+},
+"90171": {
+"CA|Los Angeles": 460
+},
+"90173": {
+"CA|Merced": 208,
+"CA|Stanislaus": 2
+},
+"90175": {
+"CA|San Joaquin": 116
+},
+"90182": {
+"CA|Alameda": 3,
+"CA|San Joaquin": 2
+},
+"90196": {
+"CA|Placer": 86,
+"CA|Sacramento": 6
+},
+"90197": {
+"CA|San Joaquin": 155
+},
+"90198": {
+"CA|Tulare": 86
+},
+"90199": {
+"CA|Madera": 66
+},
+"90200": {
+"CA|Fresno": 4,
+"CA|Kings": 147,
+"CA|Tulare": 2
+},
+"90201": {
+"CA|Stanislaus": 75
+},
+"90206": {
+"CA|San Luis Obispo": 211,
+"CA|Santa Barbara": 2
+},
+"90208": {
+"CA|Butte": 287
+},
+"90211": {
+"CA|Orange": 40
+},
+"90214": {
+"CA|Los Angeles": 113
+},
+"90215": {
+"NV|Carson City": 100
+},
+"90216": {
+"CA|Sacramento": 12,
+"CA|San Joaquin": 1
+},
+"90217": {
+"CA|San Joaquin": 61
+},
+"90219": {
+"AZ|Coconino": 111
+},
+"90223": {
+"CA|Sacramento": 59
+},
+"90225": {
+"CA|Alameda": 4,
+"CA|Contra Costa": 1,
+"CA|San Francisco": 5,
+"CA|Solano": 2
+},
+"90226": {
+"CA|Imperial": 87
+},
+"90227": {
+"CA|Ventura": 33
+},
+"90229": {
+"CA|El Dorado": 60,
+"CA|Sacramento": 15
+},
+"90232": {
+"CA|Contra Costa": 3,
+"CA|San Francisco": 1,
+"CA|Solano": 166
+},
+"90233": {
+"AZ|Yuma": 241,
+"CA|Imperial": 16
+},
+"90234": {
+"CA|Marin": 295
+},
+"90237": {
+"HI|Kauai": 71
+},
+"90238": {
+"CA|Kern": 38,
+"CA|Tulare": 2
+},
+"90239": {
+"AZ|Cochise": 31
+},
+"90241": {
+"HI|Maui": 168
+},
+"90247": {
+"CA|Los Angeles": 63
+},
+"90251": {
+"CA|Los Angeles": 75
+},
+"90252": {
+"CA|Los Angeles": 15
+},
+"90253": {
+"CA|Los Angeles": 35
+},
+"90254": {
+"CA|Los Angeles": 39
+},
+"90256": {
+"CA|Los Angeles": 25
+},
+"90257": {
+"CA|Los Angeles": 48
+},
+"90258": {
+"CA|Los Angeles": 29
+},
+"90259": {
+"CA|Los Angeles": 82,
+"CA|Orange": 1
+},
+"90260": {
+"CA|Los Angeles": 94
+},
+"90262": {
+"CA|Los Angeles": 20
+},
+"90263": {
+"CA|Los Angeles": 60
+},
+"90265": {
+"CA|Los Angeles": 101
+},
+"90266": {
+"CA|Los Angeles": 26
+},
+"90267": {
+"CA|Los Angeles": 54
+},
+"90268": {
+"CA|Los Angeles": 20
+},
+"90269;90270;90271;90272;90273;90274;90275;90276;90278": {
+"CA|Los Angeles": 509
+},
+"90280": {
+"CA|Los Angeles": 29
+},
+"90281": {
+"CA|Los Angeles": 56
+},
+"90284": {
+"CA|Los Angeles": 11
+},
+"90286": {
+"CA|Los Angeles": 107
+},
+"90287": {
+"CA|Los Angeles": 100
+},
+"90289": {
+"CA|Los Angeles": 43
+},
+"90291": {
+"CA|Los Angeles": 20
+},
+"90293": {
+"CA|Los Angeles": 54
+},
+"90294": {
+"CA|Los Angeles": 49
+},
+"90299": {
+"CA|Marin": 6,
+"CA|Sonoma": 8
+},
+"90300": {
+"CA|Los Angeles": 5
+},
+"90303": {
+"CA|Santa Barbara": 25
+},
+"90306": {
+"CA|Alameda": 1,
+"CA|San Joaquin": 2,
+"CA|Stanislaus": 544
+},
+"90310": {
+"CA|Fresno": 3,
+"CA|Kern": 5,
+"CA|Tulare": 189
+},
+"90313": {
+"CA|Fresno": 163
+},
+"90316": {
+"CA|San Joaquin": 7,
+"CA|Stanislaus": 4
+},
+"90999": {
+"GU|Guam": 77
+},
+"91000": {
+"CA|Amador": 43,
+"CA|Sacramento": 8
+},
+"91001": {
+"AZ|Navajo": 31
+},
+"91004": {
+"AS|Eastern": 2,
+"AS|Manu'a": 1
+},
+"91005": {
+"CA|Madera": 29
+},
+"91006": {
+"CA|Kern": 6
+},
+"91007": {
+"CA|Fresno": 38
+},
+"91008": {
+"CA|Lassen": 6,
+"CA|Modoc": 5,
+"CA|Shasta": 2,
+"CA|Siskiyou": 1,
+"NV|Washoe": 3,
+"OR|Klamath": 3
+},
+"91009": {
+"CA|San Benito": 68,
+"CA|Santa Clara": 1
+},
+"91010": {
+"AZ|Coconino": 8,
+"AZ|Yavapai": 73
+},
+"91012": {
+"CA|San Bernardino": 94
+},
+"91014": {
+"CA|Contra Costa": 2,
+"CA|Solano": 41
+},
+"91018": {
+"CA|Humboldt": 35
+},
+"91020": {
+"CA|San Bernardino": 21
+},
+"91027": {
+"CA|Kern": 21
+},
+"91028": {
+"CA|Santa Barbara": 23
+},
+"91035": {
+"CA|Humboldt": 3,
+"CA|Shasta": 6,
+"CA|Trinity": 30
+},
+"91036": {
+"CA|Humboldt": 158
+},
+"91037": {
+"AZ|Mohave": 40,
+"NV|Clark": 1
+},
+"91043": {
+"CA|Santa Barbara": 15
+},
+"91045": {
+"MP|Saipan": 74
+},
+"91047": {
+"CA|Mendocino": 124,
+"CA|Sonoma": 18
+},
+"91048": {
+"CA|Humboldt": 2,
+"CA|Shasta": 2,
+"CA|Siskiyou": 88
+},
+"91052": {
+"AZ|Cochise": 26
+},
+"91053": {
+"CA|Lake": 175,
+"CA|Mendocino": 3,
+"CA|Napa": 4
+},
+"91057": {
+"CA|Tuolumne": 47
+},
+"91058": {
+"CA|Ventura": 32
+},
+"91059": {
+"CA|Kern": 165,
+"CA|Los Angeles": 5
+},
+"91062": {
+"CA|Inyo": 9,
+"CA|Los Angeles": 1,
+"CA|Madera": 7,
+"CA|Mono": 69,
+"NV|Carson City": 1,
+"NV|Douglas": 1
+},
+"91064": {
+"NV|Douglas": 9
+},
+"91069": {
+"AZ|Gila": 17
+},
+"91070": {
+"CA|Fresno": 2,
+"CA|Madera": 3,
+"CA|Mariposa": 13,
+"CA|Merced": 1,
+"CA|Mono": 6,
+"CA|Tuolumne": 11
+},
+"91072": {
+"NV|Clark": 45
+},
+"91075": {
+"AZ|Mohave": 69
+},
+"91078": {
+"CA|San Joaquin": 14,
+"CA|Stanislaus": 9
+},
+"91080": {
+"HI|Hawaii": 229
+},
+"91088": {
+"CA|Butte": 10,
+"CA|Glenn": 26
+},
+"91089": {
+"CA|Lassen": 2,
+"CA|Shasta": 1,
+"CA|Tehama": 59
+},
+"91090": {
+"CA|Riverside": 7,
+"CA|San Bernardino": 127
+},
+"91092": {
+"CA|El Dorado": 47,
+"NV|Carson City": 5,
+"NV|Douglas": 8,
+"NV|Washoe": 6
+},
+"91093": {
+"CA|Humboldt": 79
+},
+"91095": {
+"CA|Nevada": 143,
+"CA|Placer": 7
+},
+"91096": {
+"AZ|Pinal": 24
+},
+"91097": {
+"CA|Del Norte": 78,
+"CA|Humboldt": 14
+},
+"91098": {
+"CA|Lassen": 61,
+"CA|Plumas": 4
+},
+"91101": {
+"CA|Nevada": 22,
+"CA|Placer": 1
+},
+"91106": {
+"AZ|Pinal": 8
+},
+"91107": {
+"NV|Clark": 63
+},
+"91114": {
+"AZ|Cochise": 10
+},
+"91119": {
+"CA|Lassen": 1,
+"CA|Plumas": 47
+},
+"91121": {
+"AZ|Cochise": 26
+},
+"91122": {
+"AZ|Pima": 146
+},
+"99262": {
+"CA|Del Norte": 1,
+"CA|Humboldt": 5
+},
+"99286": {
+"AZ|Gila": 11,
+"AZ|Graham": 9
+},
+"99316": {
+"CA|San Bernardino": 1
+},
+"99322": {
+"NV|Churchill": 10
+},
+"99328": {
+"AZ|Yavapai": 28
+},
+"99382": {
+"AZ|Coconino": 10,
+"AZ|Navajo": 20
+},
+"99406": {
+"NV|Lyon": 8,
+"NV|Washoe": 13
+},
+"99419": {
+"AZ|Yavapai": 23
+},
+"99423": {
+"CA|Los Angeles": 194
+},
+"99424": {
+"CA|Los Angeles": 261
+},
+"99433": {
+"AZ|Mohave": 19
+},
+"99436": {
+"AZ|Maricopa": 15,
+"AZ|Pinal": 29
+},
+"99442": {
+"CA|Amador": 2,
+"CA|Calaveras": 19
+},
+"99454": {
+"AZ|La Paz": 5,
+"CA|Riverside": 118
+},
+"99455": {
+"AZ|Coconino": 2,
+"AZ|Yavapai": 6
+},
+"99474": {
+"AZ|Gila": 48
+},
+"99475": {
+"ID|Elmore": 4,
+"ID|Owyhee": 2,
+"NV|Elko": 16
+},
+"99479": {
+"CA|San Joaquin": 9
+}
+},
+"read_on": "2026-12-02",
+"source": "https://www.arcgis.com/home/item.html?id=NTAD_National_Transit_Map_Stops",
+"stops_read": 476000
+}
