@@ -43,7 +43,7 @@ def inside(x, y, ring):
 
 def counties():
     out = []
-    for f in sorted((ROOT / 'data' / 'geo').glob('*.json')):
+    for f in sorted((ROOT / 'data' / 'geo').glob('[A-Z][A-Z].json')):
         for c in json.load(open(f))['counties']:
             for poly in c['p']:
                 out.append((bbox(poly[0]), poly, f.stem + '|' + c['n']))
