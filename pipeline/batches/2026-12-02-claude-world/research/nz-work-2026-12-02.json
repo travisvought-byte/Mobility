@@ -1,0 +1,36 @@
+[
+ {
+  "place": "NZ",
+  "family": "world-work",
+  "section": "work",
+  "name": "Employment Service for people with a disability or health condition",
+  "org": "Work and Income (Ministry of Social Development)",
+  "what": "Contracted Employment Service providers give one-on-one help with career planning, preparing for work, job searching and matching, and job placement. Once you are working, they can support you and, if needed, your employer for up to one year.",
+  "how": "Contact an Employment Service provider, choosing from the list of providers in your area if you don't already have one.",
+  "phone": "",
+  "url": "https://www.workandincome.govt.nz/work/find-jobs/how-to-choose-the-right-job/employment-service.html",
+  "sources": [
+   "https://www.workandincome.govt.nz/work/find-jobs/how-to-choose-the-right-job/employment-service.html"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on workandincome.govt.nz by the Claude mobility job; the name checked against the page text."
+ },
+ {
+  "place": "NZ",
+  "family": "world-work",
+  "section": "work",
+  "name": "Job and Training Support Funds",
+  "org": "Ministry of Social Development (Work and Income)",
+  "what": "Funding for disabled people or people with a health condition to cover extra job or training costs, such as equipment, workplace modifications, interpreters, a support person, parking, transport, and a job coach.",
+  "how": "Fill in the Job Support or Training Support application form and send it with evidence of your disability and other documents by email to Support_Funds@msd.govt.nz, at a service centre, or by post, or call to have it filled in for you.",
+  "phone": "0800 551 001",
+  "url": "https://www.workandincome.govt.nz/work/working/payments-to-help-you-at-work/job-and-training-support-funds",
+  "sources": [
+   "https://www.workandincome.govt.nz/work/working/payments-to-help-you-at-work/job-and-training-support-funds"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on workandincome.govt.nz by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

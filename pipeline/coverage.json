@@ -23,12 +23,12 @@
  },
  "world_summary": {
   "countries": 164,
-  "listings": 530,
+  "listings": 538,
   "section_gaps": {
-   "work": 161,
+   "work": 157,
    "equipment-home": 125,
    "start": 91,
-   "money": 72,
+   "money": 71,
    "rights": 46
   }
  },
@@ -2569,16 +2569,16 @@
   },
   "IN": {
    "name": "India",
-   "listings": 4,
+   "listings": 5,
    "by_section": {
     "equipment-home": 1,
     "help-now": 1,
     "rights": 1,
-    "start": 1
+    "start": 1,
+    "work": 1
    },
    "missing": [
-    "money",
-    "work"
+    "money"
    ],
    "directory_only": 0
   },
@@ -2599,16 +2599,16 @@
   },
   "NZ": {
    "name": "New Zealand",
-   "listings": 4,
+   "listings": 6,
    "by_section": {
     "help-now": 1,
     "money": 1,
     "rights": 1,
-    "start": 1
+    "start": 1,
+    "work": 2
    },
    "missing": [
-    "equipment-home",
-    "work"
+    "equipment-home"
    ],
    "directory_only": 1
   },
@@ -2674,17 +2674,16 @@
   },
   "KE": {
    "name": "Kenya",
-   "listings": 6,
+   "listings": 7,
    "by_section": {
     "equipment-home": 1,
     "help-now": 1,
     "money": 2,
     "rights": 1,
-    "start": 1
+    "start": 1,
+    "work": 1
    },
-   "missing": [
-    "work"
-   ],
+   "missing": [],
    "directory_only": 1
   },
   "MX": {
@@ -2719,17 +2718,16 @@
   },
   "SG": {
    "name": "Singapore",
-   "listings": 7,
+   "listings": 9,
    "by_section": {
     "equipment-home": 3,
     "help-now": 1,
+    "money": 2,
     "rights": 1,
     "start": 1,
     "work": 1
    },
-   "missing": [
-    "money"
-   ],
+   "missing": [],
    "directory_only": 0
   },
   "MY": {
@@ -2914,17 +2912,16 @@
   },
   "FR": {
    "name": "France",
-   "listings": 6,
+   "listings": 8,
    "by_section": {
     "equipment-home": 1,
     "help-now": 1,
     "money": 1,
     "rights": 1,
-    "start": 2
+    "start": 2,
+    "work": 2
    },
-   "missing": [
-    "work"
-   ],
+   "missing": [],
    "directory_only": 0
   },
   "ES": {

@@ -293,6 +293,21 @@
       "https://nyaaya.org/resource/guide-for-addressing-barriers-to-digital-accessibility-for-persons-with-disabilities/"
      ],
      "reviewed_on": "2026-11-19"
+    },
+    {
+     "id": "in-world-work-national-career-service-minist",
+     "section": "work",
+     "name": "National Career Service (NCS) - Jobs for Differently Abled",
+     "org": "National Career Service, Ministry of Labour & Employment, Government of India",
+     "what": "The NCS portal is a free one-stop service for job search, job matching, career content, counselling and job fair information, and it has a 'Jobs for Differently Abled' section under Search for Jobs. NCS says it charges no fee at any stage of registration, job application or interview processing.",
+     "how": "Register or log in on the official website www.ncs.gov.in, or contact NCS by email at support.ncs@gov.in or on the toll-free helpline 1514.",
+     "phone": "1514",
+     "dial": "1514",
+     "url": "https://ncs.gov.in/",
+     "sources": [
+      "https://ncs.gov.in/"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -473,6 +488,34 @@
       "https://ageconcerncan.org.nz/listings/human-rights-commission"
      ],
      "reviewed_on": "2026-11-19"
+    },
+    {
+     "id": "nz-world-work-work-and-income-ministry-of-so",
+     "section": "work",
+     "name": "Employment Service for people with a disability or health condition",
+     "org": "Work and Income (Ministry of Social Development)",
+     "what": "Contracted Employment Service providers give one-on-one help with career planning, preparing for work, job searching and matching, and job placement. Once you are working, they can support you and, if needed, your employer for up to one year.",
+     "how": "Contact an Employment Service provider, choosing from the list of providers in your area if you don't already have one.",
+     "url": "https://www.workandincome.govt.nz/work/find-jobs/how-to-choose-the-right-job/employment-service.html",
+     "sources": [
+      "https://www.workandincome.govt.nz/work/find-jobs/how-to-choose-the-right-job/employment-service.html"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "nz-world-work-job-and-training-support-funds",
+     "section": "work",
+     "name": "Job and Training Support Funds",
+     "org": "Ministry of Social Development (Work and Income)",
+     "what": "Funding for disabled people or people with a health condition to cover extra job or training costs, such as equipment, workplace modifications, interpreters, a support person, parking, transport, and a job coach.",
+     "how": "Fill in the Job Support or Training Support application form and send it with evidence of your disability and other documents by email to Support_Funds@msd.govt.nz, at a service centre, or by post, or call to have it filled in for you.",
+     "phone": "0800 551 001",
+     "dial": "0800551001",
+     "url": "https://www.workandincome.govt.nz/work/working/payments-to-help-you-at-work/job-and-training-support-funds",
+     "sources": [
+      "https://www.workandincome.govt.nz/work/working/payments-to-help-you-at-work/job-and-training-support-funds"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -946,6 +989,19 @@
       "https://www.knchr.org/Articles/PgrID/2432/PageID/3/d/d67e92"
      ],
      "reviewed_on": "2026-11-20"
+    },
+    {
+     "id": "ke-world-work-ncpwd-career-portal",
+     "section": "work",
+     "name": "NCPWD Career Portal",
+     "org": "National Council for Persons with Disabilities (NCPWD), with the Innovation to Inclusion (i2i) programme and Fuzu",
+     "what": "A digital platform that registers qualified persons with disabilities in a database to link them to employers, with job listings, skills courses, personalized job recommendations and career guidance. It currently covers Nairobi, Kisumu and Mombasa.",
+     "how": "Register as a job seeker at https://ncpwd.fuzu.com using an NCPWD-provided disability card that matches your National Identity card.",
+     "url": "https://ncpwd.go.ke/ncpwd-career-portal/",
+     "sources": [
+      "https://ncpwd.go.ke/ncpwd-career-portal/"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -1219,6 +1275,32 @@
       "https://dpa.org.sg/faqs/"
      ],
      "reviewed_on": "2026-11-21"
+    },
+    {
+     "id": "sg-world-money-careshield-life",
+     "section": "money",
+     "name": "CareShield Life",
+     "org": "Agency for Integrated Care (AIC), which administers the scheme launched by the Ministry of Health",
+     "what": "Monthly cash payouts starting from $600 to help with long-term care if you become severely disabled. The payout can be used for care needs such as hiring a helper, paying for care services, or daily expenses.",
+     "how": "Apply online with Singpass via AIC's eFASS, or email apply@aic.sg for a hard copy form or visit any AIC Link.",
+     "url": "https://www.aic.sg/financial-assistance/careshield-life",
+     "sources": [
+      "https://www.aic.sg/financial-assistance/careshield-life"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "sg-world-money-agency-for-integrated-care-aic",
+     "section": "money",
+     "name": "Pioneer Generation Disability Assistance Scheme (PioneerDAS)",
+     "org": "Agency for Integrated Care (AIC)",
+     "what": "Provides $100 a month in cash to members of the Pioneer Generation living in Singapore who have a moderate to severe disability. The payout can be used for care needs such as hiring a helper or paying for home care services.",
+     "how": "Apply online with Singpass via AIC's eFASS, or email apply@aic.sg for a hard copy form or visit any AIC Link.",
+     "url": "https://www.aic.sg/financial-assistance/pioneer-generation-disability-assistance-scheme",
+     "sources": [
+      "https://www.aic.sg/financial-assistance/pioneer-generation-disability-assistance-scheme"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -2198,6 +2280,34 @@
       "https://www.monparcourshandicap.gouv.fr/information-et-orientation/vos-numeros-utiles"
      ],
      "reviewed_on": "2026-11-21"
+    },
+    {
+     "id": "fr-world-work-agefiph",
+     "section": "work",
+     "name": "Agefiph - employment support for disabled people",
+     "org": "Agefiph",
+     "what": "Offers solutions to reconcile employment and disability, including building a career project, training, job searching, working, starting or taking over a business, and compensating for disability.",
+     "how": "Call 0 800 11 10 09 (9am to 6pm, free service and call), send a message, or use the directory to find organizations that can support you in your department.",
+     "phone": "0 800 11 10 09",
+     "dial": "0800111009",
+     "url": "https://www.agefiph.fr/personne-en-situation-de-handicap",
+     "sources": [
+      "https://www.agefiph.fr/personne-en-situation-de-handicap"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "fr-world-work-cap-emploi",
+     "section": "work",
+     "name": "Cap emploi",
+     "org": "Cap emploi network",
+     "what": "Supports disabled people in returning to work and in keeping their jobs, including career and training projects, job search, recruitment, workplace adaptation, and mobilizing financial and technical aids.",
+     "how": "To be supported you need a disability beneficiary status issued by the MDPH or social security, or be in the process of obtaining it; the page says Cap emploi is present in France Travail agencies across France.",
+     "url": "https://www.capemploi.info/qui-sommes-nous/vous-etes-une-personne-en-situation-de-handicap-decouvrez-les-missions-des-cap-emploi.html",
+     "sources": [
+      "https://www.capemploi.info/qui-sommes-nous/vous-etes-une-personne-en-situation-de-handicap-decouvrez-les-missions-des-cap-emploi.html"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },

@@ -1,0 +1,36 @@
+[
+ {
+  "place": "FR",
+  "family": "world-work",
+  "section": "work",
+  "name": "Agefiph - employment support for disabled people",
+  "org": "Agefiph",
+  "what": "Offers solutions to reconcile employment and disability, including building a career project, training, job searching, working, starting or taking over a business, and compensating for disability.",
+  "how": "Call 0 800 11 10 09 (9am to 6pm, free service and call), send a message, or use the directory to find organizations that can support you in your department.",
+  "phone": "0 800 11 10 09",
+  "url": "https://www.agefiph.fr/personne-en-situation-de-handicap",
+  "sources": [
+   "https://www.agefiph.fr/personne-en-situation-de-handicap"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on agefiph.fr by the Claude mobility job; the name and phone checked against the page text."
+ },
+ {
+  "place": "FR",
+  "family": "world-work",
+  "section": "work",
+  "name": "Cap emploi",
+  "org": "Cap emploi network",
+  "what": "Supports disabled people in returning to work and in keeping their jobs, including career and training projects, job search, recruitment, workplace adaptation, and mobilizing financial and technical aids.",
+  "how": "To be supported you need a disability beneficiary status issued by the MDPH or social security, or be in the process of obtaining it; the page says Cap emploi is present in France Travail agencies across France.",
+  "phone": "",
+  "url": "https://www.capemploi.info/qui-sommes-nous/vous-etes-une-personne-en-situation-de-handicap-decouvrez-les-missions-des-cap-emploi.html",
+  "sources": [
+   "https://www.capemploi.info/qui-sommes-nous/vous-etes-une-personne-en-situation-de-handicap-decouvrez-les-missions-des-cap-emploi.html"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on capemploi.info by the Claude mobility job; the name checked against the page text."
+ }
+]

@@ -1,0 +1,19 @@
+[
+ {
+  "place": "ES",
+  "family": "world-work",
+  "section": "work",
+  "name": "Employment for people with disabilities (State Public Employment Service)",
+  "org": "State Public Employment Service (SEPE)",
+  "what": "The page describes job routes for disabled people: ordinary employment (including supported employment), protected employment in special employment centres, and self-employment. It explains subsidies and support for hiring disabled workers, workplace adaptation and individual on-the-job guidance.",
+  "how": "In Ceuta and Melilla, subsidies are processed directly with the SEPE provincial directorates; in the other regions, they follow the regional calls for subsidies.",
+  "phone": "",
+  "url": "https://www.sepe.es/HomeSepe/encontrar-trabajo/empleo-para-personas-con-discapacidad",
+  "sources": [
+   "https://www.sepe.es/HomeSepe/encontrar-trabajo/empleo-para-personas-con-discapacidad"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on sepe.es by the Claude mobility job; the name checked against the page text."
+ }
+]

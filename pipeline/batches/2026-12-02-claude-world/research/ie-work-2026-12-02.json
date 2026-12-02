@@ -1,0 +1,11 @@
+[
+ {
+  "skipped": [
+   {
+    "place": "IE",
+    "section": "work",
+    "why": "HTTP 403"
+   }
+  ]
+ }
+]
