@@ -1,0 +1,32 @@
+name: Explore transit service-area data (temporary)
+on:
+  push:
+    branches: [claude/explore-service-areas]
+permissions:
+  contents: read
+jobs:
+  explore:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Look for county-level service area fields
+        shell: python3 {0}
+        run: |
+          import json, urllib.request, urllib.parse
+          UA={'User-Agent':'mobilitytalk.org open-data pipeline'}
+          def get(u):
+              try:
+                  return json.load(urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=60))
+              except Exception as e:
+                  print('ERR',u,e); return None
+          r=get('https://data.transportation.gov/resource/ccvf-fykn.json?$limit=1')
+          print('ccvf-fykn columns:', sorted(r[0].keys()) if r else r)
+          for q in ['service area','counties served','rural transit','5311','agency information','national transit map']:
+              c=get('https://api.us.socrata.com/api/catalog/v1?domains=data.transportation.gov&limit=15&q='+urllib.parse.quote(q))
+              print('\n## catalog:',q)
+              for x in (c or {}).get('results',[]):
+                  res=x['resource']; print(res['id'],'|',res['name'],'|',', '.join(res.get('columns_name',[]))[:400])
+          for u in ['https://geo.dot.gov/server/rest/services/Hosted/National_Transit_Map_Stops/FeatureServer/0?f=json',
+                    'https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_National_Transit_Map_Stops/FeatureServer/0?f=json']:
+              m=get(u)
+              if m: print('\n##',u,'\nfields:',[f['name'] for f in m.get('fields',[])][:40])
