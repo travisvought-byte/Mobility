@@ -1,0 +1,36 @@
+[
+ {
+  "place": "GR",
+  "family": "world-rights",
+  "section": "rights",
+  "name": "Greek Ombudsman (Synigoros tou Politi) - submit a report",
+  "org": "Greek Ombudsman (independent authority, also the national equality body)",
+  "what": "The page shows the Ombudsman acting as an equality body, with a thematic area for people with disabilities and a special report on the rights of people with disabilities. It offers electronic submission and tracking of a report (complaint), plus a mobile app and digital appointments.",
+  "how": "A person can submit and track a report through the page's online submission service, call (+30) 213 1306 600, or visit the office at Chalkokondyli 17, Athens (Monday-Friday 08:30-14:00).",
+  "phone": "2131306600",
+  "url": "https://www.synigoros.gr/?i=equality.en.home",
+  "sources": [
+   "https://www.synigoros.gr/?i=equality.en.home"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on synigoros.gr by the Claude mobility job; the name and phone checked against the page text."
+ },
+ {
+  "place": "GR",
+  "family": "world-rights",
+  "section": "rights",
+  "name": "National Confederation of Disabled People (ESAmeA)",
+  "org": "National Confederation of Disabled People (ESAmeA)",
+  "what": "The page presents the central offices of ESAmeA and invites people to get in touch for more information about the organization; it does not describe specific services.",
+  "how": "A person can phone 2109949837 or visit the central offices at 236 Eleftheriou Venizelou Avenue, Iliopoli, Attica.",
+  "phone": "2109949837",
+  "url": "https://www.esamea.gr/en/contact",
+  "sources": [
+   "https://www.esamea.gr/en/contact"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on esamea.gr by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

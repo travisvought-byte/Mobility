@@ -1,0 +1,36 @@
+[
+ {
+  "place": "LU",
+  "family": "world-equipment-home",
+  "section": "equipment-home",
+  "name": "Long-term care insurance benefits for assistive technologies",
+  "org": "National Health Fund (CNS) - Long-term care insurance, with the State Office for Assessment and Monitoring (AEC)",
+  "what": "Long-term care insurance can cover assistive technologies such as wheelchairs, nursing beds and lifts, free of charge up to EUR 35,000 per device, and also covers installation costs. The page also covers vehicle adaptations and guide dogs for the blind, with prior approval from the AEC.",
+  "how": "A person applies by post to the National Health Fund (CNS), Assurance dépendance, B.P. 1023, L-1010 Luxembourg, sending the application form plus the doctor's medical report (R20), and can phone the CNS or the AEC helpline for urgent cases.",
+  "phone": "27 57 44 55",
+  "url": "https://guichet.public.lu/en/citoyens/logement/aides/aides-directes-capital/aides-techniques.html",
+  "sources": [
+   "https://guichet.public.lu/en/citoyens/logement/aides/aides-directes-capital/aides-techniques.html"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on guichet.public.lu by the Claude mobility job; the name and phone checked against the page text."
+ },
+ {
+  "place": "LU",
+  "family": "world-equipment-home",
+  "section": "equipment-home",
+  "name": "Adapto transport service",
+  "org": "Info-Handicap (page describing the Adapto-Transport service)",
+  "what": "Adapto-Transport is a special transport service for people with a permanent disability that severely limits their mobility and who cannot use public transport or drive. Each person can make up to 360 trips per year, and many vehicles are equipped for wheelchairs.",
+  "how": "A person books trips through the Adapto app or online, or by calling the call centre on 2465 2465, and can get an app password by phoning the call centre or sending an email.",
+  "phone": "2465 2465",
+  "url": "https://info-handicap.lu/fr/adapto/",
+  "sources": [
+   "https://info-handicap.lu/fr/adapto/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on info-handicap.lu by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

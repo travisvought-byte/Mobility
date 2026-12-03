@@ -1,0 +1,36 @@
+[
+ {
+  "place": "AZ",
+  "family": "world-rights",
+  "section": "rights",
+  "name": "Commissioner for Human Rights (Ombudsman) of the Republic of Azerbaijan",
+  "org": "Commissioner for Human Rights (Ombudsman) of the Republic of Azerbaijan",
+  "what": "Restores human rights and freedoms violated by state bodies, municipalities and state-owned entities, and has a section on the rights of persons with disabilities. Reviews complaints, gives legal advice and holds receptions across the country.",
+  "how": "A person can complain through the 7/24 916 call center, online applications (Make a Direct Application, Request for Information), e-Gov, mail or email, or at receptions of the Headquarters and Regional Centers.",
+  "phone": "916",
+  "url": "https://ombudsman.az/en/",
+  "sources": [
+   "https://ombudsman.az/en/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on ombudsman.az by the Claude mobility job; the name and phone checked against the page text."
+ },
+ {
+  "place": "AZ",
+  "family": "world-rights",
+  "section": "rights",
+  "name": "Union of Disabled People's Organizations of Azerbaijan",
+  "org": "Union of Disabled People's Organizations of Azerbaijan",
+  "what": "National union of disabled people's organizations that takes part in disability rights work, such as alternative reports on the UN Convention on the Rights of Persons with Disabilities, projects with disabled people and regional resource centers.",
+  "how": "The page lists an office at Ahmad Javad Street 7a, Yasamal district, Baku, a phone number and an email address (union-dpo@baku.az).",
+  "phone": "(+994 12) 434 48 36",
+  "url": "https://old.udpo.az/",
+  "sources": [
+   "https://old.udpo.az/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on old.udpo.az by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

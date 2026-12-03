@@ -1,0 +1,36 @@
+[
+ {
+  "place": "PK",
+  "family": "world-rights",
+  "section": "rights",
+  "name": "National Commission for Human Rights complaint cell",
+  "org": "National Commission for Human Rights",
+  "what": "The page lists the Commission's head office, complaint cell and regional offices in Punjab, Sindh, Khyber Pakhtunkhwa and Balochistan. It shows a complaint cell for contacting the Commission.",
+  "how": "A person can contact the Complaint Cell by phone on 051-9217340 or by email at complaints@nchr.gov.pk, or visit the head office on the 5th Floor, Evacuee Trust Complex, F-5, Islamabad.",
+  "phone": "051-9217340",
+  "url": "https://nchr.gov.pk/contact-us/",
+  "sources": [
+   "https://nchr.gov.pk/contact-us/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on nchr.gov.pk by the Claude mobility job; the name and phone checked against the page text."
+ },
+ {
+  "place": "PK",
+  "family": "world-rights",
+  "section": "rights",
+  "name": "Wafaqi Mohtasib (Federal Ombudsman) of Pakistan",
+  "org": "Office of the Wafaqi Mohtasib (Federal Ombudsman)",
+  "what": "The Wafaqi Mohtasib helps resolve grievances against federal government agencies and offers free-of-cost justice. The page says complaints are handled promptly.",
+  "how": "A person can phone 1055 for general complaints, email registrar.isb@mohtasib.gov.pk, or post a complaint to the Office of the Wafaqi Mohtasib, 36 Constitution Avenue G-5/2, Islamabad.",
+  "phone": "1055",
+  "url": "https://www.mohtasib.gov.pk",
+  "sources": [
+   "https://www.mohtasib.gov.pk"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on mohtasib.gov.pk by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

@@ -1,0 +1,36 @@
+[
+ {
+  "place": "MD",
+  "family": "world-rights",
+  "section": "rights",
+  "name": "People's Advocate Office (National Human Rights Institution, Ombudsman)",
+  "org": "People's Advocate Office",
+  "what": "The independent national human rights institution with a constitutional mandate to protect and promote human rights in Moldova. It provides information assistance by phone and in person at its Chișinău office.",
+  "how": "Call the information assistance line 060002657 Monday to Friday 08:00-17:00, email secretariat@ombudsman.md, or visit the office at Calea Ieșilor 11/3, Chișinău (in person Monday, Wednesday and Friday 10:00-15:00).",
+  "phone": "060002657",
+  "url": "https://ombudsman.md/en/contacts/",
+  "sources": [
+   "https://ombudsman.md/en/contacts/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on ombudsman.md by the Claude mobility job; the name and phone checked against the page text."
+ },
+ {
+  "place": "MD",
+  "family": "world-rights",
+  "section": "rights",
+  "name": "Alliance of Organizations for Persons with Disabilities of the Republic of Moldova (AOPD)",
+  "org": "Alliance of Organizations for Persons with Disabilities of the Republic of Moldova",
+  "what": "A national alliance of disability organizations whose mission is to improve the quality of life of persons with disabilities in Moldova by working with public authorities to create equal opportunities.",
+  "how": "Call +373 79 22 25 05 (listed as 079 22 25 05 inside Moldova), email info@aopd.md, or visit str. Serghei Lazo nr. 40, Chișinău, Monday to Friday 9:00-18:00.",
+  "phone": "",
+  "url": "https://aopd.md/contacte/",
+  "sources": [
+   "https://aopd.md/contacte/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on aopd.md by the Claude mobility job; the name checked against the page text."
+ }
+]

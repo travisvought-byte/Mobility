@@ -1,0 +1,11 @@
+[
+ {
+  "skipped": [
+   {
+    "place": "AL",
+    "section": "equipment-home",
+    "why": "did not load (URLError)"
+   }
+  ]
+ }
+]

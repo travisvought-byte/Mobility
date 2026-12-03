@@ -1,0 +1,11 @@
+[
+ {
+  "skipped": [
+   {
+    "place": "DE",
+    "section": "equipment-home",
+    "why": "held: the page does not print the name or organization Claude gave"
+   }
+  ]
+ }
+]

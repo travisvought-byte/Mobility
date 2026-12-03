@@ -544,6 +544,21 @@
       "https://www.workandincome.govt.nz/work/working/payments-to-help-you-at-work/job-and-training-support-funds"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "nz-world-equipment-ho-disability-support-services-mi",
+     "section": "equipment-home",
+     "name": "Equipment loan service (Accessable and Enable New Zealand)",
+     "org": "Disability Support Services (Ministry of Social Development) through its equipment providers Enable New Zealand and Accessable",
+     "what": "Disability Support Services may loan equipment recommended by an EMS assessor, such as wheelchairs, shower stools, raised toilet seats, adjustable beds, walking frames, hoists and communication devices. The equipment providers also repair equipment and collect it when you no longer need it.",
+     "how": "Contact an Equipment and Modification Service assessor (your doctor can refer you, or you can self-refer through local hospital community health services), and contact Accessable if you live in Auckland or Northland or Enable New Zealand if you live anywhere else.",
+     "phone": "0800 17 1981",
+     "dial": "0800171981",
+     "url": "https://www.disabilitysupport.govt.nz/disabled-people/support-and-services/equipment-and-aids/equipment-available-to-loan-or-buy",
+     "sources": [
+      "https://www.disabilitysupport.govt.nz/disabled-people/support-and-services/equipment-and-aids/equipment-available-to-loan-or-buy"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -734,6 +749,21 @@
      "url": "https://dwypd.gov.za/contact-us/",
      "sources": [
       "https://dwypd.gov.za/contact-us/"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "za-world-equipment-ho-get-an-assistive-device-wheelc",
+     "section": "equipment-home",
+     "name": "Get an assistive device (wheelchairs, etc)",
+     "org": "Department of Health",
+     "what": "People with disabilities can be assessed, prescribed and fitted with an assistive device such as a wheelchair, walking aid or hearing aid by a rehabilitation professional. New patients are referred by the hospital that treated them, and people with an old disability are referred by their nearest clinic or community health centre.",
+     "how": "Go to your nearest clinic or community health centre to be referred to the rehabilitation service, or contact the Department of Health on 012 395 8000.",
+     "phone": "012 395 8000",
+     "dial": "0123958000",
+     "url": "https://www.gov.za/services/services-residents/health/get-assistive-device-wheelchairs-etc",
+     "sources": [
+      "https://www.gov.za/services/services-residents/health/get-assistive-device-wheelchairs-etc"
      ],
      "reviewed_on": "2026-12-02"
     }
@@ -1243,6 +1273,19 @@
       "https://ncpwd.gov.ng/Apps/Web/blogdetails/19"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "ng-world-equipment-ho-national-commission-for-person",
+     "section": "equipment-home",
+     "name": "National Commission for Persons with Disabilities - Social Inclusion Department (assistive aids)",
+     "org": "National Commission for Persons with Disabilities (NCPWD)",
+     "what": "The department coordinates the acquisition and distribution of assistive aids for persons with disabilities across the country. It also promotes the local production, accessibility and affordability of assistive technology.",
+     "how": "The contact page lists the Commission's Abuja office at Plot 79 Ralph Shodeinde St, phone numbers and the email info@ncpwd.gov.ng.",
+     "url": "https://ncpwd.gov.ng/Apps/Web/social",
+     "sources": [
+      "https://ncpwd.gov.ng/Apps/Web/social"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -1504,6 +1547,32 @@
      "url": "https://myfuturejobs.gov.my/re-employment-placement-programme/",
      "sources": [
       "https://myfuturejobs.gov.my/re-employment-placement-programme/"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "my-world-equipment-ho-department-of-social-welfare-j",
+     "section": "equipment-home",
+     "name": "Application for Supportive Devices/Prosthetics (BAT)",
+     "org": "Department of Social Welfare (JKM)",
+     "what": "Special financial assistance for disabled people (OKU) to buy supportive or prosthetic devices such as wheelchairs or prosthetic legs. The page says it takes 14-60 business days depending on category and has no charge.",
+     "how": "The page shows an APPLY option for this service (hybrid service method) and lists the documents needed: identification card, registered OKU card, medical verification letter, income statement and equipment price quote.",
+     "url": "https://www.malaysia.gov.my/en/digital-services/application-for-supportive-devicesprosthetics-bat",
+     "sources": [
+      "https://www.malaysia.gov.my/en/digital-services/application-for-supportive-devicesprosthetics-bat"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "my-world-equipment-ho-peka-b40-medical-equipment-ass",
+     "section": "equipment-home",
+     "name": "PeKa B40 Medical Equipment Assistance",
+     "org": "Ministry of Health Malaysia (MOH)",
+     "what": "Medical equipment assistance of up to RM20,000 for items not subsidized by MOH hospitals, including hearing aids, prostheses and wheelchairs. A health screening must be done first, and an incentive transport fare is available to recipients of this benefit.",
+     "how": "Eligible people (Malaysian citizens aged 40+ who are STR recipients or their spouses) visit the nearest PeKa B40 clinic with the logo sticker, bring their MyKad, and have the health screening first.",
+     "url": "https://www.malaysia.gov.my/en/categories/bantuan-kebajikan--kemudahan/bantuan-kesihatan",
+     "sources": [
+      "https://www.malaysia.gov.my/en/categories/bantuan-kebajikan--kemudahan/bantuan-kesihatan"
      ],
      "reviewed_on": "2026-12-02"
     }
@@ -1930,6 +1999,19 @@
       "https://mpslsw.gov.zw/?page_id=4460"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "zw-world-equipment-ho-department-of-disability-affai",
+     "section": "equipment-home",
+     "name": "Purchase of Assistive Technologies (Disability Fund)",
+     "org": "Department of Disability Affairs, Ministry of Public Service, Labour and Social Welfare",
+     "what": "The Disability Fund pays for the purchase of assistive technologies such as wheelchairs, crutches, lotions for persons with albinism and spectacles, for people who cannot afford them due to their socio-economic circumstances.",
+     "how": "Submit quotations (preferably from three service providers) to your nearest District Social Services office, as the page says services are accessed by applying through Department of Social Welfare district offices across the country.",
+     "url": "https://mpslsw.gov.zw/?page_id=4460",
+     "sources": [
+      "https://mpslsw.gov.zw/?page_id=4460"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -2016,6 +2098,36 @@
       "https://swd.punjab.gov.pk/node/1783"
      ],
      "reviewed_on": "2026-11-21"
+    },
+    {
+     "id": "pk-world-rights-national-commission-for-human",
+     "section": "rights",
+     "name": "National Commission for Human Rights complaint cell",
+     "org": "National Commission for Human Rights",
+     "what": "The page lists the Commission's head office, complaint cell and regional offices in Punjab, Sindh, Khyber Pakhtunkhwa and Balochistan. It shows a complaint cell for contacting the Commission.",
+     "how": "A person can contact the Complaint Cell by phone on 051-9217340 or by email at complaints@nchr.gov.pk, or visit the head office on the 5th Floor, Evacuee Trust Complex, F-5, Islamabad.",
+     "phone": "051-9217340",
+     "dial": "0519217340",
+     "url": "https://nchr.gov.pk/contact-us/",
+     "sources": [
+      "https://nchr.gov.pk/contact-us/"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "pk-world-rights-office-of-the-wafaqi-mohtasib",
+     "section": "rights",
+     "name": "Wafaqi Mohtasib (Federal Ombudsman) of Pakistan",
+     "org": "Office of the Wafaqi Mohtasib (Federal Ombudsman)",
+     "what": "The Wafaqi Mohtasib helps resolve grievances against federal government agencies and offers free-of-cost justice. The page says complaints are handled promptly.",
+     "how": "A person can phone 1055 for general complaints, email registrar.isb@mohtasib.gov.pk, or post a complaint to the Office of the Wafaqi Mohtasib, 36 Constitution Avenue G-5/2, Islamabad.",
+     "phone": "1055",
+     "dial": "1055",
+     "url": "https://www.mohtasib.gov.pk",
+     "sources": [
+      "https://www.mohtasib.gov.pk"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -2082,6 +2194,19 @@
      "url": "https://ercph.portal.gov.bd/pages/static-pages/6922dc22933eb65569e0e930",
      "sources": [
       "https://ercph.portal.gov.bd/pages/static-pages/6922dc22933eb65569e0e930"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "bd-world-equipment-ho-disability-service-and-help-ce",
+     "section": "equipment-home",
+     "name": "Disability Service and Help Centres",
+     "org": "National Foundation for the Development of the Disabled Persons, Ministry of Social Welfare",
+     "what": "103 centres across the country's 64 districts give disabled people free therapy, physiotherapy, occupational and speech and language therapy, counselling, information and referral services. They also supply assistive devices free of charge.",
+     "how": "A disabled person or guardian can go in person to a centre during office hours (9:00 to 5:00 on working days); the page also gives the foundation's Dhaka office address, phone and email for details.",
+     "url": "https://msw.gov.bd/site/page/c7a5ee3c-c9b2-4d47-a62b-62030905745a/Windows/baji-live-login-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE",
+     "sources": [
+      "https://msw.gov.bd/site/page/c7a5ee3c-c9b2-4d47-a62b-62030905745a/Windows/baji-live-login-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE"
      ],
      "reviewed_on": "2026-12-02"
     }
@@ -2315,6 +2440,21 @@
      "url": "https://jobseekers.bahamas.gov.bs/",
      "sources": [
       "https://jobseekers.bahamas.gov.bs/"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "bs-world-equipment-ho-disability-affairs-division-ca",
+     "section": "equipment-home",
+     "name": "Disability Assistance (Disability Affairs Division)",
+     "org": "Disability Affairs Division (CARES, Government of The Bahamas)",
+     "what": "Provides financial assistance to acquire assistive devices such as prostheses, orthotics, walkers, specialised wheelchairs, canes, hearing aids and eyeglasses, and to help with excessive medical expenses, travel and supplies. It also offers a cash disability allowance for adults and children with disabilities.",
+     "how": "Call or visit the Disability Affairs Division, provide all required documents, and complete the intake application, which is then assigned to a caseworker.",
+     "phone": "325-2252",
+     "dial": "3252252",
+     "url": "https://cares.gov.bs/?page_id=87",
+     "sources": [
+      "https://cares.gov.bs/?page_id=87"
      ],
      "reviewed_on": "2026-12-02"
     }
@@ -3122,6 +3262,21 @@
       "https://www.argentina.gob.ar/trabajo/discapacidad"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "ar-world-rights-ombudsman-of-the-nation",
+     "section": "rights",
+     "name": "Ombudsman of the Nation",
+     "org": "Ombudsman of the Nation",
+     "what": "The national ombudsman's office takes complaints and queries from the public, with areas of work including Vulnerable Groups, Health and Social Action, and Human Rights. After a phone complaint is evaluated, the person is asked to send it in writing, signed.",
+     "how": "A person can phone 0810 333 3762, email defensor@defensor.gob.ar, use the contact form on the page, or visit the head office at Suipacha 365, CABA, Monday to Friday from 10 to 17.",
+     "phone": "0810 333 3762",
+     "dial": "08103333762",
+     "url": "https://defensor.gob.ar/contacto.php",
+     "sources": [
+      "https://defensor.gob.ar/contacto.php"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -3347,6 +3502,34 @@
      "url": "https://www.gob.pe/institucion/mtpe/noticias/678100-conoce-como-acceder-a-un-puesto-de-trabajo-inclusivo-a-traves-del-portal-empleos-peru-del-mtpe",
      "sources": [
       "https://www.gob.pe/institucion/mtpe/noticias/678100-conoce-como-acceder-a-un-puesto-de-trabajo-inclusivo-a-traves-del-portal-empleos-peru-del-mtpe"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "pe-world-rights-file-a-complaint-with-the-ombu",
+     "section": "rights",
+     "name": "File a complaint with the Ombudsman's Office",
+     "org": "Ombudsman's Office of Peru",
+     "what": "Helps you if your rights are not respected by a public institution or by companies providing public services such as water, electricity, internet, gas or telephone. You can also ask for legal information or for guidance on which bodies to turn to; requests are handled as a complaint, petition or query, free of charge and without a lawyer.",
+     "how": "Call the free line 0800 15170, email consulta@defensoria.gob.pe, submit your case online, send a letter to P.O. Box 4403, Lima 1 or any national office, or go in person to the Central Office at Jirón Ucayali 394-398, Lima.",
+     "phone": "0800 15170",
+     "dial": "080015170",
+     "url": "https://www.gob.pe/10179-presentar-queja-ante-la-defensoria-del-pueblo",
+     "sources": [
+      "https://www.gob.pe/10179-presentar-queja-ante-la-defensoria-del-pueblo"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "pe-world-rights-ombudsman-s-office-of-peru-adj",
+     "section": "rights",
+     "name": "Program for the Defense and Promotion of the Rights of Persons with Disabilities",
+     "org": "Ombudsman's Office of Peru (Adjuntía for the Right to Health)",
+     "what": "The directory lists this Ombudsman's Office program dedicated to defending and promoting the rights of people with disabilities, headed by Magdalena Del Rosario Quepuy Izarra. The page gives no further description of its services.",
+     "how": "Call (01) 311 0300, extension 3111.",
+     "url": "https://www.defensoria.gob.pe/directorio-institucional/",
+     "sources": [
+      "https://www.defensoria.gob.pe/directorio-institucional/"
      ],
      "reviewed_on": "2026-12-02"
     }
@@ -3981,6 +4164,19 @@
       "https://www.beobachter.ch/beratung/rechtsratgeber/versicherungen/invalidenversicherung-iv/verfahren-bei-der-invalidenversicherung/adressen-rechtsberatungsstellen"
      ],
      "reviewed_on": "2026-11-21"
+    },
+    {
+     "id": "ch-world-equipment-ho-iv-assistive-devices-disabilit",
+     "section": "equipment-home",
+     "name": "IV assistive devices (Disability Insurance)",
+     "org": "Disability Insurance (IV) offices",
+     "what": "Insured people can get assistive devices such as wheelchairs, prostheses, walking aids, stairlifts and ramps, plus structural changes to the home, and modifications to motor vehicles. Devices are mostly lent out, and some are reimbursed by lump sums.",
+     "how": "Submit form 001.002 (Anmeldung für Erwachsene: Hilfsmittel) to the IV office of your canton of residence; the form is available from the IV offices, the compensation funds and their branches, or at www.ahv-iv.ch.",
+     "url": "https://www.ahv-iv.ch/p/4.03.d",
+     "sources": [
+      "https://www.ahv-iv.ch/p/4.03.d"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -4173,6 +4369,32 @@
       "https://www.nenkin.go.jp/international/english/japanese-system/benefit/disability_basic.html"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "jp-world-equipment-ho-assistive-device-expense-payme",
+     "section": "equipment-home",
+     "name": "Assistive Device Expense Payment System",
+     "org": "Municipalities (city, town and village governments), under the Ministry of Health, Labour and Welfare framework",
+     "what": "Pays for the purchase of devices that replace or supplement lost or impaired body functions, such as prosthetic limbs, wheelchairs, electric wheelchairs, hearing aids and walkers. Users generally pay 10% of the cost, with a monthly cap based on household income.",
+     "how": "The disabled person, or the guardian of a disabled child, applies to the mayor of their municipality, and payment is decided based on an assessment or opinion from a rehabilitation counseling center for persons with physical disabilities.",
+     "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/yogu/hosouguhisikyuuseido.html",
+     "sources": [
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/yogu/hosouguhisikyuuseido.html"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "jp-world-equipment-ho-daily-living-equipment-provisi",
+     "section": "equipment-home",
+     "name": "Daily Living Equipment Provision Program",
+     "org": "Municipalities (city, town and village governments), under the Ministry of Health, Labour and Welfare framework",
+     "what": "Provides or lends equipment that makes daily life easier for disabled people, including care and training aids, independent living aids, home medical care aids, communication aids, excretion management aids, and equipment involving small-scale home modifications (housing renovation costs).",
+     "how": "The person applies to the mayor of their municipality, and receives the equipment after the municipality decides to approve it.",
+     "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/yogu/seikatsu.html",
+     "sources": [
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/yogu/seikatsu.html"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -4257,6 +4479,21 @@
      "url": "https://www.kead.or.kr/emplyprjc/cntntsPage.do?menuId=MENU0177",
      "sources": [
       "https://www.kead.or.kr/emplyprjc/cntntsPage.do?menuId=MENU0177"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "kr-world-equipment-ho-ministry-of-health-and-welfare",
+     "section": "equipment-home",
+     "name": "Assistive Device Provision Program for Disabled People",
+     "org": "Ministry of Health and Welfare",
+     "what": "Provides assistive devices free of charge to registered disabled people who are basic livelihood recipients or in the near-poor class. 46 items are covered, up to 3 items per person within a 2 million won yearly limit.",
+     "how": "Apply in person at the neighborhood community center or city/county/district office of your registered address, or online through Bokjiro (www.bokjiro.go.kr); family members may apply on your behalf, and the regional assistive device centers' main line 1670-5529 gives advice on which items you qualify for.",
+     "phone": "1670-5529",
+     "dial": "16705529",
+     "url": "https://www.nrc.go.kr/chmcpd/board/boardView.do?no=23767&fno=39&menu_cd=06_01&board_id=NRC_NOTICE_BOARD&bn=newsView&search_item=&search_content=&pageIndex=1",
+     "sources": [
+      "https://www.nrc.go.kr/chmcpd/board/boardView.do?no=23767&fno=39&menu_cd=06_01&board_id=NRC_NOTICE_BOARD&bn=newsView&search_item=&search_content=&pageIndex=1"
      ],
      "reviewed_on": "2026-12-02"
     }
@@ -4532,6 +4769,19 @@
       "https://pensiones.ccss.sa.cr/wappivm/(S(1penlzfrc11202w5wx4wuhsx))/Public/Formularios/RNC/Solicitud%20de%20Pension%20Ley%208769.pdf"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "cr-world-equipment-ho-national-council-of-persons-wi",
+     "section": "equipment-home",
+     "name": "Advisory and training services on support products and services",
+     "org": "National Council of Persons with Disabilities (CONAPDIS)",
+     "what": "CONAPDIS offers advisory and training services for people with disabilities and their families, including a support products and services area based on a model of supports that help people carry out their activities and live independently. The page also lists physical environment and human mobility advisory areas.",
+     "how": "The page gives the email autonomia@conapdis.go.cr as the contact for support products and services, physical environment and human mobility advice.",
+     "url": "https://conapdis.go.cr/tramites-y-servicios/asesorias/",
+     "sources": [
+      "https://conapdis.go.cr/tramites-y-servicios/asesorias/"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -4720,6 +4970,34 @@
       "https://opeka.gov.gr/epikoinonia/"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "gr-world-equipment-ho-ministry-of-social-cohesion-an",
+     "section": "equipment-home",
+     "name": "Disability Travel Card (free or 50% reduced fare transport)",
+     "org": "Ministry of Social Cohesion and Family (Family Policy Portal)",
+     "what": "Issues cards or vouchers for free or 50% reduced-fare travel for people with disabilities of 67% or more, or recipients of OPEKA welfare allowances, who live permanently and legally in Greece. Free travel on Athens (OASA) and Thessaloniki (OSET) urban transport, and 50% off on intercity KTEL buses nationwide; elsewhere a yearly voucher on the local urban KTEL.",
+     "how": "Apply at the Public Health and Social Welfare Directorate of your regional unit or at a KEP citizen service centre; the programme runs nationwide.",
+     "url": "https://oikogeneia.gov.gr/programs/deltio-metakinisis-amea-2025/",
+     "sources": [
+      "https://oikogeneia.gov.gr/programs/deltio-metakinisis-amea-2025/"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "gr-world-rights-greek-ombudsman-independent-au",
+     "section": "rights",
+     "name": "Greek Ombudsman (Synigoros tou Politi) - submit a report",
+     "org": "Greek Ombudsman (independent authority, also the national equality body)",
+     "what": "The page shows the Ombudsman acting as an equality body, with a thematic area for people with disabilities and a special report on the rights of people with disabilities. It offers electronic submission and tracking of a report (complaint), plus a mobile app and digital appointments.",
+     "how": "A person can submit and track a report through the page's online submission service, call (+30) 213 1306 600, or visit the office at Chalkokondyli 17, Athens (Monday-Friday 08:30-14:00).",
+     "phone": "2131306600",
+     "dial": "2131306600",
+     "url": "https://www.synigoros.gr/?i=equality.en.home",
+     "sources": [
+      "https://www.synigoros.gr/?i=equality.en.home"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -4822,6 +5100,34 @@
       "https://vlada.gov.cz/cz/ppov/vvozp/uvod-vvozp-17734"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "cz-world-equipment-ho-mobility-allowance",
+     "section": "equipment-home",
+     "name": "Mobility allowance",
+     "org": "Ministry of Labour and Social Affairs / Labour Office of the Czech Republic",
+     "what": "A monthly benefit of 900 CZK (2,900 CZK for people using long-term home oxygen therapy or home ventilation) for people over 1 year old who hold a ZTP or ZTP/P card and repeatedly pay for transport.",
+     "how": "Apply with the application form at the contact office of the regional Labour Office branch at your permanent residence, or submit it electronically with a qualified electronic signature or through a data box.",
+     "url": "https://mpsv.gov.cz/prispevek-na-mobilitu",
+     "sources": [
+      "https://mpsv.gov.cz/prispevek-na-mobilitu"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "cz-world-equipment-ho-contribution-for-a-special-aid",
+     "section": "equipment-home",
+     "name": "Contribution for a special aid",
+     "org": "Labour Office of the Czech Republic",
+     "what": "A one-off cash benefit for people with a health disability lasting more than one year, covering special aids including a motor vehicle and barrier-free adaptation of a flat, house or bathroom.",
+     "how": "Contact the Labour Office branch for your permanent residence, or its free call centre or email.",
+     "phone": "800779900",
+     "dial": "800779900",
+     "url": "https://mpsv.gov.cz/pece-a-finance",
+     "sources": [
+      "https://mpsv.gov.cz/pece-a-finance"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -4889,6 +5195,19 @@
      "url": "https://www.anofm.ro/medierea-muncii/",
      "sources": [
       "https://www.anofm.ro/medierea-muncii/"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "ro-world-rights-people-s-advocate-institution",
+     "section": "rights",
+     "name": "People's Advocate Institution (Ombudsman)",
+     "org": "People's Advocate Institution",
+     "what": "Receives complaints, which are registered and forwarded to the competent department for settlement and a reply within the legal deadline.",
+     "how": "Send a complaint by email to petitii@avp.ro, by post to George Vraca Street no. 8, Sector 1, Bucharest, or call the dispatch office at +40 21 312 71 34.",
+     "url": "https://avp.ro/index.php/en/contact-2/",
+     "sources": [
+      "https://avp.ro/index.php/en/contact-2/"
      ],
      "reviewed_on": "2026-12-02"
     }
@@ -4970,6 +5289,19 @@
      "url": "https://www.aile.gov.tr/eyhgm/iletisim/",
      "sources": [
       "https://www.aile.gov.tr/eyhgm/iletisim/"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "tr-world-equipment-ho-social-security-institution-sg",
+     "section": "equipment-home",
+     "name": "Social Security Institution (SGK) medical device and wheelchair supply",
+     "org": "Social Security Institution (SGK)",
+     "what": "SGK pays for prescribed medical devices such as prostheses, orthoses, hearing aids and glasses, which are supplied through contracted centres. Returnable devices, including battery-powered wheelchairs, are issued to insured people from SGK stock on a health board report.",
+     "how": "A person applies to their Provincial Directorate of Social Security (Sosyal Güvenlik İl Müdürlüğü) with a health board report, or applies to their Health Social Security Centre with the required invoice and documents if they bought the device themselves.",
+     "url": "https://www.sgk.gov.tr/Content/Post/27975768-7895-4236-8c5a-6b97abb17afb/Tibbi-Cihaz-Nedir-Nasil-Temin-Edilir-2025-03-12-02-22-22",
+     "sources": [
+      "https://www.sgk.gov.tr/Content/Post/27975768-7895-4236-8c5a-6b97abb17afb/Tibbi-Cihaz-Nedir-Nasil-Temin-Edilir-2025-03-12-02-22-22"
      ],
      "reviewed_on": "2026-12-02"
     }
@@ -5286,6 +5618,21 @@
       "https://tanyen.bacgiang.gov.vn/documents/22783/16460367/120230405162815.pdf/94dbd5cd-e967-44a2-bd43-323b402821ca"
      ],
      "reviewed_on": "2026-11-21"
+    },
+    {
+     "id": "vn-world-rights-vietnam-blind-association-vba",
+     "section": "rights",
+     "name": "Vietnam Blind Association (VBA)",
+     "org": "Vietnam Blind Association",
+     "what": "A national organization of and for blind people in Vietnam, established in 1969 under a decision of the Ministry of Home Affairs. The page lists its Hanoi headquarters and leadership, and features news and stories about blind members and provincial blind associations.",
+     "how": "Contact the national headquarters at 139 Nguyen Thai Hoc, Ba Dinh district, Hanoi, by phone 024 38452060 or email info@hnm.org.vn.",
+     "phone": "024 38452060",
+     "dial": "02438452060",
+     "url": "https://hnmvn.vn/gioi-thieu",
+     "sources": [
+      "https://hnmvn.vn/gioi-thieu"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -5359,6 +5706,19 @@
      "url": "https://www.gub.uy/ministerio-desarrollo-social/node/9766",
      "sources": [
       "https://www.gub.uy/ministerio-desarrollo-social/node/9766"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "uy-world-equipment-ho-ministry-of-social-development",
+     "section": "equipment-home",
+     "name": "Technical supports - CENATT (National Centre for Technical and Technological Supports)",
+     "org": "Ministry of Social Development - National Care Secretariat",
+     "what": "Lets disabled people in vulnerable situations, who have no benefits from other institutions, request the allocation and loan of technical and technological supports such as wheelchairs, walking sticks, articulated beds and anti-bedsore mattresses. There is no cost.",
+     "how": "Submit the required documents in person at the nearest MIDES Territorial Office or at CENATT (Camino Castro 280, Montevideo), or send them as PDF to cenatt@mides.gub.uy.",
+     "url": "https://www.gub.uy/tramites/apoyos-tecnicos-cenatt-centro-nacional-apoyos-tecnicos-tecnologicos-apoyos-tecnicos-sillas-ruedas-camas-articuladas-colchon-antiescaras-etc",
+     "sources": [
+      "https://www.gub.uy/tramites/apoyos-tecnicos-cenatt-centro-nacional-apoyos-tecnicos-tecnologicos-apoyos-tecnicos-sillas-ruedas-camas-articuladas-colchon-antiescaras-etc"
      ],
      "reviewed_on": "2026-12-02"
     }
@@ -5508,6 +5868,21 @@
       "https://cdn.kormany.hu/uploads/document/6/64/64e/64ea233aad7f3dffd53222a792013c2a019e9885.pdf"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "hu-world-equipment-ho-individual-equity-support-for",
+     "section": "equipment-home",
+     "name": "Individual (equity) support for medical aids",
+     "org": "National Health Insurance Fund Manager (NEAK)",
+     "what": "NEAK can grant individual support toward the price or rental fee of a medical aid that cannot be prescribed with regular social insurance support, or toward repairing an aid already supported on equity grounds. The patient pays a lower fee by the amount of the support; no cash is paid to the patient.",
+     "how": "Apply online through the NEAK online submission portal or by post to the NEAK Individual Equity Department, 1139 Budapest, Váci út 73/A. (postal address 1565 Budapest), with all required attachments.",
+     "phone": "06-1-298-2462",
+     "dial": "0612982462",
+     "url": "https://www.neak.gov.hu/felso_menu/lakossagnak/ellatas_magyarorszagon/gyogyszer_segedeszkoz_gyogyfuro_tamogatas/egyedi_tamogatas",
+     "sources": [
+      "https://www.neak.gov.hu/felso_menu/lakossagnak/ellatas_magyarorszagon/gyogyszer_segedeszkoz_gyogyfuro_tamogatas/egyedi_tamogatas"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -5606,6 +5981,19 @@
       "https://www.soih.hr/soih-kontakt"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "hr-world-equipment-ho-croatian-health-insurance-fund",
+     "section": "equipment-home",
+     "name": "Right to orthopedic and other assistive devices",
+     "org": "Croatian Health Insurance Fund (HZZO)",
+     "what": "Insured persons can get orthopedic and other assistive devices from the basic and supplementary lists, based on a medical indication and the right medical documentation. A prescription comes from the person's doctor, and some devices need approval from an HZZO doctor or medical committee.",
+     "how": "The person's doctor prescribes the device on the proper form, and the insured person submits it with the medical documentation to the HZZO regional office, area service or branch office for approval where approval is needed.",
+     "url": "https://hzzo.hr/pitanja-i-odgovori/10",
+     "sources": [
+      "https://hzzo.hr/pitanja-i-odgovori/10"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -5679,6 +6067,21 @@
      "url": "https://www.kmu.gov.ua/news/dlya-gromadyan-z-porushennyam-sluhu-zabezpechena-mozhlivist-zvernutisya-na-garyachu-liniyu-1539-z-dopomogoyu-poslugi-surdoperekladacha",
      "sources": [
       "https://www.kmu.gov.ua/news/dlya-gromadyan-z-porushennyam-sluhu-zabezpechena-mozhlivist-zvernutisya-na-garyachu-liniyu-1539-z-dopomogoyu-poslugi-surdoperekladacha"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "ua-world-equipment-ho-fund-for-the-social-protection",
+     "section": "equipment-home",
+     "name": "Hotline of the Fund for the Social Protection of Persons with Disabilities",
+     "org": "Fund for the Social Protection of Persons with Disabilities",
+     "what": "Provides information and advice by phone on being supplied with technical and other rehabilitation aids, and on cash compensation for the cost of technical and other rehabilitation aids people bought themselves.",
+     "how": "Call the hotline on +38 (096) 502-502-6, Monday to Friday from 10:00 to 18:00, and give your full name, the substance of your question, and a postal or email address and contact phone number for the reply.",
+     "phone": "0965025026",
+     "dial": "0965025026",
+     "url": "https://www.kmu.gov.ua/news/fond-socialnogo-zahistu-invalidiv-zaprovadiv-robotu-garyachoyi-liniyi",
+     "sources": [
+      "https://www.kmu.gov.ua/news/fond-socialnogo-zahistu-invalidiv-zaprovadiv-robotu-garyachoyi-liniyi"
      ],
      "reviewed_on": "2026-12-02"
     }
@@ -5905,6 +6308,19 @@
       "https://www.nspd.gov.lk/"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "lk-world-equipment-ho-national-secretariat-for-perso",
+     "section": "equipment-home",
+     "name": "Assistive devices for people with disabilities",
+     "org": "National Secretariat for Persons with Disabilities",
+     "what": "Gives cash assistance of up to Rs. 20,000 for assistive devices such as glasses, wheelchairs, hearing aids, tricycles and crutches, and for special devices such as air mattresses and water mattresses. The assistance is given to people with low income on medical recommendation.",
+     "how": "Apply by completing the application form with approval from the Village Officer, Social Service Officer and Divisional Secretary, with a medical report proving the disability, plus an estimate if special equipment is needed.",
+     "url": "https://www.nspd.gov.lk/index.php/services/25-services-english/21-assistive-devices-for-people-with-disabilities",
+     "sources": [
+      "https://www.nspd.gov.lk/index.php/services/25-services-english/21-assistive-devices-for-people-with-disabilities"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -6030,6 +6446,21 @@
       "https://www.mol.gov.tw/1607/28690/82583/82589/95787/nodelist"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "tw-world-equipment-ho-social-and-family-affairs-admi",
+     "section": "equipment-home",
+     "name": "Assistive Technology Resource Portal (online consultation and hotline)",
+     "org": "Social and Family Affairs Administration, Ministry of Health and Welfare",
+     "what": "Provides assistive device information, including government assistive device services and subsidies, rental and donation resources, and application rules. People can ask questions through an online consultation form.",
+     "how": "Use the online consultation section of the portal or call the portal's hotline at 02-28743415.",
+     "phone": "02-28743415",
+     "dial": "0228743415",
+     "url": "https://www.mohw.gov.tw/cp-88-235-1.html",
+     "sources": [
+      "https://www.mohw.gov.tw/cp-88-235-1.html"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -6102,6 +6533,19 @@
      "url": "https://www.mpsvr.sk/sk/rodina-socialna-pomoc/tazke-zdravotne-postihnutie/kontaktne-miesto-prava-osob-so-zdravotnym-postihnutim/",
      "sources": [
       "https://www.mpsvr.sk/sk/rodina-socialna-pomoc/tazke-zdravotne-postihnutie/kontaktne-miesto-prava-osob-so-zdravotnym-postihnutim/"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "sk-world-equipment-ho-offices-of-labour-social-affai",
+     "section": "equipment-home",
+     "name": "Cash allowances for adapting a flat, family house or garage",
+     "org": "Offices of Labour, Social Affairs and Family (Ministry of Labour, Social Affairs and Family of the Slovak Republic)",
+     "what": "Cash allowances for converting a flat, family house or garage into a barrier-free building and removing barriers so a person with a severe disability can move around, orient themselves, communicate or look after themselves. The page covers adaptations of existing facilities, entrances and access to a lift.",
+     "how": "Submit a written application with a justification to the labour, social affairs and family office for your place of permanent residence, or apply electronically using the online forms with a qualified electronic signature.",
+     "url": "https://www.employment.gov.sk/sk/rodina-socialna-pomoc/tazke-zdravotne-postihnutie/penazne-prispevky/pp-upravu-bytu-rodinneho-domu-alebo-garaze/",
+     "sources": [
+      "https://www.employment.gov.sk/sk/rodina-socialna-pomoc/tazke-zdravotne-postihnutie/penazne-prispevky/pp-upravu-bytu-rodinneho-domu-alebo-garaze/"
      ],
      "reviewed_on": "2026-12-02"
     }
@@ -6507,6 +6951,19 @@
       "https://www.swd.gov.hk/oala/doc/2026/online_swd675a_ssa_guidance_notes_chi_3_2026.pdf"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "hk-world-equipment-ho-social-welfare-department-serv",
+     "section": "equipment-home",
+     "name": "Integrated Support Service for Persons with Severe Physical Disabilities",
+     "org": "Social Welfare Department (service run by operating organisations: Methodist Centre Yang Memorial Social Service for Hong Kong Island and Kowloon; Po Leung Kuk for the New Territories)",
+     "what": "Offers cash allowances towards renting respiratory support equipment and buying medical consumables (up to $2,500 a month each, means-tested), plus home-based support including nursing, rehabilitation training, personal care, escort and transport services, carer support, and a home safety assessment with suggestions for home improvement.",
+     "how": "Apply directly, or through a social worker, to the operating organisation covering your district (applications are free); the page lists Yang Memorial for Hong Kong Island and Kowloon and Po Leung Kuk for the New Territories, with phone numbers and emails.",
+     "url": "https://www.swd.gov.hk/tc/pubsvc/rehab/cat_supportcom/homebase/iss/",
+     "sources": [
+      "https://www.swd.gov.hk/tc/pubsvc/rehab/cat_supportcom/homebase/iss/"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -6893,6 +7350,19 @@
       "https://sotsiaalkindlustusamet.ee/en/disability-and-welfare-services/determination-disabilities"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "ee-world-equipment-ho-technical-aids-with-a-state-di",
+     "section": "equipment-home",
+     "name": "Technical aids with a state discount",
+     "org": "Social Insurance Board",
+     "what": "Residents of Estonia with a verified need can buy or rent technical aids such as wheelchairs, hearing aids, prostheses and crutches with the state covering part of the cost (90% for children under 18, 95% for subsistence benefit recipients). The state can also grant exceptions, such as a reduced co-payment or a higher ceiling price, in justified cases.",
+     "how": "Get a technical aid certificate from a doctor or other specialist and take it with an identity document to a technical aid company that has a contract with the Social Insurance Board, or apply for an exception through the Board's self-service, by email, by post or at its customer service.",
+     "url": "https://sotsiaalkindlustusamet.ee/en/disability-welfare-services/technical-aids-people-need",
+     "sources": [
+      "https://sotsiaalkindlustusamet.ee/en/disability-welfare-services/technical-aids-people-need"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -6967,6 +7437,21 @@
       "https://www.tiesibsargs.lv/en"
      ],
      "reviewed_on": "2026-11-21"
+    },
+    {
+     "id": "lv-world-equipment-ho-technical-aids-centre-of-the-n",
+     "section": "equipment-home",
+     "name": "Mobility and self-care assistive devices (State Technical Aids Centre, Vaivari)",
+     "org": "Technical Aids Centre of the National Rehabilitation Centre Vaivari",
+     "what": "Issues wheelchairs, walking sticks, crutches, prostheses, orthoses, orthopaedic shoes, self-care aids and communication aids to people with disabilities or functional impairments who have a medical opinion confirming the need. Aids can be received free, by voucher, or by compensation of the person's own purchase, with a one-off payment of 7.11 euro for adults and 1.42 euro for children.",
+     "how": "Submit an application in person at Ventspils iela 53, Riga, by post to that address, or by email signed with a secure electronic signature to vtpc@nrc.lv, attaching a doctor's or specialist's opinion.",
+     "phone": "67552350",
+     "dial": "67552350",
+     "url": "https://www.lm.gov.lv/lv/tehnisko-paliglidzeklu-pakalpojumi",
+     "sources": [
+      "https://www.lm.gov.lv/lv/tehnisko-paliglidzeklu-pakalpojumi"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -7155,6 +7640,19 @@
       "https://island.is/rettindagaesla-fyrir-fatlad-folk"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "is-world-equipment-ho-icelandic-health-insurance",
+     "section": "equipment-home",
+     "name": "Technical assistive devices - payment participation",
+     "org": "Icelandic Health Insurance",
+     "what": "Icelandic Health Insurance helps pay for technical assistive devices such as wheelchairs and hospital beds, and for necessary vehicle aids like brake and throttle adaptations and fixed ramps or lifts for wheelchair users. Approved devices are chosen from the contracted product catalogues.",
+     "how": "An occupational therapist, physiotherapist or other health professional with knowledge of assistive devices fills in the application for you and submits it to Sjúkratryggingar through the online portal (Gagnagátt), and you get a letter in your digital mailbox on Mínar síður if it is approved.",
+     "url": "https://island.is/taeknileg-hjalpartaeki",
+     "sources": [
+      "https://island.is/taeknileg-hjalpartaeki"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -7244,6 +7742,36 @@
       "https://info-handicap.lu/fr/le-info-conseil/"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "lu-world-equipment-ho-national-health-fund-cns-long",
+     "section": "equipment-home",
+     "name": "Long-term care insurance benefits for assistive technologies",
+     "org": "National Health Fund (CNS) - Long-term care insurance, with the State Office for Assessment and Monitoring (AEC)",
+     "what": "Long-term care insurance can cover assistive technologies such as wheelchairs, nursing beds and lifts, free of charge up to EUR 35,000 per device, and also covers installation costs. The page also covers vehicle adaptations and guide dogs for the blind, with prior approval from the AEC.",
+     "how": "A person applies by post to the National Health Fund (CNS), Assurance dépendance, B.P. 1023, L-1010 Luxembourg, sending the application form plus the doctor's medical report (R20), and can phone the CNS or the AEC helpline for urgent cases.",
+     "phone": "27 57 44 55",
+     "dial": "27574455",
+     "url": "https://guichet.public.lu/en/citoyens/logement/aides/aides-directes-capital/aides-techniques.html",
+     "sources": [
+      "https://guichet.public.lu/en/citoyens/logement/aides/aides-directes-capital/aides-techniques.html"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "lu-world-equipment-ho-adapto-transport-service",
+     "section": "equipment-home",
+     "name": "Adapto transport service",
+     "org": "Info-Handicap (page describing the Adapto-Transport service)",
+     "what": "Adapto-Transport is a special transport service for people with a permanent disability that severely limits their mobility and who cannot use public transport or drive. Each person can make up to 360 trips per year, and many vehicles are equipped for wheelchairs.",
+     "how": "A person books trips through the Adapto app or online, or by calling the call centre on 2465 2465, and can get an app password by phoning the call centre or sending an email.",
+     "phone": "2465 2465",
+     "dial": "24652465",
+     "url": "https://info-handicap.lu/fr/adapto/",
+     "sources": [
+      "https://info-handicap.lu/fr/adapto/"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -7325,6 +7853,34 @@
      "url": "https://www.crpd.org.mt/resources/faqs/",
      "sources": [
       "https://www.crpd.org.mt/resources/faqs/"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "mt-world-equipment-ho-empowerment-scheme",
+     "section": "equipment-home",
+     "name": "Empowerment Scheme",
+     "org": "Sapport Agency",
+     "what": "Offers financial assistance to disabled people to buy equipment that helps them live more independently at home or in their community. It also gives a subsidy on personalised transport services for disabled people who cannot use public transport and need to get to work, post-secondary education or sports activities.",
+     "how": "A person can fill in the application form online, or download it and hand it in at Aġenzija Sapport in Santa Venera or post it there; for more information they can email schemes.sapport@gov.mt.",
+     "url": "https://sapport.gov.mt/mt/skemi/2787-2/",
+     "sources": [
+      "https://sapport.gov.mt/mt/skemi/2787-2/"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "mt-world-equipment-ho-sonia-tanti-independent-living",
+     "section": "equipment-home",
+     "name": "Sonia Tanti Independent Living Centre (STILC)",
+     "org": "Sapport Agency",
+     "what": "Provides assessments related to wheelchairs and seating, mobility scooters and driving, as well as car adaptations and driving simulations in Malta.",
+     "how": "A person can phone 2165 3991, email stilc.sapport@gov.mt, or use the STILC application form linked on the page.",
+     "phone": "2165 3991",
+     "dial": "21653991",
+     "url": "https://www.crpd.org.mt/mt/rizorsi/faqs/",
+     "sources": [
+      "https://www.crpd.org.mt/mt/rizorsi/faqs/"
      ],
      "reviewed_on": "2026-12-02"
     }
@@ -7646,6 +8202,36 @@
       "https://welfare.gov.am/disability-issues-faq"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "am-world-equipment-ho-unified-social-service-ministr",
+     "section": "equipment-home",
+     "name": "Assistive devices state certificate provision procedure",
+     "org": "Unified Social Service, Ministry of Labor and Social Affairs",
+     "what": "Issues state certificates for assistive devices (such as prostheses, orthoses and hearing aids) to people with disabilities and other listed groups, along with a list of organizations where the device can be obtained.",
+     "how": "A person applies in person or online with an electronic signature at a territorial center of the Unified Social Service with the required documents; for conclusions, the Unified Social Service is at Armenakyan 129, Yerevan, tel. 060652641.",
+     "phone": "060652641",
+     "dial": "060652641",
+     "url": "https://social.welfare.gov.am/assistive-devices-provision-procedure",
+     "sources": [
+      "https://social.welfare.gov.am/assistive-devices-provision-procedure"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "am-world-equipment-ho-ministry-of-labor-and-social-a",
+     "section": "equipment-home",
+     "name": "Support program: support for obtaining an assistive device",
+     "org": "Ministry of Labor and Social Affairs of Armenia",
+     "what": "Provides a free certificate through which compensation can be received for acquiring assistive devices such as wheelchairs, walkers, crutches, canes and hearing aids; the person pays only the difference if the chosen device costs more than the certificate value.",
+     "how": "A person applies at the territorial center of the Unified Social Service in their place of residence with the required documents, and can get help through the 114 hotline.",
+     "phone": "114",
+     "dial": "114",
+     "url": "https://www.hartak.am/services/bf2ac10b-7391-4707-82fb-0f46ef138a73/offline/",
+     "sources": [
+      "https://www.hartak.am/services/bf2ac10b-7391-4707-82fb-0f46ef138a73/offline/"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -7944,6 +8530,19 @@
       "https://csrcg.me/propisi/obrasci-zahtjeva"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "me-world-equipment-ho-health-insurance-fund-of-monte",
+     "section": "equipment-home",
+     "name": "Right to medical-technical aids (assistive devices) paid by the Health Insurance Fund",
+     "org": "Health Insurance Fund of Montenegro",
+     "what": "Insured persons can receive medical-technical aids from the Fund's list at the Fund's expense, by collecting the aid from a supplier that has a contract with the Fund. The aid is collected on the basis of a confirmation of approved procurement issued by the Fund's regional unit or branch.",
+     "how": "The insured person submits to the Fund's regional unit or branch where they are registered a specialist doctor's or medical council's proposal for the aid and a medical report on the need for it, to obtain the confirmation of approval.",
+     "url": "https://fzocg.me/",
+     "sources": [
+      "https://fzocg.me/"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -8053,6 +8652,47 @@
       "https://cnas.gov.md/en/servicii/servicii/alocatii/state-social-allowances"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "md-world-equipment-ho-republican-experimental-center",
+     "section": "equipment-home",
+     "name": "Prosthetics, orthotics and walking aids from CREPOR",
+     "org": "Republican Experimental Center for Prosthetics, Orthopedics and Rehabilitation (CREPOR)",
+     "what": "Provides adults and children with locomotor disabilities with orthopedic footwear, prostheses of the upper and lower limbs, walking aids (walkers, crutches, canes, underarm crutches), orthoses, belts and bandages, and orthopedic spinal and limb systems, based on the orthopedic-prosthetist doctor's decision and medical indications. It is free for people with locomotor disabilities, children under 18, war and labor veterans and age-limit pensioners (except special footwear), with a 50% discount for people with other severe or medium disabilities and victims of political repression.",
+     "how": "The page gives the Centre's address at 1 Romană Street, Chișinău, the phone (+373 22) 26-30-01 and the email anticamera@crepor.org.",
+     "url": "https://crepor.org/ro/intrebari-frecvente",
+     "sources": [
+      "https://crepor.org/ro/intrebari-frecvente"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "md-world-rights-people-s-advocate-office",
+     "section": "rights",
+     "name": "People's Advocate Office (National Human Rights Institution, Ombudsman)",
+     "org": "People's Advocate Office",
+     "what": "The independent national human rights institution with a constitutional mandate to protect and promote human rights in Moldova. It provides information assistance by phone and in person at its Chișinău office.",
+     "how": "Call the information assistance line 060002657 Monday to Friday 08:00-17:00, email secretariat@ombudsman.md, or visit the office at Calea Ieșilor 11/3, Chișinău (in person Monday, Wednesday and Friday 10:00-15:00).",
+     "phone": "060002657",
+     "dial": "060002657",
+     "url": "https://ombudsman.md/en/contacts/",
+     "sources": [
+      "https://ombudsman.md/en/contacts/"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "md-world-rights-alliance-of-organizations-for",
+     "section": "rights",
+     "name": "Alliance of Organizations for Persons with Disabilities of the Republic of Moldova (AOPD)",
+     "org": "Alliance of Organizations for Persons with Disabilities of the Republic of Moldova",
+     "what": "A national alliance of disability organizations whose mission is to improve the quality of life of persons with disabilities in Moldova by working with public authorities to create equal opportunities.",
+     "how": "Email info@aopd.md, or visit str. Serghei Lazo nr. 40, Chișinău, Monday to Friday 9:00-18:00.",
+     "url": "https://aopd.md/contacte/",
+     "sources": [
+      "https://aopd.md/contacte/"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -8109,6 +8749,19 @@
       "https://www.nihr.org.bh/EN/About/Brief"
      ],
      "reviewed_on": "2026-11-23"
+    },
+    {
+     "id": "bh-world-equipment-ho-ministry-of-social-development",
+     "section": "equipment-home",
+     "name": "Provision of prosthetic devices and aids for people of determination",
+     "org": "Ministry of Social Development",
+     "what": "Provides prosthetic devices and aids (a special wheelchair, a normal wheelchair, or a hearing aid/hearing assistive device) to eligible people with disabilities, after a special committee examines the request. The applicant must be approved as a beneficiary of the disability allowance.",
+     "how": "Apply in person or by email, sending the required documents and the type of device requested (special wheelchair, normal wheelchair, or hearing aid/hearing assistive device).",
+     "url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1227",
+     "sources": [
+      "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1227"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -8295,6 +8948,21 @@
       "https://ncpdfiji.org/affiliates/"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "fj-world-equipment-ho-spinal-injury-association-of-f",
+     "section": "equipment-home",
+     "name": "Spinal Injury Association of Fiji",
+     "org": "Spinal Injury Association of Fiji",
+     "what": "Provides free assistive devices such as wheelchairs, crutches and diapers when available, and helps with maintenance of equipment such as wheelchairs. It also assists members with transportation and provides referrals to other services.",
+     "how": "Contact the association by telephone on 330 7908 or by email at spinalinjuryfiji@gmail.com, or visit its office at the NCPD Complex, 3 Brown St, Toorak, Suva.",
+     "phone": "330 7908",
+     "dial": "3307908",
+     "url": "https://ncpdfiji.org/affiliates/",
+     "sources": [
+      "https://ncpdfiji.org/affiliates/"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -8405,6 +9073,21 @@
       "https://www.minsa.gob.ni/sites/default/files/2022-10/Satisfacci%C3%B3n%20de%20las%20personas%20con%20discapacidad%20sobre%20la%20implementaci%C3%B3bn%20de%20las%20principales%20intervenciones%20del%20Programa%20todos%20con%20Voz.pdf"
      ],
      "reviewed_on": "2026-11-21"
+    },
+    {
+     "id": "ni-world-rights-office-of-the-human-rights-omb",
+     "section": "rights",
+     "name": "Office of the Human Rights Ombudsman (PDDH)",
+     "org": "Office of the Human Rights Ombudsman",
+     "what": "The national human rights ombudsman's office serves the Nicaraguan population from its central office in Managua and from territorial delegations in several regions, Monday to Friday, 8:00 a.m. to 5:00 p.m.",
+     "how": "A person can contact or visit the central office in Managua, one block west of the Central de Bomberos, by calling (505) 2266-3257 or 2266-3258, or go to one of its territorial delegations.",
+     "phone": "2266-3257",
+     "dial": "22663257",
+     "url": "https://www.pddh.gob.ni/?p=2420",
+     "sources": [
+      "https://www.pddh.gob.ni/?p=2420"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -8590,6 +9273,36 @@
       "https://dost.gov.az/en/contact"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "az-world-rights-commissioner-for-human-rights",
+     "section": "rights",
+     "name": "Commissioner for Human Rights (Ombudsman) of the Republic of Azerbaijan",
+     "org": "Commissioner for Human Rights (Ombudsman) of the Republic of Azerbaijan",
+     "what": "Restores human rights and freedoms violated by state bodies, municipalities and state-owned entities, and has a section on the rights of persons with disabilities. Reviews complaints, gives legal advice and holds receptions across the country.",
+     "how": "A person can complain through the 7/24 916 call center, online applications (Make a Direct Application, Request for Information), e-Gov, mail or email, or at receptions of the Headquarters and Regional Centers.",
+     "phone": "916",
+     "dial": "916",
+     "url": "https://ombudsman.az/en/",
+     "sources": [
+      "https://ombudsman.az/en/"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "az-world-rights-union-of-disabled-people-s-org",
+     "section": "rights",
+     "name": "Union of Disabled People's Organizations of Azerbaijan",
+     "org": "Union of Disabled People's Organizations of Azerbaijan",
+     "what": "National union of disabled people's organizations that takes part in disability rights work, such as alternative reports on the UN Convention on the Rights of Persons with Disabilities, projects with disabled people and regional resource centers.",
+     "how": "The page lists an office at Ahmad Javad Street 7a, Yasamal district, Baku, a phone number and an email address (union-dpo@baku.az).",
+     "phone": "(+994 12) 434 48 36",
+     "dial": "994124344836",
+     "url": "https://old.udpo.az/",
+     "sources": [
+      "https://old.udpo.az/"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -8660,6 +9373,21 @@
       "https://oldmy.gov.uz/oz/life-situations/2"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "uz-world-equipment-ho-national-agency-for-social-pro",
+     "section": "equipment-home",
+     "name": "Inson social service centers (prosthetic-orthopedic devices and rehabilitation aids)",
+     "org": "National Agency for Social Protection under the President of Uzbekistan (Inson social service centers)",
+     "what": "The centers provide people with disabilities with prosthetic-orthopedic devices and technical rehabilitation aids after checking their need, issue the certificate for obtaining them, and help place orders on the person's behalf. They also offer home care and rehabilitation for lone people who need care.",
+     "how": "A person with a disability can go in person to the Inson social service center in the area where they live, free of charge, or apply online through the short hotline numbers 1140 or 1146.",
+     "phone": "1140",
+     "dial": "1140",
+     "url": "https://gov.uz/oz/advice/720/document/4128",
+     "sources": [
+      "https://gov.uz/oz/advice/720/document/4128"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -8715,6 +9443,19 @@
      ],
      "reviewed_on": "2026-11-21",
      "record_status": "directory_listed"
+    },
+    {
+     "id": "bn-world-equipment-ho-special-assistive-device-appli",
+     "section": "equipment-home",
+     "name": "Special Assistive Device Application",
+     "org": "Community Development Department (JAPEM)",
+     "what": "Government assistance for low-income disabled people to obtain assistive devices such as wheelchairs, white canes, artificial limbs, hearing aids, walking frames and home modifications (ramps and railings). Applicants must be Brunei citizens with a medical supporting report and a Yellow or Purple identity card.",
+     "how": "Submit an application letter to the Director of Community Development through a village head (Penghulu or Ketua Kampung), the District Office, the JAPEM headquarters in Brunei-Muara or any JAPEM district branch, the Occupational Therapy Division of the Ministry of Health, or apply yourself.",
+     "url": "https://www.japem.gov.bn/permohonan-alat-bantu-khas/",
+     "sources": [
+      "https://www.japem.gov.bn/permohonan-alat-bantu-khas/"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -9290,6 +10031,19 @@
       "https://un.social-protection.org/gimi/Media.action?id=18882"
      ],
      "reviewed_on": "2026-11-21"
+    },
+    {
+     "id": "mz-world-rights-famod",
+     "section": "rights",
+     "name": "FAMOD - Mozambican Federation of Disability Associations (contact page)",
+     "org": "FAMOD",
+     "what": "The page invites people to get in touch to learn more about its mission and work, or to get involved. It does not describe specific services.",
+     "how": "Email info@famod.org or visit the office at Polana Cimento A, rua do telégrafo, casa n°95, Rés do Chão, Maputo.",
+     "url": "https://www.famod.org/conctacto",
+     "sources": [
+      "https://www.famod.org/conctacto"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -9332,6 +10086,21 @@
      ],
      "reviewed_on": "2026-11-21",
      "record_status": "directory_listed"
+    },
+    {
+     "id": "ao-world-rights-ombudsman-of-angola-provedoria",
+     "section": "rights",
+     "name": "Ombudsman of Angola (Provedoria de Justiça)",
+     "org": "Ombudsman of the Republic of Angola",
+     "what": "An independent public body of the state with provincial services across the national territory. It receives complaints and offers a specialized service for vulnerable social segments, and online virtual hearings with the Ombudsman are open to all citizens.",
+     "how": "A person can call the support line 138, or use the website to submit a complaint or schedule a virtual hearing.",
+     "phone": "138",
+     "dial": "138",
+     "url": "https://provedordejustica.ao/",
+     "sources": [
+      "https://provedordejustica.ao/"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -9411,6 +10180,21 @@
      "org": "Government of Andorra, Ministry of Social Affairs and Public Service",
      "what": "CONAVA is the national technical public body that assesses people who may have a disability and decides their access to programmes, services and benefits for people with disabilities. A person who is assessed with a degree of impairment of 33% or more obtains the status of a person with disability.",
      "how": "A person applies through the Government's Servei de Tràmits (Government Procedures Service) with the corresponding request, and the page gives the Ministry's phone number.",
+     "phone": "874 800",
+     "dial": "874800",
+     "url": "https://www.govern.ad/ca/tematiques/familia-collectius-i-assumptes-socials/collectius/persones-amb-discapacitat",
+     "sources": [
+      "https://www.govern.ad/ca/tematiques/familia-collectius-i-assumptes-socials/collectius/persones-amb-discapacitat"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "ad-world-equipment-ho-personal-autonomy-service",
+     "section": "equipment-home",
+     "name": "Personal Autonomy Service",
+     "org": "Ministry of Social Affairs and Civil Service",
+     "what": "An information, guidance and advice service where people with functional or communication difficulties can see and try assistive products and furniture in an adapted flat. An occupational therapist assesses needs, advises on suitable products and makes home visits after the products are acquired.",
+     "how": "A person can request an appointment in person during public hours, by phone or by email, and no specific application is needed.",
      "phone": "874 800",
      "dial": "874800",
      "url": "https://www.govern.ad/ca/tematiques/familia-collectius-i-assumptes-socials/collectius/persones-amb-discapacitat",
@@ -9506,6 +10290,21 @@
      "url": "https://www.menschenrechte.li/menschenrechte/behinderung",
      "sources": [
       "https://www.menschenrechte.li/menschenrechte/behinderung"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "li-world-equipment-ho-lbv-transport-service",
+     "section": "equipment-home",
+     "name": "LBV Transport Service",
+     "org": "Liechtenstein Association for People with Disabilities (LBV)",
+     "what": "A transport service for people with temporary or permanent limited mobility, or who cannot use public transport for medical reasons. All vehicles are converted to carry people in wheelchairs, and wheelchair users have priority.",
+     "how": "Book a ride at least 48 hours ahead by email at fahrdienst@lbv.li or by phone, Monday to Friday during the printed office hours.",
+     "phone": "390 05 15",
+     "dial": "3900515",
+     "url": "https://www.lbv.li/fahrdienst.html",
+     "sources": [
+      "https://www.lbv.li/fahrdienst.html"
      ],
      "reviewed_on": "2026-12-02"
     }
@@ -9747,6 +10546,19 @@
      ],
      "reviewed_on": "2026-11-21",
      "record_status": "directory_listed"
+    },
+    {
+     "id": "sb-world-rights-ombudsman-complaint-service",
+     "section": "rights",
+     "name": "Ombudsman complaint service",
+     "org": "Office of the Ombudsman of Solomon Islands",
+     "what": "The Ombudsman investigates complaints about maladministration by public bodies such as ministries, the Police Force, provincial governments and state-owned enterprises, including unfair decisions, undue delay, denial of information and health and education services. Anyone can complain, and complaints can be made verbally or in writing.",
+     "how": "Download the official complaint form and send a scanned copy through the online form on the website, or complain verbally or in writing, including by telephone on (677) 21855 or (677) 21856.",
+     "url": "https://www.ombudsman.gov.sb/lodge-a-complaint.html",
+     "sources": [
+      "https://www.ombudsman.gov.sb/lodge-a-complaint.html"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -9804,6 +10616,21 @@
      ],
      "reviewed_on": "2026-11-21",
      "record_status": "directory_listed"
+    },
+    {
+     "id": "bf-world-rights-national-human-rights-commissi",
+     "section": "rights",
+     "name": "National Human Rights Commission (CNDH)",
+     "org": "National Human Rights Commission of Burkina Faso",
+     "what": "The national human rights commission of Burkina Faso, which the page presents as a body people can turn to (seize) and file complaints with, and it has a listening centre. The pages do not describe services specific to disabled people.",
+     "how": "Contact the headquarters at 01 BP 6460 Ouagadougou 01, Quartier de la Rotonde, Porte 154, or call the listed numbers; the homepage also offers a direct complaint-filing link.",
+     "phone": "25 33 07 61",
+     "dial": "25330761",
+     "url": "https://cndhburkina.bf/contact/",
+     "sources": [
+      "https://cndhburkina.bf/contact/"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -9919,6 +10746,21 @@
       "https://mjcs.gov.vu/index.php/disability-desk"
      ],
      "reviewed_on": "2026-11-21"
+    },
+    {
+     "id": "vu-world-rights-office-of-the-ombudsman-of-van",
+     "section": "rights",
+     "name": "Office of the Ombudsman of Vanuatu",
+     "org": "Office of the Ombudsman of Vanuatu",
+     "what": "Provides a free public service that examines complaints from people who feel unfairly treated by public bodies, complaints about the conduct of leaders, and issues of language rights.",
+     "how": "Anyone can call the office on 27200, or lodge a complaint using the downloadable complaint form, by telephone, email, in person or anonymously.",
+     "phone": "27200",
+     "dial": "27200",
+     "url": "https://ombudsman.gov.vu/",
+     "sources": [
+      "https://ombudsman.gov.vu/"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -9976,6 +10818,21 @@
       "https://mwcsd.gov.ws/wp-content/uploads/2025/05/MWCSD-Annual-Report-23-24-Eng.pdf"
      ],
      "reviewed_on": "2026-11-21"
+    },
+    {
+     "id": "ws-world-rights-office-of-the-ombudsman-samoa",
+     "section": "rights",
+     "name": "Office of the Ombudsman (National Human Rights Institution)",
+     "org": "Office of the Ombudsman, Samoa's National Human Rights Institution",
+     "what": "Provides advice to the public on good governance and investigates maladministration by government agencies and abuse of power by enforcement agencies. It also promotes and protects human rights in Samoa, and its services are free of charge.",
+     "how": "Call 25394, email complaints@ombudsman.gov.ws, write to PO Box 3036, Apia, or visit Level 2, SNPF Plaza, Savalalo; complaints can also be lodged through the online complaint form.",
+     "phone": "25394",
+     "dial": "25394",
+     "url": "https://www.ombudsman.gov.ws/",
+     "sources": [
+      "https://www.ombudsman.gov.ws/"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -10311,6 +11168,19 @@
      ],
      "reviewed_on": "2026-11-22",
      "record_status": "directory_listed"
+    },
+    {
+     "id": "pa-world-equipment-ho-parking-permit-for-people-with",
+     "section": "equipment-home",
+     "name": "Parking Permit for People with Disabilities",
+     "org": "National Secretariat for Disability (SENADIS)",
+     "what": "Issues a permit to use parking spaces reserved for people with disabilities, for people who cannot walk without a technical aid or another person, use a wheelchair or portable oxygen, are blind, or have severe respiratory, cardiac, arthritic, neurological or orthopedic limitations. Applicants submit a form, a recent medical certification, a photo and a copy of their ID or passport (minors need additional documents).",
+     "how": "Go to SENADIS, Dirección de Equiparación de Oportunidades, at Ave. Williamson Place, La Boca, Ancón, No. 0766 with the required documents, or apply online and then collect the permit in person once notified by email.",
+     "url": "https://www.panamadigital.gob.pa/InformacionTramite/permiso-de-estacionamiento-para-personas-con-discapacidad",
+     "sources": [
+      "https://www.panamadigital.gob.pa/InformacionTramite/permiso-de-estacionamiento-para-personas-con-discapacidad"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -10409,6 +11279,19 @@
       "https://www.iss.sm/on-line/home/dedicato-a/articolo49007025.html"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "sm-world-rights-san-marino-commission-for-the",
+     "section": "rights",
+     "name": "San Marino Commission for the Implementation of the UN Convention (CRPD)",
+     "org": "San Marino Commission for the Implementation of the UN Convention (under the Secretariat of State for Health)",
+     "what": "The commission promotes, protects and monitors implementation of the UN Convention on the Rights of Persons with Disabilities in San Marino. It proposes a three-year action plan on disability rights and is made up partly of presidents of San Marino disability associations.",
+     "how": "The page gives an email address, commissione.sammarinese.disabilita@istituzioni.sm, and an office at Via XXVIII luglio, 212, Borgo Maggiore.",
+     "url": "https://www.sanita.sm/pub2/SanitaSM/Organi-Istituzionali/CSD-ONU.html",
+     "sources": [
+      "https://www.sanita.sm/pub2/SanitaSM/Organi-Istituzionali/CSD-ONU.html"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -10451,6 +11334,21 @@
      ],
      "reviewed_on": "2026-11-22",
      "record_status": "directory_listed"
+    },
+    {
+     "id": "ag-world-rights-office-of-the-ombudsman-antigu",
+     "section": "rights",
+     "name": "Office of the Ombudsman of Antigua and Barbuda",
+     "org": "Office of the Ombudsman, Antigua and Barbuda",
+     "what": "An independent officer of Parliament who investigates, mediates and advises on complaints from members of the public about unjust administrative decisions of government officers or statutory bodies, and is described as a protector of human rights. The service is free and confidential.",
+     "how": "A person can make a complaint by calling the office at 1-268-462-9364 or visiting the office at #3 Prime Minister's Drive, St. John's, or by emailing officeombudsman@ab.gov.ag.",
+     "phone": "462-9364",
+     "dial": "4629364",
+     "url": "https://ombudsman.gov.ag/wp-content/uploads/2020/10/Q-about-the-ombudsman-english.pdf",
+     "sources": [
+      "https://ombudsman.gov.ag/wp-content/uploads/2020/10/Q-about-the-ombudsman-english.pdf"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -10523,6 +11421,21 @@
       "https://nisgrenada.org/?p=531"
      ],
      "reviewed_on": "2026-11-22"
+    },
+    {
+     "id": "gd-world-rights-office-of-the-ombudsman",
+     "section": "rights",
+     "name": "Office of the Ombudsman",
+     "org": "Office of the Ombudsman, Grenada",
+     "what": "The page lists the Ombudsman Office and its contact details, with sections on the role and function of the Ombudsman, maladministration, and matters not subject to investigation.",
+     "how": "A person can contact the office by phone on 1 473 435 9315 or 9316, or by email at ombudsmangd@spiceisle.com.",
+     "phone": "435 9315",
+     "dial": "4359315",
+     "url": "https://ombudsman.gd/contact-us/",
+     "sources": [
+      "https://ombudsman.gd/contact-us/"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -10791,6 +11704,19 @@
       "https://macoda.mw/public/about"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "mw-world-equipment-ho-malawi-council-for-disability",
+     "section": "equipment-home",
+     "name": "Medical rehabilitation services for improved mobility",
+     "org": "Malawi Council for Disability Affairs (MACODA)",
+     "what": "MACODA provides or facilitates medical rehabilitation services for persons with disabilities whose disabilities require medical intervention to improve mobility or functional capacities. The page does not mention wheelchairs, assistive devices, home changes or transport specifically.",
+     "how": "The contact page lists MACODA's office in Limbe, Blantyre, the email info@macoda.mw, two telephone numbers, and an online message form, and the FAQ says nearly all districts have a MACODA office.",
+     "url": "https://www.macoda.mw/public/about/background",
+     "sources": [
+      "https://www.macoda.mw/public/about/background"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -10863,6 +11789,36 @@
       "https://monservicepublic.gouv.mc/en/directory-of-government-departments/ministry-of-health-and-social-affairs/department-of-employment"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "mc-world-equipment-ho-department-of-social-welfare-a",
+     "section": "equipment-home",
+     "name": "Department of Social Welfare and Social Services - Social Inclusion and Disability Division",
+     "org": "Department of Social Welfare and Social Services (Direction de l'Action et de l'Aide Sociales), Government of Monaco",
+     "what": "The Department processes applications for social and disability aid and benefits provided by the State, and carries out all missions and actions relating to disability. Its listed procedures include the Mobi'bus service, a disabled parking card, a priority card, a family loan for adapting an apartment, and a housing allowance for disabled adults.",
+     "how": "Contact the Division by phone or visit it at 5 Promenade Honoré II, Hall A, 4th floor, Monaco, open 9:00 to 17:00 Monday to Friday.",
+     "phone": "98 98 41 00",
+     "dial": "98984100",
+     "url": "https://www.gouv.mc/annuaire-des-services-administratifs/departement-des-affaires-sociales-et-de-la-sante/direction-de-l-action-et-de-l-aide-sociales",
+     "sources": [
+      "https://www.gouv.mc/annuaire-des-services-administratifs/departement-des-affaires-sociales-et-de-la-sante/direction-de-l-action-et-de-l-aide-sociales"
+     ],
+     "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "mc-world-rights-high-commissioner-for-the-prot",
+     "section": "rights",
+     "name": "High Commissioner for the Protection of Rights and for Mediation",
+     "org": "High Commissioner for the Protection of Rights and for Mediation (independent public body, Monaco)",
+     "what": "Offers free amicable resolution to anyone who believes they were wronged by an administrative decision or government department, or who experienced undue discrimination in the Principality. It examines cases neutrally, makes recommendations and supports people in upholding their rights outside legal proceedings.",
+     "how": "Contact the High Commissioner by email at contact@hautcommissariat.mc, by post to Les Jardins d'Apolline - Bloc A, 1 Promenade Honoré II, 98000 Monaco, or by phone (office open by appointment only), after first trying to resolve the matter with the authority concerned.",
+     "phone": "97 77 39 20",
+     "dial": "97773920",
+     "url": "https://monservicepublic.gouv.mc/en/themes/you-and-the-government-services/ombudsman-service/mediation/high-commissioner-for-the-protection-of-rights-and-for-mediation",
+     "sources": [
+      "https://monservicepublic.gouv.mc/en/themes/you-and-the-government-services/ombudsman-service/mediation/high-commissioner-for-the-protection-of-rights-and-for-mediation"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -10905,6 +11861,19 @@
      ],
      "reviewed_on": "2026-11-22",
      "record_status": "directory_listed"
+    },
+    {
+     "id": "sc-world-rights-office-of-the-ombudsman",
+     "section": "rights",
+     "name": "Office of the Ombudsman",
+     "org": "Office of the Ombudsman for Seychelles",
+     "what": "An independent, impartial institution that handles complaints about maladministration by public authorities as a less formal alternative to the courts. Its services are free to anyone who feels unjustly treated by an administrative action of a public authority.",
+     "how": "A person can phone the Information Officer, visit the office at Suite 306, Aarti Chambers, Mont Fleuri, Victoria, Mahe, or send a message through the contact form or make a complaint on the website.",
+     "url": "https://www.ombudsman.sc/",
+     "sources": [
+      "https://www.ombudsman.sc/"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -10946,6 +11915,21 @@
       "https://www.gouv.bj/article/3673/respect-engagements-gouvernement-nouvelles-cartes-egalite-chances-receptionnees-profit-personnes-handicapees/"
      ],
      "reviewed_on": "2026-11-22"
+    },
+    {
+     "id": "bj-world-rights-beninese-human-rights-commissi",
+     "section": "rights",
+     "name": "Beninese Human Rights Commission",
+     "org": "Beninese Human Rights Commission (CBDH)",
+     "what": "The national commission responsible for promoting and protecting human rights and preventing torture and cruel, inhuman or degrading treatment across Benin. It takes complaints about violations of human rights from victims or their representatives, NGOs, or any interested person or organization.",
+     "how": "A person can file a complaint by calling the public line, making a verbal statement or sending a registered letter to the CBDH head office in Cotonou, or any other practical means, addressed to the President of the Commission.",
+     "phone": "01 68 00 58 58",
+     "dial": "0168005858",
+     "url": "https://www.cbdh.bj/",
+     "sources": [
+      "https://www.cbdh.bj/"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -11092,6 +12076,19 @@
       "https://ombudsman.kg/en/node/3629"
      ],
      "reviewed_on": "2026-11-23"
+    },
+    {
+     "id": "kg-world-equipment-ho-ministry-of-labour-social-secu",
+     "section": "equipment-home",
+     "name": "Free wheelchair provision for persons with disabilities",
+     "org": "Ministry of Labour, Social Security and Migration of the Kyrgyz Republic (through its territorial offices)",
+     "what": "Citizens of Kyrgyzstan with disabilities from age 3 are given standard or multifunctional wheelchairs free of charge for use at home and outside, with the right lasting 5 years. The basis is a conclusion of the medical-social expert commission (MSEK).",
+     "how": "The person submits an application and a copy of the MSEK conclusion to the territorial office.",
+     "url": "https://mlsp.gov.kg/ru/2026/07/22/v-2026-godu-257-kresel-kolyasok-peredany-grazhdanam-s-invalidnostyu/",
+     "sources": [
+      "https://mlsp.gov.kg/ru/2026/07/22/v-2026-godu-257-kresel-kolyasok-peredany-grazhdanam-s-invalidnostyu/"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },
@@ -11965,6 +12962,19 @@
       "https://defensordelpueblo.gob.do/contactos/"
      ],
      "reviewed_on": "2026-11-23"
+    },
+    {
+     "id": "do-world-equipment-ho-assistive-devices",
+     "section": "equipment-home",
+     "name": "Assistive Devices",
+     "org": "National Disability Council (CONADIS)",
+     "what": "Evaluates a person with a disability to identify the right assistive device for independent living and assigns it, with instruction on correct use. The service is free.",
+     "how": "A person can request it by email, phone or in person, after which an appointment is set for the evaluation.",
+     "url": "https://conadis.gob.do/servicios/dispositivos-de-apoyo/",
+     "sources": [
+      "https://conadis.gob.do/servicios/dispositivos-de-apoyo/"
+     ],
+     "reviewed_on": "2026-12-02"
     }
    ]
   },

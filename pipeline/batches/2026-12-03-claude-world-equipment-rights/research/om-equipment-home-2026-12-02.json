@@ -1,0 +1,19 @@
+[
+ {
+  "place": "OM",
+  "family": "world-equipment-home",
+  "section": "equipment-home",
+  "name": "Get Assistive Devices",
+  "org": "Ministry of Social Development",
+  "what": "Enables persons with disabilities, and people whose health conditions require assistive devices, to obtain prosthetic devices and assistive aids. Requires a personal ID, a medical report and a disability card, and the page lists a technical assessment and a specialist medical report as conditions.",
+  "how": "The page has a \"Start the service\" button that takes the person to the service-providing ministry's website to apply.",
+  "phone": "",
+  "url": "https://gov.om/w/get-assesstive-device",
+  "sources": [
+   "https://gov.om/w/get-assesstive-device"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on gov.om by the Claude mobility job; the name checked against the page text."
+ }
+]

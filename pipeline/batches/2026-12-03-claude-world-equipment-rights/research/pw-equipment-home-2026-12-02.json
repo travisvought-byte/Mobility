@@ -1,0 +1,19 @@
+[
+ {
+  "place": "PW",
+  "family": "world-equipment-home",
+  "section": "equipment-home",
+  "name": "Elderly Transport Service",
+  "org": "Ministry of Health and Human Services",
+  "what": "The page lists an Elderly Transport Service among the specialty services of the Ministry of Health and Human Services. It gives no further description of what the service offers.",
+  "how": "The page gives the phone number 488-1565/2575 for contacting the Elderly Transport Service.",
+  "phone": "488-1565/2575",
+  "url": "https://healthypalau.pw/",
+  "sources": [
+   "https://healthypalau.pw/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on healthypalau.pw by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

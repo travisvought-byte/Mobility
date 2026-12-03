@@ -1,0 +1,19 @@
+[
+ {
+  "place": "AO",
+  "family": "world-rights",
+  "section": "rights",
+  "name": "Ombudsman of Angola (Provedoria de Justiça)",
+  "org": "Ombudsman of the Republic of Angola",
+  "what": "An independent public body of the state with provincial services across the national territory. It receives complaints and offers a specialized service for vulnerable social segments, and online virtual hearings with the Ombudsman are open to all citizens.",
+  "how": "A person can call the support line 138 or the information number 935 177 023, or use the website to submit a complaint or schedule a virtual hearing.",
+  "phone": "138",
+  "url": "https://provedordejustica.ao/",
+  "sources": [
+   "https://provedordejustica.ao/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on provedordejustica.ao by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

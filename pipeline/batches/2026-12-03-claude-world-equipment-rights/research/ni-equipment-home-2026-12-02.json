@@ -1,0 +1,19 @@
+[
+ {
+  "place": "NI",
+  "family": "world-equipment-home",
+  "section": "equipment-home",
+  "name": "All With a Voice Program",
+  "org": "Ministry of Health (MINSA)",
+  "what": "A national program that provides ongoing, comprehensive care to people with disability, with identification, care and follow-up through house-to-house visits and health facilities. The Ministry reports that it has handed out thousands of assistive aids such as wheelchairs, canes and hearing aids.",
+  "how": "The page gives no direct way to apply, but the Ministry of Health's main switchboard is listed on its contact page and the program works through health facilities and house-to-house visits.",
+  "phone": "",
+  "url": "https://www.minsa.gob.ni/sites/default/files/publicaciones/Norma%20Discapacidad%20para%20imprimir%20Enero%202023.pdf",
+  "sources": [
+   "https://www.minsa.gob.ni/sites/default/files/publicaciones/Norma%20Discapacidad%20para%20imprimir%20Enero%202023.pdf"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on minsa.gob.ni by the Claude mobility job; the name checked against the page text."
+ }
+]

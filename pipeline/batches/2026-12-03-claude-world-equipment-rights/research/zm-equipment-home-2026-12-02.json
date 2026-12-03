@@ -1,0 +1,19 @@
+[
+ {
+  "place": "ZM",
+  "family": "world-equipment-home",
+  "section": "equipment-home",
+  "name": "Disability Identity Card Registration",
+  "org": "Zambia Agency for Persons with Disabilities",
+  "what": "The Disability Identity Card is a legal document that identifies a person with a disability and carries medical details for emergencies. The page says people with disabilities can use it to get assistive devices, tax exemptions, and social services such as cash transfer and education support.",
+  "how": "The page offers a 'Register Now' button for registering, but gives no phone number, email, or office address for it.",
+  "phone": "",
+  "url": "https://zapd.org.zm/",
+  "sources": [
+   "https://zapd.org.zm/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on zapd.org.zm by the Claude mobility job; the name checked against the page text."
+ }
+]

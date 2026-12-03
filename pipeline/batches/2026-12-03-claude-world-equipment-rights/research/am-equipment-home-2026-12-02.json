@@ -1,0 +1,36 @@
+[
+ {
+  "place": "AM",
+  "family": "world-equipment-home",
+  "section": "equipment-home",
+  "name": "Assistive devices state certificate provision procedure",
+  "org": "Unified Social Service, Ministry of Labor and Social Affairs",
+  "what": "Issues state certificates for assistive devices (such as prostheses, orthoses and hearing aids) to people with disabilities and other listed groups, along with a list of organizations where the device can be obtained.",
+  "how": "A person applies in person or online with an electronic signature at a territorial center of the Unified Social Service with the required documents; for conclusions, the Unified Social Service is at Armenakyan 129, Yerevan, tel. 060652641.",
+  "phone": "060652641",
+  "url": "https://social.welfare.gov.am/assistive-devices-provision-procedure",
+  "sources": [
+   "https://social.welfare.gov.am/assistive-devices-provision-procedure"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on social.welfare.gov.am by the Claude mobility job; the name and phone checked against the page text."
+ },
+ {
+  "place": "AM",
+  "family": "world-equipment-home",
+  "section": "equipment-home",
+  "name": "Support program: support for obtaining an assistive device",
+  "org": "Ministry of Labor and Social Affairs of Armenia",
+  "what": "Provides a free certificate through which compensation can be received for acquiring assistive devices such as wheelchairs, walkers, crutches, canes and hearing aids; the person pays only the difference if the chosen device costs more than the certificate value.",
+  "how": "A person applies at the territorial center of the Unified Social Service in their place of residence with the required documents, and can get help through the 114 hotline.",
+  "phone": "114",
+  "url": "https://www.hartak.am/services/bf2ac10b-7391-4707-82fb-0f46ef138a73/offline/",
+  "sources": [
+   "https://www.hartak.am/services/bf2ac10b-7391-4707-82fb-0f46ef138a73/offline/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on hartak.am by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

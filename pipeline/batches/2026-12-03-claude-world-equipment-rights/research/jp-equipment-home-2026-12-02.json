@@ -1,0 +1,36 @@
+[
+ {
+  "place": "JP",
+  "family": "world-equipment-home",
+  "section": "equipment-home",
+  "name": "Assistive Device Expense Payment System",
+  "org": "Municipalities (city, town and village governments), under the Ministry of Health, Labour and Welfare framework",
+  "what": "Pays for the purchase of devices that replace or supplement lost or impaired body functions, such as prosthetic limbs, wheelchairs, electric wheelchairs, hearing aids and walkers. Users generally pay 10% of the cost, with a monthly cap based on household income.",
+  "how": "The disabled person, or the guardian of a disabled child, applies to the mayor of their municipality, and payment is decided based on an assessment or opinion from a rehabilitation counseling center for persons with physical disabilities.",
+  "phone": "",
+  "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/yogu/hosouguhisikyuuseido.html",
+  "sources": [
+   "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/yogu/hosouguhisikyuuseido.html"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on mhlw.go.jp by the Claude mobility job; the name checked against the page text."
+ },
+ {
+  "place": "JP",
+  "family": "world-equipment-home",
+  "section": "equipment-home",
+  "name": "Daily Living Equipment Provision Program",
+  "org": "Municipalities (city, town and village governments), under the Ministry of Health, Labour and Welfare framework",
+  "what": "Provides or lends equipment that makes daily life easier for disabled people, including care and training aids, independent living aids, home medical care aids, communication aids, excretion management aids, and equipment involving small-scale home modifications (housing renovation costs).",
+  "how": "The person applies to the mayor of their municipality, and receives the equipment after the municipality decides to approve it.",
+  "phone": "",
+  "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/yogu/seikatsu.html",
+  "sources": [
+   "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/yogu/seikatsu.html"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on mhlw.go.jp by the Claude mobility job; the name checked against the page text."
+ }
+]

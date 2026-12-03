@@ -1,0 +1,36 @@
+[
+ {
+  "place": "NZ",
+  "family": "world-equipment-home",
+  "section": "equipment-home",
+  "name": "Equipment loan service (Accessable and Enable New Zealand)",
+  "org": "Disability Support Services (Ministry of Social Development) through its equipment providers Enable New Zealand and Accessable",
+  "what": "Disability Support Services may loan equipment recommended by an EMS assessor, such as wheelchairs, shower stools, raised toilet seats, adjustable beds, walking frames, hoists and communication devices. The equipment providers also repair equipment and collect it when you no longer need it.",
+  "how": "Contact an Equipment and Modification Service assessor (your doctor can refer you, or you can self-refer through local hospital community health services), and contact Accessable if you live in Auckland or Northland or Enable New Zealand if you live anywhere else.",
+  "phone": "0800 17 1981",
+  "url": "https://www.disabilitysupport.govt.nz/disabled-people/support-and-services/equipment-and-aids/equipment-available-to-loan-or-buy",
+  "sources": [
+   "https://www.disabilitysupport.govt.nz/disabled-people/support-and-services/equipment-and-aids/equipment-available-to-loan-or-buy"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on disabilitysupport.govt.nz by the Claude mobility job; the name and phone checked against the page text."
+ },
+ {
+  "place": "NZ",
+  "family": "world-equipment-home",
+  "section": "equipment-home",
+  "name": "Equipment and aids funding and Equipment and Modification Service assessment",
+  "org": "Disability Support Services",
+  "what": "Disability Support Services may offer support for equipment and aids, including loaned equipment, communication assistive technology, vehicle modifications and funding to modify your home. An Equipment and Modification Service qualified assessor works with you on what suits your needs and whether you can get funding.",
+  "how": "Your doctor can refer you to an Equipment and Modification Service assessor, or you can refer yourself through your local hospital community health services.",
+  "phone": "",
+  "url": "https://www.disabilitysupport.govt.nz/disabled-people/support-and-services/equipment-and-aids",
+  "sources": [
+   "https://www.disabilitysupport.govt.nz/disabled-people/support-and-services/equipment-and-aids"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on disabilitysupport.govt.nz by the Claude mobility job; the name checked against the page text."
+ }
+]

@@ -1,0 +1,11 @@
+[
+ {
+  "skipped": [
+   {
+    "place": "IR",
+    "section": "rights",
+    "why": "did not load (URLError)"
+   }
+  ]
+ }
+]
