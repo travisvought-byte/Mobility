@@ -1,0 +1,19 @@
+[
+ {
+  "place": "AU",
+  "family": "world-equipment-home",
+  "section": "equipment-home",
+  "name": "National Disability Insurance Scheme (NDIS)",
+  "org": "National Disability Insurance Agency",
+  "what": "The NDIS can fund assistive technology such as wheelchairs, including replacements, and home modifications such as ramps, lifts and bathroom changes for participants whose plans include them.",
+  "how": "Participants can call the National Contact Centre on 1800 800 110, Monday to Friday 8 am to 7 pm local time, or send an enquiry or chat online.",
+  "phone": "1800 800 110",
+  "url": "https://www.ndis.gov.au/contact",
+  "sources": [
+   "https://www.ndis.gov.au/contact"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on ndis.gov.au by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

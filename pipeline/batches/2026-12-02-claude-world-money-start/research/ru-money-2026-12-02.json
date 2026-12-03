@@ -1,0 +1,19 @@
+[
+ {
+  "place": "RU",
+  "family": "world-money",
+  "section": "money",
+  "name": "Insurance disability pension",
+  "org": "Social Fund of Russia (SFR)",
+  "what": "A monthly insurance pension for people with group I, II or III disability, made up of an insurance pension plus a fixed payment. It is normally assigned automatically without an application, from the day disability is recognized.",
+  "how": "No application is needed in the usual case, but a person can apply for it, or decline it, online through the personal account on the Unified Portal of State and Municipal Services, at any SFR client service office, or through an MFC.",
+  "phone": "",
+  "url": "https://sfr.gov.ru/grazhdanam/invalidam/pensions/strah_pens_inv/",
+  "sources": [
+   "https://sfr.gov.ru/grazhdanam/invalidam/pensions/strah_pens_inv/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on sfr.gov.ru by the Claude mobility job; the name checked against the page text."
+ }
+]

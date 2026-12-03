@@ -1,0 +1,19 @@
+[
+ {
+  "place": "BR",
+  "family": "world-start",
+  "section": "start",
+  "name": "Human Rights Hotline - Dial 100",
+  "org": "Ministry of Human Rights and Citizenship",
+  "what": "A public-utility service that receives, analyzes and forwards reports of human rights violations, including those against people with disabilities, and shares information on rights and protection services. It runs every day, 24 hours, and anyone can report a violation they suffer or know about.",
+  "how": "Dial 100 free of charge from any landline or mobile phone anywhere in Brazil, or use the website chat with Libras video calls, WhatsApp, Telegram, or the email ouvidoria@mdh.gov.br.",
+  "phone": "100",
+  "url": "https://www.gov.br/pt-br/servicos/denunciar-violacao-de-direitos-humanos",
+  "sources": [
+   "https://www.gov.br/pt-br/servicos/denunciar-violacao-de-direitos-humanos"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on gov.br by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

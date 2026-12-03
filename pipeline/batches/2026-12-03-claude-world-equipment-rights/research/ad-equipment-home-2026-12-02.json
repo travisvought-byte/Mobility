@@ -1,0 +1,36 @@
+[
+ {
+  "place": "AD",
+  "family": "world-equipment-home",
+  "section": "equipment-home",
+  "name": "Personal Autonomy Service",
+  "org": "Ministry of Social Affairs and Civil Service",
+  "what": "An information, guidance and advice service where people with functional or communication difficulties can see and try assistive products and furniture in an adapted flat. An occupational therapist assesses needs, advises on suitable products and makes home visits after the products are acquired.",
+  "how": "A person can request an appointment in person during public hours, by phone or by email, and no specific application is needed.",
+  "phone": "874 800",
+  "url": "https://www.govern.ad/ca/tematiques/familia-collectius-i-assumptes-socials/collectius/persones-amb-discapacitat",
+  "sources": [
+   "https://www.govern.ad/ca/tematiques/familia-collectius-i-assumptes-socials/collectius/persones-amb-discapacitat"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on govern.ad by the Claude mobility job; the name and phone checked against the page text."
+ },
+ {
+  "place": "AD",
+  "family": "world-equipment-home",
+  "section": "equipment-home",
+  "name": "Personal Assistance Service",
+  "org": "Ministry of Social Affairs and Civil Service",
+  "what": "A pilot social service in which a personal assistant helps a disabled person do the activities they want to do but cannot do alone, to promote independent living and inclusion.",
+  "how": "A person applies for an assessment through the Government's Servei de Tràmits, addressed to the Ministry, after having disability status recognised.",
+  "phone": "874 800",
+  "url": "https://www.govern.ad/ca/tematiques/familia-collectius-i-assumptes-socials/collectius/persones-amb-discapacitat",
+  "sources": [
+   "https://www.govern.ad/ca/tematiques/familia-collectius-i-assumptes-socials/collectius/persones-amb-discapacitat"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on govern.ad by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

@@ -1,0 +1,11 @@
+[
+ {
+  "skipped": [
+   {
+    "place": "MZ",
+    "section": "work",
+    "why": "did not load (URLError)"
+   }
+  ]
+ }
+]

@@ -1,0 +1,36 @@
+[
+ {
+  "place": "SM",
+  "family": "world-money",
+  "section": "money",
+  "name": "Pension Office (disability pension and other pensions)",
+  "org": "Institute for Social Security (ISS)",
+  "what": "Handles applications for all types of pension; the pages state that a disability (invalidity) pension is granted for permanent incapacity of at least 65% with at least seven years of contributions, assessed by an ISS medical commission. The pension application forms are not downloadable and must be arranged through the office.",
+  "how": "Contact the Pension Office by phone at 0549 994427 or by email at infopensioni@iss.sm, and the office will call applicants back with guidance on the procedure.",
+  "phone": "0549 994427",
+  "url": "https://www.iss.sm/on-line/home/menudestra/area-modulistica/modulistica-ufficio-pensioni.html",
+  "sources": [
+   "https://www.iss.sm/on-line/home/menudestra/area-modulistica/modulistica-ufficio-pensioni.html"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on iss.sm by the Claude mobility job; the name and phone checked against the page text."
+ },
+ {
+  "place": "SM",
+  "family": "world-money",
+  "section": "money",
+  "name": "Disability Space (information and support for disability pension and attendance allowance applications)",
+  "org": "Institute for Social Security (ISS)",
+  "what": "A help desk that informs and supports disabled people and their families, including help starting and completing applications for the disability pension and the attendance allowance.",
+  "how": "Call 0549/994113 to make an appointment (open Monday to Thursday 8:00-17:30 and Friday 8:00-14:00), or visit the office at Casa La Rosa, via A. Saffi n.6, Borgo Maggiore.",
+  "phone": "0549 994113",
+  "url": "https://www.iss.sm/on-line/home/dedicato-a/articolo49007025.html",
+  "sources": [
+   "https://www.iss.sm/on-line/home/dedicato-a/articolo49007025.html"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on iss.sm by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

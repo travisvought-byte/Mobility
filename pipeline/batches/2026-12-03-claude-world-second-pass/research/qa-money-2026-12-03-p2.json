@@ -1,0 +1,19 @@
+[
+  {
+    "place": "QA",
+    "family": "world-money",
+    "section": "money",
+    "name": "Submit a social security service application",
+    "org": "Ministry of Social Development and Family",
+    "what": "Lets several categories of people, including disabled persons, apply for a social security pension, along with assistance in lieu of servant. Cabinet Resolution No. (46) of 2014 sets the pension value under Law No. (38) of 1995 on social security.",
+    "how": "The page lists a 'Get the service' link for this service, but it does not give a phone number, email, office or other contact details.",
+    "phone": "",
+    "url": "https://www.msdf.gov.qa/en/services",
+    "sources": [
+      "https://www.msdf.gov.qa/en/services"
+    ],
+    "reviewed_on": "2026-12-03",
+    "record_status": "official_source_reviewed",
+    "evidence_note": "Read in full on msdf.gov.qa by the Claude mobility job; the name checked against the page text."
+  }
+]

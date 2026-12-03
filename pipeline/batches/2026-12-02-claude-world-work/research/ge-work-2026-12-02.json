@@ -1,0 +1,19 @@
+[
+ {
+  "place": "GE",
+  "family": "world-work",
+  "section": "work",
+  "name": "Georgia Vocational Rehabilitation Services",
+  "org": "Georgia Vocational Rehabilitation Agency (GVRA)",
+  "what": "Serves Georgians with disabilities who are seeking employment or need services to support their current job, with the mission of empowering them to live independently.",
+  "how": "Complete the online referral form, and the Customer Care unit will direct you to the appropriate office and answer your questions.",
+  "phone": "",
+  "url": "https://gvs.georgia.gov/",
+  "sources": [
+   "https://gvs.georgia.gov/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on gvs.georgia.gov by the Claude mobility job; the name checked against the page text."
+ }
+]

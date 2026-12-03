@@ -1,0 +1,19 @@
+[
+ {
+  "place": "HU",
+  "family": "world-equipment-home",
+  "section": "equipment-home",
+  "name": "Individual (equity) support for medical aids",
+  "org": "National Health Insurance Fund Manager (NEAK)",
+  "what": "NEAK can grant individual support toward the price or rental fee of a medical aid that cannot be prescribed with regular social insurance support, or toward repairing an aid already supported on equity grounds. The patient pays a lower fee by the amount of the support; no cash is paid to the patient.",
+  "how": "Apply online through the NEAK online submission portal or by post to the NEAK Individual Equity Department, 1139 Budapest, Váci út 73/A. (postal address 1565 Budapest), with all required attachments.",
+  "phone": "06-1-298-2462",
+  "url": "https://www.neak.gov.hu/felso_menu/lakossagnak/ellatas_magyarorszagon/gyogyszer_segedeszkoz_gyogyfuro_tamogatas/egyedi_tamogatas",
+  "sources": [
+   "https://www.neak.gov.hu/felso_menu/lakossagnak/ellatas_magyarorszagon/gyogyszer_segedeszkoz_gyogyfuro_tamogatas/egyedi_tamogatas"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on neak.gov.hu by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "place": "MX",
+    "family": "world-start",
+    "section": "start",
+    "name": "Directory of state institutions serving people with disabilities",
+    "org": "National Council for the Development and Inclusion of Persons with Disabilities (CONADIS)",
+    "what": "CONADIS offers a list of the state institutions that provide care and guidance to people with disabilities, with address, phone and sometimes email for each state's office.",
+    "how": "A person anywhere in Mexico can use the list on the page to find and phone or email the institution for their state; the page gives no national phone line for CONADIS itself.",
+    "phone": "",
+    "url": "https://www.gob.mx/conadis/es/articulos/listado-de-instituciones-de-atencion-a-personas-con-discapacidad-de-las-entidades-federativas-de-la-republica-mexicana",
+    "sources": [
+      "https://www.gob.mx/conadis/es/articulos/listado-de-instituciones-de-atencion-a-personas-con-discapacidad-de-las-entidades-federativas-de-la-republica-mexicana"
+    ],
+    "reviewed_on": "2026-12-03",
+    "record_status": "official_source_reviewed",
+    "evidence_note": "Read in full on gob.mx by the Claude mobility job; the name checked against the page text."
+  }
+]

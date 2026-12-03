@@ -1,0 +1,36 @@
+[
+ {
+  "place": "EG",
+  "family": "world-money",
+  "section": "money",
+  "name": "Conditional Cash Support Program (Takaful and Karama) - Karama for persons with disabilities",
+  "org": "Ministry of Social Solidarity - General Administration for Cash Support",
+  "what": "Monthly cash assistance under the Karama category for persons with disabilities who have a disability of 50% or more that prevents regular work, certified by the medical commission, and whose household is below the poverty line.",
+  "how": "Go to the social unit that covers your place of residence with the required documents, including your national ID and the disability assessment code from the medical committees.",
+  "phone": "",
+  "url": "https://www.moss.gov.eg/%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA/%D8%A7%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D9%86%D9%82%D8%AF%D9%8A-%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B7-%D8%AA%D9%83%D8%A7%D9%81%D9%84-%D9%88%D9%83%D8%B1%D8%A7%D9%85%D8%A9-%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D9%86%D9%82%D8%AF%D9%8A/",
+  "sources": [
+   "https://www.moss.gov.eg/%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA/%D8%A7%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D9%86%D9%82%D8%AF%D9%8A-%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B7-%D8%AA%D9%83%D8%A7%D9%81%D9%84-%D9%88%D9%83%D8%B1%D8%A7%D9%85%D8%A9-%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D9%86%D9%82%D8%AF%D9%8A/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on moss.gov.eg by the Claude mobility job; the name checked against the page text."
+ },
+ {
+  "place": "EG",
+  "family": "world-money",
+  "section": "money",
+  "name": "Integrated Services Card system for persons with disabilities",
+  "org": "Ministry of Social Solidarity",
+  "what": "Applications and inquiries for the Integrated Services Card, the approved means of proving disability and its type and degree, which helps the holder obtain services and facilities under the disability rights law.",
+  "how": "Apply or inquire through the Integrated Services Card link on the ministry's home page, or call the card hotline.",
+  "phone": "15044",
+  "url": "https://www.moss.gov.eg/",
+  "sources": [
+   "https://www.moss.gov.eg/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on moss.gov.eg by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

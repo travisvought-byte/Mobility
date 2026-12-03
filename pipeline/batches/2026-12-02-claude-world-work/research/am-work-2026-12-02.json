@@ -1,0 +1,11 @@
+[
+ {
+  "skipped": [
+   {
+    "place": "AM",
+    "section": "work",
+    "why": "did not load (URLError); redirected to another site (welfare.gov.am)"
+   }
+  ]
+ }
+]

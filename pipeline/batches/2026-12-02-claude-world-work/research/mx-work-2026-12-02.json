@@ -1,0 +1,19 @@
+[
+ {
+  "place": "MX",
+  "family": "world-work",
+  "section": "work",
+  "name": "Abriendo Espacios job portal",
+  "org": "National Employment Service (SNE), Secretariat of Labor and Social Welfare",
+  "what": "A job-search website for people with visual, hearing, motor, mental and intellectual disabilities, and for older adults, compatible with screen readers. It lists public and private sector vacancies that can be searched by occupation, state and type of disability, without needing to register.",
+  "how": "Go to the website www.abriendoespacios.gob.mx and search for vacancies there.",
+  "phone": "",
+  "url": "https://www.gob.mx/stps/prensa/presenta-stps-portal-de-empleo-orientado-a-personas-con-discapacidad-y-adultos-mayores",
+  "sources": [
+   "https://www.gob.mx/stps/prensa/presenta-stps-portal-de-empleo-orientado-a-personas-con-discapacidad-y-adultos-mayores"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on gob.mx by the Claude mobility job; the name checked against the page text."
+ }
+]

@@ -1,0 +1,19 @@
+[
+ {
+  "place": "SE",
+  "family": "world-start",
+  "section": "start",
+  "name": "Swedish Agency for Participation",
+  "org": "Swedish Agency for Participation (MFD)",
+  "what": "A national expert agency that promotes disability policy work, develops and spreads information about obstacles to participation, and supports public-sector bodies. It also collects the experiences of people who face obstacles in society.",
+  "how": "People can contact the agency by email at info@mfd.se or by calling its switchboard, or write or visit at Rosterigränd 12, Stockholm.",
+  "phone": "",
+  "url": "https://www.mfd.se/other-languages/",
+  "sources": [
+   "https://www.mfd.se/other-languages/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on mfd.se by the Claude mobility job; the name checked against the page text."
+ }
+]

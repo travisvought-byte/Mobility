@@ -1,0 +1,19 @@
+[
+ {
+  "place": "CD",
+  "family": "world-money",
+  "section": "money",
+  "name": "National Social Security Fund - Pensions (including invalidity)",
+  "org": "National Social Security Fund (CNSS)",
+  "what": "The CNSS offers pensions covering old age, invalidity and survivors, along with work accident and occupational illness benefits. The page says its information, services and procedures are organized by branch, with downloadable documents for administrative steps.",
+  "how": "The page gives a phone line to call the CNSS, +243 996 030 210, and says documents for administrative procedures can be downloaded from the site.",
+  "phone": "",
+  "url": "https://cnss.inss.cd/",
+  "sources": [
+   "https://cnss.inss.cd/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on cnss.inss.cd by the Claude mobility job; the name checked against the page text."
+ }
+]

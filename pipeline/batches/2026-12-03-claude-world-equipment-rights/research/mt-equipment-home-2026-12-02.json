@@ -1,0 +1,36 @@
+[
+ {
+  "place": "MT",
+  "family": "world-equipment-home",
+  "section": "equipment-home",
+  "name": "Empowerment Scheme",
+  "org": "Sapport Agency",
+  "what": "Offers financial assistance to disabled people to buy equipment that helps them live more independently at home or in their community. It also gives a subsidy on personalised transport services for disabled people who cannot use public transport and need to get to work, post-secondary education or sports activities.",
+  "how": "A person can fill in the application form online, or download it and hand it in at Aġenzija Sapport in Santa Venera or post it there; for more information they can email schemes.sapport@gov.mt.",
+  "phone": "",
+  "url": "https://sapport.gov.mt/mt/skemi/2787-2/",
+  "sources": [
+   "https://sapport.gov.mt/mt/skemi/2787-2/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on sapport.gov.mt by the Claude mobility job; the name checked against the page text."
+ },
+ {
+  "place": "MT",
+  "family": "world-equipment-home",
+  "section": "equipment-home",
+  "name": "Sonia Tanti Independent Living Centre (STILC)",
+  "org": "Sapport Agency",
+  "what": "Provides assessments related to wheelchairs and seating, mobility scooters and driving, as well as car adaptations and driving simulations in Malta.",
+  "how": "A person can phone 2165 3991, email stilc.sapport@gov.mt, or use the STILC application form linked on the page.",
+  "phone": "2165 3991",
+  "url": "https://www.crpd.org.mt/mt/rizorsi/faqs/",
+  "sources": [
+   "https://www.crpd.org.mt/mt/rizorsi/faqs/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on crpd.org.mt by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

@@ -1,0 +1,36 @@
+[
+ {
+  "place": "NP",
+  "family": "world-equipment-home",
+  "section": "equipment-home",
+  "name": "Distribution of Assistive Devices",
+  "org": "National Disabled Fund (under the Ministry of Women, Children and Social Welfare / Social Welfare Council), along with District Education Offices and NGOs",
+  "what": "The state provides assistive devices that disabled people need as a right. People covered under the Nepal government's definition and classification of disability who need assistive devices are eligible.",
+  "how": "Apply to the named bodies by their own process, attaching a copy of your disability ID card and details of the assistive device you need.",
+  "phone": "",
+  "url": "https://www.nfdn.org.np/disability-resources/empowerment/Distribution-of-Assistive-Devices",
+  "sources": [
+   "https://www.nfdn.org.np/disability-resources/empowerment/Distribution-of-Assistive-Devices"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on nfdn.org.np by the Claude mobility job; the name checked against the page text."
+ },
+ {
+  "place": "NP",
+  "family": "world-equipment-home",
+  "section": "equipment-home",
+  "name": "National Disabled Fund assistive technology and rehabilitation services",
+  "org": "National Disabled Fund",
+  "what": "The Fund offers assistive technology, gait training, therapies, counseling and occupational therapy to persons with disabilities. It also runs outreach camps.",
+  "how": "The page gives only an address, Bhrikutimandap, Kathmandu, Nepal, and no phone, email or application form.",
+  "phone": "",
+  "url": "https://www.ndfund.org.np/",
+  "sources": [
+   "https://www.ndfund.org.np/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on ndfund.org.np by the Claude mobility job; the name checked against the page text."
+ }
+]

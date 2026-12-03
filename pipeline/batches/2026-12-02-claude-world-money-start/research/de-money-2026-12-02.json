@@ -1,0 +1,19 @@
+[
+ {
+  "place": "DE",
+  "family": "world-money",
+  "section": "money",
+  "name": "Pension application (including reduced earning capacity pension)",
+  "org": "German Pension Insurance (Deutsche Rentenversicherung)",
+  "what": "The page explains how to apply for pensions from the statutory pension insurance, including a reduced earning capacity pension (Erwerbsminderungsrente), which is only paid on application. It lists the documents needed, such as a list of health impairments and details of treating doctors, and notes that severely disabled people should submit their disability card and assessment notice for old-age pensions.",
+  "how": "A person can apply online from their computer, or fill in the forms themselves and hand them in or mail them, or get help and have applications accepted at the pension insurance's information and advice offices, insurance advisers, insurance offices and municipal administrations.",
+  "phone": "",
+  "url": "https://www.deutsche-rentenversicherung.de/DRV/DE/Rente/Kurz-vor-der-Rente/Wie-beantrage-ich-meine-Rente/Wie-beantrage-ich-meine-Rente_detailseite?nn=6a097dc7ca84ce5471c18e0e",
+  "sources": [
+   "https://www.deutsche-rentenversicherung.de/DRV/DE/Rente/Kurz-vor-der-Rente/Wie-beantrage-ich-meine-Rente/Wie-beantrage-ich-meine-Rente_detailseite?nn=6a097dc7ca84ce5471c18e0e"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on deutsche-rentenversicherung.de by the Claude mobility job; the name checked against the page text."
+ }
+]

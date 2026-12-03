@@ -1,0 +1,36 @@
+[
+  {
+    "place": "MW",
+    "family": "world-start",
+    "section": "start",
+    "name": "Malawi Council for Disability Affairs (MACODA)",
+    "org": "Malawi Council for Disability Affairs",
+    "what": "A legally mandated council that promotes and protects the rights of persons with disabilities, provides a mechanism for redress when their rights are breached, and registers persons with disabilities and disability organisations. It also provides rehabilitation services in health, education, livelihoods and social inclusion.",
+    "how": "Phone 0995 140 526 or 0888 848 883, email info@macoda.mw, or visit the head office on Robert Mugabe Highway, Kittermaster Avenue, BCA Hill, Limbe, Blantyre, Mon-Fri 7.30am to 4.30pm; the page also says there are offices in nearly all districts.",
+    "phone": "",
+    "url": "https://www.macoda.mw/public/contact.html",
+    "sources": [
+      "https://www.macoda.mw/public/contact.html"
+    ],
+    "reviewed_on": "2026-12-03",
+    "record_status": "official_source_reviewed",
+    "evidence_note": "Read in full on macoda.mw by the Claude mobility job; the name checked against the page text."
+  },
+  {
+    "place": "MW",
+    "family": "world-start",
+    "section": "start",
+    "name": "Federation of Disability Organisations in Malawi (FEDOMA)",
+    "org": "Federation of Disability Organisations in Malawi",
+    "what": "A federation of disability organisations in Malawi whose website hosts a Disability Service Directory and a section on disability policies and legal frameworks.",
+    "how": "Phone 0888 894287 or 0994 340153, email info@fedomamw.com, or visit the office along Masauko Chipembere Highway, Maselema, Blantyre, Mon-Fri 8:00am to 4:00pm.",
+    "phone": "",
+    "url": "https://www.fedomamw.com/",
+    "sources": [
+      "https://www.fedomamw.com/"
+    ],
+    "reviewed_on": "2026-12-03",
+    "record_status": "official_source_reviewed",
+    "evidence_note": "Read in full on fedomamw.com by the Claude mobility job; the name checked against the page text."
+  }
+]

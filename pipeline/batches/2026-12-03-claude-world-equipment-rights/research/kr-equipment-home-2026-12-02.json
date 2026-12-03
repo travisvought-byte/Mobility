@@ -1,0 +1,19 @@
+[
+ {
+  "place": "KR",
+  "family": "world-equipment-home",
+  "section": "equipment-home",
+  "name": "Assistive Device Provision Program for Disabled People",
+  "org": "Ministry of Health and Welfare",
+  "what": "Provides assistive devices free of charge to registered disabled people who are basic livelihood recipients or in the near-poor class. 46 items are covered, up to 3 items per person within a 2 million won yearly limit.",
+  "how": "Apply in person at the neighborhood community center or city/county/district office of your registered address, or online through Bokjiro (www.bokjiro.go.kr); family members may apply on your behalf, and the regional assistive device centers' main line 1670-5529 gives advice on which items you qualify for.",
+  "phone": "1670-5529",
+  "url": "https://www.nrc.go.kr/chmcpd/board/boardView.do?no=23767&fno=39&menu_cd=06_01&board_id=NRC_NOTICE_BOARD&bn=newsView&search_item=&search_content=&pageIndex=1",
+  "sources": [
+   "https://www.nrc.go.kr/chmcpd/board/boardView.do?no=23767&fno=39&menu_cd=06_01&board_id=NRC_NOTICE_BOARD&bn=newsView&search_item=&search_content=&pageIndex=1"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on nrc.go.kr by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

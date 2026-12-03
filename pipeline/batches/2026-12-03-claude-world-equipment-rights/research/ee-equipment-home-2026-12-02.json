@@ -1,0 +1,19 @@
+[
+ {
+  "place": "EE",
+  "family": "world-equipment-home",
+  "section": "equipment-home",
+  "name": "Technical aids with a state discount",
+  "org": "Social Insurance Board",
+  "what": "Residents of Estonia with a verified need can buy or rent technical aids such as wheelchairs, hearing aids, prostheses and crutches with the state covering part of the cost (90% for children under 18, 95% for subsistence benefit recipients). The state can also grant exceptions, such as a reduced co-payment or a higher ceiling price, in justified cases.",
+  "how": "Get a technical aid certificate from a doctor or other specialist and take it with an identity document to a technical aid company that has a contract with the Social Insurance Board, or apply for an exception through the Board's self-service, by email, by post or at its customer service.",
+  "phone": "",
+  "url": "https://sotsiaalkindlustusamet.ee/en/disability-welfare-services/technical-aids-people-need",
+  "sources": [
+   "https://sotsiaalkindlustusamet.ee/en/disability-welfare-services/technical-aids-people-need"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on sotsiaalkindlustusamet.ee by the Claude mobility job; the name checked against the page text."
+ }
+]

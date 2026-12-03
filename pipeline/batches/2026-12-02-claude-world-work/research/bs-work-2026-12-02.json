@@ -1,0 +1,19 @@
+[
+ {
+  "place": "BS",
+  "family": "world-work",
+  "section": "work",
+  "name": "Online Skills Portal (Job Seekers Skills Application Portal)",
+  "org": "The Bahamas Department of Labour",
+  "what": "A national online platform that connects Bahamians with job opportunities. Job seekers can browse listings, apply for jobs, and create a profile of their skills, qualifications and experience so employers and the Department of Labour can find them for job openings and training programs.",
+  "how": "Register or log in on the Online Skills Portal website; applicants must be a Bahamian citizen or resident of legal working age with a valid Bahamian ID (NIB Card, Passport or Voters Card), an email address and a phone number.",
+  "phone": "",
+  "url": "https://jobseekers.bahamas.gov.bs/",
+  "sources": [
+   "https://jobseekers.bahamas.gov.bs/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on jobseekers.bahamas.gov.bs by the Claude mobility job; the name checked against the page text."
+ }
+]

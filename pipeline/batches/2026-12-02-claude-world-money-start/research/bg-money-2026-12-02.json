@@ -1,0 +1,36 @@
+[
+ {
+  "place": "BG",
+  "family": "world-money",
+  "section": "money",
+  "name": "Monthly financial support for people with disabilities",
+  "org": "Social Assistance Agency",
+  "what": "Monthly financial support for people over 18 with permanent disabilities, paid as a percentage of the poverty line depending on the degree of disability (for 2026, from 27.34 € for 50-70.99% up to 222.66 € for the highest category). It is granted on the basis of an individual needs assessment.",
+  "how": "The page gives the Agency's address (Sofia, 2 Triaditsa St.), the email ok@asp.government.bg and the administrative service phone, and lists the application-declaration and self-assessment forms.",
+  "phone": "(02) 935 05 18",
+  "url": "https://asp.government.bg/bg/deynosti/podkrepa-na-horata-s-uvrezhdaniya/pravo-na-mesechna-finansova-podkrepa/",
+  "sources": [
+   "https://asp.government.bg/bg/deynosti/podkrepa-na-horata-s-uvrezhdaniya/pravo-na-mesechna-finansova-podkrepa/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on asp.government.bg by the Claude mobility job; the name and phone checked against the page text."
+ },
+ {
+  "place": "BG",
+  "family": "world-money",
+  "section": "money",
+  "name": "Disability pension due to general illness",
+  "org": "National Social Security Institute",
+  "what": "A pension for insured people who have fully or partially lost working capacity, with 50% or more permanently reduced working capacity, subject to insurance-record conditions. The page explains how the pension amount and its minimum are calculated.",
+  "how": "The page points to a contact form with the National Social Security Institute and the form UP-1 application for granting a pension and supplement.",
+  "phone": "",
+  "url": "https://nssi.bg/fizicheski-lica/pensii-bg/trudova-deinost-pridobivane-pravo/pensii-za-invalidnost/",
+  "sources": [
+   "https://nssi.bg/fizicheski-lica/pensii-bg/trudova-deinost-pridobivane-pravo/pensii-za-invalidnost/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on nssi.bg by the Claude mobility job; the name checked against the page text."
+ }
+]

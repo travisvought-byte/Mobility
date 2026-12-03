@@ -1,0 +1,36 @@
+[
+ {
+  "place": "LU",
+  "family": "world-work",
+  "section": "work",
+  "name": "Disabled employee status and Disability and Redeployment Service",
+  "org": "ADEM (Luxembourg Employment Agency)",
+  "what": "Helps disabled people get recognized as disabled employees, which gives access to special aids and employment measures and to job offers better suited to their disability on the ordinary job market or in a sheltered workshop through ADEM. After registration, an advisor provides regular follow-up and assists the job search.",
+  "how": "People not currently working contact ADEM's Disability and Redeployment department, which invites them to an information session and then gives them the application form; the Contact Center can be reached at (+352) 247-88888.",
+  "phone": "247-88888",
+  "url": "https://adem.public.lu/en/demandeurs-demploi/handicap/acquerir-statut-backup.html",
+  "sources": [
+   "https://adem.public.lu/en/demandeurs-demploi/handicap/acquerir-statut-backup.html"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on adem.public.lu by the Claude mobility job; the name and phone checked against the page text."
+ },
+ {
+  "place": "LU",
+  "family": "world-work",
+  "section": "work",
+  "name": "Information workshops on disabled employee status",
+  "org": "ADEM (Luxembourg Employment Agency)",
+  "what": "Optional information workshops of about 2 hours, open to all interested people, explaining the procedure for obtaining recognition as a disabled employee and the related rights and obligations.",
+  "how": "Register using the online registration form, or contact the secretariat of the Medical Commission by e-mail at comed@adem.etat.lu or by phone via the ADEM Contact Center.",
+  "phone": "247-88888",
+  "url": "https://adem.public.lu/fr/demandeurs-demploi/handicap/acquerir-statut.html",
+  "sources": [
+   "https://adem.public.lu/fr/demandeurs-demploi/handicap/acquerir-statut.html"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on adem.public.lu by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

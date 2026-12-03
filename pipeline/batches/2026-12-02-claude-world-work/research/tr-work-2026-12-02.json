@@ -1,0 +1,19 @@
+[
+ {
+  "place": "TR",
+  "family": "world-work",
+  "section": "work",
+  "name": "Engelsiz İŞKUR Platform",
+  "org": "Turkish Employment Agency (İŞKUR)",
+  "what": "A single platform created to support disabled people in joining employment, giving access to İŞKUR job services and information. It offers programs such as the Engelsiz İşgücü Uyum Programı, disabled job coaching, job clubs and grant support to set up your own business.",
+  "how": "A person can register as a job seeker by applying in person to an İŞKUR unit with a document showing their ID number, or online at www.iskur.gov.tr, and can also apply for public jobs through the Alo 170 contact line.",
+  "phone": "",
+  "url": "https://engelsiz.iskur.gov.tr/",
+  "sources": [
+   "https://engelsiz.iskur.gov.tr/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on engelsiz.iskur.gov.tr by the Claude mobility job; the name checked against the page text."
+ }
+]

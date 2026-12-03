@@ -1,0 +1,19 @@
+[
+ {
+  "place": "AZ",
+  "family": "world-start",
+  "section": "start",
+  "name": "DOST Call Center 142",
+  "org": "Agency for Sustainable and Operative Social Provision (DOST)",
+  "what": "The call center takes citizens' information requests, inquiries and complaints on social security, disability determination, medical-social expertise and rehabilitation, employment and related electronic services, and answers them or routes them to the right body.",
+  "how": "A person can call 142, or write to dost_info@sosial.gov.az.",
+  "phone": "142",
+  "url": "https://dost.gov.az/en/contact",
+  "sources": [
+   "https://dost.gov.az/en/contact"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on dost.gov.az by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

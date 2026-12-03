@@ -1,0 +1,36 @@
+[
+ {
+  "place": "CZ",
+  "family": "world-equipment-home",
+  "section": "equipment-home",
+  "name": "Mobility allowance",
+  "org": "Ministry of Labour and Social Affairs / Labour Office of the Czech Republic",
+  "what": "A monthly benefit of 900 CZK (2,900 CZK for people using long-term home oxygen therapy or home ventilation) for people over 1 year old who hold a ZTP or ZTP/P card and repeatedly pay for transport.",
+  "how": "Apply with the application form at the contact office of the regional Labour Office branch at your permanent residence, or submit it electronically with a qualified electronic signature or through a data box.",
+  "phone": "",
+  "url": "https://mpsv.gov.cz/prispevek-na-mobilitu",
+  "sources": [
+   "https://mpsv.gov.cz/prispevek-na-mobilitu"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on mpsv.gov.cz by the Claude mobility job; the name checked against the page text."
+ },
+ {
+  "place": "CZ",
+  "family": "world-equipment-home",
+  "section": "equipment-home",
+  "name": "Contribution for a special aid",
+  "org": "Labour Office of the Czech Republic",
+  "what": "A one-off cash benefit for people with a health disability lasting more than one year, covering special aids including a motor vehicle and barrier-free adaptation of a flat, house or bathroom.",
+  "how": "Contact the Labour Office branch for your permanent residence, or its free call centre or email.",
+  "phone": "800779900",
+  "url": "https://mpsv.gov.cz/pece-a-finance",
+  "sources": [
+   "https://mpsv.gov.cz/pece-a-finance"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on mpsv.gov.cz by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

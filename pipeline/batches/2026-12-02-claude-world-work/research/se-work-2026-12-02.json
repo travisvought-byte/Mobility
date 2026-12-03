@@ -1,0 +1,36 @@
+[
+ {
+  "place": "SE",
+  "family": "world-work",
+  "section": "work",
+  "name": "Help for jobseekers with disability or health problems",
+  "org": "Swedish Public Employment Service",
+  "what": "Offers support to jobseekers with a disability, diagnosis, illness or other difficulty when preparing for work, looking for a job and at work, such as finding suitable jobs, adaptations and aids, job experience, specialist contacts and help applying for jobs.",
+  "how": "Register as a jobseeker on the website and tell them about your difficulties, or contact them by phone or at a Statens servicecenter office.",
+  "phone": "0771-416 416",
+  "url": "https://arbetsformedlingen.se/other-languages/english-engelska/additional-support/disability",
+  "sources": [
+   "https://arbetsformedlingen.se/other-languages/english-engelska/additional-support/disability"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on arbetsformedlingen.se by the Claude mobility job; the name and phone checked against the page text."
+ },
+ {
+  "place": "SE",
+  "family": "world-work",
+  "section": "work",
+  "name": "Support person SIUS",
+  "org": "Swedish Public Employment Service",
+  "what": "A support person with special competence in introductory methodology helps people with disabilities who are looking for a job or new to a workplace, including getting in touch with employers and learning workplace tasks. Introductory support lasts up to 6 months and follow-up support at least 1 year after employment starts.",
+  "how": "You need to be registered as a job seeker with Arbetsförmedlingen, contact them, and an employment officer will assess whether the support suits you.",
+  "phone": "",
+  "url": "https://arbetsformedlingen.se/other-languages/english-engelska/additional-support/support-a-z/support-person-sius",
+  "sources": [
+   "https://arbetsformedlingen.se/other-languages/english-engelska/additional-support/support-a-z/support-person-sius"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on arbetsformedlingen.se by the Claude mobility job; the name checked against the page text."
+ }
+]

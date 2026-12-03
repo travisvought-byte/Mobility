@@ -1,0 +1,11 @@
+[
+ {
+  "skipped": [
+   {
+    "place": "PW",
+    "section": "start",
+    "why": "did not load (URLError)"
+   }
+  ]
+ }
+]

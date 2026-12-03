@@ -1,0 +1,36 @@
+[
+ {
+  "place": "AM",
+  "family": "world-start",
+  "section": "start",
+  "name": "e-disability functional assessment service",
+  "org": "Unified Social Service, Ministry of Labor and Social Affairs of Armenia",
+  "what": "Carries out the functional assessment of a person through the online \"e-disability\" system to determine disability. The assessment decision is issued within 3 working days of the application.",
+  "how": "After getting a referral from a doctor, the person or their legal representative applies online at e-disability.am or in person by booking an appointment in advance, with a service hotline at 114.",
+  "phone": "114",
+  "url": "https://english.hartak.am/services/5d54fd96-b756-4961-b963-cfe457733d29/online/",
+  "sources": [
+   "https://english.hartak.am/services/5d54fd96-b756-4961-b963-cfe457733d29/online/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on english.hartak.am by the Claude mobility job; the name and phone checked against the page text."
+ },
+ {
+  "place": "AM",
+  "family": "world-start",
+  "section": "start",
+  "name": "Unified Social Service (functional assessment and assistive device certificates)",
+  "org": "Unified Social Service, Ministry of Labor and Social Affairs of Armenia",
+  "what": "Receives applications for functional assessment of a person and for state certificates to obtain assistive devices for people with disabilities.",
+  "how": "The application can be submitted online, by post, by email or in person to the Unified Social Service or any of its territorial centers.",
+  "phone": "",
+  "url": "https://welfare.gov.am/disability-issues-faq",
+  "sources": [
+   "https://welfare.gov.am/disability-issues-faq"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on welfare.gov.am by the Claude mobility job; the name checked against the page text."
+ }
+]

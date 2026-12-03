@@ -1,0 +1,36 @@
+[
+ {
+  "place": "TR",
+  "family": "world-start",
+  "section": "start",
+  "name": "Alo 183 Social Support Line",
+  "org": "Ministry of Family and Social Services Call Centers",
+  "what": "A 24/7 guidance and counseling line that evaluates calls about services for family, women, children, disabled people, the elderly, and relatives of martyrs and veterans. Hearing and speech impaired people can use sign language video calls or send an SMS to 183.",
+  "how": "Call Alo 183, send an SMS with first name, T.C. id number and request to 183, or make a sign language video call via 0 549 381 0 183 (08:00-24:00 weekdays, 08:00-17:00 weekends).",
+  "phone": "183",
+  "url": "https://aile.gov.tr/eyhgm-en/faq/gdsde/alo-183-social-support/",
+  "sources": [
+   "https://aile.gov.tr/eyhgm-en/faq/gdsde/alo-183-social-support/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on aile.gov.tr by the Claude mobility job; the name and phone checked against the page text."
+ },
+ {
+  "place": "TR",
+  "family": "world-start",
+  "section": "start",
+  "name": "General Directorate of Services for Persons with Disabilities and Older Persons",
+  "org": "Ministry of Family and Social Services",
+  "what": "The national directorate whose departments handle matters such as disability ID cards, education, employment and social security rights, health rights, accessibility, and home care assistance for disabled people.",
+  "how": "Contact the General Directorate by its switchboard at (0312) 705 70 09, by email at bilgiedinme.eyhgm@aile.gov.tr, or at its Ankara address (Eskişehir Yolu Söğütözü Mah. 2177. Sok. No: 10/A Kat: 14-15-16, Çankaya).",
+  "phone": "(0312) 705 70 09",
+  "url": "https://www.aile.gov.tr/eyhgm/iletisim/",
+  "sources": [
+   "https://www.aile.gov.tr/eyhgm/iletisim/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on aile.gov.tr by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

@@ -1,0 +1,19 @@
+[
+ {
+  "place": "ZA",
+  "family": "world-equipment-home",
+  "section": "equipment-home",
+  "name": "Get an assistive device (wheelchairs, etc)",
+  "org": "Department of Health",
+  "what": "People with disabilities can be assessed, prescribed and fitted with an assistive device such as a wheelchair, walking aid or hearing aid by a rehabilitation professional. New patients are referred by the hospital that treated them, and people with an old disability are referred by their nearest clinic or community health centre.",
+  "how": "Go to your nearest clinic or community health centre to be referred to the rehabilitation service, or contact the Department of Health on 012 395 8000.",
+  "phone": "012 395 8000",
+  "url": "https://www.gov.za/services/services-residents/health/get-assistive-device-wheelchairs-etc",
+  "sources": [
+   "https://www.gov.za/services/services-residents/health/get-assistive-device-wheelchairs-etc"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on gov.za by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

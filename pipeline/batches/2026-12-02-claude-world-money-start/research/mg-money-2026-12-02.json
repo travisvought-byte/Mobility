@@ -1,0 +1,19 @@
+[
+ {
+  "place": "MG",
+  "family": "world-money",
+  "section": "money",
+  "name": "Early retirement pension for invalidity (National Social Security Fund)",
+  "org": "National Social Security Fund (CNaPS)",
+  "what": "The CNaPS pays pensions to private-sector workers, including early retirement for invalidity as part of its retirement scheme. It also pays work-accident compensation (daily allowances and, where there are lasting after-effects, annuities) to victims of workplace accidents.",
+  "how": "The page says workers can contact or visit their local CNaPS agency, and gives a national head-office phone line (20 22 205 20) and a network of 24 agencies across the island, plus the E-CNaPS online portal.",
+  "phone": "20 22 205 20",
+  "url": "https://www.cnaps.mg/",
+  "sources": [
+   "https://www.cnaps.mg/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on cnaps.mg by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

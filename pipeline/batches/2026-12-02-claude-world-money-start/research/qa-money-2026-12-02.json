@@ -1,0 +1,36 @@
+[
+ {
+  "place": "QA",
+  "family": "world-money",
+  "section": "money",
+  "name": "Social Security Application",
+  "org": "Ministry of Social Development and Family",
+  "what": "This service lets people apply for a social security pension, including for disabled people (the 'المعاق' category), as well as other listed groups such as widows, the elderly and orphans. It also covers a servant allowance.",
+  "how": "The page offers a 'Get the service' (احصل على الخدمة) link on the ministry's services page to apply.",
+  "phone": "",
+  "url": "https://www.msdf.gov.qa/ar/services?field_service_types_target_id=1",
+  "sources": [
+   "https://www.msdf.gov.qa/ar/services?field_service_types_target_id=1"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on msdf.gov.qa by the Claude mobility job; the name checked against the page text."
+ },
+ {
+  "place": "QA",
+  "family": "world-money",
+  "section": "money",
+  "name": "Social Security Application (Yusr platform)",
+  "org": "Yusr national digital platform",
+  "what": "A service to apply for social security to support eligible disabled people in meeting their living needs.",
+  "how": "The page offers a link on the Yusr platform to apply for this service.",
+  "phone": "",
+  "url": "https://yusr.msdf.gov.qa/",
+  "sources": [
+   "https://yusr.msdf.gov.qa/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on yusr.msdf.gov.qa by the Claude mobility job; the name checked against the page text."
+ }
+]

@@ -1,0 +1,36 @@
+[
+ {
+  "place": "KG",
+  "family": "world-start",
+  "section": "start",
+  "name": "Republican Center for Medical and Social Expertise (RCMSE)",
+  "org": "Republican Center for Medical and Social Expertise",
+  "what": "Provides organizational, methodological and expert support to the territorial medical-social expert commissions (MSEK) and aims to improve service quality and access to information for citizens. The page also lists the MSEK branches by region with their addresses and contacts.",
+  "how": "Contact the center at Chuy Avenue 265a, Bishkek, by phone (0312) 39-16-63, open Monday to Friday 09:00-16:00.",
+  "phone": "0312 39-16-63",
+  "url": "https://msek.kg/about.php",
+  "sources": [
+   "https://msek.kg/about.php"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on msek.kg by the Claude mobility job; the name and phone checked against the page text."
+ },
+ {
+  "place": "KG",
+  "family": "world-start",
+  "section": "start",
+  "name": "Republican Center for Medical and Social Expertise",
+  "org": "Ministry of Labor, Social Security and Migration of the Kyrgyz Republic",
+  "what": "Oversees 27 territorial medical-social expert commissions that assess citizens, establish disability and disability group, and draw up individual rehabilitation and habilitation programs. It also hears appeals against commission decisions through its Extended Expert Commission.",
+  "how": "Contact the center at Chuy Avenue 265a, Bishkek, by phone 0312 39-16-63 or 0312 39-17-10; the page says people are referred through their local health organization and that all regional commission contacts are on msek.kg.",
+  "phone": "0312 39-16-63",
+  "url": "https://mlsp.gov.kg/ru/mediko-sotsialnaya-ekspertiza-lits-do-18-let/",
+  "sources": [
+   "https://mlsp.gov.kg/ru/mediko-sotsialnaya-ekspertiza-lits-do-18-let/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on mlsp.gov.kg by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

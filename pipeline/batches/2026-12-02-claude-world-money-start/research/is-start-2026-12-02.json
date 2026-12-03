@@ -1,0 +1,36 @@
+[
+ {
+  "place": "IS",
+  "family": "world-start",
+  "section": "start",
+  "name": "ÖBÍ Disability Rights Alliance",
+  "org": "ÖBÍ Disability Rights Alliance (The Icelandic Disability Alliance)",
+  "what": "A rights organization whose stated purpose is to fight for the rights of disabled people. The page describes it as a force for change that works for a better life for disabled people and is there when their rights are neglected.",
+  "how": "The page gives a phone number, an email address and an office at Sigtún 42, 105 Reykjavík, open Monday to Thursday 9:30-15:00 and Friday 9:30-14:00.",
+  "phone": "530 6700",
+  "url": "https://www.obi.is/frettir-og-vidburdir/frett/oryrkjabandalag-islands-verdur-formlega-obi-rettindasamtok/",
+  "sources": [
+   "https://www.obi.is/frettir-og-vidburdir/frett/oryrkjabandalag-islands-verdur-formlega-obi-rettindasamtok/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on obi.is by the Claude mobility job; the name and phone checked against the page text."
+ },
+ {
+  "place": "IS",
+  "family": "world-start",
+  "section": "start",
+  "name": "Rights protection for disabled people",
+  "org": "Icelandic Human Rights Centre",
+  "what": "Helps disabled people secure their rights when those rights are not guaranteed or are violated, for example by giving guidance on remedies, helping prepare complaints and attending meetings or police and court hearings with them.",
+  "how": "A person can phone 520-8802 between 9 and 16 on weekdays (messages can be left outside those hours) or email rettindagaesla@mannrettindi.is.",
+  "phone": "520-8802",
+  "url": "https://island.is/rettindagaesla-fyrir-fatlad-folk",
+  "sources": [
+   "https://island.is/rettindagaesla-fyrir-fatlad-folk"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on island.is by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

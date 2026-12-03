@@ -1,0 +1,11 @@
+[
+ {
+  "skipped": [
+   {
+    "place": "CI",
+    "section": "work",
+    "why": "HTTP 403"
+   }
+  ]
+ }
+]

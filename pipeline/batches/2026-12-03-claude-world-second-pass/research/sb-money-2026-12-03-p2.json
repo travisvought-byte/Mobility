@@ -1,0 +1,19 @@
+[
+  {
+    "place": "SB",
+    "family": "world-money",
+    "section": "money",
+    "name": "Medical Incapacity withdrawal (disability payment)",
+    "org": "Solomon Islands National Provident Fund (SINPF)",
+    "what": "Members who are certified physically or mentally incapacitated and unable to continue working can apply to withdraw their savings as a complete payment made all at once. A Medical Board certificate is among the supporting documents required.",
+    "how": "Collect the relevant withdrawal application form from any SINPF branch, fill it in, and submit it with certified supporting documents in person or through an authorized representative to your nearest SINPF office.",
+    "phone": "",
+    "url": "https://www.sinpf.org.sb/members/benefits-and-withdrawals/",
+    "sources": [
+      "https://www.sinpf.org.sb/members/benefits-and-withdrawals/"
+    ],
+    "reviewed_on": "2026-12-03",
+    "record_status": "official_source_reviewed",
+    "evidence_note": "Read in full on sinpf.org.sb by the Claude mobility job; the name checked against the page text."
+  }
+]

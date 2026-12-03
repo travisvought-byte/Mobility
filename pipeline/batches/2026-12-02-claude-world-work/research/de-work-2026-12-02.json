@@ -1,0 +1,19 @@
+[
+ {
+  "place": "DE",
+  "family": "world-work",
+  "section": "work",
+  "name": "Counseling for people with disabilities",
+  "org": "Federal Employment Agency",
+  "what": "Counseling that clarifies which job-related help is available to people with a physical, mental or psychological impairment and supports them in shaping their working future. Special aids and support can be applied for with the counselor.",
+  "how": "Call the toll-free number to ask for your contact person and arrange a counseling appointment by phone or video; a service line for people with hearing impairments is also available.",
+  "phone": "0800 4 555500",
+  "url": "https://www.arbeitsagentur.de/menschen-mit-behinderungen/persoenliche-beratung",
+  "sources": [
+   "https://www.arbeitsagentur.de/menschen-mit-behinderungen/persoenliche-beratung"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on arbeitsagentur.de by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

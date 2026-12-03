@@ -1,0 +1,19 @@
+[
+ {
+  "place": "TJ",
+  "family": "world-start",
+  "section": "start",
+  "name": "State Service for Medical and Social Expertise",
+  "org": "Ministry of Health and Social Protection of the Population of the Republic of Tajikistan",
+  "what": "Determines disability status, group and cause of disability, and the ability to work for citizens. It also recommends wheelchairs, technical aids, suitable work conditions, and vocational training or retraining for disabled people.",
+  "how": "The page lists a consultation phone line for the State Service (open Monday to Friday, 08:00-17:00) and gives a documents list for applying: an application, a copy of an ID, a VTEK conclusion, an outpatient card and Form No. 88.",
+  "phone": "98 525 1383",
+  "url": "https://moh.tj/ru/gosudarstvennaya-sluzhba-mediko-sotsialnoj-ekspertizy/",
+  "sources": [
+   "https://moh.tj/ru/gosudarstvennaya-sluzhba-mediko-sotsialnoj-ekspertizy/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on moh.tj by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

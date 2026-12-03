@@ -1,0 +1,36 @@
+[
+ {
+  "place": "NO",
+  "family": "world-work",
+  "section": "work",
+  "name": "Work-oriented follow-up from Nav",
+  "org": "Nav (Norwegian Labour and Welfare Administration)",
+  "what": "Nav assesses your job prospects and how much help and support you need to get into work or keep your job, and gives you an activity plan and a adviser who follows you up. Nav also offers measures such as training, job-seeker courses, work training and follow-up in the workplace for people who need extra support.",
+  "how": "You can ask Nav for work-oriented follow-up without registering as a job seeker, or register as a job seeker with Nav if you are ready to apply for jobs.",
+  "phone": "55 55 33 33",
+  "url": "https://www.nav.no/komme-i-jobb",
+  "sources": [
+   "https://www.nav.no/komme-i-jobb"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on nav.no by the Claude mobility job; the name and phone checked against the page text."
+ },
+ {
+  "place": "NO",
+  "family": "world-work",
+  "section": "work",
+  "name": "Work training",
+  "org": "Nav (Norwegian Labour and Welfare Administration)",
+  "what": "You get training at an ordinary workplace doing ordinary tasks for a limited period, adapted to your needs, with Nav following you up. It is for people with little work experience or reduced work capacity who need help to get into work.",
+  "how": "Contact your local Nav office, which assesses with you whether you need the measure and decides whether you get it.",
+  "phone": "55 55 33 33",
+  "url": "https://www.nav.no/arbeidstrening",
+  "sources": [
+   "https://www.nav.no/arbeidstrening"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on nav.no by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

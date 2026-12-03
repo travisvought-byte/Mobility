@@ -1,0 +1,19 @@
+[
+ {
+  "place": "CR",
+  "family": "world-money",
+  "section": "money",
+  "name": "Non-Contributory Pension Scheme (disability pension under Law 7125 as reformed by Law 8769)",
+  "org": "Costa Rican Social Security Fund (CCSS)",
+  "what": "A pension application for people with conditions such as profound cerebral palsy, autism, myelomeningocele or similar conditions. The page says the person must be in poverty status in SINIRUBE and that the process is free.",
+  "how": "Submit the completed application form with the required documents to the responsible administrative unit or digitally, including by email to RNC-Servicios@ccss.sa.cr.",
+  "phone": "",
+  "url": "https://pensiones.ccss.sa.cr/wappivm/(S(1penlzfrc11202w5wx4wuhsx))/Public/Formularios/RNC/Solicitud%20de%20Pension%20Ley%208769.pdf",
+  "sources": [
+   "https://pensiones.ccss.sa.cr/wappivm/(S(1penlzfrc11202w5wx4wuhsx))/Public/Formularios/RNC/Solicitud%20de%20Pension%20Ley%208769.pdf"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on pensiones.ccss.sa.cr by the Claude mobility job; the name checked against the page text."
+ }
+]

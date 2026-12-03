@@ -1,0 +1,36 @@
+[
+ {
+  "place": "MY",
+  "family": "world-equipment-home",
+  "section": "equipment-home",
+  "name": "Application for Supportive Devices/Prosthetics (BAT)",
+  "org": "Department of Social Welfare (JKM)",
+  "what": "Special financial assistance for disabled people (OKU) to buy supportive or prosthetic devices such as wheelchairs or prosthetic legs. The page says it takes 14-60 business days depending on category and has no charge.",
+  "how": "The page shows an APPLY option for this service (hybrid service method) and lists the documents needed: identification card, registered OKU card, medical verification letter, income statement and equipment price quote.",
+  "phone": "",
+  "url": "https://www.malaysia.gov.my/en/digital-services/application-for-supportive-devicesprosthetics-bat",
+  "sources": [
+   "https://www.malaysia.gov.my/en/digital-services/application-for-supportive-devicesprosthetics-bat"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on malaysia.gov.my by the Claude mobility job; the name checked against the page text."
+ },
+ {
+  "place": "MY",
+  "family": "world-equipment-home",
+  "section": "equipment-home",
+  "name": "PeKa B40 Medical Equipment Assistance",
+  "org": "Ministry of Health Malaysia (MOH)",
+  "what": "Medical equipment assistance of up to RM20,000 for items not subsidized by MOH hospitals, including hearing aids, prostheses and wheelchairs. A health screening must be done first, and an incentive transport fare is available to recipients of this benefit.",
+  "how": "Eligible people (Malaysian citizens aged 40+ who are STR recipients or their spouses) visit the nearest PeKa B40 clinic with the logo sticker, bring their MyKad, and have the health screening first.",
+  "phone": "",
+  "url": "https://www.malaysia.gov.my/en/categories/bantuan-kebajikan--kemudahan/bantuan-kesihatan",
+  "sources": [
+   "https://www.malaysia.gov.my/en/categories/bantuan-kebajikan--kemudahan/bantuan-kesihatan"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on malaysia.gov.my by the Claude mobility job; the name checked against the page text."
+ }
+]

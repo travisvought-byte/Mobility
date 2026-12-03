@@ -1,0 +1,84 @@
+place,what,why
+AG,,HTTP 404
+AL,,no official page found
+AM,,did not load (URLError); redirected to another site (welfare.gov.am)
+AO,,no readable text
+AT,,no readable text
+AU,,HTTP 403; did not load (TimeoutError)
+BA,,the page does not print the name or organization Claude gave
+BB,,did not load (URLError)
+BF,,no readable text
+BG,,did not load (URLError)
+BH,,no official page found
+BJ,,HTTP 503; no readable text
+BN,,HTTP 404; did not load (URLError)
+BO,,no official page found
+BR,,HTTP 403
+BT,,no readable text
+BW,,did not load (URLError)
+BY,,did not load (TimeoutError)
+BZ,,no official page found
+CG,,no official page found
+CI,,HTTP 403
+CO,,did not load (URLError)
+CY,,HTTP 404; did not load (URLError)
+DM,,no official page found
+DO,,no official page found
+DZ,,did not load (URLError)
+EE,,no readable text
+FM,,no official page found
+GA,,no official page found
+GD,,did not load (URLError)
+GH,,no official page found
+GM,,did not load (URLError)
+IQ,,HTTP 403; did not load (URLError)
+IT,,no official page found
+JM,,did not load (TimeoutError)
+JO,,did not load (URLError); no readable text
+KG,,no official page found
+KH,,no readable text
+KI,,no official page found
+KN,,did not load (URLError)
+LA,,no official page found
+LB,,no official page found
+LC,,HTTP 307
+LR,,did not load (URLError)
+LS,,HTTP 404
+LT,,HTTP 403
+MA,,did not load (URLError)
+MH,,HTTP 404
+MK,,no readable text
+MN,,did not load (URLError)
+MV,,no official page found
+MZ,,did not load (URLError)
+NA,,did not load (URLError)
+NI,,HTTP 403
+NP,,did not load (URLError)
+OM,,did not load (URLError)
+PA,,did not load (URLError)
+PG,,no official page found
+PH,,HTTP 403
+PK,,did not load (URLError)
+PL,,the page does not print the name or organization Claude gave
+PY,,HTTP 404
+RU,,HTTP 460
+RW,,no official page found
+SB,,HTTP 307; HTTP 404
+SC,,no official page found
+SL,,no official page found
+SN,,did not load (URLError); no readable text
+SZ,,did not load (URLError)
+TG,,HTTP 404
+TH,,did not load (URLError); no readable text
+TJ,,did not load (URLError)
+TL,,no official page found
+TN,,did not load (URLError)
+TO,,HTTP 403
+TZ,,did not load (URLError)
+UA,,no readable text
+VC,,did not load (URLError)
+VN,,did not load (URLError)
+VU,,no official page found
+WS,,did not load (URLError)
+ZA,,HTTP 404; no readable text
+ZM,,no official page found

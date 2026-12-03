@@ -1,0 +1,36 @@
+[
+ {
+  "place": "JP",
+  "family": "world-work",
+  "section": "work",
+  "name": "Local Vocational Centers for Persons with Disabilities",
+  "org": "Japan Organization for Employment of the Elderly, Persons with Disabilities and Job Seekers (JEED)",
+  "what": "Offers vocational evaluation and guidance, work preparation support, and job coach support, with a Vocational Rehabilitation Plan tailored to each person. It also provides comprehensive support for persons with mental disabilities, including returning to work after leave.",
+  "how": "A person can contact the Local Vocational Center in their prefecture, listed with addresses and phone numbers on the JEED locations page (52 sites across all prefectures).",
+  "phone": "",
+  "url": "https://www.jeed.go.jp/english/disability/promotion.html",
+  "sources": [
+   "https://www.jeed.go.jp/english/disability/promotion.html"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on jeed.go.jp by the Claude mobility job; the name checked against the page text."
+ },
+ {
+  "place": "JP",
+  "family": "world-work",
+  "section": "work",
+  "name": "Hello Work",
+  "org": "Ministry of Health, Labour and Welfare",
+  "what": "Registers job seekers with disabilities and provides detailed job counseling and referrals suited to the type and degree of disability, along with support for staying in the job after placement.",
+  "how": "The page lists Hello Work as a consultation and support organization for people seeking employment, but gives no specific contact method on this page.",
+  "phone": "",
+  "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/shougaishakoyou/shisaku/shougaisha/",
+  "sources": [
+   "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/shougaishakoyou/shisaku/shougaisha/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on mhlw.go.jp by the Claude mobility job; the name checked against the page text."
+ }
+]

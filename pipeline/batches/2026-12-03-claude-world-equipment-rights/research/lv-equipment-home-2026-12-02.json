@@ -1,0 +1,36 @@
+[
+ {
+  "place": "LV",
+  "family": "world-equipment-home",
+  "section": "equipment-home",
+  "name": "Mobility and self-care assistive devices (State Technical Aids Centre, Vaivari)",
+  "org": "Technical Aids Centre of the National Rehabilitation Centre Vaivari",
+  "what": "Issues wheelchairs, walking sticks, crutches, prostheses, orthoses, orthopaedic shoes, self-care aids and communication aids to people with disabilities or functional impairments who have a medical opinion confirming the need. Aids can be received free, by voucher, or by compensation of the person's own purchase, with a one-off payment of 7.11 euro for adults and 1.42 euro for children.",
+  "how": "Submit an application in person at Ventspils iela 53, Riga, by post to that address, or by email signed with a secure electronic signature to vtpc@nrc.lv, attaching a doctor's or specialist's opinion.",
+  "phone": "67552350",
+  "url": "https://www.lm.gov.lv/lv/tehnisko-paliglidzeklu-pakalpojumi",
+  "sources": [
+   "https://www.lm.gov.lv/lv/tehnisko-paliglidzeklu-pakalpojumi"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on lm.gov.lv by the Claude mobility job; the name and phone checked against the page text."
+ },
+ {
+  "place": "LV",
+  "family": "world-equipment-home",
+  "section": "equipment-home",
+  "name": "Vehicle adaptation",
+  "org": "Social Integration State Agency",
+  "what": "Adapts a passenger car for a person's disability, either done by the agency or by a provider the person chooses, in which case the agency covers the cost up to the amount set in the regulations. The person pays a one-off fee of 7.11 euro.",
+  "how": "Submit an application in person at Dubultu prospekts 71, Jūrmala, by post to that address, or by email signed with a secure electronic signature to pasts@siva.gov.lv, attaching the medical commission opinion, driving licence copy and vehicle registration copy.",
+  "phone": "26627902",
+  "url": "https://www.lm.gov.lv/lv/tehnisko-paliglidzeklu-pakalpojumi",
+  "sources": [
+   "https://www.lm.gov.lv/lv/tehnisko-paliglidzeklu-pakalpojumi"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on lm.gov.lv by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

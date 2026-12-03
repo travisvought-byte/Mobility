@@ -1,0 +1,11 @@
+[
+ {
+  "skipped": [
+   {
+    "place": "GE",
+    "section": "equipment-home",
+    "why": "HTTP 403"
+   }
+  ]
+ }
+]

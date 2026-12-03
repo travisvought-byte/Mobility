@@ -1,0 +1,36 @@
+[
+ {
+  "place": "SG",
+  "family": "world-money",
+  "section": "money",
+  "name": "CareShield Life",
+  "org": "Agency for Integrated Care (AIC), which administers the scheme launched by the Ministry of Health",
+  "what": "Monthly cash payouts starting from $600 to help with long-term care if you become severely disabled. The payout can be used for care needs such as hiring a helper, paying for care services, or daily expenses.",
+  "how": "Apply online with Singpass via AIC's eFASS, or email apply@aic.sg for a hard copy form or visit any AIC Link.",
+  "phone": "",
+  "url": "https://www.aic.sg/financial-assistance/careshield-life",
+  "sources": [
+   "https://www.aic.sg/financial-assistance/careshield-life"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on aic.sg by the Claude mobility job; the name checked against the page text."
+ },
+ {
+  "place": "SG",
+  "family": "world-money",
+  "section": "money",
+  "name": "Pioneer Generation Disability Assistance Scheme (PioneerDAS)",
+  "org": "Agency for Integrated Care (AIC)",
+  "what": "Provides $100 a month in cash to members of the Pioneer Generation living in Singapore who have a moderate to severe disability. The payout can be used for care needs such as hiring a helper or paying for home care services.",
+  "how": "Apply online with Singpass via AIC's eFASS, or email apply@aic.sg for a hard copy form or visit any AIC Link.",
+  "phone": "",
+  "url": "https://www.aic.sg/financial-assistance/pioneer-generation-disability-assistance-scheme",
+  "sources": [
+   "https://www.aic.sg/financial-assistance/pioneer-generation-disability-assistance-scheme"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on aic.sg by the Claude mobility job; the name checked against the page text."
+ }
+]

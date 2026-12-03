@@ -1,0 +1,36 @@
+[
+ {
+  "place": "CR",
+  "family": "world-work",
+  "section": "work",
+  "name": "Department of Equal Opportunities for Persons with Disabilities (DIOPCD)",
+  "org": "Ministry of Labor and Social Security (MTSS)",
+  "what": "Provides advice and attention to workers and future workers with disabilities on job guidance, protection of their rights and possible discrimination. It also promotes the labor inclusion of people with disabilities.",
+  "how": "The page invites people to contact the department for more information at the phone numbers and email addresses it lists.",
+  "phone": "2542-0071",
+  "url": "https://www.mtss.go.cr/seguridad-social/discapacidad.html",
+  "sources": [
+   "https://www.mtss.go.cr/seguridad-social/discapacidad.html"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on mtss.go.cr by the Claude mobility job; the name and phone checked against the page text."
+ },
+ {
+  "place": "CR",
+  "family": "world-work",
+  "section": "work",
+  "name": "EMPLEATE Inclusivo",
+  "org": "Ministry of Labor and Social Security, promoted by Banco Popular",
+  "what": "A modality of the EMPLEATE program aimed at people with disabilities aged 17 to 35 who are neither studying nor working, offering technical and occupational training to improve their employability and job placement.",
+  "how": "People interested in the program can call the EMPLEATE Contact Center toll-free at 800-EMPLEATE (800-36753283).",
+  "phone": "800-36753283",
+  "url": "https://www.mtss.go.cr/prensa/comunicados/2016/abril/Empleate-ofrece-oportunidades-capacitacion-tecnica-ocupacional.html",
+  "sources": [
+   "https://www.mtss.go.cr/prensa/comunicados/2016/abril/Empleate-ofrece-oportunidades-capacitacion-tecnica-ocupacional.html"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on mtss.go.cr by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

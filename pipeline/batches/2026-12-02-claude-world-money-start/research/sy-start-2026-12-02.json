@@ -1,0 +1,19 @@
+[
+ {
+  "place": "SY",
+  "family": "world-start",
+  "section": "start",
+  "name": "Ministry of Social Affairs and Labour services for people with disabilities (via provincial directorates and the ministry app)",
+  "org": "Ministry of Social Affairs and Labour",
+  "what": "The ministry provides care, education and rehabilitation services for people with disabilities through its social care institutions, and provincial directorates offer services such as issuing a disability card, job placement mediation and a cerebral palsy allowance for poor families.",
+  "how": "The page says all of the ministry's services can be applied for through the ministry's smartphone app (Apple App Store or Google Play) and through provincial social affairs and labour directorates, and a mobile 'Tawseel' service brings services to people with disabilities.",
+  "phone": "",
+  "url": "https://mosal.gov.sy/services/",
+  "sources": [
+   "https://mosal.gov.sy/services/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on mosal.gov.sy by the Claude mobility job; the name checked against the page text."
+ }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "place": "BG",
+    "family": "world-start",
+    "section": "start",
+    "name": "Agency for People with Disabilities",
+    "org": "Agency for People with Disabilities, under the Minister of Labour and Social Policy",
+    "what": "The page shows the national agency for people with disabilities, which funds programmes such as workplace adaptation for employees with disabilities and the opening of a protected employment centre. It also runs the AccessBlue app, a map of accessible parking spaces for people with disabilities.",
+    "how": "The page gives the agency's address at 104-106 Sofroniy Vrachanski Street, Sofia, phone numbers 02 931 80 95 and 02 832 90 73, and the email ahu@mlsp.government.bg.",
+    "phone": "02 931 80 95",
+    "url": "https://ahu.gov.bg/home/",
+    "sources": [
+      "https://ahu.gov.bg/home/"
+    ],
+    "reviewed_on": "2026-12-03",
+    "record_status": "official_source_reviewed",
+    "evidence_note": "Read in full on ahu.gov.bg by the Claude mobility job; the name and phone checked against the page text."
+  }
+]

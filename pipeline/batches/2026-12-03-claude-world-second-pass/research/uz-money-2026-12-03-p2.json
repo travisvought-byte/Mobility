@@ -1,0 +1,19 @@
+[
+  {
+    "place": "UZ",
+    "family": "world-money",
+    "section": "money",
+    "name": "Assignment of social benefit",
+    "org": "National Agency for Social Protection under the President of the Republic of Uzbekistan",
+    "what": "A free, semi-automatic state service for individuals that assigns social benefits and supplementary payments to certain categories of people in need of social protection. No documents are required.",
+    "how": "The applicant registers and/or logs in on the Unified Interactive State Services Portal (my.gov.uz) and submits a request using the 'Ariza yuborish' (Submit application) button, or can call 1140.",
+    "phone": "1140",
+    "url": "https://oldmy.gov.uz/oz/service/989",
+    "sources": [
+      "https://oldmy.gov.uz/oz/service/989"
+    ],
+    "reviewed_on": "2026-12-03",
+    "record_status": "official_source_reviewed",
+    "evidence_note": "Read in full on oldmy.gov.uz by the Claude mobility job; the name and phone checked against the page text."
+  }
+]

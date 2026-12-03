@@ -1,0 +1,19 @@
+[
+ {
+  "place": "DO",
+  "family": "world-equipment-home",
+  "section": "equipment-home",
+  "name": "Assistive Devices",
+  "org": "National Disability Council (CONADIS)",
+  "what": "Evaluates a person with a disability to identify the right assistive device for independent living and assigns it, with instruction on correct use. The service is free.",
+  "how": "A person can request it by email, phone or in person, after which an appointment is set for the evaluation.",
+  "phone": "",
+  "url": "https://conadis.gob.do/servicios/dispositivos-de-apoyo/",
+  "sources": [
+   "https://conadis.gob.do/servicios/dispositivos-de-apoyo/"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on conadis.gob.do by the Claude mobility job; the name checked against the page text."
+ }
+]

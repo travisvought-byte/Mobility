@@ -1,0 +1,19 @@
+[
+ {
+  "place": "DK",
+  "family": "world-start",
+  "section": "start",
+  "name": "VISO counselling for citizens",
+  "org": "Social- og Boligstyrelsen (Danish Agency for Social Services and Housing), VISO",
+  "what": "Citizens can seek counselling from VISO on social issues, for example how to handle everyday life with a disability, about their own situation or as a close relative of a child or adult. The counselling consists of at most three meetings, online or at the person's home, and ends with a report of recommendations for what the person can do themselves.",
+  "how": "A person can call VISO on 72 42 40 00 on Monday, Tuesday, Thursday or Friday 9-11.30 for a non-binding conversation, and request a counselling course through the digital inquiry form.",
+  "phone": "72 42 40 00",
+  "url": "https://www.sbst.dk/viso/om-visos-raadgivning/raadgivning-til-borgere",
+  "sources": [
+   "https://www.sbst.dk/viso/om-visos-raadgivning/raadgivning-til-borgere"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on sbst.dk by the Claude mobility job; the name and phone checked against the page text."
+ }
+]

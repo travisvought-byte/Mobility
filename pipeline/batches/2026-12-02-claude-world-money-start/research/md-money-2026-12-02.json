@@ -1,0 +1,36 @@
+[
+ {
+  "place": "MD",
+  "family": "world-money",
+  "section": "money",
+  "name": "Disability pension",
+  "org": "National Social Insurance House (CNAS)",
+  "what": "A pension for people with a medium, marked or severe disability who have the required contribution period for their age. The page also covers reviewing the pension amount.",
+  "how": "People with an e-signature or mobile signature can apply online through the link on the page, and a pension review can be submitted to the territorial social insurance office of the person's residence or online via the government portal or the CNAS website.",
+  "phone": "",
+  "url": "https://cnas.gov.md/en/services/services/pensions/disability-pension",
+  "sources": [
+   "https://cnas.gov.md/en/services/services/pensions/disability-pension"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on cnas.gov.md by the Claude mobility job; the name checked against the page text."
+ },
+ {
+  "place": "MD",
+  "family": "world-money",
+  "section": "money",
+  "name": "State social allowances",
+  "org": "National Social Insurance House (CNAS)",
+  "what": "Allowances for people with severe, marked or moderate disabilities (including from childhood) and children with disabilities who do not meet the conditions for a state social security pension, plus care, support and supervision allowances in some cases.",
+  "how": "The application is submitted in person, or through a representative with a proxy or e-signature power of attorney, to the territorial social insurance office of the person's place of residence.",
+  "phone": "",
+  "url": "https://cnas.gov.md/en/servicii/servicii/alocatii/state-social-allowances",
+  "sources": [
+   "https://cnas.gov.md/en/servicii/servicii/alocatii/state-social-allowances"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on cnas.gov.md by the Claude mobility job; the name checked against the page text."
+ }
+]

@@ -1,0 +1,19 @@
+[
+ {
+  "place": "RU",
+  "family": "world-start",
+  "section": "start",
+  "name": "Unified Contact Center for citizen interaction on social issues",
+  "org": "Ministry of Labour and Social Protection of the Russian Federation",
+  "what": "Citizens can ask general questions or get personal consultations on matters handled by the Social Fund of Russia, medical and social expertise bodies, social protection authorities, and labour relations. Consultation is also available by text message through a service on the ministry's website.",
+  "how": "Call the toll-free number 8 800 1 000 001, or send a text message through the service in the lower right corner of the Ministry's website.",
+  "phone": "8 800 1 000 001",
+  "url": "https://mintrud.gov.ru/ministry/contacts",
+  "sources": [
+   "https://mintrud.gov.ru/ministry/contacts"
+  ],
+  "reviewed_on": "2026-12-02",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Read in full on mintrud.gov.ru by the Claude mobility job; the name and phone checked against the page text."
+ }
+]
