@@ -1,0 +1,36 @@
+[
+  {
+    "place": "DO",
+    "family": "world-money",
+    "section": "money",
+    "name": "Disability Pension",
+    "org": "General Directorate of Retirements and Pensions at the State's Charge, Public Service Division",
+    "what": "A disability pension for public servants affiliated with the pay-as-you-go system who have served the State five years or more and can show physical disability, serious illness or organic impairment that prevents productive work. The service is free.",
+    "how": "Applications must be made through the State institution where the applicant works, and the page gives the Public Service Division's phone 809-687-2222 ext. 5536 and an email for contact.",
+    "phone": "809-687-2222",
+    "url": "https://www.dgjp.gob.do/servicios/pension-por-discapacidad/",
+    "sources": [
+      "https://www.dgjp.gob.do/servicios/pension-por-discapacidad/"
+    ],
+    "reviewed_on": "2026-12-03",
+    "record_status": "official_source_reviewed",
+    "evidence_note": "Read in full on dgjp.gob.do by the Claude mobility job; the name and phone checked against the page text."
+  },
+  {
+    "place": "DO",
+    "family": "world-money",
+    "section": "money",
+    "name": "Disability Pension Application Status Check",
+    "org": "Superintendency of Pensions (SIPEN), User Service Department",
+    "what": "Lets citizens check the status of their disability pension application. It is free and the result is immediate.",
+    "how": "Enter your identity card number in the online form on the SIPEN page and press 'Consultar', or go in person to the SIPEN User Service Department contact point.",
+    "phone": "809-688-0018",
+    "url": "https://sipen.gob.do/servicios/consulta-de-solicitud-de-pension-por-discapacidad",
+    "sources": [
+      "https://sipen.gob.do/servicios/consulta-de-solicitud-de-pension-por-discapacidad"
+    ],
+    "reviewed_on": "2026-12-03",
+    "record_status": "official_source_reviewed",
+    "evidence_note": "Read in full on sipen.gob.do by the Claude mobility job; the name and phone checked against the page text."
+  }
+]

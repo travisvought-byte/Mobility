@@ -1,0 +1,19 @@
+[
+  {
+    "place": "AO",
+    "family": "world-money",
+    "section": "money",
+    "name": "National Institute of Social Security (INSS)",
+    "org": "National Institute of Social Security (INSS)",
+    "what": "INSS manages the Social Security system and pays social benefits. It aims to ease the loss of income for workers when their capacity to work is lacking or reduced, and it has jurisdiction over provincial and municipal services across the national territory.",
+    "how": "The page lists a phone number, an email address (atendimento@inss.gov.ao) and an office address in Luanda for contacting INSS.",
+    "phone": "923190040",
+    "url": "https://maptss.gov.ao/tutelados/inss/",
+    "sources": [
+      "https://maptss.gov.ao/tutelados/inss/"
+    ],
+    "reviewed_on": "2026-12-03",
+    "record_status": "official_source_reviewed",
+    "evidence_note": "Read in full on maptss.gov.ao by the Claude mobility job; the name and phone checked against the page text."
+  }
+]

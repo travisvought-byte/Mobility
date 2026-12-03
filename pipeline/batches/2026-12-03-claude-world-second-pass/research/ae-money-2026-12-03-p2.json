@@ -1,0 +1,19 @@
+[
+  {
+    "place": "AE",
+    "family": "world-money",
+    "section": "money",
+    "name": "Social Welfare Application",
+    "org": "Ministry of Community Empowerment",
+    "what": "A federal program giving monthly financial assistance to low-income Emirati families, including People of Determination (persons with disabilities) whose income is below the minimum income limit and individuals with certified health disabilities. It also offers complementary housing and academic excellence allowances.",
+    "how": "Apply free of charge on the MOCE website by signing up with UAE Pass or creating an account, submitting the application and attaching the required documents; for help, call toll-free 800623.",
+    "phone": "800623",
+    "url": "https://www.moce.gov.ae/en/w/social-welfare",
+    "sources": [
+      "https://www.moce.gov.ae/en/w/social-welfare"
+    ],
+    "reviewed_on": "2026-12-03",
+    "record_status": "official_source_reviewed",
+    "evidence_note": "Read in full on moce.gov.ae by the Claude mobility job; the name and phone checked against the page text."
+  }
+]

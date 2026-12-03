@@ -1198,6 +1198,19 @@
       "https://www.gob.mx/stps/prensa/presenta-stps-portal-de-empleo-orientado-a-personas-con-discapacidad-y-adultos-mayores"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "mx-world-start-national-council-for-the-devel",
+     "section": "start",
+     "name": "Directory of state institutions serving people with disabilities",
+     "org": "National Council for the Development and Inclusion of Persons with Disabilities (CONADIS)",
+     "what": "CONADIS offers a list of the state institutions that provide care and guidance to people with disabilities, with address, phone and sometimes email for each state's office.",
+     "how": "A person anywhere in Mexico can use the list on the page to find and phone or email the institution for their state; the page gives no national phone line for CONADIS itself.",
+     "url": "https://www.gob.mx/conadis/es/articulos/listado-de-instituciones-de-atencion-a-personas-con-discapacidad-de-las-entidades-federativas-de-la-republica-mexicana",
+     "sources": [
+      "https://www.gob.mx/conadis/es/articulos/listado-de-instituciones-de-atencion-a-personas-con-discapacidad-de-las-entidades-federativas-de-la-republica-mexicana"
+     ],
+     "reviewed_on": "2026-12-03"
     }
    ]
   },
@@ -2457,6 +2470,21 @@
       "https://cares.gov.bs/?page_id=87"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "bs-world-money-disability-allowance",
+     "section": "money",
+     "name": "Disability Allowance",
+     "org": "Disability Affairs Division",
+     "what": "A cash allowance for adults and children with disabilities. The Division also offers financial assistance for assistive devices and for medical services, travel and supplies for people with excessive medical expenses.",
+     "how": "A person can call or visit the Disability Affairs Division, provide all required documents, and complete intake to request an application.",
+     "phone": "325-2252",
+     "dial": "3252252",
+     "url": "https://cares.gov.bs/?page_id=87",
+     "sources": [
+      "https://cares.gov.bs/?page_id=87"
+     ],
+     "reviewed_on": "2026-12-03"
     }
    ]
   },
@@ -2897,6 +2925,21 @@
       "https://www.pressenza.com/it/2026/04/presentata-la-prima-relazione-dellautorita-garante-nazionale-dei-diritti-delle-persone-con-disabilita/"
      ],
      "reviewed_on": "2026-11-21"
+    },
+    {
+     "id": "it-world-start-presidency-of-the-council-of-m",
+     "section": "start",
+     "name": "Department for Policies in Favour of Persons with Disabilities",
+     "org": "Presidency of the Council of Ministers (Italian Government)",
+     "what": "The national government department that coordinates and promotes policies for the rights, inclusion and autonomy of disabled people. It also handles requests for information or reports about the condition of disability.",
+     "how": "A person can contact the Department by phone, email or certified email, or at its office in Via della Panetteria 18/A, Rome.",
+     "phone": "06/6779.5340",
+     "dial": "0667795340",
+     "url": "https://www.disabilita.governo.it/it/dipartimento-per-le-politiche-in-favore-delle-persone-con-disabilita/funzioni-e-competenze/",
+     "sources": [
+      "https://www.disabilita.governo.it/it/dipartimento-per-le-politiche-in-favore-delle-persone-con-disabilita/funzioni-e-competenze/"
+     ],
+     "reviewed_on": "2026-12-03"
     }
    ]
   },
@@ -5361,6 +5404,21 @@
       "https://www.mediaoffice.ae/en/news/2022/May/09-05/UAE-National-Human-Rights-Institution"
      ],
      "reviewed_on": "2026-11-23"
+    },
+    {
+     "id": "ae-world-money-social-welfare-application",
+     "section": "money",
+     "name": "Social Welfare Application",
+     "org": "Ministry of Community Empowerment",
+     "what": "A federal program giving monthly financial assistance to low-income Emirati families, including People of Determination (persons with disabilities) whose income is below the minimum income limit and individuals with certified health disabilities. It also offers complementary housing and academic excellence allowances.",
+     "how": "Apply free of charge on the MOCE website by signing up with UAE Pass or creating an account, submitting the application and attaching the required documents; for help, call toll-free 800623.",
+     "phone": "800623",
+     "dial": "800623",
+     "url": "https://www.moce.gov.ae/en/w/social-welfare",
+     "sources": [
+      "https://www.moce.gov.ae/en/w/social-welfare"
+     ],
+     "reviewed_on": "2026-12-03"
     }
    ]
   },
@@ -5575,6 +5633,21 @@
       "https://nhrc.or.th/en/faq"
      ],
      "reviewed_on": "2026-11-23"
+    },
+    {
+     "id": "th-world-start-disabled-persons-hotline",
+     "section": "start",
+     "name": "Disabled Persons Hotline",
+     "org": "Disabled Persons Hotline",
+     "what": "The page lists this hotline as the number to call for further inquiries about welfare funds and rehabilitation for persons with disabilities. Those funds can be goods or cash of up to 3,000 baht per occasion, up to 3 times a year, for registered disabled people who lack family support.",
+     "how": "Call the Disabled Persons Hotline at 1479.",
+     "phone": "1479",
+     "dial": "1479",
+     "url": "https://www.thailand.go.th/issue-focus-detail/001_01_188",
+     "sources": [
+      "https://www.thailand.go.th/issue-focus-detail/001_01_188"
+     ],
+     "reviewed_on": "2026-12-03"
     }
    ]
   },
@@ -8057,6 +8130,21 @@
       "https://nhrcm.gov.mn/en/page/35"
      ],
      "reviewed_on": "2026-11-23"
+    },
+    {
+     "id": "mn-world-start-ministry-of-labor-and-social-p",
+     "section": "start",
+     "name": "Remote Advice and Support Center (call center, 1800-0724)",
+     "org": "Ministry of Labor and Social Protection",
+     "what": "A one-stop remote center, open 24 hours a day all week, that takes calls, messages and voice messages and handles requests and complaints on social insurance, welfare, pensions, benefits, vocational training and job placement. Its operators also help people with disabilities reach banks and legal services, with sign language interpretation for deaf callers and screen-reader and Braille support for blind callers.",
+     "how": "Call the special number 1800-0724, or message through Facebook, Twitter or Viber; deaf and hard-of-hearing people can make a video call with a sign language interpreter via the duudlaga.mn website or app.",
+     "phone": "1800-0724",
+     "dial": "18000724",
+     "url": "https://mlsp.gov.mn/content/detail/1623",
+     "sources": [
+      "https://mlsp.gov.mn/content/detail/1623"
+     ],
+     "reviewed_on": "2026-12-03"
     }
    ]
   },
@@ -8300,6 +8388,19 @@
       "https://www.gov.kz/article/64596?lang=en"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "kz-world-start-ministry-of-labour-and-social",
+     "section": "start",
+     "name": "Ministry of Labour and Social Protection - consultations on protecting the rights of persons with disabilities",
+     "org": "Ministry of Labour and Social Protection of the Population of the Republic of Kazakhstan",
+     "what": "The ministry lists a consultation line for questions on protecting the rights of persons with disabilities, developing medical-social expertise and social services.",
+     "how": "Call the consultation numbers listed on the page, write to kense@enbek.gov.kz, or visit the office at Mangilik El Ave 8, House of Ministries, entrance 6, Astana.",
+     "url": "https://www.gov.kz/memleket/entities/enbek/contacts?lang=ru",
+     "sources": [
+      "https://www.gov.kz/memleket/entities/enbek/contacts?lang=ru"
+     ],
+     "reviewed_on": "2026-12-03"
     }
    ]
   },
@@ -8963,6 +9064,21 @@
       "https://ncpdfiji.org/affiliates/"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "fj-world-start-national-council-for-persons-w",
+     "section": "start",
+     "name": "National Council for Persons with Disabilities (NCPD) Head Office",
+     "org": "National Council for Persons with Disabilities",
+     "what": "Acts as the coordinating body for all organizations dealing with the care and rehabilitation of persons with disabilities. It raises awareness of disability rights and works to uphold, promote and enforce the rights of persons with disabilities.",
+     "how": "Contact the head office at the NCPD Complex, 3 Brown St, Toorak, Suva, by phone on 331 9045 or by email at secretariat@ncpdfiji.org.",
+     "phone": "331 9045",
+     "dial": "3319045",
+     "url": "https://ncpdfiji.org/wp-content/uploads/2021/09/DISABILITY-SECTOR-DIRECTORY-FINAL.pdf",
+     "sources": [
+      "https://ncpdfiji.org/wp-content/uploads/2021/09/DISABILITY-SECTOR-DIRECTORY-FINAL.pdf"
+     ],
+     "reviewed_on": "2026-12-03"
     }
    ]
   },
@@ -9388,6 +9504,21 @@
       "https://gov.uz/oz/advice/720/document/4128"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "uz-world-money-assignment-of-social-benefit",
+     "section": "money",
+     "name": "Assignment of social benefit",
+     "org": "National Agency for Social Protection under the President of the Republic of Uzbekistan",
+     "what": "A free, semi-automatic state service for individuals that assigns social benefits and supplementary payments to certain categories of people in need of social protection. No documents are required.",
+     "how": "The applicant registers and/or logs in on the Unified Interactive State Services Portal (my.gov.uz) and submits a request using the 'Ariza yuborish' (Submit application) button, or can call 1140.",
+     "phone": "1140",
+     "dial": "1140",
+     "url": "https://oldmy.gov.uz/oz/service/989",
+     "sources": [
+      "https://oldmy.gov.uz/oz/service/989"
+     ],
+     "reviewed_on": "2026-12-03"
     }
    ]
   },
@@ -9877,6 +10008,21 @@
       "https://psz.gov.by/benefits/36"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "by-world-rights-public-association-belarusian",
+     "section": "rights",
+     "name": "Belarusian Society of Disabled People (central board, social work department)",
+     "org": "Public Association \"Belarusian Society of Disabled People\" (BelOI)",
+     "what": "A national public association of and for disabled people; its department of organizational and social work is the contact point, and the page asks for understanding and support for disabled people and accepts donations.",
+     "how": "Contact the department of organizational and social work at 220012 Minsk, ul. Kalinina 7, by phone at (+375 17) 395-47-05, or by email at beloisocial@yandex.by.",
+     "phone": "395-47-05",
+     "dial": "3954705",
+     "url": "https://beloi.by/okazat-pomashh/",
+     "sources": [
+      "https://beloi.by/okazat-pomashh/"
+     ],
+     "reviewed_on": "2026-12-03"
     }
    ]
   },
@@ -10101,6 +10247,19 @@
       "https://provedordejustica.ao/"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "ao-world-money-national-institute-of-social-s",
+     "section": "money",
+     "name": "National Institute of Social Security (INSS)",
+     "org": "National Institute of Social Security (INSS)",
+     "what": "INSS manages the Social Security system and pays social benefits. It aims to ease the loss of income for workers when their capacity to work is lacking or reduced, and it has jurisdiction over provincial and municipal services across the national territory.",
+     "how": "The page lists a phone number, an email address (atendimento@inss.gov.ao) and an office address in Luanda for contacting INSS.",
+     "url": "https://maptss.gov.ao/tutelados/inss/",
+     "sources": [
+      "https://maptss.gov.ao/tutelados/inss/"
+     ],
+     "reviewed_on": "2026-12-03"
     }
    ]
   },
@@ -10559,6 +10718,19 @@
       "https://www.ombudsman.gov.sb/lodge-a-complaint.html"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "sb-world-money-solomon-islands-national-provi",
+     "section": "money",
+     "name": "Medical Incapacity withdrawal (disability payment)",
+     "org": "Solomon Islands National Provident Fund (SINPF)",
+     "what": "Members who are certified physically or mentally incapacitated and unable to continue working can apply to withdraw their savings as a complete payment made all at once. A Medical Board certificate is among the supporting documents required.",
+     "how": "Collect the relevant withdrawal application form from any SINPF branch, fill it in, and submit it with certified supporting documents in person or through an authorized representative to your nearest SINPF office.",
+     "url": "https://www.sinpf.org.sb/members/benefits-and-withdrawals/",
+     "sources": [
+      "https://www.sinpf.org.sb/members/benefits-and-withdrawals/"
+     ],
+     "reviewed_on": "2026-12-03"
     }
    ]
   },
@@ -10890,6 +11062,34 @@
       "https://www.defensoria.gob.bo/"
      ],
      "reviewed_on": "2026-11-23"
+    },
+    {
+     "id": "bo-world-start-ministry-of-health-bolivia",
+     "section": "start",
+     "name": "Disability Rehabilitation and Habilitation Unit - free national information line",
+     "org": "Ministry of Health (Bolivia)",
+     "what": "The unit registers and certifies people with disabilities (disability card) so they can receive the monthly bonus and free health care. A multidisciplinary team assesses the person's type and degree of disability.",
+     "how": "A person anywhere in the country can call the free line 800-10-5999 to ask about the certification and registration process.",
+     "url": "https://www.minsalud.gob.bo/2805-conozca-los-requisitos-para-acceder-a-la-certificacion-de-persona-con-discapacidad",
+     "sources": [
+      "https://www.minsalud.gob.bo/2805-conozca-los-requisitos-para-acceder-a-la-certificacion-de-persona-con-discapacidad"
+     ],
+     "reviewed_on": "2026-12-03"
+    },
+    {
+     "id": "bo-world-start-disability-unit",
+     "section": "start",
+     "name": "Disability Unit",
+     "org": "Ministry of Health (Bolivia)",
+     "what": "The page lists contact details for the Ministry of Health's Disability Unit, which runs the national registry of persons with disabilities.",
+     "how": "A person can phone the unit, visit it at the INSO hospital complex in Miraflores, La Paz, or use its website siprunpcd.minsalud.gob.bo.",
+     "phone": "2226239",
+     "dial": "2226239",
+     "url": "https://www.minsalud.gob.bo/contacto/guia-telefonica/19-unidad-de-discapacidad",
+     "sources": [
+      "https://www.minsalud.gob.bo/contacto/guia-telefonica/19-unidad-de-discapacidad"
+     ],
+     "reviewed_on": "2026-12-03"
     }
    ]
   },
@@ -11181,6 +11381,21 @@
       "https://www.panamadigital.gob.pa/InformacionTramite/permiso-de-estacionamiento-para-personas-con-discapacidad"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "pa-world-rights-ombudsman-s-office-of-the-repu",
+     "section": "rights",
+     "name": "Ombudsman's Office of Panama (national human rights institution) - Disability Unit and complaints",
+     "org": "Ombudsman's Office of the Republic of Panama (Defensoría del Pueblo)",
+     "what": "As Panama's national human rights institution, it receives complaints and reports about possible violations of the rights of people with disabilities, investigates the actions or omissions of public institutions, advises people, and recommends corrections to discrimination or exclusion. Its Disability Unit trains staff to serve disabled people who come to file complaints.",
+     "how": "Anyone in Panama can file a complaint free of charge through the Defensoría's complaints page, or call the Defensoría's toll-free line by dialing 127.",
+     "phone": "127",
+     "dial": "127",
+     "url": "https://www.defensoria.gob.pa/dia-internacional-de-las-personas-con-discapacidad-defensoria-reafirma-compromiso-con-una-panama-mas-inclusiva/",
+     "sources": [
+      "https://www.defensoria.gob.pa/dia-internacional-de-las-personas-con-discapacidad-defensoria-reafirma-compromiso-con-una-panama-mas-inclusiva/"
+     ],
+     "reviewed_on": "2026-12-03"
     }
    ]
   },
@@ -11717,6 +11932,32 @@
       "https://www.macoda.mw/public/about/background"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "mw-world-start-malawi-council-for-disability",
+     "section": "start",
+     "name": "Malawi Council for Disability Affairs (MACODA)",
+     "org": "Malawi Council for Disability Affairs",
+     "what": "A legally mandated council that promotes and protects the rights of persons with disabilities, provides a mechanism for redress when their rights are breached, and registers persons with disabilities and disability organisations. It also provides rehabilitation services in health, education, livelihoods and social inclusion.",
+     "how": "Email info@macoda.mw, or visit the head office on Robert Mugabe Highway, Kittermaster Avenue, BCA Hill, Limbe, Blantyre, Mon-Fri 7.30am to 4.30pm; the page says there are offices in nearly all districts.",
+     "url": "https://www.macoda.mw/public/contact.html",
+     "sources": [
+      "https://www.macoda.mw/public/contact.html"
+     ],
+     "reviewed_on": "2026-12-03"
+    },
+    {
+     "id": "mw-world-start-federation-of-disability-organ",
+     "section": "start",
+     "name": "Federation of Disability Organisations in Malawi (FEDOMA)",
+     "org": "Federation of Disability Organisations in Malawi",
+     "what": "A federation of disability organisations in Malawi whose website hosts a Disability Service Directory and a section on disability policies and legal frameworks.",
+     "how": "Email info@fedomamw.com, or visit the office along Masauko Chipembere Highway, Maselema, Blantyre, Mon-Fri 8:00am to 4:00pm.",
+     "url": "https://www.fedomamw.com/",
+     "sources": [
+      "https://www.fedomamw.com/"
+     ],
+     "reviewed_on": "2026-12-03"
     }
    ]
   },
@@ -12089,6 +12330,19 @@
       "https://mlsp.gov.kg/ru/2026/07/22/v-2026-godu-257-kresel-kolyasok-peredany-grazhdanam-s-invalidnostyu/"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "kg-world-start-republican-center-for-medico-s",
+     "section": "start",
+     "name": "Republican Center for Medico-Social Expertise (msek.kg website)",
+     "org": "Republican Center for Medico-Social Expertise",
+     "what": "The website msek.kg gives statistics on people with disabilities, the locations of all inter-district medico-social expert commissions, and step-by-step instructions for the procedure of establishing disability, including the documents needed. It also offers feedback via QR codes of regional MSEK heads to rate service and send suggestions.",
+     "how": "A person can use the official website msek.kg to find the nearest commission, read the instructions, and leave feedback through the QR codes.",
+     "url": "https://mlsp.gov.kg/ru/2026/07/02/czifrovizacziya-msek-na-sajte-msek-kg-dostupny-statistika-instrukczii-i-servis-obratnoj-svyazi/",
+     "sources": [
+      "https://mlsp.gov.kg/ru/2026/07/02/czifrovizacziya-msek-na-sajte-msek-kg-dostupny-statistika-instrukczii-i-servis-obratnoj-svyazi/"
+     ],
+     "reviewed_on": "2026-12-03"
     }
    ]
   },
@@ -12975,6 +13229,21 @@
       "https://conadis.gob.do/servicios/dispositivos-de-apoyo/"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "do-world-money-disability-pension-application",
+     "section": "money",
+     "name": "Disability Pension Application Status Check",
+     "org": "Superintendency of Pensions (SIPEN), User Service Department",
+     "what": "Lets citizens check the status of their disability pension application. It is free and the result is immediate.",
+     "how": "Enter your identity card number in the online form on the SIPEN page and press 'Consultar', or go in person to the SIPEN User Service Department contact point.",
+     "phone": "809-688-0018",
+     "dial": "8096880018",
+     "url": "https://sipen.gob.do/servicios/consulta-de-solicitud-de-pension-por-discapacidad",
+     "sources": [
+      "https://sipen.gob.do/servicios/consulta-de-solicitud-de-pension-por-discapacidad"
+     ],
+     "reviewed_on": "2026-12-03"
     }
    ]
   },

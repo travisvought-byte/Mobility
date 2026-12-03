@@ -1,0 +1,19 @@
+[
+  {
+    "place": "TH",
+    "family": "world-start",
+    "section": "start",
+    "name": "Disabled Persons Hotline",
+    "org": "Not named on the page (the page gives only the hotline number)",
+    "what": "The page lists this hotline as the number to call for further inquiries about welfare funds and rehabilitation for persons with disabilities. Those funds can be goods or cash of up to 3,000 baht per occasion, up to 3 times a year, for registered disabled people who lack family support.",
+    "how": "Call the Disabled Persons Hotline at 1479.",
+    "phone": "1479",
+    "url": "https://www.thailand.go.th/issue-focus-detail/001_01_188",
+    "sources": [
+      "https://www.thailand.go.th/issue-focus-detail/001_01_188"
+    ],
+    "reviewed_on": "2026-12-03",
+    "record_status": "official_source_reviewed",
+    "evidence_note": "Read in full on thailand.go.th by the Claude mobility job; the name and phone checked against the page text."
+  }
+]

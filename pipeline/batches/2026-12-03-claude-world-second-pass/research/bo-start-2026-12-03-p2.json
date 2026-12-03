@@ -1,0 +1,36 @@
+[
+  {
+    "place": "BO",
+    "family": "world-start",
+    "section": "start",
+    "name": "Disability Rehabilitation and Habilitation Unit - free national information line",
+    "org": "Ministry of Health (Bolivia)",
+    "what": "The unit registers and certifies people with disabilities (disability card) so they can receive the monthly bonus and free health care. A multidisciplinary team assesses the person's type and degree of disability.",
+    "how": "A person anywhere in the country can call the free line 800-10-5999 to ask about the certification and registration process.",
+    "phone": "",
+    "url": "https://www.minsalud.gob.bo/2805-conozca-los-requisitos-para-acceder-a-la-certificacion-de-persona-con-discapacidad",
+    "sources": [
+      "https://www.minsalud.gob.bo/2805-conozca-los-requisitos-para-acceder-a-la-certificacion-de-persona-con-discapacidad"
+    ],
+    "reviewed_on": "2026-12-03",
+    "record_status": "official_source_reviewed",
+    "evidence_note": "Read in full on minsalud.gob.bo by the Claude mobility job; the name checked against the page text."
+  },
+  {
+    "place": "BO",
+    "family": "world-start",
+    "section": "start",
+    "name": "Disability Unit",
+    "org": "Ministry of Health (Bolivia)",
+    "what": "The page lists contact details for the Ministry of Health's Disability Unit, which runs the national registry of persons with disabilities.",
+    "how": "A person can phone the unit, visit it at the INSO hospital complex in Miraflores, La Paz, or use its website siprunpcd.minsalud.gob.bo.",
+    "phone": "2226239",
+    "url": "https://www.minsalud.gob.bo/contacto/guia-telefonica/19-unidad-de-discapacidad",
+    "sources": [
+      "https://www.minsalud.gob.bo/contacto/guia-telefonica/19-unidad-de-discapacidad"
+    ],
+    "reviewed_on": "2026-12-03",
+    "record_status": "official_source_reviewed",
+    "evidence_note": "Read in full on minsalud.gob.bo by the Claude mobility job; the name and phone checked against the page text."
+  }
+]

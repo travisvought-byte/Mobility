@@ -23,13 +23,13 @@
  },
  "world_summary": {
   "countries": 164,
-  "listings": 751,
+  "listings": 770,
   "section_gaps": {
    "work": 100,
    "equipment-home": 84,
-   "start": 52,
-   "money": 44,
-   "rights": 25
+   "start": 43,
+   "money": 38,
+   "rights": 23
   }
  },
  "us": {
@@ -2687,17 +2687,16 @@
   },
   "MX": {
    "name": "Mexico",
-   "listings": 5,
+   "listings": 6,
    "by_section": {
     "equipment-home": 1,
     "help-now": 1,
     "money": 1,
     "rights": 1,
+    "start": 1,
     "work": 1
    },
-   "missing": [
-    "start"
-   ],
+   "missing": [],
    "directory_only": 0
   },
   "NG": {
@@ -2879,17 +2878,16 @@
   },
   "BS": {
    "name": "Bahamas",
-   "listings": 5,
+   "listings": 6,
    "by_section": {
     "equipment-home": 1,
     "help-now": 1,
+    "money": 1,
     "rights": 1,
     "start": 1,
     "work": 1
    },
-   "missing": [
-    "money"
-   ],
+   "missing": [],
    "directory_only": 2
   },
   "DE": {
@@ -2938,15 +2936,15 @@
   },
   "IT": {
    "name": "Italy",
-   "listings": 4,
+   "listings": 5,
    "by_section": {
     "equipment-home": 1,
     "help-now": 1,
     "money": 1,
-    "rights": 1
+    "rights": 1,
+    "start": 1
    },
    "missing": [
-    "start",
     "work"
    ],
    "directory_only": 1
@@ -3301,14 +3299,14 @@
   },
   "AE": {
    "name": "United Arab Emirates",
-   "listings": 3,
+   "listings": 4,
    "by_section": {
     "help-now": 1,
+    "money": 1,
     "rights": 1,
     "start": 1
    },
    "missing": [
-    "money",
     "equipment-home",
     "work"
    ],
@@ -3346,14 +3344,14 @@
   },
   "TH": {
    "name": "Thailand",
-   "listings": 3,
+   "listings": 4,
    "by_section": {
     "help-now": 1,
     "money": 1,
-    "rights": 1
+    "rights": 1,
+    "start": 1
    },
    "missing": [
-    "start",
     "equipment-home",
     "work"
    ],
@@ -3805,14 +3803,14 @@
   },
   "MN": {
    "name": "Mongolia",
-   "listings": 3,
+   "listings": 4,
    "by_section": {
     "help-now": 1,
     "money": 1,
-    "rights": 1
+    "rights": 1,
+    "start": 1
    },
    "missing": [
-    "start",
     "equipment-home",
     "work"
    ],
@@ -3850,15 +3848,15 @@
   },
   "KZ": {
    "name": "Kazakhstan",
-   "listings": 4,
+   "listings": 5,
    "by_section": {
     "help-now": 1,
     "money": 1,
     "rights": 1,
+    "start": 1,
     "work": 1
    },
    "missing": [
-    "start",
     "equipment-home"
    ],
    "directory_only": 0
@@ -3984,17 +3982,16 @@
   },
   "FJ": {
    "name": "Fiji",
-   "listings": 5,
+   "listings": 6,
    "by_section": {
     "equipment-home": 1,
     "help-now": 1,
     "money": 1,
     "rights": 1,
+    "start": 1,
     "work": 1
    },
-   "missing": [
-    "start"
-   ],
+   "missing": [],
    "directory_only": 1
   },
   "BZ": {
@@ -4074,17 +4071,16 @@
   },
   "UZ": {
    "name": "Uzbekistan",
-   "listings": 5,
+   "listings": 6,
    "by_section": {
     "equipment-home": 1,
     "help-now": 1,
+    "money": 1,
     "rights": 1,
     "start": 1,
     "work": 1
    },
-   "missing": [
-    "money"
-   ],
+   "missing": [],
    "directory_only": 1
   },
   "BN": {
@@ -4179,16 +4175,16 @@
   },
   "BY": {
    "name": "Belarus",
-   "listings": 3,
+   "listings": 4,
    "by_section": {
     "equipment-home": 1,
     "help-now": 1,
-    "money": 1
+    "money": 1,
+    "rights": 1
    },
    "missing": [
     "start",
-    "work",
-    "rights"
+    "work"
    ],
    "directory_only": 0
   },
@@ -4239,15 +4235,15 @@
   },
   "AO": {
    "name": "Angola",
-   "listings": 3,
+   "listings": 4,
    "by_section": {
     "equipment-home": 1,
     "help-now": 1,
+    "money": 1,
     "rights": 1
    },
    "missing": [
     "start",
-    "money",
     "work"
    ],
    "directory_only": 2
@@ -4327,15 +4323,15 @@
   },
   "SB": {
    "name": "Solomon Islands",
-   "listings": 4,
+   "listings": 5,
    "by_section": {
     "equipment-home": 1,
     "help-now": 2,
+    "money": 1,
     "rights": 1
    },
    "missing": [
     "start",
-    "money",
     "work"
    ],
    "directory_only": 3
@@ -4402,14 +4398,14 @@
   },
   "BO": {
    "name": "Bolivia",
-   "listings": 3,
+   "listings": 5,
    "by_section": {
     "help-now": 1,
     "money": 1,
-    "rights": 1
+    "rights": 1,
+    "start": 2
    },
    "missing": [
-    "start",
     "equipment-home",
     "work"
    ],
@@ -4477,16 +4473,16 @@
   },
   "PA": {
    "name": "Panama",
-   "listings": 4,
+   "listings": 5,
    "by_section": {
     "equipment-home": 1,
     "help-now": 1,
     "money": 1,
+    "rights": 1,
     "start": 1
    },
    "missing": [
-    "work",
-    "rights"
+    "work"
    ],
    "directory_only": 2
   },
@@ -4581,17 +4577,16 @@
   },
   "MW": {
    "name": "Malawi",
-   "listings": 6,
+   "listings": 8,
    "by_section": {
     "equipment-home": 1,
     "help-now": 1,
     "money": 1,
     "rights": 1,
+    "start": 2,
     "work": 2
    },
-   "missing": [
-    "start"
-   ],
+   "missing": [],
    "directory_only": 2
   },
   "MC": {
@@ -4655,15 +4650,15 @@
   },
   "KG": {
    "name": "Kyrgyzstan",
-   "listings": 4,
+   "listings": 5,
    "by_section": {
     "equipment-home": 1,
     "help-now": 1,
     "money": 1,
-    "rights": 1
+    "rights": 1,
+    "start": 1
    },
    "missing": [
-    "start",
     "work"
    ],
    "directory_only": 2
@@ -4880,15 +4875,15 @@
   },
   "DO": {
    "name": "Dominican Republic",
-   "listings": 4,
+   "listings": 5,
    "by_section": {
     "equipment-home": 1,
     "help-now": 1,
+    "money": 1,
     "rights": 1,
     "start": 1
    },
    "missing": [
-    "money",
     "work"
    ],
    "directory_only": 2
