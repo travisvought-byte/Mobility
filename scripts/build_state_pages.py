@@ -258,12 +258,14 @@ def state_page(code,name,recs,national):
         actions=(f'<div class="actions"><a class="button" href="../local-help.html?state={code}">Filter by county or need</a><a class="button secondary" href="../handout.html?state={code}">Print a help list</a><a class="button secondary" href="../mobility-rights.html?state={code}">Find your next step</a><a class="button secondary" href="../know-your-rights.html">Know your rights</a><a class="button secondary" href="../disability-advocacy.html?state={code}">Advocacy letters</a></div>'
           f'<p class="meta">Looking for nursing-home, aging or veterans benefits help in {E(name)}? Use the <a href="https://guide.vethomeguard.org/{guide_page}">Veteran Resource Guide for {E(name)}</a>.</p>'
           # sister guides that have a page for every state and D.C. (owner direction, November 28, 2026: guides link to each
-          # other by how visitors identify). Find Bingo's Ohio page also lists senior centers; Abuse of Office covers Ohio only.
+          # other by how visitors identify). Find Bingo's Ohio page also lists senior centers; Abuse of Office's rights pages cover Ohio only.
           f'<p class="meta">Native American, Alaska Native or Indigenous? <a href="https://ninas-map.com/states/{p}.html">Nina’s Map for {E(name)}</a> lists Native resources and community there. '
           # parents (owner direction, November 28, 2026): Yoga Mom Talk's state page, at its section for a child who learns or grows differently
           f'Raising a child with a disability? <a href="https://www.yogamomtalk.com/states/{gcode}.html#kids-differently">Yoga Mom Talk for {E(name)}</a> lists early intervention for babies and toddlers, and food, child care and health help for families. '
           +(f'Looking for a bingo game or a senior center? Try <a href="https://www.findbingo.org/{p}/">Find Bingo in {E(name)}</a>.' if code=='OH' else
             f'Looking for a bingo game? Try <a href="https://www.findbingo.org/{p}/">Find Bingo in {E(name)}</a>.')
+          # parents in family court (December 5, 2026): Abuse of Office's family court guide has a page for every state and D.C.
+          +f' In family court over custody, child support or divorce? <a href="https://abuseofoffice.org/family-court-guide/{p}.html">The family court guide for {E(name)}, from Abuse of Office</a>, walks through each step, from before filing to appeals.'
           +(' Arrested, jailed or dealing with a court in Ohio? <a href="https://abuseofoffice.org/rights.html">Your rights when arrested or jailed in Ohio, from Abuse of Office</a>.' if code=='OH' else '')
           +'</p>')
         everywhere=f'<section class="panel"><h2>Available in every state</h2><p>These national lines help wherever you live, including {E(name)}.</p><ul class="statelist">{nat}</ul>'+CARE+'</section>'
