@@ -149,12 +149,12 @@ def crisis_link(name,t,pre):
         href=f'{pre}local-help.html?'+(f'state={st[0]}&amp;' if st else '')+'category=crisis'
     return f' · <a class="crisis-link" href="{href}">Crisis and safety lines</a>'
 # Sister guides, every one, in the shared order (owner direction, November 28, 2026: guides link to each other by how
-# visitors identify). Abuse of Office covers Ohio only, so its link text says so on this national site.
+# visitors identify). Abuse of Office's rights pages cover Ohio; its family court guide covers every state (December 5, 2026).
 RELATED=('<!--related--><p class="related">More free guides: '
          '<a href="https://guide.vethomeguard.org/">Veteran Resource Guide</a> (veterans and their families) · '
          '<a href="https://www.yogamomtalk.com/">Yoga Mom Talk</a> (moms, parents and families) · '
          '<a href="https://ninas-map.com/">Nina\'s Map</a> (Native and Indigenous people) · '
-         '<a href="https://abuseofoffice.org/">Abuse of Office (Ohio)</a> (rights with police, jails and courts) · '
+         '<a href="https://abuseofoffice.org/">Abuse of Office</a> (rights with police, jails and courts in Ohio, and a family court guide for every state) · '
          '<a href="https://the-reefer.com/">The Reefer</a> (cannabis laws and help in every state) · '
          '<a href="https://earthrules.org/">Earth Rules</a> (everyday adult know-how) · '
          '<a href="https://www.findbingo.org/">Find Bingo</a> (bingo games and senior centers near you) · '
