@@ -267,7 +267,9 @@ def state_page(code,name,recs,national):
           # parents in family court (December 5, 2026): Abuse of Office's family court guide has a page for every state and D.C.
           +f' In family court over custody, child support or divorce? <a href="https://abuseofoffice.org/family-court-guide/{p}.html">The family court guide for {E(name)}, from Abuse of Office</a>, walks through each step, from before filing to appeals.'
           +(' Arrested, jailed or dealing with a court in Ohio? <a href="https://abuseofoffice.org/rights.html">Your rights when arrested or jailed in Ohio, from Abuse of Office</a>.' if code=='OH' else '')
-          +'</p>')
+          +'</p>'
+          # support groups (December 6, 2026): Earth Rules' support group finder has a page for every state and D.C.
+          f'<p class="meta" id="support-groups">Looking for people who understand? <a href="https://earthrules.org/help-groups/{p}.html">Support groups in {E(place)}: disability, caregiver, recovery and mental health groups</a>, from Earth Rules.</p>')
         everywhere=f'<section class="panel"><h2>Available in every state</h2><p>These national lines help wherever you live, including {E(name)}.</p><ul class="statelist">{nat}</ul>'+CARE+'</section>'
     lede=state_lede(code,name,place,wide,local)
     body=(f'<header>{NAV}<small>{E(name.upper())} · ALL AGES · ALL DISABILITIES</small><h1>Disability and mobility resources in {E(place)}</h1><p class="lede">{E(lede)}</p>'
