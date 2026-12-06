@@ -46,6 +46,11 @@ for(const f of files){
  if(!terr){assert(d.querySelector('a[href="../handout.html?state='+code+'"]'),code+' handout link');
   assert(d.querySelector('a[href="https://guide.vethomeguard.org/'+(code==='OH'?'?state=OH':code.toLowerCase()+'.html')+'"]'),code+' guide link');assert(d.querySelector('details.prep'),code+' before-you-call guide');}
  else assert(d.querySelector('a[href="https://dial.acl.gov/home"]'),code+' points to the DIAL database');
+ // support groups (December 6, 2026): one link to Earth Rules' finder page for the state; territories have none there
+ const sg=d.querySelectorAll('a[href^="https://earthrules.org/help-groups/"]');
+ if(terr)assert.equal(sg.length,0,code+' territory has no state support group link');
+ else{assert.equal(sg.length,1,code+' one support group link');assert.equal(sg[0].getAttribute('href'),'https://earthrules.org/help-groups/'+f,code+' support group page for this state');
+  assert(/^Support groups in /.test(sg[0].textContent)&&sg[0].closest('main .panel'),code+' support group link text, in the help panel');}
  const luul=!!d.querySelector('.featured-org--also');if(code==='WA')waLuul=luul?1:0;else assert(!luul,code+' must not carry Light Upon Light');
  // highlighted local nonprofits: confirmed entries only, then the one-line ask at the foot of main, never in a box at the top
  const np=JSON.parse(fs.readFileSync('data/featured-nonprofits.json','utf8')).entries.filter(r=>r.state===code&&r.status==='confirmed'&&r.ein&&r.irs_checked&&r.confirmed);
