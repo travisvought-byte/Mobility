@@ -84111,9 +84111,16 @@
    "state": "IA",
    "scope": "counties",
    "counties": [
-    "Polk",
+    "Boone",
+    "Dallas",
+    "Jasper",
+    "Madison",
     "Mahaska",
-    "Wapello"
+    "Marion",
+    "Polk",
+    "Story",
+    "Wapello",
+    "Warren"
    ],
    "category": "transportation",
    "description": "Public transit provider in Urbandale listed in the Federal Transit Administration’s National Transit Database.",
@@ -84126,7 +84133,8 @@
    "url": "http://www.ridehirta.com",
    "sources": [
     "https://data.transportation.gov/d/ccvf-fykn",
-    "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_National_Transit_Map_Stops/FeatureServer/0"
+    "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_National_Transit_Map_Stops/FeatureServer/0",
+    "https://iowadot.gov/modes-travel/transit/public-transportation-services"
    ],
    "reviewed_on": "2026-12-01",
    "record_status": "directory_listed",
@@ -86381,19 +86389,24 @@
    "state": "KY",
    "scope": "counties",
    "counties": [
-    "Fulton"
+    "Carlisle",
+    "Fulton",
+    "Graves",
+    "Hickman",
+    "Marshall"
    ],
    "category": "transportation",
    "description": "Public transit provider in Fulton listed in the Federal Transit Administration’s National Transit Database.",
    "next_step": "Call and ask whether it runs door-to-door or ADA paratransit rides in your area, who qualifies and how to apply.",
    "constraints": [],
-   "phone": null,
+   "phone": "270-472-0662",
    "phone_note": null,
    "email": null,
    "web": null,
    "url": "https://www.fultontransit.com",
    "sources": [
-    "https://data.transportation.gov/d/ccvf-fykn"
+    "https://data.transportation.gov/d/ccvf-fykn",
+    "https://transportation.ky.gov/TransportationDelivery/Pages/Public-Transportation-Providers.aspx"
    ],
    "reviewed_on": "2026-12-01",
    "record_status": "directory_listed",
@@ -86699,19 +86712,21 @@
    "state": "KY",
    "scope": "counties",
    "counties": [
-    "Clay"
+    "Clay",
+    "Lee"
    ],
    "category": "transportation",
    "description": "Public transit provider in Manchester listed in the Federal Transit Administration’s National Transit Database.",
    "next_step": "Call and ask whether it runs door-to-door or ADA paratransit rides in your area, who qualifies and how to apply.",
    "constraints": [],
-   "phone": null,
+   "phone": "(606) 598-8000",
    "phone_note": null,
    "email": null,
    "web": null,
    "url": "http://danielboonecaa.org/programs/transportation",
    "sources": [
-    "https://data.transportation.gov/d/ccvf-fykn"
+    "https://data.transportation.gov/d/ccvf-fykn",
+    "https://transportation.ky.gov/TransportationDelivery/Pages/Public-Transportation-Providers.aspx"
    ],
    "reviewed_on": "2026-12-01",
    "record_status": "directory_listed",
@@ -87128,19 +87143,21 @@
    "state": "KY",
    "scope": "counties",
    "counties": [
-    "Breathitt"
+    "Breathitt",
+    "Lee"
    ],
    "category": "transportation",
    "description": "Public transit provider in Jackson listed in the Federal Transit Administration’s National Transit Database.",
    "next_step": "Call and ask whether it runs door-to-door or ADA paratransit rides in your area, who qualifies and how to apply.",
    "constraints": [],
-   "phone": null,
+   "phone": "606-666-7204",
    "phone_note": null,
    "email": null,
    "web": null,
    "url": "https://www.mkcap.org",
    "sources": [
-    "https://data.transportation.gov/d/ccvf-fykn"
+    "https://data.transportation.gov/d/ccvf-fykn",
+    "https://transportation.ky.gov/TransportationDelivery/Pages/Public-Transportation-Providers.aspx"
    ],
    "reviewed_on": "2026-12-01",
    "record_status": "directory_listed",
@@ -89582,6 +89599,12 @@
    "state": "IA",
    "scope": "counties",
    "counties": [
+    "Adair",
+    "Adams",
+    "Clarke",
+    "Decatur",
+    "Ringgold",
+    "Taylor",
     "Union"
    ],
    "category": "transportation",
@@ -89594,7 +89617,8 @@
    "web": null,
    "url": "http://www.southerniowatrolley.org",
    "sources": [
-    "https://data.transportation.gov/d/ccvf-fykn"
+    "https://data.transportation.gov/d/ccvf-fykn",
+    "https://iowadot.gov/modes-travel/transit/public-transportation-services"
    ],
    "reviewed_on": "2026-12-01",
    "record_status": "directory_listed",
@@ -90334,19 +90358,40 @@
    "state": "MO",
    "scope": "counties",
    "counties": [
-    "Madison"
+    "Bollinger",
+    "Butler",
+    "Carter",
+    "Crawford",
+    "Dent",
+    "Howell",
+    "Iron",
+    "Madison",
+    "New Madrid",
+    "Oregon",
+    "Pemiscot",
+    "Perry",
+    "Phelps",
+    "Reynolds",
+    "Shannon",
+    "St. Francois",
+    "Ste. Genevieve",
+    "Stoddard",
+    "Texas",
+    "Washington",
+    "Wayne"
    ],
    "category": "transportation",
    "description": "Public transit provider in Fredericktown listed in the Federal Transit Administration’s National Transit Database.",
    "next_step": "Call and ask whether it runs door-to-door or ADA paratransit rides in your area, who qualifies and how to apply.",
    "constraints": [],
-   "phone": null,
+   "phone": "1-800-273-0646",
    "phone_note": null,
    "email": null,
    "web": null,
    "url": "http://www.ridesmts.org/",
    "sources": [
-    "https://data.transportation.gov/d/ccvf-fykn"
+    "https://data.transportation.gov/d/ccvf-fykn",
+    "https://publicdefender.mo.gov/wp-content/uploads/2025/04/How-To-Access-Transportation.pdf"
    ],
    "reviewed_on": "2026-12-01",
    "record_status": "directory_listed",
@@ -90360,19 +90405,23 @@
    "state": "KY",
    "scope": "counties",
    "counties": [
-    "Floyd"
+    "Floyd",
+    "Johnson",
+    "Magoffin",
+    "Martin"
    ],
    "category": "transportation",
    "description": "Public transit provider in Prestonsburg listed in the Federal Transit Administration’s National Transit Database.",
    "next_step": "Call and ask whether it runs door-to-door or ADA paratransit rides in your area, who qualifies and how to apply.",
    "constraints": [],
-   "phone": null,
+   "phone": "800-444-7433",
    "phone_note": null,
    "email": null,
    "web": null,
    "url": "http://svtransport.org/",
    "sources": [
-    "https://data.transportation.gov/d/ccvf-fykn"
+    "https://data.transportation.gov/d/ccvf-fykn",
+    "https://transportation.ky.gov/TransportationDelivery/Pages/Public-Transportation-Providers.aspx"
    ],
    "reviewed_on": "2026-12-01",
    "record_status": "directory_listed",
@@ -92990,19 +93039,22 @@
    "state": "KY",
    "scope": "counties",
    "counties": [
-    "Calloway"
+    "Calloway",
+    "Graves",
+    "Marshall"
    ],
    "category": "transportation",
    "description": "Public transit provider in Murray listed in the Federal Transit Administration’s National Transit Database.",
    "next_step": "Call and ask whether it runs door-to-door or ADA paratransit rides in your area, who qualifies and how to apply.",
    "constraints": [],
-   "phone": null,
+   "phone": "270-753-9725",
    "phone_note": null,
    "email": null,
    "web": null,
    "url": "http://www.murraytransit.com/",
    "sources": [
-    "https://data.transportation.gov/d/ccvf-fykn"
+    "https://data.transportation.gov/d/ccvf-fykn",
+    "https://transportation.ky.gov/TransportationDelivery/Pages/Public-Transportation-Providers.aspx"
    ],
    "reviewed_on": "2026-12-01",
    "record_status": "directory_listed",
@@ -94290,19 +94342,22 @@
    "state": "KY",
    "scope": "counties",
    "counties": [
+    "Ballard",
+    "Graves",
     "McCracken"
    ],
    "category": "transportation",
    "description": "Public transit provider in Paducah listed in the Federal Transit Administration’s National Transit Database.",
    "next_step": "Call and ask whether it runs door-to-door or ADA paratransit rides in your area, who qualifies and how to apply.",
    "constraints": [],
-   "phone": null,
+   "phone": "270-444-8700",
    "phone_note": null,
    "email": null,
    "web": null,
    "url": "http://www.paducahtransit.com/",
    "sources": [
-    "https://data.transportation.gov/d/ccvf-fykn"
+    "https://data.transportation.gov/d/ccvf-fykn",
+    "https://transportation.ky.gov/TransportationDelivery/Pages/Public-Transportation-Providers.aspx"
    ],
    "reviewed_on": "2026-12-01",
    "record_status": "directory_listed",
@@ -97903,6 +97958,10 @@
    "state": "IA",
    "scope": "counties",
    "counties": [
+    "Allamakee",
+    "Clayton",
+    "Fayette",
+    "Howard",
     "Winneshiek"
    ],
    "category": "transportation",
@@ -97915,7 +97974,8 @@
    "web": null,
    "url": "http://www.neicac.org",
    "sources": [
-    "https://data.transportation.gov/d/ccvf-fykn"
+    "https://data.transportation.gov/d/ccvf-fykn",
+    "https://iowadot.gov/modes-travel/transit/public-transportation-services"
    ],
    "reviewed_on": "2026-12-01",
    "record_status": "directory_listed",
@@ -98131,19 +98191,24 @@
    "state": "KY",
    "scope": "counties",
    "counties": [
-    "Christian"
+    "Caldwell",
+    "Christian",
+    "Crittenden",
+    "Livingston",
+    "Lyon"
    ],
    "category": "transportation",
    "description": "Public transit provider in Hopkinsville listed in the Federal Transit Administration’s National Transit Database.",
    "next_step": "Call and ask whether it runs door-to-door or ADA paratransit rides in your area, who qualifies and how to apply.",
    "constraints": [],
-   "phone": null,
+   "phone": "270-821-3232",
    "phone_note": null,
    "email": null,
    "web": null,
    "url": "http://www.pacs-ky.org/",
    "sources": [
-    "https://data.transportation.gov/d/ccvf-fykn"
+    "https://data.transportation.gov/d/ccvf-fykn",
+    "https://transportation.ky.gov/TransportationDelivery/Pages/Public-Transportation-Providers.aspx"
    ],
    "reviewed_on": "2026-12-01",
    "record_status": "directory_listed",
@@ -101013,7 +101078,14 @@
    "state": "IA",
    "scope": "counties",
    "counties": [
-    "Cass"
+    "Cass",
+    "Fremont",
+    "Harrison",
+    "Mills",
+    "Montgomery",
+    "Page",
+    "Pottawattamie",
+    "Shelby"
    ],
    "category": "transportation",
    "description": "Public transit provider in Atlantic listed in the Federal Transit Administration’s National Transit Database.",
@@ -101025,7 +101097,8 @@
    "web": null,
    "url": "http://www.swipco.org",
    "sources": [
-    "https://data.transportation.gov/d/ccvf-fykn"
+    "https://data.transportation.gov/d/ccvf-fykn",
+    "https://iowadot.gov/modes-travel/transit/public-transportation-services"
    ],
    "reviewed_on": "2026-12-01",
    "record_status": "directory_listed",
@@ -101122,6 +101195,9 @@
    "state": "IA",
    "scope": "counties",
    "counties": [
+    "Cedar",
+    "Clinton",
+    "Muscatine",
     "Scott"
    ],
    "category": "transportation",
@@ -101134,7 +101210,8 @@
    "web": null,
    "url": "http://www.riverbendtransit.org/",
    "sources": [
-    "https://data.transportation.gov/d/ccvf-fykn"
+    "https://data.transportation.gov/d/ccvf-fykn",
+    "https://iowadot.gov/modes-travel/transit/public-transportation-services"
    ],
    "reviewed_on": "2026-12-01",
    "record_status": "directory_listed",
@@ -101818,19 +101895,23 @@
    "state": "KY",
    "scope": "counties",
    "counties": [
+    "Knott",
+    "Leslie",
+    "Letcher",
     "Perry"
    ],
    "category": "transportation",
    "description": "Public transit provider in Hazard listed in the Federal Transit Administration’s National Transit Database.",
    "next_step": "Call and ask whether it runs door-to-door or ADA paratransit rides in your area, who qualifies and how to apply.",
    "constraints": [],
-   "phone": null,
+   "phone": "866-813-0072",
    "phone_note": null,
    "email": null,
    "web": null,
    "url": "http://www.lklp.org/",
    "sources": [
-    "https://data.transportation.gov/d/ccvf-fykn"
+    "https://data.transportation.gov/d/ccvf-fykn",
+    "https://transportation.ky.gov/TransportationDelivery/Pages/Public-Transportation-Providers.aspx"
    ],
    "reviewed_on": "2026-12-01",
    "record_status": "directory_listed",
@@ -103617,24 +103698,28 @@
    "state": "KY",
    "scope": "counties",
    "counties": [
-    "Franklin",
+    "Anderson",
     "Boyle",
+    "Casey",
     "Fayette",
+    "Franklin",
     "Jessamine",
+    "Lincoln",
     "Scott"
    ],
    "category": "transportation",
    "description": "Public transit provider in Frankfort listed in the Federal Transit Administration’s National Transit Database.",
    "next_step": "Call and ask whether it runs door-to-door or ADA paratransit rides in your area, who qualifies and how to apply.",
    "constraints": [],
-   "phone": null,
+   "phone": "800-456-6588",
    "phone_note": null,
    "email": null,
    "web": null,
    "url": "http://www.bluegrasscommunityaction.org/bgcap_bus.html",
    "sources": [
     "https://data.transportation.gov/d/ccvf-fykn",
-    "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_National_Transit_Map_Stops/FeatureServer/0"
+    "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_National_Transit_Map_Stops/FeatureServer/0",
+    "https://transportation.ky.gov/TransportationDelivery/Pages/Public-Transportation-Providers.aspx"
    ],
    "reviewed_on": "2026-12-01",
    "record_status": "directory_listed",
@@ -103916,19 +104001,23 @@
    "state": "KY",
    "scope": "counties",
    "counties": [
+    "Breckinridge",
+    "Grayson",
+    "Larue",
     "Marion"
    ],
    "category": "transportation",
    "description": "Public transit provider in Lebanon listed in the Federal Transit Administration’s National Transit Database.",
    "next_step": "Call and ask whether it runs door-to-door or ADA paratransit rides in your area, who qualifies and how to apply.",
    "constraints": [],
-   "phone": null,
+   "phone": "1-800-242-8225",
    "phone_note": null,
    "email": null,
    "web": null,
    "url": "http://www.ckcac.org/",
    "sources": [
-    "https://data.transportation.gov/d/ccvf-fykn"
+    "https://data.transportation.gov/d/ccvf-fykn",
+    "https://transportation.ky.gov/TransportationDelivery/Pages/Public-Transportation-Providers.aspx"
    ],
    "reviewed_on": "2026-12-01",
    "record_status": "directory_listed",
@@ -105027,19 +105116,105 @@
    "state": "MO",
    "scope": "counties",
    "counties": [
-    "Boone"
+    "Andrew",
+    "Atchison",
+    "Audrain",
+    "Barry",
+    "Barton",
+    "Bates",
+    "Benton",
+    "Boone",
+    "Buchanan",
+    "Caldwell",
+    "Callaway",
+    "Camden",
+    "Carroll",
+    "Cass",
+    "Cedar",
+    "Chariton",
+    "Christian",
+    "Clark",
+    "Clay",
+    "Clinton",
+    "Cole",
+    "Cooper",
+    "Dade",
+    "Dallas",
+    "Daviess",
+    "DeKalb",
+    "Douglas",
+    "Franklin",
+    "Gasconade",
+    "Gentry",
+    "Greene",
+    "Grundy",
+    "Harrison",
+    "Henry",
+    "Hickory",
+    "Holt",
+    "Howard",
+    "Jackson",
+    "Jasper",
+    "Jefferson",
+    "Johnson",
+    "Knox",
+    "Laclede",
+    "Lafayette",
+    "Lawrence",
+    "Lewis",
+    "Lincoln",
+    "Linn",
+    "Livingston",
+    "Macon",
+    "Maries",
+    "Marion",
+    "McDonald",
+    "Mercer",
+    "Miller",
+    "Moniteau",
+    "Monroe",
+    "Montgomery",
+    "Morgan",
+    "Newton",
+    "Nodaway",
+    "Osage",
+    "Ozark",
+    "Pettis",
+    "Pike",
+    "Platte",
+    "Polk",
+    "Pulaski",
+    "Putnam",
+    "Ralls",
+    "Randolph",
+    "Saline",
+    "Schuyler",
+    "Scotland",
+    "Shelby",
+    "St. Charles",
+    "St. Clair",
+    "St. Louis",
+    "Stone",
+    "Sullivan",
+    "Taney",
+    "Vernon",
+    "Warren",
+    "Webster",
+    "Worth",
+    "Wright"
    ],
    "category": "transportation",
    "description": "Public transit provider in Columbia listed in the Federal Transit Administration’s National Transit Database.",
    "next_step": "Call and ask whether it runs door-to-door or ADA paratransit rides in your area, who qualifies and how to apply.",
    "constraints": [],
-   "phone": null,
+   "phone": "(888) 875-6287",
    "phone_note": null,
    "email": null,
    "web": null,
    "url": "http://www.oatstransit.org/",
    "sources": [
-    "https://data.transportation.gov/d/ccvf-fykn"
+    "https://data.transportation.gov/d/ccvf-fykn",
+    "https://www.oatstransit.org/schedules"
    ],
    "reviewed_on": "2026-12-01",
    "record_status": "directory_listed",
@@ -105479,19 +105654,24 @@
    "state": "KY",
    "scope": "counties",
    "counties": [
-    "Carter"
+    "Boyd",
+    "Carter",
+    "Elliott",
+    "Greenup",
+    "Lawrence"
    ],
    "category": "transportation",
    "description": "Public transit provider in Olive Hill listed in the Federal Transit Administration’s National Transit Database.",
    "next_step": "Call and ask whether it runs door-to-door or ADA paratransit rides in your area, who qualifies and how to apply.",
    "constraints": [],
-   "phone": null,
+   "phone": "800-817-4443",
    "phone_note": null,
    "email": null,
    "web": null,
    "url": "http://www.nkcaa.net/index.php/programs/",
    "sources": [
-    "https://data.transportation.gov/d/ccvf-fykn"
+    "https://data.transportation.gov/d/ccvf-fykn",
+    "https://transportation.ky.gov/TransportationDelivery/Pages/Public-Transportation-Providers.aspx"
    ],
    "reviewed_on": "2026-12-01",
    "record_status": "directory_listed",
@@ -105978,19 +106158,23 @@
    "state": "KY",
    "scope": "counties",
    "counties": [
-    "Fleming"
+    "Bracken",
+    "Fleming",
+    "Lewis",
+    "Mason"
    ],
    "category": "transportation",
    "description": "Public transit provider in Flemingsburg listed in the Federal Transit Administration’s National Transit Database.",
    "next_step": "Call and ask whether it runs door-to-door or ADA paratransit rides in your area, who qualifies and how to apply.",
    "constraints": [],
-   "phone": null,
+   "phone": "800-803-1310",
    "phone_note": null,
    "email": null,
    "web": null,
    "url": "http://www.lvcap.com/",
    "sources": [
-    "https://data.transportation.gov/d/ccvf-fykn"
+    "https://data.transportation.gov/d/ccvf-fykn",
+    "https://transportation.ky.gov/TransportationDelivery/Pages/Public-Transportation-Providers.aspx"
    ],
    "reviewed_on": "2026-12-01",
    "record_status": "directory_listed",
@@ -106516,6 +106700,3593 @@
    "reviewed_on": "2026-12-01",
    "record_status": "directory_listed",
    "origin": "pipeline/batches/2026-12-01-open-data/candidates.csv"
+  },
+  {
+   "id": "in-local-transit-adams-county-council-on-aging",
+   "family": "local-transit",
+   "name": "Adams County Council on Aging",
+   "org": "Adams County Council on Aging",
+   "state": "IN",
+   "scope": "counties",
+   "counties": [
+    "Adams"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Adams, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://adamscountycouncilonaging.org/adams-county-transit/",
+   "sources": [
+    "https://www.in.gov/indot/multimodal/transit/indiana-public-transit-systems/"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "in-local-transit-access-brown-county-public-transportatio",
+   "family": "local-transit",
+   "name": "Access Brown County Public Transportation",
+   "org": "Access Brown County Public Transportation",
+   "state": "IN",
+   "scope": "counties",
+   "counties": [
+    "Brown"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Brown, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://browncountyymca.org/access-brown-county/",
+   "sources": [
+    "https://www.in.gov/indot/multimodal/transit/indiana-public-transit-systems/"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "in-local-transit-the-cass-county-council-on-aging-inc",
+   "family": "local-transit",
+   "name": "The Cass County Council on Aging, Inc.",
+   "org": "The Cass County Council on Aging, Inc.",
+   "state": "IN",
+   "scope": "counties",
+   "counties": [
+    "Cass"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Cass, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://casstransit.com/",
+   "sources": [
+    "https://www.in.gov/indot/multimodal/transit/indiana-public-transit-systems/"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "in-local-transit-paul-phillippe-resource-center",
+   "family": "local-transit",
+   "name": "Paul Phillippe Resource Center",
+   "org": "Paul Phillippe Resource Center",
+   "state": "IN",
+   "scope": "counties",
+   "counties": [
+    "Clinton"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Clinton, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.paulphillipperesourcecenter.org/transportation",
+   "sources": [
+    "https://www.in.gov/indot/multimodal/transit/indiana-public-transit-systems/"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "in-local-transit-dekalb-area-rural-transit-dart",
+   "family": "local-transit",
+   "name": "DeKalb Area Rural Transit (DART)",
+   "org": "DeKalb Area Rural Transit (DART)",
+   "state": "IN",
+   "scope": "counties",
+   "counties": [
+    "DeKalb"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving DeKalb, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.dccoa.net",
+   "sources": [
+    "https://www.in.gov/indot/multimodal/transit/indiana-public-transit-systems/"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "in-local-transit-franklin-county-public-transportation",
+   "family": "local-transit",
+   "name": "Franklin County Public Transportation",
+   "org": "Franklin County Public Transportation",
+   "state": "IN",
+   "scope": "counties",
+   "counties": [
+    "Franklin"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Franklin, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.franklincountytransit.com",
+   "sources": [
+    "https://www.in.gov/indot/multimodal/transit/indiana-public-transit-systems/"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "in-local-transit-fulton-county-transportation",
+   "family": "local-transit",
+   "name": "Fulton County Transportation",
+   "org": "Fulton County Transportation",
+   "state": "IN",
+   "scope": "counties",
+   "counties": [
+    "Fulton"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Fulton, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.fultoncountycoa.com/transpo",
+   "sources": [
+    "https://www.in.gov/indot/multimodal/transit/indiana-public-transit-systems/"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "in-local-transit-hamilton-county-express",
+   "family": "local-transit",
+   "name": "Hamilton County Express",
+   "org": "Hamilton County Express",
+   "state": "IN",
+   "scope": "counties",
+   "counties": [
+    "Hamilton"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Hamilton, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.janus-inc.org",
+   "sources": [
+    "https://www.in.gov/indot/multimodal/transit/indiana-public-transit-systems/"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "in-local-transit-southern-indiana-transit-system-sits",
+   "family": "local-transit",
+   "name": "Southern Indiana Transit System (SITS)",
+   "org": "Southern Indiana Transit System (SITS)",
+   "state": "IN",
+   "scope": "counties",
+   "counties": [
+    "Harrison"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Harrison, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.brsinc.org",
+   "sources": [
+    "https://www.in.gov/indot/multimodal/transit/indiana-public-transit-systems/"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "in-local-transit-huntington-area-transportation-hat",
+   "family": "local-transit",
+   "name": "Huntington Area Transportation (HAT)",
+   "org": "Huntington Area Transportation (HAT)",
+   "state": "IN",
+   "scope": "counties",
+   "counties": [
+    "Huntington"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Huntington, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://huntingtoncountycoa.org/hat/",
+   "sources": [
+    "https://www.in.gov/indot/multimodal/transit/indiana-public-transit-systems/"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "in-local-transit-jasper-county-community-services",
+   "family": "local-transit",
+   "name": "Jasper County Community Services",
+   "org": "Jasper County Community Services",
+   "state": "IN",
+   "scope": "counties",
+   "counties": [
+    "Jasper"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Jasper, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://jaspercountycommunityservices.com/public-transportation",
+   "sources": [
+    "https://www.in.gov/indot/multimodal/transit/indiana-public-transit-systems/"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "in-local-transit-the-new-interurban",
+   "family": "local-transit",
+   "name": "The New InterUrban",
+   "org": "The New InterUrban",
+   "state": "IN",
+   "scope": "counties",
+   "counties": [
+    "Jay"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Jay, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.lifestreaminc.org",
+   "sources": [
+    "https://www.in.gov/indot/multimodal/transit/indiana-public-transit-systems/"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "in-local-transit-access-johnson-county-shelbygo-access-br",
+   "family": "local-transit",
+   "name": "Access Johnson County, ShelbyGo & Access Brown Co.",
+   "org": "Access Johnson County, ShelbyGo & Access Brown Co.",
+   "state": "IN",
+   "scope": "counties",
+   "counties": [
+    "Johnson"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Johnson, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.accessjohnsoncounty.org",
+   "sources": [
+    "https://www.in.gov/indot/multimodal/transit/indiana-public-transit-systems/"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "in-local-transit-ymca-vango",
+   "family": "local-transit",
+   "name": "YMCA VanGo",
+   "org": "YMCA VanGo",
+   "state": "IN",
+   "scope": "counties",
+   "counties": [
+    "Knox"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Knox, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.vincennesymca.org/transportation/vango",
+   "sources": [
+    "https://www.in.gov/indot/multimodal/transit/indiana-public-transit-systems/"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "in-local-transit-lagrange-county-area-transportation-lcat",
+   "family": "local-transit",
+   "name": "LaGrange County Area Transportation (LCAT)",
+   "org": "LaGrange County Area Transportation (LCAT)",
+   "state": "IN",
+   "scope": "counties",
+   "counties": [
+    "LaGrange"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving LaGrange, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.lagrangecoa.org",
+   "sources": [
+    "https://www.in.gov/indot/multimodal/transit/indiana-public-transit-systems/"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "in-local-transit-transportation-for-rural-areas-of-madiso",
+   "family": "local-transit",
+   "name": "Transportation for Rural Areas of Madison County (TRAM)",
+   "org": "Transportation for Rural Areas of Madison County (TRAM)",
+   "state": "IN",
+   "scope": "counties",
+   "counties": [
+    "Madison"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Madison, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.ridethetram.com",
+   "sources": [
+    "https://www.in.gov/indot/multimodal/transit/indiana-public-transit-systems/"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "in-local-transit-marshall-county-council-on-aging",
+   "family": "local-transit",
+   "name": "Marshall County Council on Aging",
+   "org": "Marshall County Council on Aging",
+   "state": "IN",
+   "scope": "counties",
+   "counties": [
+    "Marshall"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Marshall, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.marshallcountycouncilonaging.org/services.html",
+   "sources": [
+    "https://www.in.gov/indot/multimodal/transit/indiana-public-transit-systems/"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "in-local-transit-ymca-transit",
+   "family": "local-transit",
+   "name": "YMCA Transit",
+   "org": "YMCA Transit",
+   "state": "IN",
+   "scope": "counties",
+   "counties": [
+    "Miami"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Miami, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.mcymca.org",
+   "sources": [
+    "https://www.in.gov/indot/multimodal/transit/indiana-public-transit-systems/"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "in-local-transit-crawfordsville-area-transit",
+   "family": "local-transit",
+   "name": "Crawfordsville Area Transit",
+   "org": "Crawfordsville Area Transit",
+   "state": "IN",
+   "scope": "counties",
+   "counties": [
+    "Montgomery"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Montgomery, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.crawfordsville.in.gov/331/Sunshine-Vans",
+   "sources": [
+    "https://www.in.gov/indot/multimodal/transit/indiana-public-transit-systems/"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "in-local-transit-morgan-county-connect",
+   "family": "local-transit",
+   "name": "Morgan County Connect",
+   "org": "Morgan County Connect",
+   "state": "IN",
+   "scope": "counties",
+   "counties": [
+    "Morgan"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Morgan, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.sycamoreservices.com/transportation",
+   "sources": [
+    "https://www.in.gov/indot/multimodal/transit/indiana-public-transit-systems/"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "in-local-transit-newton-county-public-transit",
+   "family": "local-transit",
+   "name": "Newton County Public Transit",
+   "org": "Newton County Public Transit",
+   "state": "IN",
+   "scope": "counties",
+   "counties": [
+    "Newton"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Newton, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.newtoncountycommunityservices.org/transportation/",
+   "sources": [
+    "https://www.in.gov/indot/multimodal/transit/indiana-public-transit-systems/"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "in-local-transit-noble-transit",
+   "family": "local-transit",
+   "name": "Noble Transit",
+   "org": "Noble Transit",
+   "state": "IN",
+   "scope": "counties",
+   "counties": [
+    "Noble"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Noble, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.noblecountycoa.org/noble-transit",
+   "sources": [
+    "https://www.in.gov/indot/multimodal/transit/indiana-public-transit-systems/"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "in-local-transit-orange-county-transit",
+   "family": "local-transit",
+   "name": "Orange County Transit",
+   "org": "Orange County Transit",
+   "state": "IN",
+   "scope": "counties",
+   "counties": [
+    "Orange"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Orange, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.firstchancecenter.com",
+   "sources": [
+    "https://www.in.gov/indot/multimodal/transit/indiana-public-transit-systems/"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "in-local-transit-pulaski-county-human-services-public-tra",
+   "family": "local-transit",
+   "name": "Pulaski County Human Services Public Transportation",
+   "org": "Pulaski County Human Services Public Transportation",
+   "state": "IN",
+   "scope": "counties",
+   "counties": [
+    "Pulaski"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Pulaski, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://pulaskionline.org/department/pulaski-county-human-services-inc/#",
+   "sources": [
+    "https://www.in.gov/indot/multimodal/transit/indiana-public-transit-systems/"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "in-local-transit-shelbygo",
+   "family": "local-transit",
+   "name": "ShelbyGo",
+   "org": "ShelbyGo",
+   "state": "IN",
+   "scope": "counties",
+   "counties": [
+    "Shelby"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Shelby, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "http://shelbyseniorservices.org/shelby-go/",
+   "sources": [
+    "https://www.in.gov/indot/multimodal/transit/indiana-public-transit-systems/"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "in-local-transit-community-services-of-starke-county-tran",
+   "family": "local-transit",
+   "name": "Community Services of Starke County Transportation",
+   "org": "Community Services of Starke County Transportation",
+   "state": "IN",
+   "scope": "counties",
+   "counties": [
+    "Starke"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Starke, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.communityservicesofstarkecounty.org/transportation.html",
+   "sources": [
+    "https://www.in.gov/indot/multimodal/transit/indiana-public-transit-systems/"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "in-local-transit-star-transportation",
+   "family": "local-transit",
+   "name": "STAR Transportation",
+   "org": "STAR Transportation",
+   "state": "IN",
+   "scope": "counties",
+   "counties": [
+    "Steuben"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Steuben, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.steubencoa.org",
+   "sources": [
+    "https://www.in.gov/indot/multimodal/transit/indiana-public-transit-systems/"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "in-local-transit-tipton-county-public-transit",
+   "family": "local-transit",
+   "name": "Tipton County Public Transit",
+   "org": "Tipton County Public Transit",
+   "state": "IN",
+   "scope": "counties",
+   "counties": [
+    "Tipton"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Tipton, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.encorecenter.org/transportation",
+   "sources": [
+    "https://www.in.gov/indot/multimodal/transit/indiana-public-transit-systems/"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "in-local-transit-whitewater-valley-regional-transit",
+   "family": "local-transit",
+   "name": "Whitewater Valley Regional Transit",
+   "org": "Whitewater Valley Regional Transit",
+   "state": "IN",
+   "scope": "counties",
+   "counties": [
+    "Union"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Union, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://whitewatervalleyregionaltransit.com/",
+   "sources": [
+    "https://www.in.gov/indot/multimodal/transit/indiana-public-transit-systems/"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "in-local-transit-wabash-county-transportation",
+   "family": "local-transit",
+   "name": "Wabash County Transportation",
+   "org": "Wabash County Transportation",
+   "state": "IN",
+   "scope": "counties",
+   "counties": [
+    "Wabash"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Wabash, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.livingwellinwabashcounty.org",
+   "sources": [
+    "https://www.in.gov/indot/multimodal/transit/indiana-public-transit-systems/"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "in-local-transit-wells-on-wheels-wow",
+   "family": "local-transit",
+   "name": "Wells on Wheels (WOW)",
+   "org": "Wells on Wheels (WOW)",
+   "state": "IN",
+   "scope": "counties",
+   "counties": [
+    "Wells"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Wells, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://councilonaginginc.com/wow/",
+   "sources": [
+    "https://www.in.gov/indot/multimodal/transit/indiana-public-transit-systems/"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "in-local-transit-white-county-public-transit",
+   "family": "local-transit",
+   "name": "White County Public Transit",
+   "org": "White County Public Transit",
+   "state": "IN",
+   "scope": "counties",
+   "counties": [
+    "White"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving White, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.whitecountyseniorservices-publictransit.com",
+   "sources": [
+    "https://www.in.gov/indot/multimodal/transit/indiana-public-transit-systems/"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "in-local-transit-whitley-county-transit",
+   "family": "local-transit",
+   "name": "Whitley County Transit",
+   "org": "Whitley County Transit",
+   "state": "IN",
+   "scope": "counties",
+   "counties": [
+    "Whitley"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Whitley, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://whitleycountycouncilonaging.org/whitley-county-transit",
+   "sources": [
+    "https://www.in.gov/indot/multimodal/transit/indiana-public-transit-systems/"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ia-local-transit-region-2-transit",
+   "family": "local-transit",
+   "name": "Region 2 Transit",
+   "org": "North Iowa Area Council of Governments",
+   "state": "IA",
+   "scope": "counties",
+   "counties": [
+    "Cerro Gordo",
+    "Floyd",
+    "Franklin",
+    "Hancock",
+    "Kossuth",
+    "Mitchell",
+    "Winnebago",
+    "Worth"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving 8 counties, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://opmapps.iowadot.gov/Transit/Maps/Home/System/020",
+   "sources": [
+    "https://iowadot.gov/modes-travel/transit/public-transportation-services"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ia-local-transit-rides",
+   "family": "local-transit",
+   "name": "RIDES",
+   "org": "Regional Transit Authority",
+   "state": "IA",
+   "scope": "counties",
+   "counties": [
+    "Buena Vista",
+    "Clay",
+    "Dickinson",
+    "Emmet",
+    "Lyon",
+    "O'Brien",
+    "Osceola",
+    "Palo Alto",
+    "Sioux"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving 9 counties, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://opmapps.iowadot.gov/Transit/Maps/Home/System/030",
+   "sources": [
+    "https://iowadot.gov/modes-travel/transit/public-transportation-services"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ia-local-transit-siouxland-regional-transit-system",
+   "family": "local-transit",
+   "name": "Siouxland Regional Transit System",
+   "org": "Siouxland Regional Transit System",
+   "state": "IA",
+   "scope": "counties",
+   "counties": [
+    "Cherokee",
+    "Ida",
+    "Monona",
+    "Plymouth",
+    "Woodbury"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving 5 counties, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://opmapps.iowadot.gov/Transit/Maps/Home/System/040",
+   "sources": [
+    "https://iowadot.gov/modes-travel/transit/public-transportation-services"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ia-local-transit-midas-council-of-governments",
+   "family": "local-transit",
+   "name": "MIDAS Council of Governments",
+   "org": "MIDAS Council of Governments",
+   "state": "IA",
+   "scope": "counties",
+   "counties": [
+    "Calhoun",
+    "Hamilton",
+    "Humboldt",
+    "Pocahontas",
+    "Webster",
+    "Wright"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving 6 counties, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://opmapps.iowadot.gov/Transit/Maps/Home/System/050",
+   "sources": [
+    "https://iowadot.gov/modes-travel/transit/public-transportation-services"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ia-local-transit-peoplerides",
+   "family": "local-transit",
+   "name": "PeopleRides",
+   "org": "Region Six Planning Commission",
+   "state": "IA",
+   "scope": "counties",
+   "counties": [
+    "Hardin",
+    "Marshall",
+    "Poweshiek",
+    "Tama"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Hardin, Marshall, Poweshiek, Tama, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://opmapps.iowadot.gov/Transit/Maps/Home/System/060",
+   "sources": [
+    "https://iowadot.gov/modes-travel/transit/public-transportation-services"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ia-local-transit-onboard-public-transit",
+   "family": "local-transit",
+   "name": "OnBoard Public Transit",
+   "org": "Iowa Northland Regional Council of Governments",
+   "state": "IA",
+   "scope": "counties",
+   "counties": [
+    "Black Hawk",
+    "Bremer",
+    "Buchanan",
+    "Butler",
+    "Chickasaw",
+    "Grundy"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving 6 counties, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://opmapps.iowadot.gov/Transit/Maps/Home/System/070",
+   "sources": [
+    "https://iowadot.gov/modes-travel/transit/public-transportation-services"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ia-local-transit-region-8-regional-transit-authority-rta",
+   "family": "local-transit",
+   "name": "Region 8 Regional Transit Authority (RTA)",
+   "org": "Region 8 Regional Transit Authority (RTA)",
+   "state": "IA",
+   "scope": "counties",
+   "counties": [
+    "Delaware",
+    "Dubuque",
+    "Jackson"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Delaware, Dubuque, Jackson, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://opmapps.iowadot.gov/Transit/Maps/Home/System/080",
+   "sources": [
+    "https://iowadot.gov/modes-travel/transit/public-transportation-services"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ia-local-transit-corridorrides",
+   "family": "local-transit",
+   "name": "CorridorRides",
+   "org": "CorridorRides",
+   "state": "IA",
+   "scope": "counties",
+   "counties": [
+    "Benton",
+    "Iowa",
+    "Johnson",
+    "Jones",
+    "Linn",
+    "Washington"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving 6 counties, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://opmapps.iowadot.gov/Transit/Maps/Home/System/100",
+   "sources": [
+    "https://iowadot.gov/modes-travel/transit/public-transportation-services"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ia-local-transit-western-iowa-transit-system",
+   "family": "local-transit",
+   "name": "Western Iowa Transit System",
+   "org": "Region XII Council of Governments",
+   "state": "IA",
+   "scope": "counties",
+   "counties": [
+    "Audubon",
+    "Carroll",
+    "Crawford",
+    "Greene",
+    "Guthrie",
+    "Sac"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving 6 counties, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://opmapps.iowadot.gov/Transit/Maps/Home/System/120",
+   "sources": [
+    "https://iowadot.gov/modes-travel/transit/public-transportation-services"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ia-local-transit-10-15-regional-transit-agency",
+   "family": "local-transit",
+   "name": "10-15 Regional Transit Agency",
+   "org": "10-15 Regional Transit Agency",
+   "state": "IA",
+   "scope": "counties",
+   "counties": [
+    "Appanoose",
+    "Davis",
+    "Jefferson",
+    "Keokuk",
+    "Lucas",
+    "Mahaska",
+    "Monroe",
+    "Van Buren",
+    "Wapello",
+    "Wayne"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving 10 counties, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://opmapps.iowadot.gov/Transit/Maps/Home/System/150",
+   "sources": [
+    "https://iowadot.gov/modes-travel/transit/public-transportation-services"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ia-local-transit-seibus",
+   "family": "local-transit",
+   "name": "SEIBUS",
+   "org": "South East Iowa Regional Planning Commission",
+   "state": "IA",
+   "scope": "counties",
+   "counties": [
+    "Des Moines",
+    "Henry",
+    "Lee",
+    "Louisa"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Des Moines, Henry, Lee, Louisa, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://opmapps.iowadot.gov/Transit/Maps/Home/System/160",
+   "sources": [
+    "https://iowadot.gov/modes-travel/transit/public-transportation-services"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ga-local-transit-banks-county-transit",
+   "family": "local-transit",
+   "name": "Banks County Transit",
+   "org": "Banks County Transit",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Banks"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Banks, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(706) 677-1835",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://banks.ga.us/dept-transportation.html",
+   "sources": [
+    "https://www.dot.ga.gov/InvestSmart/Transit/Documents/TTFP/SFY2026/FY2026%20TTFP%20Allocations%20by%20Counties.pdf",
+    "https://myfiles.dot.ga.gov/Intermodal/Transit/Profile%20Sheets/Banks%20County%20Transit.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ga-local-transit-bleckley-county-transit",
+   "family": "local-transit",
+   "name": "Bleckley County Transit",
+   "org": "Bleckley County Transit",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Bleckley"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Bleckley, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(478) 934-3835",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": null,
+   "sources": [
+    "https://www.dot.ga.gov/InvestSmart/Transit/Documents/TTFP/SFY2026/FY2026%20TTFP%20Allocations%20by%20Counties.pdf",
+    "https://myfiles.dot.ga.gov/Intermodal/Transit/Profile%20Sheets/Bleckley%20County%20Transit.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ga-local-transit-burke-county-transit",
+   "family": "local-transit",
+   "name": "Burke County Transit",
+   "org": "Burke County Transit",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Burke"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Burke, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(706) 554-1660",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.burkecounty-ga.gov/departments/burke-transit",
+   "sources": [
+    "https://www.dot.ga.gov/InvestSmart/Transit/Documents/TTFP/SFY2026/FY2026%20TTFP%20Allocations%20by%20Counties.pdf",
+    "https://myfiles.dot.ga.gov/Intermodal/Transit/Profile%20Sheets/Burke%20County%20Transit.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ga-local-transit-chattooga-county-transit",
+   "family": "local-transit",
+   "name": "Chattooga County Transit",
+   "org": "Chattooga County Transit",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Chattooga"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Chattooga, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(706) 857-0736",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.chattoogacounty.org/community/transit-system/",
+   "sources": [
+    "https://www.dot.ga.gov/InvestSmart/Transit/Documents/TTFP/SFY2026/FY2026%20TTFP%20Allocations%20by%20Counties.pdf",
+    "https://myfiles.dot.ga.gov/Intermodal/Transit/Profile%20Sheets/Chattooga%20County%20Transit%20System.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ga-local-transit-clay-county-transit",
+   "family": "local-transit",
+   "name": "Clay County Transit",
+   "org": "Clay County Transit",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Clay"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Clay, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(229) 732-2291",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.claycountyga.net/transit-system",
+   "sources": [
+    "https://www.dot.ga.gov/InvestSmart/Transit/Documents/TTFP/SFY2026/FY2026%20TTFP%20Allocations%20by%20Counties.pdf",
+    "https://myfiles.dot.ga.gov/Intermodal/Transit/Profile%20Sheets/Clay%20County%20Transit.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ga-local-transit-columbia-county-transit",
+   "family": "local-transit",
+   "name": "Columbia County Transit",
+   "org": "Columbia County Transit",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Columbia"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Columbia, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(706) 556-0807",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.columbiacountyga.gov/community/public-transit",
+   "sources": [
+    "https://www.dot.ga.gov/InvestSmart/Transit/Documents/TTFP/SFY2026/FY2026%20TTFP%20Allocations%20by%20Counties.pdf",
+    "https://myfiles.dot.ga.gov/Intermodal/Transit/Profile%20Sheets/Columbia%20County%20Public%20Transit.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ga-local-transit-crawford-county-transit",
+   "family": "local-transit",
+   "name": "Crawford County Transit",
+   "org": "Crawford County Transit",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Crawford"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Crawford, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(478) 836-3782",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.crawfordcountyga.org/transit-department/",
+   "sources": [
+    "https://www.dot.ga.gov/InvestSmart/Transit/Documents/TTFP/SFY2026/FY2026%20TTFP%20Allocations%20by%20Counties.pdf",
+    "https://myfiles.dot.ga.gov/Intermodal/Transit/Profile%20Sheets/Crawford%20County%20Transportation%20Authority.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ga-local-transit-dawson-county-transit",
+   "family": "local-transit",
+   "name": "Dawson County Transit",
+   "org": "Dawson County Transit",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Dawson"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Dawson, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(706) 344-3603",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.dawsoncounty.org/departments/dawson-transit/",
+   "sources": [
+    "https://www.dot.ga.gov/InvestSmart/Transit/Documents/TTFP/SFY2026/FY2026%20TTFP%20Allocations%20by%20Counties.pdf",
+    "https://myfiles.dot.ga.gov/Intermodal/Transit/Profile%20Sheets/Dawson%20County%20Transit.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ga-local-transit-dooly-county-transit",
+   "family": "local-transit",
+   "name": "Dooly County Transit",
+   "org": "Dooly County Transit",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Dooly"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Dooly, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(229) 268-7433",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.doolycountyga.com/public-transportation/",
+   "sources": [
+    "https://www.dot.ga.gov/InvestSmart/Transit/Documents/TTFP/SFY2026/FY2026%20TTFP%20Allocations%20by%20Counties.pdf",
+    "https://myfiles.dot.ga.gov/Intermodal/Transit/Profile%20Sheets/Dooly%20County%20Transit.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ga-local-transit-elbert-county-transit",
+   "family": "local-transit",
+   "name": "Elbert County Transit",
+   "org": "Elbert County Transit",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Elbert"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Elbert, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(706) 283-2034",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": null,
+   "sources": [
+    "https://www.dot.ga.gov/InvestSmart/Transit/Documents/TTFP/SFY2026/FY2026%20TTFP%20Allocations%20by%20Counties.pdf",
+    "https://myfiles.dot.ga.gov/Intermodal/Transit/Profile%20Sheets/Elbert%20Transit.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ga-local-transit-glascock-county-transit",
+   "family": "local-transit",
+   "name": "Glascock County Transit",
+   "org": "Glascock County Transit",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Glascock"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Glascock, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(706) 598-3313",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": null,
+   "sources": [
+    "https://www.dot.ga.gov/InvestSmart/Transit/Documents/TTFP/SFY2026/FY2026%20TTFP%20Allocations%20by%20Counties.pdf",
+    "https://myfiles.dot.ga.gov/Intermodal/Transit/Profile%20Sheets/Glascock%20County%20Transit.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ga-local-transit-greene-county-transit",
+   "family": "local-transit",
+   "name": "Greene County Transit",
+   "org": "Greene County Transit",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Greene"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Greene, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(706) 453-2321",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": null,
+   "sources": [
+    "https://www.dot.ga.gov/InvestSmart/Transit/Documents/TTFP/SFY2026/FY2026%20TTFP%20Allocations%20by%20Counties.pdf",
+    "https://myfiles.dot.ga.gov/Intermodal/Transit/Profile%20Sheets/Greene%20County%20Public%20Transit.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ga-local-transit-habersham-county-transit",
+   "family": "local-transit",
+   "name": "Habersham County Transit",
+   "org": "Habersham County Transit",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Habersham"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Habersham, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(706) 839-0167",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.habershamga.com/transit.cfm",
+   "sources": [
+    "https://www.dot.ga.gov/InvestSmart/Transit/Documents/TTFP/SFY2026/FY2026%20TTFP%20Allocations%20by%20Counties.pdf",
+    "https://myfiles.dot.ga.gov/Intermodal/Transit/Profile%20Sheets/Habersham%20County%20Transit.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ga-local-transit-haralson-county-transit",
+   "family": "local-transit",
+   "name": "Haralson County Transit",
+   "org": "Haralson County Transit",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Haralson"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Haralson, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(770) 646-2032",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": null,
+   "sources": [
+    "https://www.dot.ga.gov/InvestSmart/Transit/Documents/TTFP/SFY2026/FY2026%20TTFP%20Allocations%20by%20Counties.pdf",
+    "https://myfiles.dot.ga.gov/Intermodal/Transit/Profile%20Sheets/Haralson%20County%20Transit.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ga-local-transit-heard-county-transit",
+   "family": "local-transit",
+   "name": "Heard County Transit",
+   "org": "Heard County Transit",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Heard"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Heard, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(706) 675-1410",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.heardcountyga.com/transit.html",
+   "sources": [
+    "https://www.dot.ga.gov/InvestSmart/Transit/Documents/TTFP/SFY2026/FY2026%20TTFP%20Allocations%20by%20Counties.pdf",
+    "https://myfiles.dot.ga.gov/Intermodal/Transit/Profile%20Sheets/Heard%20County%20Transit.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ga-local-transit-jackson-county-transit",
+   "family": "local-transit",
+   "name": "Jackson County Transit",
+   "org": "Jackson County Transit",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Jackson"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Jackson, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(706) 367-5288",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.jacksoncountygov.com/363/Transit",
+   "sources": [
+    "https://www.dot.ga.gov/InvestSmart/Transit/Documents/TTFP/SFY2026/FY2026%20TTFP%20Allocations%20by%20Counties.pdf",
+    "https://myfiles.dot.ga.gov/Intermodal/Transit/Profile%20Sheets/Jackson%20County%20Transit.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ga-local-transit-jones-county-transit",
+   "family": "local-transit",
+   "name": "Jones County Transit",
+   "org": "Jones County Transit",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Jones"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Jones, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(478) 986-6432",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.jonescountyga.org/county-directory/transit/",
+   "sources": [
+    "https://www.dot.ga.gov/InvestSmart/Transit/Documents/TTFP/SFY2026/FY2026%20TTFP%20Allocations%20by%20Counties.pdf",
+    "https://myfiles.dot.ga.gov/Intermodal/Transit/Profile%20Sheets/Jones%20County%20Transit.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ga-local-transit-lincoln-county-transit",
+   "family": "local-transit",
+   "name": "Lincoln County Transit",
+   "org": "Lincoln County Transit",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Lincoln"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Lincoln, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(706) 359-3116",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.lincolncountyga.com/senior-and-transit-center",
+   "sources": [
+    "https://www.dot.ga.gov/InvestSmart/Transit/Documents/TTFP/SFY2026/FY2026%20TTFP%20Allocations%20by%20Counties.pdf",
+    "https://myfiles.dot.ga.gov/Intermodal/Transit/Profile%20Sheets/Lincoln%20County%20Transit.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ga-local-transit-lumpkin-county-transit",
+   "family": "local-transit",
+   "name": "Lumpkin County Transit",
+   "org": "Lumpkin County Transit",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Lumpkin"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Lumpkin, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(706) 864-6900",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.lumpkincounty.gov/292/Transit",
+   "sources": [
+    "https://www.dot.ga.gov/InvestSmart/Transit/Documents/TTFP/SFY2026/FY2026%20TTFP%20Allocations%20by%20Counties.pdf",
+    "https://myfiles.dot.ga.gov/Intermodal/Transit/Profile%20Sheets/Lumpkin%20County%20Transit.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ga-local-transit-macon-county-transit",
+   "family": "local-transit",
+   "name": "Macon County Transit",
+   "org": "Macon County Transit",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Macon"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Macon, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(478) 472-9613",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.maconcountyga.gov/transit.cfm",
+   "sources": [
+    "https://www.dot.ga.gov/InvestSmart/Transit/Documents/TTFP/SFY2026/FY2026%20TTFP%20Allocations%20by%20Counties.pdf",
+    "https://myfiles.dot.ga.gov/Intermodal/Transit/Profile%20Sheets/Macon%20County%20Transit.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ga-local-transit-mcduffie-county-transit",
+   "family": "local-transit",
+   "name": "McDuffie County Transit",
+   "org": "McDuffie County Transit",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "McDuffie"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving McDuffie, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(706) 595-6683",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": null,
+   "sources": [
+    "https://www.dot.ga.gov/InvestSmart/Transit/Documents/TTFP/SFY2026/FY2026%20TTFP%20Allocations%20by%20Counties.pdf",
+    "https://myfiles.dot.ga.gov/Intermodal/Transit/Profile%20Sheets/McDuffie%20County%20Rural%20Transportation%20System.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ga-local-transit-pulaski-county-transit",
+   "family": "local-transit",
+   "name": "Pulaski County Transit",
+   "org": "Pulaski County Transit",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Pulaski"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Pulaski, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(478) 783-1013",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": null,
+   "sources": [
+    "https://www.dot.ga.gov/InvestSmart/Transit/Documents/TTFP/SFY2026/FY2026%20TTFP%20Allocations%20by%20Counties.pdf",
+    "https://myfiles.dot.ga.gov/Intermodal/Transit/Profile%20Sheets/Pulaski%20County%20Transit.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ga-local-transit-putnam-county-transit",
+   "family": "local-transit",
+   "name": "Putnam County Transit",
+   "org": "Putnam County Transit",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Putnam"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Putnam, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(706) 485-6355",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.putnamcountyga.us",
+   "sources": [
+    "https://www.dot.ga.gov/InvestSmart/Transit/Documents/TTFP/SFY2026/FY2026%20TTFP%20Allocations%20by%20Counties.pdf",
+    "https://myfiles.dot.ga.gov/Intermodal/Transit/Profile%20Sheets/Putnam%20Transit.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ga-local-transit-rabun-county-transit",
+   "family": "local-transit",
+   "name": "Rabun County Transit",
+   "org": "Rabun County Transit",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Rabun"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Rabun, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(706) 782-3853",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": null,
+   "sources": [
+    "https://www.dot.ga.gov/InvestSmart/Transit/Documents/TTFP/SFY2026/FY2026%20TTFP%20Allocations%20by%20Counties.pdf",
+    "https://myfiles.dot.ga.gov/Intermodal/Transit/Profile%20Sheets/Rabun%20County%20Public%20Transportation.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ga-local-transit-taliaferro-county-transit",
+   "family": "local-transit",
+   "name": "Taliaferro County Transit",
+   "org": "Taliaferro County Transit",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Taliaferro"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Taliaferro, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(706) 456-2962",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.taliaferrocountyga.org/index.php?page=government",
+   "sources": [
+    "https://www.dot.ga.gov/InvestSmart/Transit/Documents/TTFP/SFY2026/FY2026%20TTFP%20Allocations%20by%20Counties.pdf",
+    "https://myfiles.dot.ga.gov/Intermodal/Transit/Profile%20Sheets/Taliaferro%20County%20Transit.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ga-local-transit-taylor-county-transit",
+   "family": "local-transit",
+   "name": "Taylor County Transit",
+   "org": "Taylor County Transit",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Taylor"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Taylor, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(478) 862-9526",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.taylorcountyga.com/",
+   "sources": [
+    "https://www.dot.ga.gov/InvestSmart/Transit/Documents/TTFP/SFY2026/FY2026%20TTFP%20Allocations%20by%20Counties.pdf",
+    "https://myfiles.dot.ga.gov/Intermodal/Transit/Profile%20Sheets/Taylor%20County%20Transit%20Authority.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ga-local-transit-twiggs-county-transit",
+   "family": "local-transit",
+   "name": "Twiggs County Transit",
+   "org": "Twiggs County Transit",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Twiggs"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Twiggs, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(478) 374-4301",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": null,
+   "sources": [
+    "https://www.dot.ga.gov/InvestSmart/Transit/Documents/TTFP/SFY2026/FY2026%20TTFP%20Allocations%20by%20Counties.pdf",
+    "https://myfiles.dot.ga.gov/Intermodal/Transit/Profile%20Sheets/Twiggs%20County%20Transit.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ga-local-transit-union-county-transit",
+   "family": "local-transit",
+   "name": "Union County Transit",
+   "org": "Union County Transit",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Union"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Union, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(706) 439-6050",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.unioncountyga.gov/departments/transportation/",
+   "sources": [
+    "https://www.dot.ga.gov/InvestSmart/Transit/Documents/TTFP/SFY2026/FY2026%20TTFP%20Allocations%20by%20Counties.pdf",
+    "https://myfiles.dot.ga.gov/Intermodal/Transit/Profile%20Sheets/Union%20County%20Transportation.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ga-local-transit-walker-county-transit",
+   "family": "local-transit",
+   "name": "Walker County Transit",
+   "org": "Walker County Transit",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Walker"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Walker, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(706) 375-0803",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.walkercountyga.gov/residents/walker-transit/",
+   "sources": [
+    "https://www.dot.ga.gov/InvestSmart/Transit/Documents/TTFP/SFY2026/FY2026%20TTFP%20Allocations%20by%20Counties.pdf",
+    "https://myfiles.dot.ga.gov/Intermodal/Transit/Profile%20Sheets/Walker%20Transit.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ga-local-transit-warren-county-transit",
+   "family": "local-transit",
+   "name": "Warren County Transit",
+   "org": "Warren County Transit",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Warren"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Warren, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(706) 465-3222",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": null,
+   "sources": [
+    "https://www.dot.ga.gov/InvestSmart/Transit/Documents/TTFP/SFY2026/FY2026%20TTFP%20Allocations%20by%20Counties.pdf",
+    "https://myfiles.dot.ga.gov/Intermodal/Transit/Profile%20Sheets/Warren%20County%20Transit.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ga-local-transit-wayne-county-transit",
+   "family": "local-transit",
+   "name": "Wayne County Transit",
+   "org": "Wayne County Transit",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Wayne"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Wayne, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(912) 427-5914",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.waynecountyga.us/department/index.php?structureid=32",
+   "sources": [
+    "https://www.dot.ga.gov/InvestSmart/Transit/Documents/TTFP/SFY2026/FY2026%20TTFP%20Allocations%20by%20Counties.pdf",
+    "https://myfiles.dot.ga.gov/Intermodal/Transit/Profile%20Sheets/Wayne%20County%20Transit.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ga-local-transit-wheeler-county-transit",
+   "family": "local-transit",
+   "name": "Wheeler County Transit",
+   "org": "Wheeler County Transit",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Wheeler"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Wheeler, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(912) 568-7518",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": null,
+   "sources": [
+    "https://www.dot.ga.gov/InvestSmart/Transit/Documents/TTFP/SFY2026/FY2026%20TTFP%20Allocations%20by%20Counties.pdf",
+    "https://myfiles.dot.ga.gov/Intermodal/Transit/Profile%20Sheets/Wheeler%20County%20Transit%20System.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ga-local-transit-wilkes-county-transit",
+   "family": "local-transit",
+   "name": "Wilkes County Transit",
+   "org": "Wilkes County Transit",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Wilkes"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Wilkes, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(706) 678-4459",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.wilkescountyga.org/wilkes-county-transit-system/",
+   "sources": [
+    "https://www.dot.ga.gov/InvestSmart/Transit/Documents/TTFP/SFY2026/FY2026%20TTFP%20Allocations%20by%20Counties.pdf",
+    "https://myfiles.dot.ga.gov/Intermodal/Transit/Profile%20Sheets/Wilkes%20County%20Commission%20Transit.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ga-local-transit-wilkinson-county-transit",
+   "family": "local-transit",
+   "name": "Wilkinson County Transit",
+   "org": "Wilkinson County Transit",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Wilkinson"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Wilkinson, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(478) 946-7267",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": null,
+   "sources": [
+    "https://www.dot.ga.gov/InvestSmart/Transit/Documents/TTFP/SFY2026/FY2026%20TTFP%20Allocations%20by%20Counties.pdf",
+    "https://myfiles.dot.ga.gov/Intermodal/Transit/Profile%20Sheets/Wilkinson%20County%20Transit.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ga-local-transit-coastal-regional-commission-transit",
+   "family": "local-transit",
+   "name": "Coastal Regional Commission Transit",
+   "org": "Coastal Regional Commission Transit",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Bryan",
+    "Bulloch",
+    "Camden",
+    "Effingham",
+    "Long"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving 5 counties, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(866) 543-6744",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": null,
+   "sources": [
+    "https://www.dot.ga.gov/InvestSmart/Transit/Documents/TTFP/SFY2026/FY2026%20TTFP%20Allocations%20by%20Counties.pdf",
+    "https://myfiles.dot.ga.gov/Intermodal/Transit/Profile%20Sheets/Coastal%20Regional%20Commission.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ga-local-transit-lower-chattahoochee-regional-transportat",
+   "family": "local-transit",
+   "name": "Lower Chattahoochee Regional Transportation Authority",
+   "org": "Lower Chattahoochee Regional Transportation Authority",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Chattahoochee",
+    "Harris",
+    "Quitman",
+    "Randolph",
+    "Stewart"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving 5 counties, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(229) 732-2291",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": null,
+   "sources": [
+    "https://www.dot.ga.gov/InvestSmart/Transit/Documents/TTFP/SFY2026/FY2026%20TTFP%20Allocations%20by%20Counties.pdf",
+    "https://myfiles.dot.ga.gov/Intermodal/Transit/Profile%20Sheets/Lower%20Chattahoochee%20Regional%20Transportation%20Authority.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ga-local-transit-mountain-area-transit-system",
+   "family": "local-transit",
+   "name": "Mountain Area Transit System",
+   "org": "Mountain Area Transit System",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Fannin",
+    "Gilmer",
+    "Gordon",
+    "Murray",
+    "Pickens"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving 5 counties, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(706) 632-7203",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.ngcainc.com/m-a-t-s-transportation/",
+   "sources": [
+    "https://www.dot.ga.gov/InvestSmart/Transit/Documents/TTFP/SFY2026/FY2026%20TTFP%20Allocations%20by%20Counties.pdf",
+    "https://myfiles.dot.ga.gov/Intermodal/Transit/Profile%20Sheets/Mountain%20Area%20Transportation%20System.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ga-local-transit-southwest-georgia-regional-transit",
+   "family": "local-transit",
+   "name": "Southwest Georgia Regional Transit",
+   "org": "Southwest Georgia Regional Transit",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Baker",
+    "Calhoun",
+    "Colquitt",
+    "Decatur",
+    "Early",
+    "Grady",
+    "Lee",
+    "Miller",
+    "Mitchell",
+    "Seminole"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving 10 counties, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(229) 336-1600",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.swgrc.org/regional-transit/",
+   "sources": [
+    "https://www.dot.ga.gov/InvestSmart/Transit/Documents/TTFP/SFY2026/FY2026%20TTFP%20Allocations%20by%20Counties.pdf",
+    "https://myfiles.dot.ga.gov/Intermodal/Transit/Profile%20Sheets/Southwest%20Georgia%20Regional%20Transit.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ga-local-transit-three-rivers-regional-transit-system",
+   "family": "local-transit",
+   "name": "Three Rivers Regional Transit System",
+   "org": "Three Rivers Regional Transit System",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Butts",
+    "Carroll",
+    "Lamar",
+    "Meriwether",
+    "Pike"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving 5 counties, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(855) 407-7433",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.threeriversrc.com/transportation-services.php",
+   "sources": [
+    "https://www.dot.ga.gov/InvestSmart/Transit/Documents/TTFP/SFY2026/FY2026%20TTFP%20Allocations%20by%20Counties.pdf",
+    "https://myfiles.dot.ga.gov/Intermodal/Transit/Profile%20Sheets/Three%20Rivers%20Regional%20Transit%20System.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ga-local-transit-morgan-county-transit",
+   "family": "local-transit",
+   "name": "Morgan County Transit",
+   "org": "Morgan County Transit",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Jasper",
+    "Morgan",
+    "Oconee",
+    "Walton"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Jasper, Morgan, Oconee, Walton, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(706) 342-4052",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.morganga.org/158/Public-Transportation",
+   "sources": [
+    "https://www.dot.ga.gov/InvestSmart/Transit/Documents/TTFP/SFY2026/FY2026%20TTFP%20Allocations%20by%20Counties.pdf",
+    "https://myfiles.dot.ga.gov/Intermodal/Transit/Profile%20Sheets/Morgan%20County%20Transit%20System.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ga-local-transit-dodge-county-transit",
+   "family": "local-transit",
+   "name": "Dodge County Transit",
+   "org": "Dodge County Transit",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Dodge",
+    "Telfair"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Dodge, Telfair, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(478) 374-2261",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": null,
+   "sources": [
+    "https://www.dot.ga.gov/InvestSmart/Transit/Documents/TTFP/SFY2026/FY2026%20TTFP%20Allocations%20by%20Counties.pdf",
+    "https://myfiles.dot.ga.gov/Intermodal/Transit/Profile%20Sheets/Dodge%20County%20Transit.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ne-local-transit-blue-rivers-aaa",
+   "family": "local-transit",
+   "name": "Blue Rivers AAA",
+   "org": "Blue Rivers AAA",
+   "state": "NE",
+   "scope": "counties",
+   "counties": [
+    "Gage",
+    "Jefferson",
+    "Johnson",
+    "Nemaha",
+    "Otoe",
+    "Pawnee",
+    "Richardson",
+    "Thayer"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving 8 counties, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.braaa.org/publictransit",
+   "sources": [
+    "https://dot.nebraska.gov/media/qi4e4kng/ndot_fta_title-vi-plan_2026_final_31826_508.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ne-local-transit-blue-valley-community-action-partnership",
+   "family": "local-transit",
+   "name": "Blue Valley Community Action Partnership (Fillmore County)",
+   "org": "Blue Valley Community Action Partnership (Fillmore County)",
+   "state": "NE",
+   "scope": "counties",
+   "counties": [
+    "Fillmore"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Fillmore, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.bvca.net/service/fillmore-county-rural-transit-services/#:~:text=Fillmore%20County%20Rural%20Transit%20Services.%20Do%20you%20live%20in%20",
+   "sources": [
+    "https://dot.nebraska.gov/media/qi4e4kng/ndot_fta_title-vi-plan_2026_final_31826_508.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ne-local-transit-butler-county-rural-service",
+   "family": "local-transit",
+   "name": "Butler County Rural Service",
+   "org": "Butler County Rural Service",
+   "state": "NE",
+   "scope": "counties",
+   "counties": [
+    "Butler"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Butler, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://co.butler.ne.us/webpages/services/senior_services.html",
+   "sources": [
+    "https://dot.nebraska.gov/media/qi4e4kng/ndot_fta_title-vi-plan_2026_final_31826_508.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ne-local-transit-callaway-hospital-public-transit-service",
+   "family": "local-transit",
+   "name": "Callaway Hospital Public Transit Services",
+   "org": "Callaway Hospital Public Transit Services",
+   "state": "NE",
+   "scope": "counties",
+   "counties": [
+    "Buffalo",
+    "Custer",
+    "Dawson",
+    "Lincoln",
+    "Logan",
+    "Loup",
+    "Sherman",
+    "Valley"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving 8 counties, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.callawayhospital.org/",
+   "sources": [
+    "https://dot.nebraska.gov/media/qi4e4kng/ndot_fta_title-vi-plan_2026_final_31826_508.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ne-local-transit-cedar-county",
+   "family": "local-transit",
+   "name": "Cedar County",
+   "org": "Cedar County",
+   "state": "NE",
+   "scope": "counties",
+   "counties": [
+    "Cedar",
+    "Knox"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Cedar, Knox, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://co.cedar.ne.us/pdfs/Cedar_County_Transit_System_info_sheet.pdf",
+   "sources": [
+    "https://dot.nebraska.gov/media/qi4e4kng/ndot_fta_title-vi-plan_2026_final_31826_508.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ne-local-transit-chase-county-transit",
+   "family": "local-transit",
+   "name": "Chase County Transit",
+   "org": "Chase County Transit",
+   "state": "NE",
+   "scope": "counties",
+   "counties": [
+    "Chase"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Chase, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.imperial-ne.com/transportation",
+   "sources": [
+    "https://dot.nebraska.gov/media/qi4e4kng/ndot_fta_title-vi-plan_2026_final_31826_508.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ne-local-transit-city-of-chadron",
+   "family": "local-transit",
+   "name": "City of Chadron",
+   "org": "City of Chadron",
+   "state": "NE",
+   "scope": "counties",
+   "counties": [
+    "Dawes"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Dawes, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.chadron-nebraska.com/Faq.aspx?QID=67",
+   "sources": [
+    "https://dot.nebraska.gov/media/qi4e4kng/ndot_fta_title-vi-plan_2026_final_31826_508.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ne-local-transit-city-of-columbus",
+   "family": "local-transit",
+   "name": "City of Columbus",
+   "org": "City of Columbus",
+   "state": "NE",
+   "scope": "counties",
+   "counties": [
+    "Platte"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Platte, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.columbusne.us/125/Columbus-Area-Transit",
+   "sources": [
+    "https://dot.nebraska.gov/media/qi4e4kng/ndot_fta_title-vi-plan_2026_final_31826_508.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ne-local-transit-city-of-fremont-transit",
+   "family": "local-transit",
+   "name": "City of Fremont Transit",
+   "org": "City of Fremont Transit",
+   "state": "NE",
+   "scope": "counties",
+   "counties": [
+    "Dodge"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Dodge, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.fremontne.gov/984/Fremont-Transit-Program",
+   "sources": [
+    "https://dot.nebraska.gov/media/qi4e4kng/ndot_fta_title-vi-plan_2026_final_31826_508.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ne-local-transit-city-of-mccook",
+   "family": "local-transit",
+   "name": "City of McCook",
+   "org": "City of McCook",
+   "state": "NE",
+   "scope": "counties",
+   "counties": [
+    "Red Willow"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Red Willow, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.cityofmccook.com/117/McCook-Public-Transit",
+   "sources": [
+    "https://dot.nebraska.gov/media/qi4e4kng/ndot_fta_title-vi-plan_2026_final_31826_508.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ne-local-transit-city-of-neligh-dial-a-ride",
+   "family": "local-transit",
+   "name": "City of Neligh Dial-A-Ride",
+   "org": "City of Neligh (Dial-A- Ride)",
+   "state": "NE",
+   "scope": "counties",
+   "counties": [
+    "Antelope"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Antelope, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.neligh.org/vnews/display.v/SEC/City%20Hall%7CDial-A-Ride%20Public%20Transportation",
+   "sources": [
+    "https://dot.nebraska.gov/media/qi4e4kng/ndot_fta_title-vi-plan_2026_final_31826_508.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ne-local-transit-city-of-north-platte",
+   "family": "local-transit",
+   "name": "City of North Platte",
+   "org": "City of North Platte",
+   "state": "NE",
+   "scope": "counties",
+   "counties": [
+    "Lincoln"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Lincoln, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://northplattene.gov/296/Public-Transit",
+   "sources": [
+    "https://dot.nebraska.gov/media/qi4e4kng/ndot_fta_title-vi-plan_2026_final_31826_508.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ne-local-transit-city-of-plainview",
+   "family": "local-transit",
+   "name": "City of Plainview",
+   "org": "City of Plainview",
+   "state": "NE",
+   "scope": "counties",
+   "counties": [
+    "Antelope",
+    "Knox",
+    "Madison",
+    "Pierce"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Antelope, Knox, Madison, Pierce, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.cityofplainviewne.com/home/where-do-i-go-for",
+   "sources": [
+    "https://dot.nebraska.gov/media/qi4e4kng/ndot_fta_title-vi-plan_2026_final_31826_508.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ne-local-transit-city-of-schuyler",
+   "family": "local-transit",
+   "name": "City of Schuyler",
+   "org": "City of Schuyler",
+   "state": "NE",
+   "scope": "counties",
+   "counties": [
+    "Colfax"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Colfax, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://schuylernebraska.net/government/city-of-schuyler/schuyler-handibus/",
+   "sources": [
+    "https://dot.nebraska.gov/media/qi4e4kng/ndot_fta_title-vi-plan_2026_final_31826_508.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ne-local-transit-city-of-sidney",
+   "family": "local-transit",
+   "name": "City of Sidney",
+   "org": "City of Sidney",
+   "state": "NE",
+   "scope": "counties",
+   "counties": [
+    "Cheyenne"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Cheyenne, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://cityofsidney.org/85/Public-Transportation",
+   "sources": [
+    "https://dot.nebraska.gov/media/qi4e4kng/ndot_fta_title-vi-plan_2026_final_31826_508.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ne-local-transit-city-of-tecumseh",
+   "family": "local-transit",
+   "name": "City of Tecumseh",
+   "org": "City of Tecumseh",
+   "state": "NE",
+   "scope": "counties",
+   "counties": [
+    "Johnson"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Johnson, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://tecumsehne.com/handibus",
+   "sources": [
+    "https://dot.nebraska.gov/media/qi4e4kng/ndot_fta_title-vi-plan_2026_final_31826_508.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ne-local-transit-city-of-wayne",
+   "family": "local-transit",
+   "name": "City of Wayne",
+   "org": "City of Wayne",
+   "state": "NE",
+   "scope": "counties",
+   "counties": [
+    "Wayne"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Wayne, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.cityofwayne.org/137/Handi-Van",
+   "sources": [
+    "https://dot.nebraska.gov/media/qi4e4kng/ndot_fta_title-vi-plan_2026_final_31826_508.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ne-local-transit-garden-county-transportation",
+   "family": "local-transit",
+   "name": "Garden County Transportation",
+   "org": "Garden County Transportation",
+   "state": "NE",
+   "scope": "counties",
+   "counties": [
+    "Garden"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Garden, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://gardencounty.ne.gov/webpages/transportation/transportation.html",
+   "sources": [
+    "https://dot.nebraska.gov/media/qi4e4kng/ndot_fta_title-vi-plan_2026_final_31826_508.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ne-local-transit-hooker-county",
+   "family": "local-transit",
+   "name": "Hooker County",
+   "org": "Hooker County",
+   "state": "NE",
+   "scope": "counties",
+   "counties": [
+    "Hooker"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Hooker, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://co.hooker.ne.us/webpages/links/public_transporation.html",
+   "sources": [
+    "https://dot.nebraska.gov/media/qi4e4kng/ndot_fta_title-vi-plan_2026_final_31826_508.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ne-local-transit-kimball-county",
+   "family": "local-transit",
+   "name": "Kimball County",
+   "org": "Kimball County",
+   "state": "NE",
+   "scope": "counties",
+   "counties": [
+    "Banner",
+    "Cheyenne",
+    "Deuel",
+    "Kimball",
+    "Morrill",
+    "Scotts Bluff"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving 6 counties, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://ridekcts.com/",
+   "sources": [
+    "https://dot.nebraska.gov/media/qi4e4kng/ndot_fta_title-vi-plan_2026_final_31826_508.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ne-local-transit-midland-aaa",
+   "family": "local-transit",
+   "name": "Midland AAA",
+   "org": "Midland AAA",
+   "state": "NE",
+   "scope": "counties",
+   "counties": [
+    "Clay",
+    "Howard",
+    "Merrick",
+    "Nuckolls",
+    "Webster"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving 5 counties, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.midlandareaagencyonaging.org/transportation.html",
+   "sources": [
+    "https://dot.nebraska.gov/media/qi4e4kng/ndot_fta_title-vi-plan_2026_final_31826_508.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ne-local-transit-saunders-county",
+   "family": "local-transit",
+   "name": "Saunders County",
+   "org": "Saunders County",
+   "state": "NE",
+   "scope": "counties",
+   "counties": [
+    "Saunders"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Saunders, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://saunderscounty.ne.gov/webpages/transportation/transportation.html",
+   "sources": [
+    "https://dot.nebraska.gov/media/qi4e4kng/ndot_fta_title-vi-plan_2026_final_31826_508.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ne-local-transit-scotts-bluff-county",
+   "family": "local-transit",
+   "name": "Scotts Bluff County",
+   "org": "Scotts Bluff County",
+   "state": "NE",
+   "scope": "counties",
+   "counties": [
+    "Scotts Bluff"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Scotts Bluff, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://tricityroadrunner.com/",
+   "sources": [
+    "https://dot.nebraska.gov/media/qi4e4kng/ndot_fta_title-vi-plan_2026_final_31826_508.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ne-local-transit-southeast-nebraska-community-action-senc",
+   "family": "local-transit",
+   "name": "Southeast Nebraska Community Action (SENCA)",
+   "org": "Southeast Nebraska Community Action (SENCA)",
+   "state": "NE",
+   "scope": "counties",
+   "counties": [
+    "Pawnee",
+    "Richardson"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Pawnee, Richardson, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.senca.org/transportation",
+   "sources": [
+    "https://dot.nebraska.gov/media/qi4e4kng/ndot_fta_title-vi-plan_2026_final_31826_508.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ne-local-transit-seward-county",
+   "family": "local-transit",
+   "name": "Seward County",
+   "org": "Seward County",
+   "state": "NE",
+   "scope": "counties",
+   "counties": [
+    "Seward"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Seward, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.countyofsewardne.com/seward-county-public-transit",
+   "sources": [
+    "https://dot.nebraska.gov/media/qi4e4kng/ndot_fta_title-vi-plan_2026_final_31826_508.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ne-local-transit-stratton-industrial-commission-hitch-n-h",
+   "family": "local-transit",
+   "name": "Stratton Industrial Commission (Hitch N’ Hay)",
+   "org": "Stratton Industrial Commission (Hitch N’ Hay)",
+   "state": "NE",
+   "scope": "counties",
+   "counties": [
+    "Dundy",
+    "Frontier",
+    "Hayes",
+    "Hitchcock"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Dundy, Frontier, Hayes, Hitchcock, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://hitcharide.org/",
+   "sources": [
+    "https://dot.nebraska.gov/media/qi4e4kng/ndot_fta_title-vi-plan_2026_final_31826_508.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ne-local-transit-york-county",
+   "family": "local-transit",
+   "name": "York County",
+   "org": "York County",
+   "state": "NE",
+   "scope": "counties",
+   "counties": [
+    "York"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving York, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.yorkcounty.ne.gov/aging---transportation.html",
+   "sources": [
+    "https://dot.nebraska.gov/media/qi4e4kng/ndot_fta_title-vi-plan_2026_final_31826_508.pdf"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ky-local-transit-rural-transit-enterprises-coordinated-in",
+   "family": "local-transit",
+   "name": "Rural Transit Enterprises Coordinated, Inc. (RTEC)",
+   "org": "Rural Transit Enterprises Coordinated, Inc. (RTEC)",
+   "state": "KY",
+   "scope": "counties",
+   "counties": [
+    "Adair",
+    "Bell",
+    "Clinton",
+    "Cumberland",
+    "Green",
+    "Knox",
+    "Laurel"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving 7 counties, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "800-321-7832",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.ridertec.org/",
+   "sources": [
+    "https://transportation.ky.gov/TransportationDelivery/Pages/Public-Transportation-Providers.aspx"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ky-local-transit-city-of-scottsville-transit",
+   "family": "local-transit",
+   "name": "City of Scottsville Transit",
+   "org": "City of Scottsville Transit",
+   "state": "KY",
+   "scope": "counties",
+   "counties": [
+    "Allen"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Allen, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "270-239-3239",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.cityofscottsville.org/Blog/4/city-transit",
+   "sources": [
+    "https://transportation.ky.gov/TransportationDelivery/Pages/Public-Transportation-Providers.aspx"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ky-local-transit-owen-county-public-transit",
+   "family": "local-transit",
+   "name": "Owen County Public Transit",
+   "org": "Owen County Public Transit",
+   "state": "KY",
+   "scope": "counties",
+   "counties": [
+    "Boone",
+    "Campbell",
+    "Grant"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Boone, Campbell, Grant, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "502-750-2828",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.owencountyky.us",
+   "sources": [
+    "https://transportation.ky.gov/TransportationDelivery/Pages/Public-Transportation-Providers.aspx"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ky-local-transit-federated-transportation-services-of-the",
+   "family": "local-transit",
+   "name": "Federated Transportation Services of the Bluegrass, Inc.",
+   "org": "Federated Transportation Services of the Bluegrass, Inc.",
+   "state": "KY",
+   "scope": "counties",
+   "counties": [
+    "Bourbon",
+    "Gallatin",
+    "Harrison"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Bourbon, Gallatin, Harrison, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "888-848-0989",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "http://www.ftsb.org",
+   "sources": [
+    "https://transportation.ky.gov/TransportationDelivery/Pages/Public-Transportation-Providers.aspx"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ky-local-transit-louisville-wheels-transportation",
+   "family": "local-transit",
+   "name": "Louisville WHEELS Transportation",
+   "org": "Louisville WHEELS Transportation",
+   "state": "KY",
+   "scope": "counties",
+   "counties": [
+    "Bullitt",
+    "Henry",
+    "Jefferson"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Bullitt, Henry, Jefferson, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "502-561-3690",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": null,
+   "sources": [
+    "https://transportation.ky.gov/TransportationDelivery/Pages/Public-Transportation-Providers.aspx"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ky-local-transit-kentucky-river-foothills-development-cou",
+   "family": "local-transit",
+   "name": "Kentucky River Foothills Development Council",
+   "org": "Kentucky River Foothills Development Council",
+   "state": "KY",
+   "scope": "counties",
+   "counties": [
+    "Clark",
+    "Estill",
+    "Madison"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Clark, Estill, Madison, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "859-744-3900",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://foothillscap.org/",
+   "sources": [
+    "https://transportation.ky.gov/TransportationDelivery/Pages/Public-Transportation-Providers.aspx"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ky-local-transit-owensboro-transit-system",
+   "family": "local-transit",
+   "name": "Owensboro Transit System",
+   "org": "Owensboro Transit System",
+   "state": "KY",
+   "scope": "counties",
+   "counties": [
+    "Daviess"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Daviess, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "270-687-8570",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "http://www.owensboro.org/transit",
+   "sources": [
+    "https://transportation.ky.gov/TransportationDelivery/Pages/Public-Transportation-Providers.aspx"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ky-local-transit-aacs-grits-transportation",
+   "family": "local-transit",
+   "name": "AACS/GRITS Transportation",
+   "org": "AACS/GRITS Transportation",
+   "state": "KY",
+   "scope": "counties",
+   "counties": [
+    "Daviess",
+    "Hancock",
+    "Henderson"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Daviess, Hancock, Henderson, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "800-816-3511",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.audubon-area.com/",
+   "sources": [
+    "https://transportation.ky.gov/TransportationDelivery/Pages/Public-Transportation-Providers.aspx"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ky-local-transit-transit-authority-of-central-kentucky-ta",
+   "family": "local-transit",
+   "name": "Transit Authority of Central Kentucky (TACK)",
+   "org": "Transit Authority of Central Kentucky (TACK)",
+   "state": "KY",
+   "scope": "counties",
+   "counties": [
+    "Hardin"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Hardin, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "270-765-2612",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://tacktransit.org/general-public-services",
+   "sources": [
+    "https://transportation.ky.gov/TransportationDelivery/Pages/Public-Transportation-Providers.aspx"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ky-local-transit-harlan-county-community-action-agency-in",
+   "family": "local-transit",
+   "name": "Harlan County Community Action Agency, Inc.",
+   "org": "Harlan County Community Action Agency, Inc.",
+   "state": "KY",
+   "scope": "counties",
+   "counties": [
+    "Harlan"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Harlan, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "800-262-8594",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "http://www.harlancountycaa.com",
+   "sources": [
+    "https://transportation.ky.gov/TransportationDelivery/Pages/Public-Transportation-Providers.aspx"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ky-local-transit-henderson-area-rapid-transit",
+   "family": "local-transit",
+   "name": "Henderson Area Rapid Transit",
+   "org": "Henderson Area Rapid Transit",
+   "state": "KY",
+   "scope": "counties",
+   "counties": [
+    "Henderson"
+   ],
+   "category": "transportation",
+   "description": "Public or dial-a-ride transportation serving Henderson, listed by the state transportation department.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "270-831-1824",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "http://www.cityofhendersonky.org/cityservices/rapidtran",
+   "sources": [
+    "https://transportation.ky.gov/TransportationDelivery/Pages/Public-Transportation-Providers.aspx"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ar-local-transit-black-river-area-development-corporation",
+   "family": "local-transit",
+   "name": "Black River Area Development Corporation",
+   "org": "Black River Area Development Corporation",
+   "state": "AR",
+   "scope": "counties",
+   "counties": [
+    "Clay",
+    "Lawrence",
+    "Randolph"
+   ],
+   "category": "transportation",
+   "description": "Door-to-door public bus service for all ages in Clay, Lawrence and Randolph counties; buses have wheelchair lifts and there are no income rules.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://bradcorp.org/transportation/",
+   "sources": [
+    "https://media.ark.org/ardot/2019_PT_Directory.pdf",
+    "https://data.transportation.gov/d/ccvf-fykn"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ar-local-transit-central-arkansas-development-council",
+   "family": "local-transit",
+   "name": "Central Arkansas Development Council",
+   "org": "Central Arkansas Development Council",
+   "state": "AR",
+   "scope": "counties",
+   "counties": [
+    "Calhoun",
+    "Clark",
+    "Columbia",
+    "Dallas",
+    "Garland",
+    "Hempstead",
+    "Hot Spring",
+    "Howard",
+    "Lafayette",
+    "Little River",
+    "Lonoke",
+    "Miller",
+    "Montgomery",
+    "Nevada",
+    "Ouachita",
+    "Pike",
+    "Saline",
+    "Sevier",
+    "Union"
+   ],
+   "category": "transportation",
+   "description": "South Central Arkansas Transit (SCAT): demand-response and route rides for anyone in its south-central Arkansas counties.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.cadc.com/transportation",
+   "sources": [
+    "https://media.ark.org/ardot/2019_PT_Directory.pdf",
+    "https://data.transportation.gov/d/ccvf-fykn"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ar-local-transit-mid-delta-transit-community-services-inc",
+   "family": "local-transit",
+   "name": "Mid-Delta Transit Community Services, Inc.",
+   "org": "Mid-Delta Transit Community Services, Inc.",
+   "state": "AR",
+   "scope": "counties",
+   "counties": [
+    "Lee",
+    "Monroe",
+    "Phillips",
+    "Prairie"
+   ],
+   "category": "transportation",
+   "description": "Low-cost public rides, commuter routes and medical trips for the general public in Lee, Monroe, Phillips and Prairie counties.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.middeltacommunityservices.org/transit",
+   "sources": [
+    "https://media.ark.org/ardot/2019_PT_Directory.pdf",
+    "https://data.transportation.gov/d/ccvf-fykn"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ar-local-transit-crowley-s-ridge-development-council-inc",
+   "family": "local-transit",
+   "name": "Crowley's Ridge Development Council, Inc.",
+   "org": "Crowley's Ridge Development Council, Inc.",
+   "state": "AR",
+   "scope": "counties",
+   "counties": [
+    "Craighead",
+    "Crittenden",
+    "Cross",
+    "Greene",
+    "Jackson",
+    "Mississippi",
+    "Poinsett",
+    "St. Francis",
+    "Woodruff"
+   ],
+   "category": "transportation",
+   "description": "North East Arkansas Transit (NEAT): public demand-response rides in nine northeast Arkansas counties.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://crdcnea.org/services-programs/north-east-arkansas-transit-neat",
+   "sources": [
+    "https://media.ark.org/ardot/2019_PT_Directory.pdf",
+    "https://data.transportation.gov/d/ccvf-fykn"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ar-local-transit-area-agency-on-aging-of-southeast-arkans",
+   "family": "local-transit",
+   "name": "Area Agency on Aging of Southeast Arkansas, Inc.",
+   "org": "Area Agency on Aging of Southeast Arkansas, Inc.",
+   "state": "AR",
+   "scope": "counties",
+   "counties": [
+    "Arkansas",
+    "Ashley",
+    "Bradley",
+    "Calhoun",
+    "Chicot",
+    "Cleveland",
+    "Dallas",
+    "Desha",
+    "Drew",
+    "Grant",
+    "Jefferson",
+    "Lincoln",
+    "Lonoke",
+    "Union"
+   ],
+   "category": "transportation",
+   "description": "Southeast Arkansas Transportation (SEAT): public rides booked at least 48 business hours ahead in southeast Arkansas counties (Lonoke County south of I-40).",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.aaasea.org/services/transportation/",
+   "sources": [
+    "https://media.ark.org/ardot/2019_PT_Directory.pdf",
+    "https://data.transportation.gov/d/ccvf-fykn"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "ar-local-transit-area-agency-on-aging-of-western-arkansas",
+   "family": "local-transit",
+   "name": "Area Agency on Aging of Western Arkansas, Inc.",
+   "org": "Area Agency on Aging of Western Arkansas, Inc.",
+   "state": "AR",
+   "scope": "counties",
+   "counties": [
+    "Conway",
+    "Crawford",
+    "Franklin",
+    "Johnson",
+    "Logan",
+    "Perry",
+    "Polk",
+    "Pope",
+    "Scott",
+    "Sebastian",
+    "Yell"
+   ],
+   "category": "transportation",
+   "description": "Western Arkansas rural public transportation for the general public in 11 west-central counties.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://agingwest.org/transportation/",
+   "sources": [
+    "https://media.ark.org/ardot/2019_PT_Directory.pdf",
+    "https://data.transportation.gov/d/ccvf-fykn"
+   ],
+   "reviewed_on": "2026-12-06",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
   }
  ]
 }
