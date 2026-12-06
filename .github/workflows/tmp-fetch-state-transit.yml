@@ -1,0 +1,21 @@
+name: Temporary fetch of state transit lists
+on:
+  push:
+    branches: [claude/state-rural-transit]
+    paths: [scratch-fetch/urls.txt]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+      - run: sudo apt-get install -y -qq poppler-utils >/dev/null
+      - run: scratch-fetch/fetch.sh
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add scratch-fetch/out
+          git commit -m "Fetched state transit lists (temporary)"
+          git push origin HEAD:claude/state-rural-transit
