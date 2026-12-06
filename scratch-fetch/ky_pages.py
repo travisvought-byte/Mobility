@@ -11,9 +11,10 @@ for i in range(25):
     import os
     if not os.path.exists(out): break
     t=open(out,errors='ignore').read()
-    m=re.search(r'(\?Paged=TRUE[^"\'\\]*?PageFirstRow=\d+[^"\'\\]*)',t.replace('\\u0026','&'))
-    if not m: break
-    nxt=html.unescape(m.group(1)).split('"')[0].split('&quot;')[0].replace('{','%7B').replace('}','%7D')
+    cands=[html.unescape(x) for x in re.findall(r'(\?Paged=TRUE[^"\'\\]*?PageFirstRow=\d+[^"\'\\]*)',t.replace('\\u0026','&'))]
+    cands=[x for x in cands if 'PagedPrev' not in x]
+    if not cands: break
+    nxt=max(cands,key=lambda x:int(re.search(r'PageFirstRow=(\d+)',x).group(1))).split('"')[0].split('&quot;')[0].replace('{','%7B').replace('}','%7D')
     if nxt in seen: break
     open('out/status.txt','a').write('ky-next '+nxt+'\n')
     seen.add(nxt); url=base+nxt
