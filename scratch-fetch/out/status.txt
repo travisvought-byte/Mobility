@@ -1,7 +1,5 @@
-tx-rural-page 200 text/html;charset=utf-8 https://www.txdot.gov/inside-txdot/division/public-transportation/local-assistance/rural-public-transportation.html
-tx-areas-ftp 000  https://ftp.txdot.gov/pub/txdot-info/ptn/areas-served-by-mta-utd-and-rtd.pdf
-tx-rtd-map2 404 text/html;charset=utf-8 https://www.txdot.gov/content/dam/docs/ptn/rural-transit-districts-map.pdf
-mo-rural-map 200 text/html; charset=UTF-8 https://www.modot.org/missouri-rural-transit-map
 ky-p00 200 https://transportation.ky.gov/TransportationDelivery/Lists/Public%20Transportation%20Providers/AllItems.aspx
-ky-next ?Paged=TRUE&p_ID=272&PageFirstRow=100&&View={78B5337E-1475-466E-A1FF-659004421042}");javascript:return false;
-ky-p01 000 https://transportation.ky.gov/TransportationDelivery/Lists/Public%20Transportation%20Providers/AllItems.aspx?Paged=TRUE&p_ID=272&PageFirstRow=100&&View={78B5337E-1475-466E-A1FF-659004421042}");javascript:return false;
+ky-next ?Paged=TRUE&p_ID=272&PageFirstRow=100&&View=%7B78B5337E-1475-466E-A1FF-659004421042%7D
+ky-p01 200 https://transportation.ky.gov/TransportationDelivery/Lists/Public%20Transportation%20Providers/AllItems.aspx?Paged=TRUE&p_ID=272&PageFirstRow=100&&View=%7B78B5337E-1475-466E-A1FF-659004421042%7D
+ky-next ?Paged=TRUE&p_ID=272&PageFirstRow=100&&View=%7b78B5337E-1475-466E-A1FF-659004421042%7d
+ky-p02 200 https://transportation.ky.gov/TransportationDelivery/Lists/Public%20Transportation%20Providers/AllItems.aspx?Paged=TRUE&p_ID=272&PageFirstRow=100&&View=%7b78B5337E-1475-466E-A1FF-659004421042%7d
