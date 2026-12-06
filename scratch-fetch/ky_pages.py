@@ -6,9 +6,12 @@ for i in range(25):
     out=f'out/ky-p{i:02d}.keep'
     code=subprocess.run(['curl','-sL','--max-time','90','-A','mobilitytalk.org data pipeline (+https://mobilitytalk.org/about.html)','-o',out,'-w','%{http_code}',url],capture_output=True,text=True).stdout
     open('out/status.txt','a').write(f'ky-p{i:02d} {code} {url}\n')
+    import os
+    if not os.path.exists(out): break
     t=open(out,errors='ignore').read()
     m=re.search(r'(\?Paged=TRUE[^"\'\\]*?PageFirstRow=\d+[^"\'\\]*)',t.replace('\\u0026','&'))
     if not m: break
     nxt=html.unescape(m.group(1))
     if nxt in seen: break
+    open('out/status.txt','a').write('ky-next '+nxt+'\n')
     seen.add(nxt); url=base+nxt
