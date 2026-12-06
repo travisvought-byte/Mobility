@@ -1,4 +1,4 @@
-tx-arcgis 200 application/json; charset=UTF-8 https://maps.txdot.gov/arcgis/rest/services?f=json
+ga-https-test 200 application/pdf https://myfiles.dot.ga.gov/Intermodal/Transit/Profile%20Sheets/Dodge%20County%20Transit.pdf
 ky-p00 200 https://transportation.ky.gov/TransportationDelivery/Lists/Public%20Transportation%20Providers/AllItems.aspx
 ky-next ?Paged=TRUE&p_ID=272&PageFirstRow=100&&View=%7B78B5337E-1475-466E-A1FF-659004421042%7D
 ky-p01 200 https://transportation.ky.gov/TransportationDelivery/Lists/Public%20Transportation%20Providers/AllItems.aspx?Paged=TRUE&p_ID=272&PageFirstRow=100&&View=%7B78B5337E-1475-466E-A1FF-659004421042%7D
