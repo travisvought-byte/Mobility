@@ -1,0 +1,351 @@
+
+ Human Services Transportation | KYTC
+-->
+ Sign In 
+ -->
+ Ky. gov 
+ An Official Website of the Commonwealth of Kentucky
+ Governor Andy Beshear 
+ ​
+​
+ Region 
+ Counties
+ Broker 
+ Toll Free Number 
+ Phone Number 
+ Website 
+ Region 01 Ballard, Calloway, Carlisle, Fulton, Graves, Hickman, Marshall, McCracken
+ Audubon Area Community Service, Inc (GRITS)      1-844-575-9676 270-686-1651 GRITS Transportation 
+ Region 02 Caldwell, Christian, Crittenden, Hopkins, Livingston, Lyon, Muhlenberg, Todd, Trigg
+ Pennyrile Allied Community Services (PACS) 1-800-467-4601 270-886-6641 PACS Transportation 
+ Region 03 Daviess, Hancock, Henderson, McLean, Ohio, Union, Webster
+ Audubon Area Community Service, Inc (GRITS) 1-800-816-3511 270-686-1651 GRITS Transportation 
+ Region 04 Breckinridge, Grayson, Hardin, Larue, Marion, Meade, Nelson 
+ Audubon Area Community Services, Inc. (GRITS) 1-844-870-4646 270-686-1651 GRITS Transportation 
+ Region 05 Adair, Allen, Barren, Butler, Edmonson, Green, Hart, Logan, Metcalfe, Simpson, Taylor, Warren 
+ LKLP Community Action Council (LKLP) 1-800-245-2826 606-487-1872 LKLP Transportation 
+ Region 06 Bullitt, Henry, Jefferson, Oldham, Shelby, Spencer, Trimble 
+ Federated Transportation Services of the Bluegrass (FTSB) 1-888-848-0989 859-233-0066 FTSB Transportation 
+ Region 08 Anderson, Boyle, Casey, Franklin, Garrard, Jessamine, Lincoln, Mercer, Scott, Washington, Woodford 
+ Bluegrass Community Action Partnership (BGCAP) 1-800-456-6588 502-695-4290 BGCAP Transportation 
+ Region 09 Boone, Campbell, Carroll, Gallatin, Grant, Kenton, Owen, and Pendleton
+ Federated Transportation Services of the Bluegrass (FTSB) 1-888-848-0989 859-233-0066 FTSB Transportation 
+ Region 10 Fayette 
+ Federated Transportation Services of the Bluegrass (FTSB) 1-888-848-0989 859-233-0066 FTSB Transportation 
+ Region 11 Bourbon, Clark, Estill, Harrison, Madison, Montgomery, Nicholas, and Powell
+ Federated Transportation Services of the Bluegrass (FTSB) 1-888-848-0989 859-233-0066 FTSB Transportation 
+ Region 12 Bell, Clinton, Cumberland, Knox, Laurel, McCreary, Monroe, Pulaski, Rockcastle, Russell, Wayne, Whitley 
+ Rural Transit Enterprises Coordinated (RTEC) 1-800-321-7832 606-256-9835 RTEC Transportation 
+ Region 13 Breathitt, Clay, Harlan, Jackson, Knott, Lee, Leslie, Letcher, Owsley, Perry, and Wolfe
+ LKLP Community Action Council (LKLP) 1-800-245-2826 606-487-1872 LKLP Transportation 
+ Region 14 Floyd, Johnson, Magoffin, Martin, Pike 
+ Sandy Valley Transportation Services (SVTS) 1-800-444-7433 606-886-7039 SVTS Transportation 
+ Region 15 Bath, Boyd, Carter, Elliott, Greenup, Lawrence, Menifee, Morgan and Rowan
+ LKLP Community Action Council (LKLP) 1-800-245-2826 606-487-1872 LKLP Transportation 
+ Region 16 Bracken, Robertson, Mason, Fleming, and Lewis
+ Licking Valley Community Action Program (LVCAP) 1-800-327-5196 606-845-0081 LVCAP Transportation 
+ Follow
+ javascript: SP.SOD.executeFunc('followingcommon.js', 'FollowDoc', function() { FollowDoc('{ListId}', {ItemId}); });
+ 0x0
+ 0x0
+ ContentType
+ 0x01
+ 1100
+ Compliance Details
+ javascript:if (typeof CalloutManager !== 'undefined' && Boolean(CalloutManager) && Boolean(CalloutManager.closeAll)) CalloutManager.closeAll(); commonShowModalDialog('{SiteUrl}'+ 
+ '/_layouts/15/itemexpiration.aspx' 
+ +'?ID={ItemId}&List={ListId}', 'center:1;dialogHeight:500px;dialogWidth:500px;resizable:yes;status:no;location:no;menubar:no;help:no', function GotoPageAfterClose(pageid){if(pageid == 'hold') {STSNavigate(unescape(decodeURI('{SiteUrl}'))+ 
+ '/_layouts/15/hold.aspx' 
+ +'?ID={ItemId}&List={ListId}'); return false;} if(pageid == 'audit') {STSNavigate(unescape(decodeURI('{SiteUrl}'))+
+ '/_layouts/15/Reporting.aspx'
+ +'?Category=Auditing&backtype=item&ID={ItemId}&List={ListId}'); return false;} if(pageid == 'config') {STSNavigate(unescape(decodeURI('{SiteUrl}'))+
+ '/_layouts/15/expirationconfig.aspx'
+ +'?ID={ItemId}&List={ListId}'); return false;}}, null);
+ 0x0
+ 0x1
+ ContentType
+ 0x01
+ 898
+ Document Set Version History
+ /_layouts/15/images/versions.gif?rev=40
+ javascript:SP.UI.ModalDialog.ShowPopupDialog('{SiteUrl}'+ 
+ '/_layouts/15/DocSetVersions.aspx'
+ + '?List={ListId}&ID={ItemId}')
+ 0x0
+ 0x0
+ ContentType
+ 0x0120D520
+ 330
+ Send To other location
+ /_layouts/15/images/sendOtherLoc.gif?rev=40
+ javascript:GoToPage('{SiteUrl}' +
+ '/_layouts/15/docsetsend.aspx' 
+ + '?List={ListId}&ID={ItemId}')
+ 0x0
+ 0x0
+ ContentType
+ 0x0120D520
+ 350
+ Title 
+ StreetAddress 
+ City 
+ State 
+ ZIP/Postal Code 
+ POBox 
+ PO_City 
+ PO_State 
+ PO_Zip 
+ Hours 
+ Phone 
+ Fax Number 
+ E-Mail 
+ MapLink 
+ FacebookLink 
+ TwitterLink 
+ Transportation Delivery 
+ 200 Mero Street, 3rd Floor Frankfort KY 40622 KY 8:00 a.m.-4:30 p.m. EST, M-F (502) 564-7433 (502) 564-2058 http://maps.google.com/maps?hl=en&q=200+mero+street+frankfort+ky&ie=UTF8&hq=&hnear=200+Mero+St,+Frankfort,+Franklin,+Kentucky+40601&gl=us&sqi=2&z=16&iwloc=A 
+ Follow
+ javascript: SP.SOD.executeFunc('followingcommon.js', 'FollowDoc', function() { FollowDoc('{ListId}', {ItemId}); });
+ 0x0
+ 0x0
+ ContentType
+ 0x01
+ 1100
+ Compliance Details
+ javascript:if (typeof CalloutManager !== 'undefined' && Boolean(CalloutManager) && Boolean(CalloutManager.closeAll)) CalloutManager.closeAll(); commonShowModalDialog('{SiteUrl}'+ 
+ '/_layouts/15/itemexpiration.aspx' 
+ +'?ID={ItemId}&List={ListId}', 'center:1;dialogHeight:500px;dialogWidth:500px;resizable:yes;status:no;location:no;menubar:no;help:no', function GotoPageAfterClose(pageid){if(pageid == 'hold') {STSNavigate(unescape(decodeURI('{SiteUrl}'))+ 
+ '/_layouts/15/hold.aspx' 
+ +'?ID={ItemId}&List={ListId}'); return false;} if(pageid == 'audit') {STSNavigate(unescape(decodeURI('{SiteUrl}'))+
+ '/_layouts/15/Reporting.aspx'
+ +'?Category=Auditing&backtype=item&ID={ItemId}&List={ListId}'); return false;} if(pageid == 'config') {STSNavigate(unescape(decodeURI('{SiteUrl}'))+
+ '/_layouts/15/expirationconfig.aspx'
+ +'?ID={ItemId}&List={ListId}'); return false;}}, null);
+ 0x0
+ 0x1
+ ContentType
+ 0x01
+ 898
+ Document Set Version History
+ /_layouts/15/images/versions.gif?rev=40
+ javascript:SP.UI.ModalDialog.ShowPopupDialog('{SiteUrl}'+ 
+ '/_layouts/15/DocSetVersions.aspx'
+ + '?List={ListId}&ID={ItemId}')
+ 0x0
+ 0x0
+ ContentType
+ 0x0120D520
+ 330
+ Send To other location
+ /_layouts/15/images/sendOtherLoc.gif?rev=40
+ javascript:GoToPage('{SiteUrl}' +
+ '/_layouts/15/docsetsend.aspx' 
+ + '?List={ListId}&ID={ItemId}')
+ 0x0
+ 0x0
+ ContentType
+ 0x0120D520
+ 350
+ HSTD Customer Service Hotline 
+1 (888) 941-7433 
+Kentucky Relay Service 
+TDD Users: 1 (800) 648-6056 
+Voice Users: 1 (800) 648-6057 
+   How To 
+ URL 
+ File a Grant 
+ Find a Public Transportation Provider 
+ Find a HSTD Broker in Your Area 
+ Find a Resource 
+ Find a Form 
+ Review the KY State Management Plan 
+ Become a Subcontract Transportation Provider 
+ Become a Private Auto Transportation Provider 
+ Review the Transit Asset Management Plan 
+ Review the Title VI Program 
+ Review Title VI Complaint Procedures 
+ Review the Title VI Public Notice to Beneficiaries 
+ How to Schedule Non-Emergency Medical Transportation (NEMT) 
+ Follow
+ javascript: SP.SOD.executeFunc('followingcommon.js', 'FollowDoc', function() { FollowDoc('{ListId}', {ItemId}); });
+ 0x0
+ 0x0
+ ContentType
+ 0x01
+ 1100
+ Compliance Details
+ javascript:if (typeof CalloutManager !== 'undefined' && Boolean(CalloutManager) && Boolean(CalloutManager.closeAll)) CalloutManager.closeAll(); commonShowModalDialog('{SiteUrl}'+ 
+ '/_layouts/15/itemexpiration.aspx' 
+ +'?ID={ItemId}&List={ListId}', 'center:1;dialogHeight:500px;dialogWidth:500px;resizable:yes;status:no;location:no;menubar:no;help:no', function GotoPageAfterClose(pageid){if(pageid == 'hold') {STSNavigate(unescape(decodeURI('{SiteUrl}'))+ 
+ '/_layouts/15/hold.aspx' 
+ +'?ID={ItemId}&List={ListId}'); return false;} if(pageid == 'audit') {STSNavigate(unescape(decodeURI('{SiteUrl}'))+
+ '/_layouts/15/Reporting.aspx'
+ +'?Category=Auditing&backtype=item&ID={ItemId}&List={ListId}'); return false;} if(pageid == 'config') {STSNavigate(unescape(decodeURI('{SiteUrl}'))+
+ '/_layouts/15/expirationconfig.aspx'
+ +'?ID={ItemId}&List={ListId}'); return false;}}, null);
+ 0x0
+ 0x1
+ ContentType
+ 0x01
+ 898
+ Document Set Version History
+ /_layouts/15/images/versions.gif?rev=40
+ javascript:SP.UI.ModalDialog.ShowPopupDialog('{SiteUrl}'+ 
+ '/_layouts/15/DocSetVersions.aspx'
+ + '?List={ListId}&ID={ItemId}')
+ 0x0
+ 0x0
+ ContentType
+ 0x0120D520
+ 330
+ Send To other location
+ /_layouts/15/images/sendOtherLoc.gif?rev=40
+ javascript:GoToPage('{SiteUrl}' +
+ '/_layouts/15/docsetsend.aspx' 
+ + '?List={ListId}&ID={ItemId}')
+ 0x0
+ 0x0
+ ContentType
+ 0x0120D520
+ 350
+   Related Links 
+ URL 
+ Transportation Delivery Home Page 
+ Coordinated Transportation Advisory Committee 
+ Kentucky Public Transit Association 
+ FTA Master Agreements 
+ KYTC Civil Rights Homepage 
+ Follow
+ javascript: SP.SOD.executeFunc('followingcommon.js', 'FollowDoc', function() { FollowDoc('{ListId}', {ItemId}); });
+ 0x0
+ 0x0
+ ContentType
+ 0x01
+ 1100
+ Compliance Details
+ javascript:if (typeof CalloutManager !== 'undefined' && Boolean(CalloutManager) && Boolean(CalloutManager.closeAll)) CalloutManager.closeAll(); commonShowModalDialog('{SiteUrl}'+ 
+ '/_layouts/15/itemexpiration.aspx' 
+ +'?ID={ItemId}&List={ListId}', 'center:1;dialogHeight:500px;dialogWidth:500px;resizable:yes;status:no;location:no;menubar:no;help:no', function GotoPageAfterClose(pageid){if(pageid == 'hold') {STSNavigate(unescape(decodeURI('{SiteUrl}'))+ 
+ '/_layouts/15/hold.aspx' 
+ +'?ID={ItemId}&List={ListId}'); return false;} if(pageid == 'audit') {STSNavigate(unescape(decodeURI('{SiteUrl}'))+
+ '/_layouts/15/Reporting.aspx'
+ +'?Category=Auditing&backtype=item&ID={ItemId}&List={ListId}'); return false;} if(pageid == 'config') {STSNavigate(unescape(decodeURI('{SiteUrl}'))+
+ '/_layouts/15/expirationconfig.aspx'
+ +'?ID={ItemId}&List={ListId}'); return false;}}, null);
+ 0x0
+ 0x1
+ ContentType
+ 0x01
+ 898
+ Document Set Version History
+ /_layouts/15/images/versions.gif?rev=40
+ javascript:SP.UI.ModalDialog.ShowPopupDialog('{SiteUrl}'+ 
+ '/_layouts/15/DocSetVersions.aspx'
+ + '?List={ListId}&ID={ItemId}')
+ 0x0
+ 0x0
+ ContentType
+ 0x0120D520
+ 330
+ Send To other location
+ /_layouts/15/images/sendOtherLoc.gif?rev=40
+ javascript:GoToPage('{SiteUrl}' +
+ '/_layouts/15/docsetsend.aspx' 
+ + '?List={ListId}&ID={ItemId}')
+ 0x0
+ 0x0
+ ContentType
+ 0x0120D520
+ 350
+ ​This page is maintained by vickie.bourne@ky.gov , who may be contacted to make corrections or changes. 
+ Department of Highways 
+ Construction 
+ Construction Procurement 
+ Equipment 
+ Environmental Analysis 
+ Highway Design 
+ Highway Safety 
+ Maintenance 
+ Materials 
+ Planning 
+ Professional Services 
+ Program Management 
+ Right of Way & Utilities 
+ Structural Design 
+ State Highway Engineers Office 
+ Traffic Operations 
+ Department of Aviation 
+ Department of Aviation 
+ Airport Zoning Commission 
+ Department of Rural and Municipal Aid 
+ Local Programs 
+ Local Public Agencies 
+ Department of Vehicle Regulation
+ Drive.ky.gov 
+ Motor Vehicle Commission 
+ Select Language Afrikaans Albanian Amharic Arabic Armenian Azerbaijani Basque Belarusian Bengali Bosnian Bulgarian Catalan Cebuano Chichewa Chinese (Simplified) Chinese (Traditional) Corsican Croatian Czech Danish Dutch Esperanto Estonian Filipino Finnish French Frisian Galician Georgian German Greek Gujarati Haitian Creole Hausa Hawaiian Hebrew Hindi Hmong Hungarian Icelandic Igbo Indonesian Irish Italian Japanese Javanese Kannada Kazakh Khmer Kinyarwanda Korean Kurdish (Kurmanji) Kyrgyz Lao Latin Latvian Lithuanian Luxembourgish Macedonian Malagasy Malay Malayalam Maltese Maori Marathi Mongolian Myanmar (Burmese) Nepali Norwegian Odia (Oriya) Pashto Persian Polish Portuguese Punjabi Romanian Russian Samoan Scots Gaelic Serbian Sesotho Shona Sindhi Sinhala Slovak Slovenian Somali Spanish Sundanese Swahili Swedish Tajik Tamil Tatar Telugu Thai Turkish Turkmen Ukrainian Urdu Uyghur Uzbek Vietnamese Welsh Xhosa Yiddish Yoruba Zulu 
+ Powered by 
+ Translate 
+ Cabinet Offices and Services
+ Audits 
+ Budget and Fiscal Management 
+ Civil Rights and Small Business Development 
+ Conference Center 
+ Education 
+ Human Resource Management 
+ Information Technology 
+ Inspector General 
+ Legal Services 
+ Office of the Secretary 
+ Public Affairs 
+ Support Services 
+ Transportation Delivery 
+ Team Kentucky
+ Contact Us 
+ Drive.ky.gov 
+ Policies 
+ Security 
+ Disclaimer 
+ Accessibility 
+ Central Office Contact
+ 200 Mero St Frankfort, KY 
+ Contact Form 
+ (502) 564-4890
+ Transportation.ky.gov 
+ Follow Us
+ 
+
+LINKS
+https://transportation.ky.gov:443/TransportationDelivery/Pages/Human-Services-Transportation.aspx | 
+https://transportation.ky.gov/TransportationDelivery/_layouts/15/Authenticate.aspx?Source=%2FTransportationDelivery%2FPages%2FHuman%2DServices%2DTransportation%2Easpx | Sign In
+http://kentucky.gov | Ky.
+https://www.audubon-area.com/transportation.html | GRITS Transportation
+http://www.pacs-ky.org/ | PACS Transportation
+https://www.audubon-area.com/transportation.html | GRITS Transportation
+https://www.audubon-area.com/transportation.html | GRITS Transportation
+http://www.lklp.org/ | LKLP Transportation
+http://www.ftsb.org/ | FTSB Transportation
+http://www.bluegrasscommunityaction.org/ | BGCAP Transportation
+http://www.ftsb.org/ | FTSB Transportation
+http://www.ftsb.org/ | FTSB Transportation
+http://www.ftsb.org | FTSB Transportation
+https://www.ridertec.org | RTEC Transportation
+http://www.lklp.org/ | LKLP Transportation
+http://www.svtransport.org/ | SVTS Transportation
+http://www.lklp.org | LKLP Transportation
+http://lvcap.com/programs/Transportation/Transportation.html | LVCAP Transportation
+https://transportation.ky.gov/TransportationDelivery/_layouts/15/listform.aspx?PageType=4&amp;ListId=%7BD3C334C9%2D7468%2D489B%2DBFEB%2DB3C526789CF6%7D&amp;ID=1&amp;ContentTypeID=0x0100625A974014783548AA5A67B2E9B640C500BBCD1D338C73524F9DF708D2BB53334E | Transportation Delivery
+https://www.kypublictransit.org | Kentucky Public Transit Association
+https://www.transit.dot.gov/funding/grantee-resources/sample-fta-agreements/fta-grant-agreements | FTA Master Agreements
+https://transportation.ky.gov/Pages/KYTC-DOH.aspx | Department of Highways
+https://drive.ky.gov | Drive.ky.gov
+https://mvc.ky.gov/ | Motor Vehicle Commission
+https://translate.google.com/ | 
+https://drive.ky.gov | Drive.ky.gov
+https://kentucky.gov/policies/Pages/default.aspx | Policies
+https://kentucky.gov/policies/Pages/security.aspx | Security
+https://kentucky.gov/policies/Pages/disclaimer.aspx | Disclaimer
+https://kentucky.gov/policies/Pages/accessibility.aspx | Accessibility
+https://www.google.com/maps/place/200+Mero+St,+Frankfort,+KY+40601/@38.201997,-84.8757469,17z/data=!3m1!4b1!4m5!3m4!1s0x884274b461372dc9:0x803455591420ab90!8m2!3d38.2019928!4d-84.8735582 | 200 Mero St Frankfort, KY
+https://bpm.kytc.ky.gov/appbuilder/forms?code=810A005056A2147711773738BD5BE87C&Process=PA-DV-ContactUs | Contact Form
+https://test16-transportation.ky.gov/ | Transportation.ky.gov

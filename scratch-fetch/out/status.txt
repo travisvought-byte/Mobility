@@ -1,0 +1,25 @@
+tx-cities-counties 200 application/pdf https://www.txdot.gov/content/dam/docs/division/ptn/cities-and-counties-served-by-general-public-transportation-systems.pdf
+tx-rtd-list 200 application/pdf https://www.txdot.gov/content/dam/docs/division/ptn/rural-transit-districts-list.pdf
+tx-areas 404 text/html;charset=utf-8 https://www.txdot.gov/content/dam/docs/ptn/areas-served-by-mtas-utds-rtds.pdf
+ia-services 200 text/html; charset=utf-8 https://iowadot.gov/modes-travel/transit/public-transportation-services
+ia-maps 404 text/html; charset=utf-8 https://iowadot.gov/modes-travel/transit/transit-system-maps
+tn-services 403 text/html https://www.tn.gov/tdot/passenger-transportation-rail-freight/public-transportation-section/public-transit-services.html
+tn-aging-map 000  https://tn.gov/aging/resources/transportation-map/transportation-programs-and-services.html
+ga-ttfp 200 application/pdf https://www.dot.ga.gov/InvestSmart/Transit/Documents/TTFP/SFY2026/FY2026%20TTFP%20Allocations%20by%20Counties.pdf
+ga-programs 200 text/html; charset=utf-8 https://www.dot.ga.gov/GDOT/Pages/TransitPrograms.aspx
+ga-swtrp 200 application/pdf https://www.dot.ga.gov/InvestSmart/Transit/Documents/TransitPlan/2020%20SWTRP%20Plan/3%20SWTRP%20Tech%20Report%20-%20Existing%20Conditions%20Part%20I%20-%20State%20Profile.pdf
+mo-overview 200 application/pdf https://www.modot.org/sites/default/files/documents/Transit%20Overview%20FY27.pdf
+mo-resources 200 text/html; charset=UTF-8 https://www.modot.org/transit-resources
+mo-health 404 text/html; charset=utf-8 https://Health.MO.Gov/atoz/pdf/transportationservices.pdf
+ky-page 200 text/html; charset=utf-8 https://transportation.ky.gov/TransportationDelivery/Pages/Public-Transportation-Providers.aspx
+ky-list 200 text/html; charset=utf-8 https://transportation.ky.gov/TransportationDelivery/Lists/Public%20Transportation%20Providers/AllItems.aspx
+ky-hst 200 text/html; charset=utf-8 https://transportation.ky.gov/TransportationDelivery/Pages/Human-Services-Transportation.aspx
+ks-page 403 text/html https://ksdot.gov/about/our-organization/divisions/multimodal-transportation-and-innovation/public-transportation
+ks-doc1 403 text/html https://ksdot.gov/home/showpublisheddocument/10114/638739204310970000
+ks-doc2 403 text/html https://ksdot.gov/home/showpublisheddocument/10138/638741070630370000
+ne-map 200 text/html; charset=utf-8 https://dot.nebraska.gov/public-transit/transit-provider-map/
+ne-transit 404 text/html; charset=utf-8 https://dot.nebraska.gov/business-center/lpa/transit
+in-systems 200 text/html;charset=UTF-8 https://www.in.gov/indot/multimodal/transit/indiana-public-transit-systems/
+in-annual 200 application/pdf https://www.in.gov/indot/files/2025-Annual-Report-Updated-07-24-2026.pdf
+ar-links 404 text/html; charset=UTF-8 https://ardot.gov/divisions/planning/public-transportation-programs/public-transportation-related-links
+ar-directory 200 application/pdf https://media.ark.org/ardot/2019_PT_Directory.pdf
