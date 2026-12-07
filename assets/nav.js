@@ -14,3 +14,14 @@
     if (e.key === 'Escape' && nav.classList.contains('open')) { set(false); btn.focus(); }
   });
 })();
+
+// Travis's field comments (assets/field-comments.js): an on/off switch and notes on the pages that have them.
+// It reads nothing and sends nothing; on pages with no comments it does nothing.
+(function () {
+  var me = document.currentScript;
+  if (!me || !me.src) return;
+  var fc = document.createElement('script');
+  fc.defer = true;
+  fc.src = new URL('field-comments.js', me.src).href;
+  document.head.appendChild(fc);
+})();
