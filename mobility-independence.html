@@ -27,4 +27,4 @@ Please tell me what steps you are taking to address these barriers and what oppo
 </main><script>
 'use strict';
 document.getElementById('copy').addEventListener('click',async function(){const message=document.getElementById('message');const status=document.getElementById('copy-status');try{await navigator.clipboard.writeText(message.value);status.textContent='Message copied. Paste it into your lawmaker’s contact form and personalize it before sending.';}catch(error){message.focus();message.select();status.textContent='Select the message and use your device’s Copy command.';}});
-</script></body></html>
+</script><!--ra--><script src="assets/read-aloud.js" defer></script><!--/ra--></body></html>
