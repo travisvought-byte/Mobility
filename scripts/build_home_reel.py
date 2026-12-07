@@ -240,7 +240,7 @@ def build():
             f'<div class="reel-controls"><button type="button" class="secondary" id="reel-prev" aria-controls="reel-track">‹ Previous</button>'
             f'<span id="reel-count" aria-live="polite">1 of {n}</span>'
             f'<button type="button" class="secondary" id="reel-next" aria-controls="reel-track">Next ›</button>'
-            f'<button type="button" id="reel-play" aria-pressed="false" hidden>Play</button></div>'
+            f'<button type="button" id="reel-play" hidden>Play</button></div>'
             f'</section><script src="assets/home-reel.js" defer></script><!--/reel-->')
 
 

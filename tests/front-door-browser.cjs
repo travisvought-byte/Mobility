@@ -21,7 +21,11 @@ const {chromium}=require('playwright');
   await p.click('#reel-next');await p.evaluate(()=>{const t=document.getElementById('reel-track');t.scrollTo({left:t.querySelector('.reel-slide').offsetLeft-t.offsetLeft,behavior:'auto'})});await landed(1);
   // the visitor's own swipe wins over an earlier button press, and the count follows it
   await p.click('#reel-next');await p.evaluate(()=>{const t=document.getElementById('reel-track'),s=t.querySelectorAll('.reel-slide');t.dispatchEvent(new PointerEvent('pointerdown'));t.scrollTo({left:s[4].offsetLeft-t.offsetLeft,behavior:'auto'})});await landed(4);
-  assert(await p.locator('#reel-play').isVisible());assert.equal(await p.locator('#reel-play').textContent(),'Pause');await p.click('#reel-play');assert.equal(await p.getAttribute('#reel-play','aria-pressed'),'false');
+  assert(await p.locator('#reel-play').isVisible());assert.equal(await p.locator('#reel-play').textContent(),'Play','the reel starts still');
+  {const at=await p.locator('#reel-count').textContent();await p.waitForTimeout(8600);assert.equal(await p.locator('#reel-count').textContent(),at,'it does not move on its own');}
+  await p.click('#reel-play');assert.equal(await p.locator('#reel-play').textContent(),'Pause');assert.equal(await p.getAttribute('#reel-play','aria-pressed'),null,'the label alone says what it does');
+  await p.mouse.move(0,0);await p.locator('#reel-play').blur();{const at=await p.locator('#reel-count').textContent();await p.waitForFunction(at=>document.getElementById('reel-count').textContent!==at,at,{timeout:12000});}
+  await p.click('#reel-play');assert.equal(await p.locator('#reel-play').textContent(),'Play','Pause stops it');
   {const rm=await browser.newContext({viewport:{width:390,height:844},reducedMotion:'reduce'}),q=await rm.newPage();await q.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
    await q.goto(base);assert.equal(await q.locator('#reel-play').textContent(),'Play','reduced motion: the reel does not play on its own');await rm.close();}
   // phones: the menu folds behind a Menu button with Español still showing; it opens, closes with Escape and gives focus back

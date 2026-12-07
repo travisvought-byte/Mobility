@@ -274,6 +274,15 @@ def check(name, page):
     assert len(re.findall(r'<img ', page)) == 1, f'{name}: only the counter image is allowed'
 
 
+def landmarks(page):
+    """The links above the title become a nav, the content main and the closing notes a footer, so a screen reader
+    can jump straight to the content or the links (WCAG 1.3.1 and 2.4.1). No label is needed: each page has one nav."""
+    i = page.index('<body>') + len('<body>')
+    h, f, end = page.index('<h1>'), page.rindex('<hr><p class="m">'), page.rindex('</body>')
+    nav = f'<nav>{page[i:h]}</nav>' if page[i:h] else ''
+    return page[:i] + nav + '<main>' + page[h:f] + '</main><footer>' + page[f:end] + '</footer>' + page[end:]
+
+
 def outputs():
     out = {'lite/index.html': index_page()}
     for c in DATA['countries']:
@@ -282,6 +291,7 @@ def outputs():
         out[f'lite/{lang}/index.html'] = t_index_page(lang)
         for c in lang_countries(lang):
             out[f'lite/{lang}/{c["slug"]}.html'] = t_country_page(lang, c)
+    out = {name: landmarks(page) for name, page in out.items()}
     for name, page in out.items():
         check(name, page)
     return out
