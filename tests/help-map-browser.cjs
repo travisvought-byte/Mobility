@@ -11,12 +11,14 @@ const {chromium}=require('playwright');
  const base='http://127.0.0.1:'+server.address().port+'/';
  const open=async(ctx,pg)=>{const p=await ctx.newPage(),errs=[];p.on('pageerror',e=>errs.push(e.message));await p.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());await p.goto(base+pg);await p.waitForLoadState('networkidle');p.errs=errs;return p;};
  const settle=p=>p.waitForTimeout(400);
+ // the outlines are fetched and drawn after the page settles; on a busy machine that can take a moment longer
+ const drawn=async(p,sel,n)=>{await p.waitForFunction(([s,k])=>document.querySelectorAll(s).length>=k,[sel,n],{timeout:15000}).catch(()=>{});return p.locator(sel).count();};
  try{
   // Ohio: every county drawn and listed; the list sets the county filter, by mouse and by keyboard
   const ctx=await browser.newContext({viewport:{width:1280,height:900}});
   let p=await open(ctx,'local-help.html?state=OH');
   assert(await p.isVisible('#statemap')&&await p.isVisible('#map-wrap'),'map shows for a state');
-  assert.equal(await p.locator('#map-wrap .leaflet-overlay-pane path').count(),88,'88 Ohio counties drawn');
+  assert.equal(await drawn(p,'#map-wrap .leaflet-overlay-pane path',88),88,'88 Ohio counties drawn');
   assert.equal(await p.locator('#map-list button.maphit').count(),88,'88 counties listed beside the map');
   assert.equal(await p.textContent('#map-list-h'),'Counties in Ohio');
   assert((await p.textContent('#map-back'))==='See all states');
@@ -44,7 +46,7 @@ const {chromium}=require('playwright');
   assert.deepEqual(p.errs,[],'no script errors');
   // no state: every state and territory drawn; choosing one in the list sets the state
   p=await open(ctx,'local-help.html');
-  assert.equal(await p.locator('#map-wrap .leaflet-overlay-pane path').count(),56,'every state, D.C. and territory drawn');
+  assert.equal(await drawn(p,'#map-wrap .leaflet-overlay-pane path',56),56,'every state, D.C. and territory drawn');
   assert(await p.isHidden('#map-back')&&!/\d/.test(await p.textContent('#statemap')),'no counts on the national map or its list');
   assert.equal(await p.textContent('#map-list-h'),'States and territories');assert.equal(await p.locator('#map-list button.maphit').count(),56,'every state and territory listed, whatever is in view');
   await p.locator('#map-list button.maphit',{hasText:'Kentucky'}).click();await settle(p);
@@ -60,7 +62,7 @@ const {chromium}=require('playwright');
   assert.equal(await p.inputValue('#f-state'),'OH');assert.equal(await p.inputValue('#f-county'),'Franklin','Columbus is in Franklin County');
   assert.equal(await p.inputValue('#f-cat'),'equipment','other choices stay');assert((await p.textContent('#map-status')).includes('Franklin County, Ohio'));
   p=await open(here,'index.html');assert(await p.isVisible('#home-map')&&await p.isVisible('#map-locate'),'home map and location button show with JavaScript');
-  assert.equal(await p.locator('#home-map .leaflet-overlay-pane path').count(),56);assert.equal(await p.locator('#home-places ul.places a').count(),56,'every state and territory listed beside the map');assert.equal(await p.locator('.tilemap').count(),0,'no grid of squares');
+  assert.equal(await drawn(p,'#home-map .leaflet-overlay-pane path',56),56);assert.equal(await p.locator('#home-places ul.places a').count(),56,'every state and territory listed beside the map');assert.equal(await p.locator('.tilemap').count(),0,'no grid of squares');
   await Promise.all([p.waitForURL(/local-help\.html\?state=OH&county=Franklin$/),p.click('#map-locate')]);
   await here.close();
   const away=await browser.newContext({geolocation:{latitude:48.8566,longitude:2.3522},permissions:['geolocation']});
