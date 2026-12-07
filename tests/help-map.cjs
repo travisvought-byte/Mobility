@@ -51,7 +51,10 @@ assert(help.indexOf('assets/help-map.js')<help.indexOf('assets/local-help.js'),'
 // keyboard and screen reader path: a list beside the map, a region label, and the no-JavaScript fallbacks
 assert(/id="map-wrap" class="map-wrap" role="region" aria-label="Map of[^"]*listed next to the map\."/.test(help)&&/<ul id="map-list" class="maphits">/.test(help),'list beside the map');
 assert(/<section id="statemap"[^>]*hidden>/.test(help),'the map section stays hidden until the map can draw');
-assert(/<div class="homemapcol" hidden>/.test(home)&&(home.match(/<a class="tile"/g)||[]).length===51,'home keeps the 51 state squares; the map column shows only with JavaScript');
+assert(/<div class="homemapcol" hidden>/.test(home),'the home map column shows only with JavaScript');
+assert(!/class="tilemap"|class="tile"/.test(home)&&!/class="tilemap"|class="tile"/.test(fs.readFileSync('states/index.html','utf8')),'one map: the old grid of state squares is gone');
+assert.equal((home.match(/<li><a href="local-help\.html\?state=[A-Z]{2}">/g)||[]).length,states.length,'home lists every state and territory on the map as a plain link, the map\'s text version');
+assert(/aria-label="Map of the United States\.[^"]*in the list next to the map\."/.test(home),'the home map names its list');
 assert(/<button type="button" id="map-locate" hidden>Use my location<\/button>/.test(home),'home location button appears only with the map');
 
 // the map script: OpenStreetMap pictures and this site's own files only, nothing stored, location used in the page

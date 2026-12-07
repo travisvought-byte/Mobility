@@ -2,8 +2,9 @@
 // Draws real state and county outlines (data/geo/, from the U.S. Census Bureau's boundary files) over
 // OpenStreetMap's map pictures. On the local help page every county looks the same: the map is a way to pick a
 // county and see its help, not a ranking (owner direction, November 23, 2026: no county is shaded or labeled by how
-// many programs list it). A list of the counties (or states) in view sits beside the map, so everything on the map can also
-// be reached with a keyboard or a screen reader. "Use my location" finds your state and county inside this
+// many programs list it). A full list of the counties (or of every state and territory) sits beside the map, whatever the
+// map is zoomed to, so everything on the map can also be reached with a keyboard or a screen reader (December 7, 2026).
+// The home page's list of states is plain HTML in index.html, so it works without this file too. "Use my location" finds your state and county inside this
 // page: the location is never stored or sent. Without JavaScript or without this file, the pages work as
 // before: the state picker, the county menu and the plain state pages.
 (function () {
@@ -148,7 +149,6 @@
     if (!el) return null;
     var map = makeMap(el);
     H = { map: map, layer: L.featureGroup().addTo(map), shapes: [], key: '', opts: null, boundsKey: '' };
-    map.on('moveend', function () { if (H.opts) list(); });
     $('map-locate').addEventListener('click', function () {
       askWhere(map, function (w) {
         status('You are in ' + (w.county ? w.county + ' County, ' : '') + (H.opts.names[w.state] || w.state) + '. The list below now shows the help there.');
@@ -161,12 +161,12 @@
     return H;
   }
 
+  // Every place on the map, in order, not only the ones in view: the list is the map's text version.
   function list() {
-    var o = H.opts, ul = $('map-list'), view = H.map.getBounds().pad(0.02);
-    var items = H.shapes.filter(function (x) { return view.intersects(x.bounds); });
-    if (!items.length) items = H.shapes;
+    var o = H.opts, ul = $('map-list');
+    var items = H.shapes.slice();
     items.sort(function (a, b) { return a.name.localeCompare(b.name); });
-    $('map-list-h').textContent = (o.state ? 'Counties' : 'States and territories') + ' on the map';
+    $('map-list-h').textContent = o.state ? 'Counties in ' + (o.names[o.state] || o.state) : 'States and territories';
     ul.textContent = '';
     items.forEach(function (x) {
       var li = document.createElement('li'), btn = document.createElement('button');

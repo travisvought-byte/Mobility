@@ -287,12 +287,6 @@ def state_page(code,name,recs,national):
     return path,head(f'Disability and mobility resources in {place}',desc,path,ES_VERSION.get(code))+body,n
 SHOWN=set()  # groups that appear on at least one state or territory page, for the key on the states index
 CARE='<p class="meta" id="caregiver-link">Caring for a family member or a veteran? <a href="../caregiver-respite.html">Caregiver and respite help</a>: finding a break, VA caregiver programs, Medicaid home care and paid family care. <a href="../paid-family-caregiver.html">Getting paid to care for a family member</a>: Medicaid, the VA stipend, leave and taxes.</p>'
-def tile_map():
-    """The home page's clickable grid of state squares, pointed at the state pages (one source: index.html)."""
-    m=re.search(r'<div class="tilemap"[^>]*>.*?</div>',(ROOT/'index.html').read_text(),re.S)
-    if not m:return ''
-    names={**STATES,**TERRITORIES}
-    return re.sub(r'href="local-help\.html\?state=([A-Z]{2})"',lambda x:f'href="{slug(names[x.group(1)])}.html"',m.group(0)).replace(': programs and resources"',': state page"')
 def group_key():
     """Visual key (November 25, 2026): the groups a state page sorts its programs into, each with the icon it carries
     on the state pages' jump tiles and headings. Icons are decorative; the group names are the text."""
@@ -307,10 +301,10 @@ def index_page(rows,trows):
     L=LANDING['states/index.html']
     li=lambda rs:''.join(f'<li><a href="{slug(nm)}.html">{E(nm)}</a></li>' for code,nm,n in rs)
     desc='Disability and mobility programs in every U.S. state, D.C. and the territories, with phone numbers: benefits, equipment, ramps, rides and legal help.'
-    tm=tile_map()
-    mapsec=(f'<section aria-labelledby="map-h"><h2 id="map-h">Choose your state on the map</h2><div class="home-map">{tm}</div></section>' if tm else '')
+    # The old grid of state squares was removed (December 7, 2026): the lists below are the way in, and the help map on
+    # the home page and the local help page is the one map.
     return head('Disability and mobility resources by state',desc,'states/')+(f'<header>{NAV}<small>ALL STATES · ALL AGES · ALL DISABILITIES</small><h1>Disability and mobility resources by state</h1>{up(lede(L["intro"],L.get("actions",[])))}</header>'
-      f'<main id="main">{mapsec}<section aria-labelledby="st-h"><h2 id="st-h">States and D.C.</h2><ul class="statelist cols" id="state-list">{li(rows)}</ul></section>'
+      f'<main id="main"><section aria-labelledby="st-h"><h2 id="st-h">States and D.C.</h2><ul class="statelist cols" id="state-list">{li(rows)}</ul></section>'
       f'<section aria-labelledby="terr-h"><h2 id="terr-h">U.S. territories</h2><p>Each territory lists its main public disability agencies, plus national lines. Fewer community programs are listed than for the states.</p><ul class="statelist cols" id="territory-list">{li(trows)}</ul></section>{group_key()}<!--mif-->{MIF}<!--/mif-->'
       f'</main>{FOOT}</body></html>')
 def build():
