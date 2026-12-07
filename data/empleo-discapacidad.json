@@ -321,6 +321,7 @@
     {"icon": "housing", "href": "vivienda-discapacidad.html", "label": "Ayuda de vivienda para personas con discapacidades", "text": "la Sección 8, los vales Mainstream, la Sección 811 y la vivienda justa"},
     {"icon": "transportation", "href": "vehiculos-adaptados.html", "label": "Ayuda para pagar un vehículo adaptado", "text": "incluido lo que puede pagar la rehabilitación vocacional"},
     {"icon": "language", "href": "espanol.html#trabajo-h", "label": "Ayuda en español: trabajo", "text": "la EEOC y JAN, con información en español"},
+    {"icon": "chart", "href": "https://earthrules.org/business/", "lang": "en", "label": "Cómo empezar su propio negocio", "text": "estructura, trámites, acuerdos, dinero y un creador de planes gratis, en Earth Rules"},
     {"icon": "rights_legal", "href": "know-your-rights.html#work", "lang": "en", "label": "Sus derechos: en el trabajo", "text": "cargos ante la EEOC, plazos y cómo pedir adaptaciones"},
     {"icon": "map_pin", "href": "local-help.html?category=work_school", "lang": "en", "label": "Trabajo, escuela y capacitación en su estado", "text": "rehabilitación vocacional y programas de empleo en el directorio"}
   ]
