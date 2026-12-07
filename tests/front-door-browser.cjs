@@ -33,6 +33,7 @@ const {chromium}=require('playwright');
    for(const page of ['','states/ohio.html','local-help.html']){await q.goto(base+page);
     assert(await q.locator('.navtoggle').isVisible()&&await q.locator('#site-nav a[lang="es"]').isVisible(),page+' Menu and Español show');
     assert(!(await q.locator('#site-nav a:not([lang])').first().isVisible()),page+' other links folded');
+    if(!page){const iam=await q.$$eval('nav.iam a',as=>as.map(a=>a.getBoundingClientRect().width>0));assert(iam.length>20&&iam.every(Boolean),'every "I’m here as" link shows on a phone; only the main menu folds');}
     await q.click('.navtoggle');assert.equal(await q.getAttribute('.navtoggle','aria-expanded'),'true');assert(await q.locator('#site-nav a:not([lang])').first().isVisible(),page+' menu opens');
     await q.keyboard.press('Escape');assert.equal(await q.getAttribute('.navtoggle','aria-expanded'),'false');assert(await q.evaluate(()=>document.activeElement.classList.contains('navtoggle')),page+' focus back on Menu');}
    await q.setViewportSize({width:1280,height:900});await q.goto(base);assert(!(await q.locator('.navtoggle').isVisible())&&await q.locator('#site-nav a[href="local-help.html"]').isVisible(),'wide screens show the full menu');await m.close();}

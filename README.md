@@ -135,6 +135,7 @@ The site follows WCAG 2.2 AA. A review on December 7, 2026 combined automated ch
   - `tests/front-door-browser.cjs` checks 20 page types at 320, 360, 390 and 1280 pixels for sideways scrolling, also with WCAG text spacing applied.
 - **Manual review** of what tools cannot judge: heading order, link and button wording, keyboard order and focus, reading order, motion, zoom and plain language. What it changed:
   - Every English page now has the same main menu in the same order, built by `main_nav()` in `scripts/finalize_pages.py` (`NAV_LINKS`). Before, some pages had their own shorter menus or only a Back link. The current page is marked `aria-current="page"`; on a state or country page, "All states" or "Worldwide" is marked as the current section. The Spanish pages keep their Spanish menu.
+  - On phones (and at 400% zoom), the rule that folds the main menu behind its Menu button also hid all of the home page's "I'm here as" links except Hablo español. It now applies only to the main menu (`#site-nav` in `site.css`), and `tests/front-door-browser.cjs` checks the links show.
   - The home page slides start still and move only after Play is pressed. The Play button changes its label instead of also announcing "pressed".
   - The text-only pages have landmarks (see above).
   - Tables in dark mode use the page's dark colors (their light text had been on a white background), and the handout no longer shows an empty heading before a state is chosen (a global `[hidden]` rule in `site.css`).
