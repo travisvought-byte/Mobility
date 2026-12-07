@@ -10,7 +10,7 @@ Phone numbers are printed the way each country writes them, and Call links dial 
 in that country. No crisis box is shown on these pages (owner direction, November 28, 2026: pages read as ordinary
 resource guides); each country's emergency number opens its crisis lines group, the last group of listings.
 """
-import html, json, re
+import html, json, re, unicodedata
 from pathlib import Path
 from site_parts import ABOUT_LINK, icon_use
 
@@ -263,9 +263,19 @@ def country_page(c):
 
 def world_page():
     countries = sorted(DATA['countries'], key=lambda c: c['name'])
-    rows = ''.join(f'<li><a href="countries/{c["slug"]}.html">{E(c["name"])}</a> <span class="meta">Emergency: '
-                   f'<a href="tel:{E(c["emergency"]["number"])}">{E(c["emergency"]["number"])}</a></span></li>'
-                   for c in countries)
+    # a row of first letters above the list, so a phone user reaches their country in one tap instead of
+    # scrolling past more than a hundred (December 7, 2026); each letter goes to the first country that starts with it
+    first = lambda c: unicodedata.normalize('NFD', c['name'])[0].upper()
+    letters, rows = [], ''
+    for c in countries:
+        anchor = ''
+        if first(c) not in letters:
+            letters.append(first(c))
+            anchor = f' id="c-{first(c).lower()}"'
+        rows += (f'<li{anchor}><a href="countries/{c["slug"]}.html">{E(c["name"])}</a> <span class="meta">Emergency: '
+                 f'<a href="tel:{E(c["emergency"]["number"])}">{E(c["emergency"]["number"])}</a></span></li>')
+    az = ('<nav class="az" aria-label="Countries by first letter">'
+          + ''.join(f'<a href="#c-{x.lower()}">{x}</a>' for x in letters) + '</nav>')
     cards = ''.join(card(r) for r in DATA['worldwide'])
     head = ('<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">\n'
             '<title>Disability help outside the United States | Mobility Talk</title>'
@@ -276,7 +286,7 @@ def world_page():
             '<main id="main">'
             f'<section aria-labelledby="countries-h"><h2 id="countries-h">Choose a country</h2>'
             '<p class="small">On a slow connection or a basic phone? Use the <a href="lite/index.html">text-only, low-data version</a>.</p>'
-            f'<ul class="statelist cols" id="country-list">{rows}</ul></section>'
+            f'{az}<ul class="statelist cols" id="country-list">{rows}</ul></section>'
             f'<section aria-labelledby="anywhere-h"><h2 id="anywhere-h">Help that works in any country</h2><div class="grid">{cards}</div></section>'
             '<section class="panel" aria-labelledby="us-h"><h2 id="us-h">In the United States?</h2><p>Every state, D.C. and the U.S. territories have their own page with phone numbers and official links.</p>'
             '<div class="actions"><a class="button" href="states/index.html">Choose your state</a><a class="button secondary" href="local-help.html">Search the directory</a></div></section>'

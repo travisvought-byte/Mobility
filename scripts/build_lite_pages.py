@@ -272,6 +272,8 @@ def check(name, page):
     for bad in ('<script', '<iframe', '<video', '<link rel="stylesheet"'):
         assert bad not in page, f'{name} has {bad}'
     assert len(re.findall(r'<img ', page)) == 1, f'{name}: only the counter image is allowed'
+    desc = html.unescape(re.search(r'<meta name="description" content="([^"]*)"', page).group(1))
+    assert len(desc) <= 160, f'{name}: description is {len(desc)} characters; search results cut it after about 160'
 
 
 def landmarks(page):

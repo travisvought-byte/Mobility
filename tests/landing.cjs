@@ -48,6 +48,13 @@ for(const [f,c] of Object.entries(L)){
  for(const want of [['Native American','https://ninas-map.com/'],['Ohio','https://abuseofoffice.org/rights.html'],['cannabis','https://the-reefer.com/'],['bingo','https://www.findbingo.org/'],['Veteran','https://guide.vethomeguard.org/'],['support group','https://earthrules.org/help-groups.html#disability']])
   assert(links.some(a=>a.textContent.includes(want[0])&&a.getAttribute('href')===want[1]),'chooser sends '+want[0]+' visitors to '+want[1]);
  for(const want of ['Wheelchair','Blind','Deaf','caregiver','Parent','Veteran','discrimination'])assert(links.some(a=>a.textContent.includes(want)),'chooser offers '+want);
+ // simpler chooser (December 7, 2026): this site's own pages first, then the sister guides in one closed group whose switch names who they serve
+ const here=[...iam.querySelectorAll(':scope > ul a')],more=iam.querySelector(':scope > details.iam-more'),away=[...more.querySelectorAll('a')];
+ assert(here.length&&here.every(a=>!/^https:/.test(a.getAttribute('href'))),'the first group stays on this site');
+ assert(away.length&&away.every(a=>/^https:/.test(a.getAttribute('href'))),'the second group holds only sister guides');
+ assert.equal(here.length+away.length,links.length,'every chooser link is in one group');
+ assert(!more.open&&/sister sites/.test(more.querySelector('summary').textContent)&&/veterans/.test(more.querySelector('summary').textContent),'the sister-guide group is closed at first and says who it serves');
+ const order=L['index.html'].iam.map(x=>x.href);assert.deepEqual(here.concat(away).map(a=>a.getAttribute('href')),order.filter(h=>!/^https:/.test(h)).concat(order.filter(h=>/^https:/.test(h))),'each group keeps the existing order');
  const aud=JSON.parse(fs.readFileSync('data/local-programs.json','utf8'));
  for(const a of links){const q=new URL(a.getAttribute('href'),'https://x/').searchParams;
   if(q.get('audience'))assert(aud.audiences[q.get('audience')],'audience filter exists: '+q.get('audience'));

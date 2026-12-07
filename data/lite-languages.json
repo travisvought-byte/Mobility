@@ -45,7 +45,7 @@
       "sections": {"help-now": "Crise et quelqu’un à qui parler", "start": "Par où commencer", "money": "Allocations et aides liées au handicap", "equipment-home": "Équipement, aménagement du logement et déplacements", "work": "Travail", "rights": "Droits, discrimination et défense des droits"},
       "ui": {
         "title": "Aide aux personnes handicapées : {place} (texte seul)",
-        "desc": "Version texte seul, traduite automatiquement : numéro d’urgence, lignes d’écoute et programmes pour les personnes handicapées ({place}).",
+        "desc": "Version texte seul, traduite automatiquement : numéro d’urgence, lignes d’écoute et aide aux personnes handicapées ({place}).",
         "h1": "Aide aux personnes handicapées : {place}",
         "mt": "Traduction automatique de l’anglais, faite par un logiciel. Elle peut contenir des erreurs. Les noms, les numéros de téléphone et les liens n’ont pas été traduits.",
         "english": "Lire en anglais",

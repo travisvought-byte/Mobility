@@ -91,5 +91,9 @@ async function load(query=''){
   const ohh=await load('?state=OH&category=housing'),txh=await load('?state=TX&category=housing');
   assert(ohh.text().includes('OhioHousingLocator.org')&&!ohh.text().includes('MyHousingSearch: free statewide rental searches'),'Ohio sees its own housing search site');
   assert(txh.text().includes('MyHousingSearch: free statewide rental searches'),'Texas, with no site on the list, sees the national listing');}
- console.log('PASS local help: no default state, 18 need chips, who-it-is-for filter, pinned crisis lines, before-you-call guides, territories, jump links, confirm badges, 51-jurisdiction coverage, unique records, grouped Ohio view, county narrowing with veterans offices, category/search filters, deep links, safe links and no storage; ramps guide and home links present; phone equipment falls back to the national list only where a state has none.');
+  // fewer steps to the listings (December 7, 2026): the filter panel ends with a link past the map, straight to the list
+  {const d=new JSDOM(html).window.document,a=d.querySelector('#filters').closest('section').querySelector('.tolist a');
+   assert(a&&a.getAttribute('href')==='#results-h'&&d.getElementById('results-h')&&a.textContent==='Go to the list of programs','a link from the filters goes straight to the list');
+   assert(a.compareDocumentPosition(d.getElementById('statemap'))&4,'it comes before the map it skips');}
+ console.log('PASS local help: no default state, a link from the filters straight to the list, 18 need chips, who-it-is-for filter, pinned crisis lines, before-you-call guides, territories, jump links, confirm badges, 51-jurisdiction coverage, unique records, grouped Ohio view, county narrowing with veterans offices, category/search filters, deep links, safe links and no storage; ramps guide and home links present; phone equipment falls back to the national list only where a state has none.');
 })().catch(e=>{console.error(e);process.exit(1)});
