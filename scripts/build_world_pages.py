@@ -169,7 +169,7 @@ def country_lede(c):
 SHORT_SECTIONS = {'help-now': 'crisis lines', 'start': 'where to start', 'money': 'disability payments', 'equipment-home': 'equipment and home grants', 'work': 'work', 'rights': 'rights and discrimination help'}
 
 
-def fit_desc(lead, items, limit=158, tail='', sep=', '):
+def fit_desc(lead, items, limit=155, tail='', sep=', '):
     """Search results show about 155 characters, so end on a whole item instead of cutting a word. Program names can
     hold commas and colons of their own, so a list of names is joined with semicolons."""
     def join(xs):

@@ -7,7 +7,7 @@
       "sections": {"help-now": "Crisis y alguien con quien hablar", "start": "Por dónde empezar", "money": "Pagos y beneficios por discapacidad", "equipment-home": "Equipos, cambios en la casa y movilidad", "work": "Trabajo", "rights": "Derechos, discriminación y defensa"},
       "ui": {
         "title": "Ayuda para personas con discapacidad en {place} (solo texto)",
-        "desc": "Versión de solo texto, traducida automáticamente: número de emergencia, líneas de crisis y programas para personas con discapacidad en {place}.",
+        "desc": "Versión de solo texto, traducida automáticamente: número de emergencia, líneas de crisis y ayuda para personas con discapacidad en {place}.",
         "h1": "Ayuda para personas con discapacidad en {place}",
         "mt": "Traducción automática del inglés, hecha por un programa de computadora. Puede contener errores. Los nombres, los números de teléfono y los enlaces no se tradujeron.",
         "english": "Leer en inglés",
