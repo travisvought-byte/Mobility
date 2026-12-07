@@ -397,7 +397,7 @@
     },
     "states/index.html": {
       "audience": "Someone who searched for disability resources in their state and wants the whole list in one place.",
-      "intro": "Choose your state on the map or in the list. Each state page groups its programs by what you need, with phone numbers and a link to each program's own page.",
+      "intro": "Choose your state or territory from the list. Each state page groups its programs by what you need, with phone numbers and a link to each program's own page.",
       "actions": [{"label": "States and D.C. list", "href": "#st-h"}, {"label": "U.S. territories", "href": "#terr-h"}]
     }
   }
