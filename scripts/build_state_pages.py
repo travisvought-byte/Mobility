@@ -184,6 +184,7 @@ def first_calls(code,wide):
     return out
 def state_lede(code,name,place,wide,local):
     q=f'Living with a disability in {place}, or helping someone who is?'
+    if code=='OH':q='Living with a disability in Ohio, the Heart of America, or helping someone who is?'
     cats=sorted({r['category'] for r in local},key=lambda k:(-sum(1 for r in local if r['category']==k),k))
     whole='the whole territory' if code in TERRITORIES else ('the whole district' if code=='DC' else 'the whole state')
     if local:
