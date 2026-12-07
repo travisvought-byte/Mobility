@@ -21,7 +21,11 @@ const {chromium}=require('playwright');
   await p.click('#reel-next');await p.evaluate(()=>{const t=document.getElementById('reel-track');t.scrollTo({left:t.querySelector('.reel-slide').offsetLeft-t.offsetLeft,behavior:'auto'})});await landed(1);
   // the visitor's own swipe wins over an earlier button press, and the count follows it
   await p.click('#reel-next');await p.evaluate(()=>{const t=document.getElementById('reel-track'),s=t.querySelectorAll('.reel-slide');t.dispatchEvent(new PointerEvent('pointerdown'));t.scrollTo({left:s[4].offsetLeft-t.offsetLeft,behavior:'auto'})});await landed(4);
-  assert(await p.locator('#reel-play').isVisible());assert.equal(await p.locator('#reel-play').textContent(),'Pause');await p.click('#reel-play');assert.equal(await p.getAttribute('#reel-play','aria-pressed'),'false');
+  assert(await p.locator('#reel-play').isVisible());assert.equal(await p.locator('#reel-play').textContent(),'Play','the reel starts still');
+  {const at=await p.locator('#reel-count').textContent();await p.waitForTimeout(8600);assert.equal(await p.locator('#reel-count').textContent(),at,'it does not move on its own');}
+  await p.click('#reel-play');assert.equal(await p.locator('#reel-play').textContent(),'Pause');assert.equal(await p.getAttribute('#reel-play','aria-pressed'),null,'the label alone says what it does');
+  await p.mouse.move(0,0);await p.locator('#reel-play').blur();{const at=await p.locator('#reel-count').textContent();await p.waitForFunction(at=>document.getElementById('reel-count').textContent!==at,at,{timeout:12000});}
+  await p.click('#reel-play');assert.equal(await p.locator('#reel-play').textContent(),'Play','Pause stops it');
   {const rm=await browser.newContext({viewport:{width:390,height:844},reducedMotion:'reduce'}),q=await rm.newPage();await q.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
    await q.goto(base);assert.equal(await q.locator('#reel-play').textContent(),'Play','reduced motion: the reel does not play on its own');await rm.close();}
   // phones: the menu folds behind a Menu button with Español still showing; it opens, closes with Escape and gives focus back
@@ -29,6 +33,8 @@ const {chromium}=require('playwright');
    for(const page of ['','states/ohio.html','local-help.html']){await q.goto(base+page);
     assert(await q.locator('.navtoggle').isVisible()&&await q.locator('#site-nav a[lang="es"]').isVisible(),page+' Menu and Español show');
     assert(!(await q.locator('#site-nav a:not([lang])').first().isVisible()),page+' other links folded');
+    if(!page){const iam=await q.$$eval('nav.iam a',as=>as.map(a=>a.getBoundingClientRect().width>0));assert(iam.length>20&&iam.every(Boolean),'every "I’m here as" link shows on a phone; only the main menu folds');
+     assert(await q.$eval('nav.iam',n=>Math.abs(n.querySelector('ul a').getBoundingClientRect().left-n.querySelector('h2').getBoundingClientRect().left)<2),'the chooser links sit under its heading, not in a squeezed column beside it');}
     await q.click('.navtoggle');assert.equal(await q.getAttribute('.navtoggle','aria-expanded'),'true');assert(await q.locator('#site-nav a:not([lang])').first().isVisible(),page+' menu opens');
     await q.keyboard.press('Escape');assert.equal(await q.getAttribute('.navtoggle','aria-expanded'),'false');assert(await q.evaluate(()=>document.activeElement.classList.contains('navtoggle')),page+' focus back on Menu');}
    await q.setViewportSize({width:1280,height:900});await q.goto(base);assert(!(await q.locator('.navtoggle').isVisible())&&await q.locator('#site-nav a[href="local-help.html"]').isVisible(),'wide screens show the full menu');await m.close();}

@@ -61,7 +61,7 @@ Crisis help sits where it fits and is not repeated on every page (owner directio
 
 ## Text-only, low-data edition and offline pack
 
-Added November 25, 2026 (owner direction: reach underserved countries and people on slow or costly connections). `scripts/build_lite_pages.py` writes `lite/index.html` and `lite/<slug>.html` for every country in `data/world.json`: one small HTML file each (about 2 to 4 KB sent), no scripts, no stylesheet to fetch and no pictures except the 1x1 visit counter, so the pages work in Opera Mini, on basic phones and on zero-rated services such as Free Basics, which only take pages that work without JavaScript, iframes, video or large images. Each page leads with the country's emergency number, lists every listing with its Call link, and ends with a ready-made SMS and WhatsApp message carrying the emergency number, the first crisis line and the page address. Lite pages name the full country page as canonical and stay out of the sitemap, so search engines keep indexing the full pages; the full country pages and world.html link to them. `tests/lite.cjs` checks all of this.
+Added November 25, 2026 (owner direction: reach underserved countries and people on slow or costly connections). `scripts/build_lite_pages.py` writes `lite/index.html` and `lite/<slug>.html` for every country in `data/world.json`: one small HTML file each (about 2 to 4 KB sent), no scripts, no stylesheet to fetch and no pictures except the 1x1 visit counter, so the pages work in Opera Mini, on basic phones and on zero-rated services such as Free Basics, which only take pages that work without JavaScript, iframes, video or large images. Each page leads with the country's emergency number, lists every listing with its Call link, and ends with a ready-made SMS and WhatsApp message carrying the emergency number, the first crisis line and the page address. Lite pages name the full country page as canonical and stay out of the sitemap, so search engines keep indexing the full pages; the full country pages and world.html link to them. Each page has a `nav` (the links above the title), a `main` and a `footer`, added by `landmarks()` in the builder, so screen readers can jump to the content. `tests/lite.cjs` checks all of this.
 
 `scripts/build_offline_pack.py` packs `lite/` into `dist/mobility-talk-lite.zim` (for Kiwix readers and offline servers such as Internet-in-a-Box) and `dist/mobility-talk-lite.zip`, with the counter image removed. `.github/workflows/offline-pack.yml` runs it whenever `lite/` changes on main and replaces both files on the `offline` release, so the download links on `lite/index.html` never change. `assets/icon-48.png` is the Kiwix library icon.
 
@@ -124,6 +124,23 @@ Every page (December 7, 2026), except the text-only pages in `lite/`, has a "Lis
 - It sits under the title and above Travis's field comments switch, which `assets/field-comments.js` keeps under the page opening.
 
 `tests/read-aloud.cjs` checks that every page loads it once and the text-only pages do not, and what it reads; `tests/read-aloud-browser.cjs` checks the keyboard, pause, resume and stop, focus, the status messages, a whole page read in order, following along, Spanish, reduced motion, 320-pixel phones in light and dark mode, print and the no-speech and no-JavaScript paths.
+
+## Accessibility checks
+
+The site follows WCAG 2.2 AA. A review on December 7, 2026 combined automated checks with a manual pass.
+
+- **Automated, on every change** (`npm run test:browser`):
+  - `tests/a11y-browser.cjs` runs axe-core (pinned in `package.json`) on 32 kinds of page, on a desktop, on a 320-pixel phone (the width of a 1280-pixel screen at 400% zoom) and in dark mode. It also checks the home page with the phone menu open and a page while it is read aloud. Any WCAG 2.0, 2.1 or 2.2 A or AA violation, or any axe best-practice violation, fails the build.
+  - `tests/visual-browser.cjs` measures text contrast over the gradients and pictures that axe cannot judge.
+  - `tests/front-door-browser.cjs` checks 20 page types at 320, 360, 390 and 1280 pixels for sideways scrolling, also with WCAG text spacing applied.
+- **Manual review** of what tools cannot judge: heading order, link and button wording, keyboard order and focus, reading order, motion, zoom and plain language. What it changed:
+  - Every English page now has the same main menu in the same order, built by `main_nav()` in `scripts/finalize_pages.py` (`NAV_LINKS`). Before, some pages had their own shorter menus or only a Back link. The current page is marked `aria-current="page"`; on a state or country page, "All states" or "Worldwide" is marked as the current section. The Spanish pages keep their Spanish menu.
+  - On phones (and at 400% zoom), the rule that folds the main menu behind its Menu button also hid all of the home page's "I'm here as" links except Hablo español. It now applies only to the main menu (`#site-nav` in `site.css`), the chooser is laid out on its own (`.iam{display:block}`, so the phone menu's two-column grid no longer squeezes it), and `tests/front-door-browser.cjs` checks the links show under their heading.
+  - The home page slides start still and move only after Play is pressed. The Play button changes its label instead of also announcing "pressed".
+  - The text-only pages have landmarks (see above).
+  - Tables in dark mode use the page's dark colors (their light text had been on a white background), and the handout no longer shows an empty heading before a state is chosen (a global `[hidden]` rule in `site.css`).
+  - The about page's accessibility statement says what is now checked and what is still not done.
+- **Still not done:** testing with people who use screen readers, switches, voice control or magnifiers, and a review by an outside auditor. About 50 sentences in sourced listings run past 40 words, mostly lists of program names; they are left as written because each one is checked against its source and, where there is one, its Spanish version.
 
 ## Help map
 

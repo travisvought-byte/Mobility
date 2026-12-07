@@ -1,5 +1,6 @@
-/* Home page reel: swipe, buttons or arrow keys move between slides. It plays on its own only when the visitor has not
-   asked for reduced motion, pauses while the pointer or keyboard focus is in it, and has a Pause button. Nothing is saved. */
+/* Home page reel: swipe, buttons or arrow keys move between slides. It starts still and moves on its own only after the
+   visitor presses Play (December 7, 2026: moving content that starts by itself distracts readers and keeps announcing the
+   slide count to screen readers), pauses while the pointer or keyboard focus is in it, and Pause stops it. Nothing is saved. */
 (function(){
   'use strict';
   var track=document.getElementById('reel-track');if(!track)return;
@@ -32,7 +33,7 @@
   function tick(){if(!held)go(current()+1);}
   function setPlaying(on){
     playing=on;clearInterval(timer);timer=on?setInterval(tick,8000):null;
-    play.textContent=on?'Pause':'Play';play.setAttribute('aria-pressed',on?'true':'false');
+    play.textContent=on?'Pause':'Play';
   }
   prev.addEventListener('click',function(){go(current()-1);});
   next.addEventListener('click',function(){go(current()+1);});
@@ -47,5 +48,5 @@
   play.addEventListener('click',function(){setPlaying(!playing);});
   ['mouseenter','focusin','pointerdown'].forEach(function(ev){track.parentNode.addEventListener(ev,function(){held=true;});});
   ['mouseleave','focusout'].forEach(function(ev){track.parentNode.addEventListener(ev,function(){held=false;});});
-  setPlaying(!reduce);
+  setPlaying(false);
 })();

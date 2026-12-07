@@ -159,12 +159,33 @@ RELATED=('<!--related--><p class="related">More free guides: '
          '<a href="https://earthrules.org/">Earth Rules</a> (everyday adult know-how) · '
          '<a href="https://www.findbingo.org/">Find Bingo</a> (bingo games and senior centers near you) · '
          '<a href="https://afromaps.org/">Afromaps</a> (Black communities: organizing, land, funding and help)</p><!--/related-->')
+# One main menu, the same links in the same order with the same names on every English page (December 7, 2026; WCAG
+# 3.2.3 and 3.2.4: a handful of pages had their own menus, naming the same page three ways). The page itself is marked
+# aria-current="page"; a state page marks All states and a country page Worldwide as its section (aria-current="true").
+# The Spanish pages keep their own Spanish menu ("Principal").
+NAV_LINKS=[('','Home'),('mobility-rights.html','Find your next step'),('local-help.html','Local help &amp; programs'),
+           ('states/index.html','All states'),('world.html','Worldwide'),('know-your-rights.html','Know your rights'),
+           ('ramps-home-access.html','Ramps &amp; home access'),('disability-advocacy.html','Advocacy'),
+           ('mobility-independence.html','Repair &amp; adapt'),('partner.html','Partner with us')]
+def main_nav(name,pre):
+    section='world.html' if name.startswith('countries/') else ('states/index.html' if name.startswith('states/') else None)
+    links=[]
+    for href,label in NAV_LINKS:
+        here=href==name or (href=='' and name=='index.html')
+        cur=' aria-current="page"' if here else (' aria-current="true"' if href==section else '')
+        links.append(f'<a href="{pre+href if href else (pre or "./")}"{cur}>{label}</a>')
+    links.append(f'<a href="{pre}espanol.html" lang="es" hreflang="es">Español</a>')
+    return '<nav aria-label="Main">'+''.join(links)+'</nav>'
 for name in ALL+['404.html']:
     p=ROOT/name;t=re.sub(r'<!--gc-->.*?<!--/gc-->','',p.read_text(),flags=re.S)
     t=re.sub(r'<!--icon-->.*?<!--/icon-->','',t,flags=re.S)
     # Phones: the main menu folds behind a Menu button, with Español left showing. The class is set in the head so the
     # page does not jump; without JavaScript, or on pages without the shared stylesheet, the full menu shows as before.
     t=unnav(t)
+    if name not in ES_PAGES:
+        pre='/' if name=='404.html' else ('../' if name.startswith(SUB) else '')
+        t,n=re.subn(r'<nav aria-label="(?:Main|Back)">.*?</nav>',lambda m:main_nav(name,pre),t,count=1,flags=re.S)
+        assert n==1,name+' has no main menu'
     if 'assets/site.css' in t and '<nav aria-label="Main">' in t:
         pre='../' if name.startswith(SUB) else ''
         t=t.replace('<nav aria-label="Main">','<nav id="site-nav" aria-label="Main">'+NAVBTN,1)
