@@ -110,6 +110,21 @@ The site may carry ads, kept apart from nonprofit sponsorship (owner direction, 
 
 Ads live in `data/ads.json`, which is empty by default; with no active ad, no page carries any ad markup. `scripts/ads.py` holds the rules and `scripts/finalize_pages.py` applies them: at most one ad on the home page and on each topic guide and state page (slots `home`, a topic page name, `state-<slug>`, `every-topic`, `every-state`), placed after the main content and never inside a list, card or help section, labeled "Advertisement", with `rel="sponsored noopener"`, and styled by `assets/ads.css`, which loads only when an ad shows. The directory, the printable help list, the Spanish page, the 404, about, partner and privacy pages never take an ad, and an ad aimed at any other slot stops the build. Start and end dates take effect when the pages are rebuilt, so rebuild after an ad starts or ends (the CI check flags pages that are out of date). `tests/ads.cjs` checks the privacy page, the partner section, that the empty file leaves no markup, and runs fixture ads through the builder without touching the pages.
 
+## Listen to this page
+
+Every page (December 7, 2026), except the text-only pages in `lite/`, has a "Listen to this page" button right under its title that reads the page aloud with the browser's own voice (the Web Speech API; nothing is sent anywhere and nothing is stored). `assets/read-aloud.js` draws the control and `scripts/finalize_pages.py` adds the script to every page it finalizes, so rebuilding keeps it on new pages. The text-only pages carry no scripts on purpose (Free Basics and Opera Mini), and screen readers and the browser's own reading modes still work there.
+
+- One button starts, pauses and resumes; a Stop button shows while reading. Both are real buttons that work with Enter and Space, are at least 44 pixels, show the site's focus ring, and keep keyboard focus where it is (after Stop, focus goes back to the main button). A status message says "Reading this page aloud.", "Paused.", "Stopped." or "Finished reading."
+- It reads the title and opening, then the main content, a paragraph at a time with the paragraph being read outlined. It skips menus, the footer, the skip link, buttons, form controls and their options, the map, ads, closed sections and anything hidden on screen, including text meant only for screen readers (such as "(new tab)").
+- For screen reader users: it never plays, announces or moves focus until it is pressed, adds no keyboard shortcuts, and hides nothing on the page from them.
+- Spanish pages have Spanish labels and read in a Spanish voice; English blocks on them (the featured organization) read in English.
+- It scrolls to follow the reading only while the reader is following; if they scroll away, it leaves the page where they put it. With reduced motion on, the outline does not fade and scrolling is instant.
+- Pausing remembers the place and resuming starts the same sentence again (the browsers' own pause is unreliable on phones). Long paragraphs are spoken in pieces of about 180 characters, split between sentences, because some voices stop after about 15 seconds. Leaving the page pauses it.
+- Where the browser has no speech, no button appears; where it has no voice installed, the button says so.
+- It sits under the title and above Travis's field comments switch, which `assets/field-comments.js` keeps under the page opening.
+
+`tests/read-aloud.cjs` checks that every page loads it once and the text-only pages do not, and what it reads; `tests/read-aloud-browser.cjs` checks the keyboard, pause, resume and stop, focus, the status messages, a whole page read in order, following along, Spanish, reduced motion, 320-pixel phones in light and dark mode, print and the no-speech and no-JavaScript paths.
+
 ## Help map
 
 The home page and the local help page have a real map (November 21, 2026), built in the style of Nina's Map: real state and county outlines over OpenStreetMap's map pictures, with the same places listed beside the map. `assets/help-map.js` draws it with Leaflet 1.9.4, which is served from this site (`assets/vendor/`, BSD license in `assets/vendor/LICENSE-leaflet.txt`); nothing loads from a code CDN.

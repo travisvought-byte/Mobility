@@ -90,8 +90,10 @@
     return box;
   });
 
-  // The switch goes under the title (after its lede paragraph, if one follows), the comments right after it.
-  var anchor = h1.nextElementSibling && h1.nextElementSibling.tagName === 'P' ? h1.nextElementSibling : h1;
+  // The switch goes under the title (after its lede paragraph, if one follows), the comments right after it. The
+  // "Listen to this page" control (assets/read-aloud.js) sits directly under the title, so look past it either way.
+  var base = h1.nextElementSibling && h1.nextElementSibling.classList.contains('ra') ? h1.nextElementSibling : h1;
+  var anchor = base.nextElementSibling && base.nextElementSibling.tagName === 'P' ? base.nextElementSibling : base;
   anchor.insertAdjacentElement('afterend', bar);
   var after = bar;
   notes.forEach(function (n) { after.insertAdjacentElement('afterend', n); after = n; });

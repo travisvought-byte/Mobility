@@ -188,6 +188,10 @@ for name in ALL+['404.html']:
     t=re.sub(r'<!--related-->.*?<!--/related-->','',t,flags=re.S)
     if name not in ES_PAGES and not name.startswith('lite/'):
         t=t.replace('</footer>',RELATED+'</footer>',1)
+    # "Listen to this page" (December 7, 2026): every page gets the read-aloud control under its title, which uses the
+    # browser's own voice. The text-only pages (lite/) are not in this loop: they carry no scripts by design.
+    t=re.sub(r'<!--ra-->.*?<!--/ra-->','',t,flags=re.S)
+    t=t.replace('</body>',f'<!--ra--><script src="{pre}assets/read-aloud.js" defer></script><!--/ra--></body>',1)
     # advertising: only where data/ads.json has an active ad for this page's slot; otherwise nothing is written
     t=ADS.apply(t,name,AD_LIST,AD_CLIENT)
     assert t.count('</head>')==1,name
