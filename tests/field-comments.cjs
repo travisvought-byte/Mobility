@@ -26,7 +26,7 @@ assert.ok(notes.every((n) => n.getAttribute('role') === 'note' && n.querySelecto
 btn.click();
 assert.strictEqual(btn.getAttribute('aria-pressed'), 'true');
 assert.ok(notes.every((n) => !n.hidden), 'notes shown while on');
-assert.ok(w.document.querySelector('[role=status]').textContent.includes('on'), 'change announced');
+assert.ok(w.document.querySelector('.fc-bar [role=status]').textContent.includes('on'), 'change announced');
 assert.strictEqual(w.localStorage.getItem('mobility-field-comments'), 'on', 'choice remembered');
 
 w = load('index.html', 'https://mobilitytalk.org/');
