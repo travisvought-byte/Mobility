@@ -37,6 +37,14 @@ MAKER='Created and maintained by <a href="https://travisvought.com/">Travis Voug
 WORLD=json.loads((ROOT/'data/world.json').read_text())
 ORG={'@context':'https://schema.org','@type':'Organization','@id':BASE+'#org','name':'Mobility Talk','url':BASE,'logo':BASE+'assets/social-card.png','email':'travis@vethomeguard.org','founder':{'@type':'Person','name':'Travis Vought','url':'https://travisvought.com/'},'areaServed':['US']+[c['code'] for c in WORLD['countries']],'description':'A free, source-linked guide to disability and mobility resources, rights and advocacy: every U.S. state, plus a growing list of other countries.'}
 NAVBTN='<button type="button" class="navtoggle" aria-expanded="false" aria-controls="site-nav">Menu</button>'
+def read_aloud(es):
+    """The read-aloud control, hidden until assets/read-aloud.js finds a voice: one button that starts and stops,
+    a Pause button while reading, and a status line for screen readers. Spanish pages get Spanish words."""
+    w=(('Escuchar en voz alta','Escuchar esta página','Pausar') if es else ('Read aloud','Listen to this page','Pause'))
+    return (f'<!--ra--><div class="ra" role="group" aria-label="{w[0]}" hidden>'
+            f'<button type="button" class="ra-b ra-main"><span>{w[1]}</span></button>'
+            f'<button type="button" class="ra-b ra-pause" hidden><span>{w[2]}</span></button>'
+            '<span class="ra-status" role="status"></span></div><!--/ra-->')
 def unnav(t):
     """Take out the phone menu button and its scripts so the page can be rebuilt; finalize adds them back last."""
     t=re.sub(r'<!--navjs-->.*?<!--/navjs-->','',t,flags=re.S).replace(NAVBTN,'')
@@ -209,10 +217,15 @@ for name in ALL+['404.html']:
     t=re.sub(r'<!--related-->.*?<!--/related-->','',t,flags=re.S)
     if name not in ES_PAGES and not name.startswith('lite/'):
         t=t.replace('</footer>',RELATED+'</footer>',1)
-    # "Listen to this page" (December 7, 2026): every page gets the read-aloud control under its title, which uses the
-    # browser's own voice. The text-only pages (lite/) are not in this loop: they carry no scripts by design.
+    # "Listen to this page" (December 7, 2026): every page with <main id="main"> gets the read-aloud control right under
+    # its title, written here hidden (<!--ra-->), and the script that shows it once the browser has a voice (<!--rajs-->).
+    # The 404 page and the text-only pages (lite/, not in this loop; they carry no scripts by design) go without.
     t=re.sub(r'<!--ra-->.*?<!--/ra-->','',t,flags=re.S)
-    t=t.replace('</body>',f'<!--ra--><script src="{pre}assets/read-aloud.js" defer></script><!--/ra--></body>',1)
+    t=re.sub(r'<!--rajs-->.*?<!--/rajs-->','',t,flags=re.S)
+    if name!='404.html' and '<main id="main"' in t:
+        t,n=re.subn(r'(<h1[^>]*>.*?</h1>)',lambda m:m.group(1)+read_aloud(name in ES_PAGES),t,count=1,flags=re.S)
+        assert n==1,name+' has no title for the read-aloud control'
+        t=t.replace('</body>',f'<!--rajs--><script src="{pre}assets/read-aloud.js" defer></script><!--/rajs--></body>',1)
     # advertising: only where data/ads.json has an active ad for this page's slot; otherwise nothing is written
     t=ADS.apply(t,name,AD_LIST,AD_CLIENT)
     assert t.count('</head>')==1,name

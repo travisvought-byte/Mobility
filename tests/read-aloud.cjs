@@ -1,8 +1,9 @@
-// "Listen to this page": every page loads the read-aloud script once (the text-only pages none), the control sits
-// under the title, starts silent, reads the title and the main content but never the menus, the footer, form
-// controls or hidden text, keeps pieces short, speaks Spanish pages in Spanish, and leaves Travis's field comments
-// switch under the page opening. Browser behavior (keyboard, pause, resume, stop, focus, reduced motion) is in
-// tests/read-aloud-browser.cjs.
+// "Listen to this page": every page with <main id="main"> (not the 404 page or the text-only pages) has the read-aloud
+// control written right under its title, hidden, and loads the script once. The script shows the control only when
+// the browser has a voice; one button starts and stops, a Pause button pauses and resumes, Esc and leaving the page
+// stop. It reads the title and the main content but never the menus, the footer, forms, maps or hidden text, keeps
+// pieces short, speaks Spanish pages in Spanish, and leaves Travis's field comments switch under the page opening.
+// Browser behavior (keyboard, focus, reduced motion, phones) is in tests/read-aloud-browser.cjs.
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
@@ -13,18 +14,28 @@ const read = (f) => fs.readFileSync(path.join(root, f), 'utf8');
 const code = read('assets/read-aloud.js');
 const fcCode = read('assets/field-comments.js');
 
-// ---------- every page carries the script once, with the right path; the text-only pages carry none
+// ---------- every page with <main id="main"> carries the control under its title and the script once; the 404 page none
+const pages = [];
+for (const dir of ['', 'states/', 'countries/']) for (const f of fs.readdirSync(path.join(root, dir))) if (f.endsWith('.html') && !/^google[0-9a-f]+\.html$/.test(f)) pages.push(dir + f);
 const sitemap = [...read('sitemap.xml').matchAll(/<loc>https:\/\/mobilitytalk\.org\/([^<]*)<\/loc>/g)].map((m) => m[1] || 'index.html').map((p) => (p.endsWith('/') ? p + 'index.html' : p));
-const pages = [...sitemap, '404.html'];
-assert(pages.length > 250, 'sitemap lists the pages');
+let withControl = 0;
 for (const f of pages) {
   const t = read(f);
-  const pre = f === '404.html' ? '/' : f.includes('/') ? '../' : '';
+  const pre = f.includes('/') ? '../' : '';
+  const want = f !== '404.html' && t.includes('<main id="main"');
+  if (sitemap.includes(f)) assert(t.includes('<main id="main"'), f + ' (in the sitemap) has <main id="main">');
   const tags = t.match(/<script[^>]*read-aloud\.js[^>]*><\/script>/g) || [];
+  const bars = t.match(/<!--ra--><div class="ra"[^>]*>/g) || [];
+  if (!want) { assert.equal(tags.length + bars.length, 0, f + ' has no read-aloud control'); continue; }
+  withControl++;
   assert.equal(tags.length, 1, f + ' loads the read-aloud script once');
   assert.equal(tags[0], `<script src="${pre}assets/read-aloud.js" defer></script>`, f + ' read-aloud path');
   assert(t.indexOf(tags[0]) > t.indexOf('</main>'), f + ' script at the end of the page');
+  assert.equal(bars.length, 1, f + ' has one control');
+  assert(/<\/h1><!--ra--><div class="ra" role="group" aria-label="[^"]+" hidden>/.test(t), f + ' control written hidden right under the title');
 }
+assert(withControl >= 267, 'every page with main content has the control: ' + withControl);
+assert(!read('404.html').includes('read-aloud'), 'the 404 page has none');
 const lite = [];
 (function walk(dir) {
   for (const e of fs.readdirSync(path.join(root, dir), { withFileTypes: true })) {
@@ -35,15 +46,19 @@ const lite = [];
 for (const f of lite) assert(!read(f).includes('read-aloud'), f + ' stays script-free');
 
 // ---------- the control, in a page with a stand-in speech engine
-function load(file, url, { speech = true, order = ['ra'] } = {}) {
+const VOICES = [{ name: 'English test', lang: 'en-US', default: true, localService: true }, { name: 'Spanish test', lang: 'es-MX', localService: true }];
+function load(file, url, { speech = true, order = ['ra'], voices = VOICES } = {}) {
   const html = read(file).replace(/<script[\s\S]*?<\/script>/g, '');
   const dom = new JSDOM(html, { url, runScripts: 'outside-only', pretendToBeVisual: true });
   const w = dom.window;
   w.spoken = [];
   if (speech) {
+    const heard = [];
     const synth = {
-      queue: [],
-      getVoices: () => [{ name: 'English test', lang: 'en-US', default: true, localService: true }, { name: 'Spanish test', lang: 'es-MX', localService: true }],
+      voices,
+      getVoices() { return this.voices; },
+      addEventListener(type, fn) { if (type === 'voiceschanged') heard.push(fn); },
+      voicesArrive(list) { this.voices = list; heard.forEach((fn) => fn()); },
       speak(u) { w.spoken.push(u); this.current = u; },
       cancel() { this.current = null; },
       pause() {}, resume() {},
@@ -62,10 +77,11 @@ assert(bar, 'control on the home page');
 assert.equal(d.querySelectorAll('.ra').length, 1, 'one control');
 assert.equal(bar.previousElementSibling, d.querySelector('h1'), 'control sits right under the title');
 assert.equal(bar.getAttribute('role'), 'group');
-const play = bar.querySelector('button.ra-main'), stop = bar.querySelector('button.ra-stop'), status = bar.querySelector('[role=status]');
+assert(!bar.hidden, 'shown once the browser has a voice');
+const play = bar.querySelector('button.ra-main'), hold = bar.querySelector('button.ra-pause'), status = bar.querySelector('[role=status]');
 assert.equal(play.type, 'button');
 assert.equal(play.textContent.trim(), 'Listen to this page', 'button names what it does');
-assert(stop.hidden, 'Stop shows only while reading');
+assert(hold.hidden, 'Pause shows only while reading');
 assert.equal(status.textContent, '', 'silent until used');
 assert(bar.querySelectorAll('svg').length && [...bar.querySelectorAll('svg')].every((s) => s.getAttribute('aria-hidden') === 'true'), 'icons are hidden from screen readers');
 assert.equal(w.spoken.length, 0, 'nothing plays on its own');
@@ -80,7 +96,9 @@ assert(parts.every((p) => !p.el.closest('nav, footer, .skip, button, select')), 
 assert(!/Skip to main content/.test(all), 'the skip link is not read');
 assert(!/I’m here as|Hablo español/.test(all), 'the "I\'m here as" menu is not read');
 assert(!/More free guides|Created and maintained/.test(all), 'the footer is not read');
+assert(!/Everything in one state|States and D\.C\.|U\.S\. territories/.test(all), 'the map section and its list of states are not read');
 assert(!/Listen to this page/.test(all), 'the control does not read itself');
+assert(!/Your state|What is in the way\?/.test(all), 'forms and form labels are not read (the next-step finder and the state picker on the home page)');
 assert(parts.every((p) => p.text.length <= 190), 'pieces stay short');
 assert(parts.every((p) => p.lang === 'en'), 'English page reads in English');
 
@@ -94,6 +112,9 @@ assert(!/FEATURED IN WASHINGTON/.test(lp), 'the hidden Washington block is not r
 assert(!/This directory needs JavaScript/.test(lp), 'noscript text is not read');
 assert(!/Alabama Alaska/.test(lp), 'menu options are not read');
 assert(!/Clear filters|Copy link to this list/.test(lp), 'buttons are not read');
+assert(!/1\. Choose your state|State or territory|Narrow it down/.test(lp), 'the search form is not read');
+d.querySelector('#statemap').hidden = false;
+assert(!/Map of resources/.test(w.ReadAloud.pieces().map((p) => p.text).join(' ')), 'the map is not read even when it shows');
 d.querySelector('#featured-state-wa').hidden = false;
 assert(/FEATURED IN WASHINGTON/.test(w.ReadAloud.pieces().map((p) => p.text).join(' ')), 'shown again, read again');
 
@@ -102,42 +123,68 @@ w = load('blind-low-vision.html', 'https://mobilitytalk.org/blind-low-vision.htm
 const bp = w.ReadAloud.pieces();
 assert(bp.length > 200 && bp.every((p) => p.text.length <= 190 && p.text.trim() === p.text && p.text), 'long guide in short pieces');
 
-// starting, pausing and stopping
+// starting, pausing and stopping: one button starts and stops, Pause pauses and resumes, Esc and leaving the page stop
 w = load('paratransit.html', 'https://mobilitytalk.org/paratransit.html');
 d = w.document;
-const pb = d.querySelector('.ra-main'), sb = d.querySelector('.ra-stop');
+const pb = d.querySelector('.ra-main'), hb = d.querySelector('.ra-pause');
+const st = () => d.querySelector('.ra [role=status]').textContent;
 pb.click();
-assert.equal(pb.textContent.trim(), 'Pause', 'playing: the button pauses');
-assert(!sb.hidden, 'Stop shows while reading');
-assert.equal(d.querySelector('.ra [role=status]').textContent, 'Reading this page aloud.');
+assert.equal(pb.textContent.trim(), 'Stop listening', 'playing: the same button stops');
+assert(!hb.hidden && hb.textContent.trim() === 'Pause', 'Pause shows while reading');
+assert.equal(st(), 'Reading this page aloud.');
 await_(() => w.spoken.length === 1).then(() => {
   assert(/Paratransit/i.test(w.spoken[0].text), 'first piece is the title: ' + w.spoken[0].text);
   assert.equal(w.spoken[0].voice.name, 'English test', 'English voice');
+  assert.equal(w.spoken[0].lang, 'en', 'language from <html lang>');
   assert(d.querySelector('.ra-now'), 'the piece being read is marked');
+  hb.click();
+  assert.equal(hb.textContent.trim(), 'Resume');
+  assert.equal(pb.textContent.trim(), 'Stop listening', 'paused: the main button still stops');
+  assert.equal(st(), 'Paused.');
+  hb.click();
+  assert.equal(hb.textContent.trim(), 'Pause', 'resumed');
   pb.click();
-  assert.equal(pb.textContent.trim(), 'Resume');
-  assert.equal(d.querySelector('.ra [role=status]').textContent, 'Paused.');
-  sb.click();
   assert.equal(pb.textContent.trim(), 'Listen to this page');
-  assert(sb.hidden, 'Stop goes away');
+  assert(hb.hidden, 'Pause goes away');
   assert(!d.querySelector('.ra-now'), 'mark cleared');
-  assert.equal(d.querySelector('.ra [role=status]').textContent, 'Stopped.');
+  assert.equal(st(), 'Stopped.');
+  // Esc stops while reading; at other times it does nothing here
+  d.dispatchEvent(new w.KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
+  assert.equal(st(), 'Stopped.', 'Esc when idle changes nothing');
+  pb.click();
+  return await_(() => w.spoken.length === 2);
+}).then(() => {
+  d.body.dispatchEvent(new w.KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
+  assert.equal(pb.textContent.trim(), 'Listen to this page', 'Esc stops');
+  assert.equal(st(), 'Stopped.');
+  pb.click();
+  return await_(() => w.spoken.length === 3);
+}).then(() => {
+  w.dispatchEvent(new w.Event('pagehide'));
+  assert.equal(pb.textContent.trim(), 'Listen to this page', 'leaving the page stops');
+  assert(hb.hidden && !d.querySelector('.ra-now'));
 
   // Spanish
   w = load('espanol.html', 'https://mobilitytalk.org/espanol.html');
   d = w.document;
   assert.equal(d.querySelector('.ra-main').textContent.trim(), 'Escuchar esta página', 'Spanish label');
-  assert.equal(d.querySelector('.ra-stop').textContent.trim(), 'Detener');
+  assert.equal(d.querySelector('.ra-pause').textContent.trim(), 'Pausar');
+  assert.equal(d.querySelector('.ra').getAttribute('aria-label'), 'Escuchar en voz alta');
   const ep = w.ReadAloud.pieces();
   assert(ep[0].lang === 'es', 'Spanish page reads in Spanish');
   const guide = load('equipo-medico-gratis.html', 'https://mobilitytalk.org/equipo-medico-gratis.html').ReadAloud.pieces();
   assert(guide[0].lang === 'es' && guide.some((p) => p.lang === 'en' && p.el.closest('.featured-org')), 'the English featured block on a Spanish guide keeps its English voice');
   d.querySelector('.ra-main').click();
-  return await_(() => w.spoken.length === 1).then(() => assert.equal(w.spoken[0].voice.name, 'Spanish test', 'Spanish voice'));
+  assert.equal(d.querySelector('.ra-main').textContent.trim(), 'Dejar de escuchar', 'Spanish stop label');
+  return await_(() => w.spoken.length === 1).then(() => { assert.equal(w.spoken[0].voice.name, 'Spanish test', 'Spanish voice'); assert.equal(w.spoken[0].lang, 'es', 'language from <html lang>'); });
 }).then(() => {
-  // no speech in the browser: no control
+  // no speech in the browser, or no voice installed: the control stays hidden; a voice that loads later shows it
   w = load('index.html', 'https://mobilitytalk.org/', { speech: false });
-  assert.equal(w.document.querySelector('.ra'), null, 'no button without speech');
+  assert(w.document.querySelector('.ra').hidden, 'hidden without speech');
+  w = load('index.html', 'https://mobilitytalk.org/', { voices: [] });
+  assert(w.document.querySelector('.ra').hidden, 'hidden while there is no voice');
+  w.speechSynthesis.voicesArrive(VOICES);
+  assert(!w.document.querySelector('.ra').hidden, 'shown when a voice loads');
 
   // Travis's field comments switch stays under the opening, whichever script runs first
   for (const order of [['ra', 'fc'], ['fc', 'ra']]) {
@@ -149,7 +196,7 @@ await_(() => w.spoken.length === 1).then(() => {
     assert.deepEqual(seq.slice(0, 4), ['H1', 'ra', 'lede', 'fc-bar'], order.join(' then ') + ': ' + seq.join(', '));
     assert(!w.ReadAloud.pieces().some((p) => /Travis's field comments/.test(p.text)), 'the switch is not read');
   }
-  console.log(`PASS read aloud: ${pages.length} pages load the control under the title (${lite.length} text-only pages stay script-free); reads the title, opening and main content in short pieces, skips menus, footer, buttons, menus' options and hidden text; English and Spanish voices; play, pause, resume and stop; silent until used; field comments switch kept under the opening.`);
+  console.log(`PASS read aloud: ${withControl} pages with main content have the control under the title (not the 404 page; ${lite.length} text-only pages stay script-free); shown only with a voice; reads the title, opening and main content in short pieces, skips menus, footer, forms, maps, buttons and hidden text; English and Spanish from <html lang>; listen/stop, pause/resume, Esc and leaving the page stop; silent until used; field comments switch kept under the opening.`);
 }).catch((e) => { console.error(e); process.exit(1); });
 
 function await_(cond, ms = 2000) {

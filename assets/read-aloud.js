@@ -1,11 +1,13 @@
-// Listen to this page (December 7, 2026): reads the page aloud with the browser's own voice (the Web Speech API).
-// The control sits right under the page title: one button that starts, pauses and resumes, and a Stop button while
-// reading. It reads the title, the opening and the main content, a paragraph at a time, and skips menus, the footer,
-// form controls, the map, ads and anything hidden on screen. Nothing is stored or sent, and nothing plays until the
-// visitor presses the button. Screen reader users already have speech: the control never moves focus on its own, makes
-// no sound or announcement until it is used, and adds no keyboard shortcuts. Where the browser has no speech, no
-// button appears. Added to every page except the text-only pages (lite/), which carry no scripts, by
-// scripts/finalize_pages.py; tests/read-aloud.cjs checks it.
+// Listen to this page (December 7, 2026; reworked December 8, 2026 on the model of the ocr site's assets/read.js):
+// reads the page aloud with the browser's own voice (the Web Speech API). scripts/finalize_pages.py writes the control,
+// hidden, right under the title of every page with <main id="main"> (not the 404 page or the text-only pages in lite/);
+// this script shows it only once the browser has a voice. One button starts and stops ("Listen to this page" / "Stop
+// listening"), a Pause button pauses and resumes while it reads, Esc stops, and leaving the page stops. It reads the
+// title, the opening and the main content, a paragraph at a time, in the page's language (<html lang>, and lang on
+// any part in another language), and skips menus, the footer, forms, maps, ads and anything hidden on screen.
+// Nothing is stored or sent, and nothing plays until the visitor presses the button. Screen reader users already have
+// speech: the control never moves focus on its own, makes no sound or announcement until it is used, and adds no
+// shortcut but Esc while it reads. tests/read-aloud.cjs and tests/read-aloud-browser.cjs check it.
 (function () {
   'use strict';
   if (window.readAloudLoaded) return;
@@ -16,11 +18,11 @@
   var doc = document.documentElement;
   var es = /^es\b/i.test(doc.lang || '');
   var T = es ? {
-    group: 'Escuchar en voz alta', listen: 'Escuchar esta página', pause: 'Pausar', resume: 'Continuar', stop: 'Detener',
+    listen: 'Escuchar esta página', stop: 'Dejar de escuchar', pause: 'Pausar', resume: 'Continuar',
     reading: 'Leyendo la página en voz alta.', paused: 'En pausa.', stopped: 'Lectura detenida.', done: 'Fin de la página.',
     failed: 'Este navegador no pudo leer la página en voz alta. Puede que su equipo no tenga una voz instalada.', image: 'Imagen: '
   } : {
-    group: 'Read aloud', listen: 'Listen to this page', pause: 'Pause', resume: 'Resume', stop: 'Stop',
+    listen: 'Listen to this page', stop: 'Stop listening', pause: 'Pause', resume: 'Resume',
     reading: 'Reading this page aloud.', paused: 'Paused.', stopped: 'Stopped.', done: 'Finished reading.',
     failed: 'This browser could not read the page aloud. Your device may not have a voice installed.', image: 'Picture: '
   };
@@ -29,9 +31,11 @@
   var calm = function () { return !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches); };
 
   // ---------- what to read
-  // Never read: menus, the footer, form controls and buttons, scripts, pictures drawn in code, the map, ads, this control.
-  var SKIP_TAGS = /^(NAV|FOOTER|SCRIPT|STYLE|NOSCRIPT|TEMPLATE|BUTTON|SELECT|OPTION|INPUT|TEXTAREA|IFRAME|CANVAS|VIDEO|AUDIO|OBJECT|EMBED|INS|svg|SVG|MATH|DIALOG)$/;
-  var SKIP_SEL = '.ra,.fc-bar,.skip,.leaflet-container,.map-wrap,.ad-slot,[role="navigation"],[role="search"],[role="dialog"],[role="alertdialog"]';
+  // Never read: menus, the footer, forms, form controls and their labels, buttons, scripts, pictures drawn in code, maps (the local
+  // help map and the home page's map with its list of states), ads and this control.
+  var SKIP_TAGS = /^(NAV|FOOTER|FORM|FIELDSET|LABEL|LEGEND|SCRIPT|STYLE|NOSCRIPT|TEMPLATE|BUTTON|SELECT|OPTION|INPUT|TEXTAREA|IFRAME|CANVAS|VIDEO|AUDIO|OBJECT|EMBED|INS|svg|SVG|MATH|DIALOG)$/;
+  var SKIP_SEL = '.ra,.fc-bar,.skip,.leaflet-container,.map-wrap,#statemap,.home-map,section[aria-labelledby="map-title"],.ad-slot,' +
+    '[role="navigation"],[role="search"],[role="form"],[role="dialog"],[role="alertdialog"]';
   var displayOf = new Map();
   function display(el) {
     if (!displayOf.has(el)) displayOf.set(el, getComputedStyle(el).display);
@@ -148,10 +152,14 @@
   }
   if (synth.getVoices) { synth.getVoices(); }
 
-  // ---------- the control
+  // ---------- the control: written hidden under the title by scripts/finalize_pages.py
+  var bar = document.querySelector('.ra');
+  if (!bar) return;
+  var play = bar.querySelector('.ra-main'), hold = bar.querySelector('.ra-pause'), status = bar.querySelector('.ra-status');
+  if (!play || !hold || !status) return;
   var style = document.createElement('style');
   style.textContent =
-    '.ra{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin:10px 0 14px}' +
+    '.ra{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin:10px 0 14px}.ra[hidden]{display:none}' +
     '.ra button.ra-b{display:inline-flex;align-items:center;gap:8px;min-height:44px;min-width:44px;margin:0;padding:8px 16px;background:#fff;color:#1b2a4a;' +
     'border:2px solid #1b2a4a;border-radius:999px;font:700 16px/1.2 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;cursor:pointer;text-decoration:none;box-shadow:none}' +
     '.ra button.ra-b:hover{background:#eef2f8;text-decoration:underline}' +
@@ -174,41 +182,30 @@
     return s;
   }
   var PLAY = 'M4 2.5v11l9.5-5.5z', PAUSE = 'M3.5 2.5h3.2v11H3.5zM9.3 2.5h3.2v11H9.3z', STOP = 'M3 3h10v10H3z';
+  function label(btn, icon, text) {
+    var old = btn.querySelector('svg');
+    if (old) btn.removeChild(old);
+    btn.insertBefore(glyph(icon), btn.firstChild);
+    btn.querySelector('span').textContent = text;
+  }
 
-  var bar = document.createElement('div');
-  bar.className = 'ra';
-  bar.setAttribute('role', 'group');
-  bar.setAttribute('aria-label', T.group);
-  var play = document.createElement('button'), stop = document.createElement('button'), status = document.createElement('span');
-  play.type = stop.type = 'button';
-  play.className = 'ra-b ra-main';
-  stop.className = 'ra-b ra-stop';
-  stop.hidden = true;
-  var mainLabel = document.createElement('span');
-  play.appendChild(glyph(PLAY)); play.appendChild(mainLabel);
-  stop.appendChild(glyph(STOP)); stop.appendChild(document.createTextNode(T.stop));
-  status.className = 'ra-status';
-  status.setAttribute('role', 'status');
-  bar.appendChild(play); bar.appendChild(stop); bar.appendChild(status);
-
-  var h1 = document.querySelector('h1');
-  if (h1) h1.insertAdjacentElement('afterend', bar);
-  else {
-    var m = document.querySelector('main') || document.body;
-    m.insertBefore(bar, m.firstChild);
+  // Show the control only when the browser has a voice to read with. Voices often load a moment after the page, so
+  // look again when the browser says they changed, and a few times after (not every browser says so).
+  function voices() { return synth.getVoices ? synth.getVoices().length : 0; }
+  function ready() { if (bar.hidden && voices()) bar.hidden = false; }
+  ready();
+  if (bar.hidden) {
+    if (synth.addEventListener) synth.addEventListener('voiceschanged', ready);
+    else synth.onvoiceschanged = ready;
+    [250, 1000, 3000].forEach(function (ms) { setTimeout(ready, ms); });
   }
 
   // ---------- reading
   var state = 'idle', queue = [], at = 0, gen = 0, lit = null, utter = null;
-  function setMain(icon, label) {
-    play.replaceChild(glyph(icon), play.firstChild);
-    mainLabel.textContent = label;
-  }
   function render() {
-    if (state === 'reading') setMain(PAUSE, T.pause);
-    else if (state === 'paused') setMain(PLAY, T.resume);
-    else setMain(PLAY, T.listen);
-    stop.hidden = state === 'idle';
+    if (state === 'idle') label(play, PLAY, T.listen); else label(play, STOP, T.stop);
+    if (state === 'paused') label(hold, PLAY, T.resume); else label(hold, PAUSE, T.pause);
+    hold.hidden = state === 'idle';
   }
   function say(msg) { status.textContent = msg; }
   function inView(el) {
@@ -268,18 +265,22 @@
   }
   function finish(msg) {
     gen++; state = 'idle'; synth.cancel(); light(null); utter = null;
-    var had = document.activeElement === stop;
+    var had = document.activeElement === hold;
     render(); say(msg);
-    if (had) play.focus(); // the Stop button goes away: keep the keyboard on the control
+    if (had) play.focus(); // the Pause button goes away: keep the keyboard on the control
   }
   play.addEventListener('click', function () {
-    if (state === 'reading') pause();
-    else if (state === 'paused') resume();
-    else start();
+    if (state === 'idle') start(); else finish(T.stopped);
   });
-  stop.addEventListener('click', function () { finish(T.stopped); });
-  // Leaving the page stops the voice (some browsers keep speaking after you move on); coming back shows Resume.
-  window.addEventListener('pagehide', function () { if (state === 'reading') pause(); });
+  hold.addEventListener('click', function () {
+    if (state === 'reading') pause(); else if (state === 'paused') resume();
+  });
+  // Esc stops, from anywhere on the page, but only while it reads or is paused; other uses of Esc still work.
+  document.addEventListener('keydown', function (e) {
+    if ((e.key === 'Escape' || e.key === 'Esc') && state !== 'idle') finish(T.stopped);
+  });
+  // Leaving the page stops the voice (some browsers keep speaking after you move on).
+  window.addEventListener('pagehide', function () { if (state !== 'idle') finish(''); });
   render();
   window.ReadAloud = { pieces: function () { displayOf = new Map(); return collect(); } };
 }());

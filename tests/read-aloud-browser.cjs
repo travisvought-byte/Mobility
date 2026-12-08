@@ -1,18 +1,23 @@
 // Browser checks for "Listen to this page" (assets/read-aloud.js), with a stand-in speech engine so the test hears
 // exactly what would be spoken: the control works from the keyboard and keeps focus, says what it is doing in a status
-// message, skips text that is only for screen readers, follows along without yanking a reader who scrolled away,
-// drops its animation for reduced motion, fits a 320-pixel phone, and does not appear where there is no speech.
+// message, stops with Esc and when the page is left, skips text that is only for screen readers, follows along without
+// yanking a reader who scrolled away, drops its animation for reduced motion, fits a 320-pixel phone, and stays hidden
+// where there is no speech or no voice (until a voice loads).
 const assert = require('node:assert/strict'), fs = require('node:fs'), path = require('node:path'), http = require('node:http');
 const { chromium } = require('playwright');
 const FAKE = () => {
   const said = (window.__said = []);
   const synth = {
     speaking: false, pending: false, paused: false, current: null,
-    getVoices: () => [{ name: 'English test', lang: 'en-US', default: true, localService: true }, { name: 'Spanish test', lang: 'es-US', localService: true }],
+    voices: window.__noVoices ? [] : [{ name: 'English test', lang: 'en-US', default: true, localService: true }, { name: 'Spanish test', lang: 'es-US', localService: true }],
+    heard: [],
+    getVoices() { return this.voices; },
     speak(u) { said.push({ text: u.text, lang: u.lang, voice: u.voice && u.voice.name }); this.current = u; },
     cancel() { const u = this.current; this.current = null; if (u && u.onerror) setTimeout(() => u.onerror({ error: 'interrupted' }), 0); },
-    pause() {}, resume() {}, addEventListener() {}, removeEventListener() {},
+    pause() {}, resume() {}, addEventListener(type, fn) { if (type === 'voiceschanged') this.heard.push(fn); }, removeEventListener() {},
   };
+  // a voice that loads after the page, as many browsers do
+  window.__voicesArrive = () => { synth.voices = [{ name: 'English test', lang: 'en-US', default: true, localService: true }]; synth.heard.forEach((fn) => fn()); };
   // the test ends the current piece, as a real voice would when it finishes speaking it
   window.__endPiece = () => { const u = synth.current; synth.current = null; if (u && u.onend) u.onend({}); };
   Object.defineProperty(window, 'speechSynthesis', { configurable: true, get: () => synth });
@@ -43,12 +48,13 @@ const FAKE = () => {
     assert(await p.isVisible('.ra-main'), 'control shows');
     assert.equal(await p.evaluate(() => document.querySelector('h1').nextElementSibling.className), 'ra', 'under the title');
     assert.equal(await label(p), 'Listen to this page');
-    assert(await p.isHidden('.ra-stop'), 'no Stop yet');
+    assert(await p.isHidden('.ra-pause'), 'no Pause yet');
     assert.equal((await said(p)).length, 0, 'silent until pressed');
     const box = await p.locator('.ra-main').boundingBox();
     assert(box.height >= 44 && box.width >= 44, 'button is a 44-pixel target');
 
-    // keyboard: reach the button with Tab, start with Enter, pause with Space; focus stays put
+    // keyboard: reach the button with Tab, start with Enter; Tab to Pause, pause with Space, resume with Enter;
+    // Esc stops; the main button also stops; focus stays on the control throughout
     await p.keyboard.press('Tab'); // skip link
     let steps = 0;
     while ((await focused(p)) !== 'ra-b ra-main' && steps++ < 40) await p.keyboard.press('Tab');
@@ -57,7 +63,8 @@ const FAKE = () => {
     assert(/solid 3px/.test(ring), 'visible focus ring: ' + ring);
     await p.keyboard.press('Enter');
     await p.waitForFunction(() => window.__said.length === 1);
-    assert.equal(await label(p), 'Pause');
+    assert.equal(await label(p), 'Stop listening', 'the same button now stops');
+    assert(await p.isVisible('.ra-pause'), 'Pause shows while reading');
     assert.equal(await p.textContent('.ra-status'), 'Reading this page aloud.');
     assert.equal(await focused(p), 'ra-b ra-main', 'focus stays on the button');
     let s = await said(p);
@@ -66,8 +73,11 @@ const FAKE = () => {
     assert(h1lit, 'the title is marked while it is read');
     await p.evaluate(() => window.__endPiece());
     await p.waitForFunction(() => window.__said.length === 2);
+    await p.keyboard.press('Tab');
+    assert.equal(await focused(p), 'ra-b ra-pause', 'Pause comes next with Tab');
     await p.keyboard.press('Space');
-    assert.equal(await label(p), 'Resume');
+    assert.equal((await p.textContent('.ra-pause')).trim(), 'Resume');
+    assert.equal(await label(p), 'Stop listening');
     assert.equal(await p.textContent('.ra-status'), 'Paused.');
     await p.waitForTimeout(150);
     assert.equal((await said(p)).length, 2, 'paused: nothing new is spoken');
@@ -75,15 +85,26 @@ const FAKE = () => {
     await p.waitForFunction(() => window.__said.length === 3);
     s = await said(p);
     assert.equal(s[2].text, s[1].text, 'resume starts the same piece again');
-    // Stop from the keyboard: the Stop button goes away and focus goes back to the main button
-    await p.keyboard.press('Tab');
-    assert.equal(await focused(p), 'ra-b ra-stop');
-    await p.keyboard.press('Enter');
+    // Esc stops: Pause goes away and focus goes back to the main button
+    await p.keyboard.press('Escape');
     assert.equal(await label(p), 'Listen to this page');
-    assert(await p.isHidden('.ra-stop'));
-    assert.equal(await focused(p), 'ra-b ra-main', 'focus kept on the control after Stop');
+    assert(await p.isHidden('.ra-pause'));
+    assert.equal(await focused(p), 'ra-b ra-main', 'focus kept on the control after Esc');
     assert.equal(await p.textContent('.ra-status'), 'Stopped.');
     assert.equal(await p.locator('.ra-now').count(), 0, 'mark cleared');
+    // start and stop with the one button
+    await p.keyboard.press('Enter');
+    await p.waitForFunction(() => window.__said.length === 4);
+    await p.keyboard.press('Enter');
+    assert.equal(await label(p), 'Listen to this page', 'the main button stops');
+    assert.equal(await p.textContent('.ra-status'), 'Stopped.');
+    await p.waitForTimeout(150);
+    assert.equal((await said(p)).length, 4, 'stopped: nothing more is spoken');
+    // leaving the page stops it
+    await p.keyboard.press('Enter');
+    await p.waitForFunction(() => window.__said.length === 5);
+    await p.evaluate(() => window.dispatchEvent(new PageTransitionEvent('pagehide', { persisted: true })));
+    assert.equal(await label(p), 'Listen to this page', 'pagehide stops');
     assert.deepEqual(p.errs, []);
 
     // the whole page, start to finish: no menus, footer, screen-reader-only text or map; ends with "Finished reading."
@@ -120,12 +141,15 @@ const FAKE = () => {
     const yAway = await p.evaluate(() => scrollY);
     for (let k = 0; k < 5; k++) { await p.waitForFunction((m) => window.__said.length === m, n); await p.evaluate(() => window.__endPiece()); n++; }
     assert.equal(await p.evaluate(() => scrollY), yAway, 'no jumping back after the reader scrolled away');
-    await p.click('.ra-stop');
+    await p.click('.ra-main');
+    assert.equal(await label(p), 'Listen to this page');
 
     // Spanish
     p = await open(ctx, 'equipo-medico-gratis.html');
     assert.equal(await label(p), 'Escuchar esta página');
     await p.click('.ra-main');
+    assert.equal(await label(p), 'Dejar de escuchar');
+    assert.equal((await p.textContent('.ra-pause')).trim(), 'Pausar');
     await p.waitForFunction(() => window.__said.length === 1);
     s = await said(p);
     assert(s[0].lang === 'es' && s[0].voice === 'Spanish test', 'Spanish voice: ' + JSON.stringify(s[0]));
@@ -153,13 +177,13 @@ const FAKE = () => {
     // phones: fits 320 pixels, light and dark
     for (const scheme of ['light', 'dark']) {
       const phone = await browser.newContext({ viewport: { width: 320, height: 640 }, colorScheme: scheme });
-      for (const pg of ['index.html', 'states/ohio.html', 'mobility-rights.html', 'disability-advocacy.html', 'countries/canada.html', '404.html']) {
+      for (const pg of ['index.html', 'states/ohio.html', 'mobility-rights.html', 'disability-advocacy.html', 'countries/canada.html', 'espanol.html']) {
         p = await open(phone, pg);
         assert(await p.isVisible('.ra-main'), pg + ' control shows on a phone');
         const c = await p.$eval('.ra-main', (b) => [getComputedStyle(b).color, getComputedStyle(b).backgroundColor]);
         assert.deepEqual(c, ['rgb(27, 42, 74)', 'rgb(255, 255, 255)'], pg + ' button colors (navy on white, 14:1)');
         await p.click('.ra-main');
-        assert(await p.isVisible('.ra-stop'));
+        assert(await p.isVisible('.ra-pause'));
         const over = await p.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
         assert(over <= 0, pg + ' at 320 px scrolls sideways by ' + over);
         assert.deepEqual(p.errs, [], pg);
@@ -172,16 +196,27 @@ const FAKE = () => {
     await p.emulateMedia({ media: 'print' });
     assert(await p.isHidden('.ra'), 'not printed');
 
-    // no speech in this browser: no control at all, and the page is unchanged
+    // the 404 page has no control
+    p = await open(ctx, '404.html');
+    assert.equal(await p.locator('.ra').count(), 0, 'no control on the 404 page');
+
+    // no speech in this browser, no voice installed, or no JavaScript: the control stays hidden and the page is unchanged
     const mute = await browser.newContext();
     await mute.addInitScript(() => { Object.defineProperty(window, 'speechSynthesis', { configurable: true, get: () => undefined }); });
     p = await open(mute, 'paratransit.html', false);
-    assert.equal(await p.locator('.ra').count(), 0, 'no control without speech');
+    assert(await p.isHidden('.ra'), 'hidden without speech');
     assert.deepEqual(p.errs, [], 'no errors without speech');
+    const novoice = await browser.newContext();
+    await novoice.addInitScript(() => { window.__noVoices = true; });
+    p = await open(novoice, 'paratransit.html');
+    await p.waitForTimeout(3300); // past the last look for a voice
+    assert(await p.isHidden('.ra'), 'hidden while the browser has no voice');
+    await p.evaluate(() => window.__voicesArrive());
+    assert(await p.isVisible('.ra-main'), 'shown when a voice loads');
     const ns = await browser.newContext({ javaScriptEnabled: false });
     p = await open(ns, 'paratransit.html', false);
-    assert.equal(await p.locator('.ra').count(), 0, 'no control without JavaScript');
+    assert(await p.isHidden('.ra'), 'hidden without JavaScript');
 
-    console.log('PASS read aloud browser: keyboard start, pause, resume and stop with focus kept, status messages, title marked, whole page read in order without menus, footer or screen-reader-only text, follows along without yanking, Spanish voice, field comments switch kept, reduced motion, 320 px phones in light and dark, print and no-JavaScript paths.');
+    console.log('PASS read aloud browser: keyboard start and stop with one button, Pause and Resume, Esc and leaving the page stop, focus kept, status messages, title marked, whole page read in order without menus, footer or screen-reader-only text, follows along without yanking, Spanish voice, field comments switch kept, reduced motion, 320 px phones in light and dark, print, no control on the 404 page, hidden without speech, without a voice (until one loads) and without JavaScript.');
   } finally { await browser.close(); server.close(); }
 })().catch((e) => { console.error(e); process.exit(1); });
