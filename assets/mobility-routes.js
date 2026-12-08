@@ -92,7 +92,9 @@
   return box;}
  function read(){return {state:$('route-state').value,issue:$('route-issue').value,device:$('route-device').value,payer:$('route-payer').value,ownership:$('route-ownership').value,warranty:$('route-warranty').value};}
  function load(){const p=new URLSearchParams(location.search);$('route-state').value=Object.hasOwn(states,p.get('state'))?p.get('state'):'OH';$('route-issue').value=issues.has(p.get('barrier'))?p.get('barrier'):'downtime';$('request-type').value=Object.hasOwn(requestLabels,p.get('request'))?p.get('request'):'help';}
- function urlFor(r){const u=new URL(location.href);u.search='';u.hash='finder';u.searchParams.set('state',r.state);u.searchParams.set('barrier',r.issue);return u;}
+ // Add #finder only when focus moves to the result: Chromium treats a replaced fragment as the Tab starting point, so
+ // writing it on page load sent the first Tab past the skip link and menu.
+ function urlFor(r,jump){const u=new URL(location.href);u.search='';if(jump)u.hash='finder';u.searchParams.set('state',r.state);u.searchParams.set('barrier',r.issue);return u;}
  function evidence(r){return data.claims.filter(c=>c.jurisdiction===r.state&&(c.issue===r.issue||(r.state==='OH'&&r.issue==='downtime'&&c.id==='oh-payer-1')));}
  function federal(r){return data.claims.filter(c=>c.jurisdiction==='US'&&(c.issue===r.issue&&(r.issue!=='payer'||['unknown','medicare'].includes(r.payer))));}
  function notes(r){const n=[];
@@ -134,7 +136,7 @@
   else {info.append(el('p','Selected state information. Open each source to check device, payer and other qualifications.','small'));stateClaims.forEach(c=>addClaim(info,c));}
   if(fed.length){info.append(el('h4',r.issue==='payer'&&r.payer==='unknown'?'If Medicare is your payer':'Related federal starting point'));fed.forEach(c=>addClaim(info,c));}
   if(r.state==='OH'&&['downtime','payer'].includes(r.issue)){const i=data.inferences[0],box=el('div',undefined,'route-inference');box.append(el('h4','A gap to ask about'),el('p',i.plain),el('p',i.ask),el('p',i.limitations,'small'));info.append(box);}
-  grid.append(primary,info);result.append(grid);updateGoals();levelRule();history.replaceState(null,'',urlFor(r));$('route-pending').textContent='Showing the route for your current choices.';$('route-draft-guide').textContent=draft?'Your next-step result changed. Your edited message and its contact guidance are unchanged until you choose Build request.':'Use this result to ask for information or request a policy change.';if(focus)result.focus();
+  grid.append(primary,info);result.append(grid);updateGoals();levelRule();history.replaceState(null,'',urlFor(r,focus));$('route-pending').textContent='Showing the route for your current choices.';$('route-draft-guide').textContent=draft?'Your next-step result changed. Your edited message and its contact guidance are unchanged until you choose Build request.':'Use this result to ask for information or request a policy change.';if(focus)result.focus();
  }
  function changed(){$('route-pending').textContent='Choices changed. Choose Show my next step to update the result. Your edited message is unchanged.';}
  function count(){$('route-count').textContent=$('route-message').value.length+' characters.';}

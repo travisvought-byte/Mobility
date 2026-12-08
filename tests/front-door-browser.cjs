@@ -4,7 +4,7 @@ const {chromium}=require('playwright');
 (async()=>{
  const root=path.resolve(__dirname,'..');const TYPES={'.js':'text/javascript','.css':'text/css','.json':'application/json','.png':'image/png'};
  const server=http.createServer((req,res)=>{let file=decodeURIComponent(new URL(req.url,'http://localhost').pathname);if(file.endsWith('/'))file+='index.html';try{res.setHeader('Content-Type',TYPES[path.extname(file)]||'text/html');res.end(fs.readFileSync(path.join(root,file)))}catch{res.statusCode=404;res.end()}});
- await new Promise(r=>server.listen(0,'127.0.0.1',r));const browser=await chromium.launch({headless:true});
+ await new Promise(r=>server.listen(0,'127.0.0.1',r));const browser=await chromium.launch({headless:true,...(process.env.PW_CHROMIUM?{executablePath:process.env.PW_CHROMIUM}:{})});
  try{
   const base='http://127.0.0.1:'+server.address().port+'/';
   const ctx=await browser.newContext({viewport:{width:390,height:844}}),p=await ctx.newPage(),errors=[];p.on('pageerror',e=>errors.push(e.message));
@@ -54,7 +54,7 @@ const {chromium}=require('playwright');
   for(const page of ['know-your-rights.html','about.html','espanol.html','states/','states/ohio.html','states/puerto-rico.html','404.html']){await p.goto(base+page);await fits();assert.equal(await p.locator('h1').count(),1,page+' h1');}
   // Measure only after the directory has drawn its list: measuring an empty page hides real overflow and makes the check depend on timing.
   const settled=async page=>{await p.goto(base+page);await p.waitForLoadState('load');if(page.startsWith('local-help'))await p.waitForSelector('#results article.card');if(page.startsWith('handout'))await p.waitForSelector('#sheet-state .sheet-item');};
-  const PAGES=['','local-help.html?state=OH','local-help.html?state=PR','local-help.html?state=TX&audience=blind','know-your-rights.html','about.html','states/ohio.html','states/','handout.html?state=OH','partner.html','espanol.html','local-help.html?state=OH&category=children','ramps-home-access.html','mobility-rights.html?state=OH&barrier=payer','disability-advocacy.html','world.html','countries/united-kingdom.html','countries/india.html','countries/kenya.html','countries/mexico.html'];
+  const PAGES=['','local-help.html?state=OH','local-help.html?state=PR','local-help.html?state=TX&audience=blind','know-your-rights.html','about.html','states/ohio.html','states/','handout.html?state=OH','partner.html','espanol.html','local-help.html?state=OH&category=children','ramps-home-access.html','mobility-rights.html?state=OH&barrier=payer','disability-advocacy.html','world.html','countries/united-kingdom.html','countries/india.html','countries/kenya.html','countries/mexico.html','caregiver-respite.html','lite/ecuador.html','lite/san-marino.html','lite/es/ecuador.html'];
   for(const width of [320,360,1280]){await p.setViewportSize({width,height:900});for(const page of PAGES){await settled(page);await fits();}}
   // WCAG 1.4.12 text spacing: with wider letters and words (which also stands in for a wider device font) nothing may push the page sideways
   const SPACING='*{letter-spacing:.12em!important;word-spacing:.16em!important;line-height:1.5!important}p{margin-bottom:2em!important}';

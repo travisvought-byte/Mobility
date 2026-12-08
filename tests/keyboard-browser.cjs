@@ -3,8 +3,9 @@
 // in order and the sister-guides switch; the sister links stay out of the Tab order until the switch is opened with
 // Enter, then follow it in order, and Space closes it again. On a phone the menu folds behind one Menu button that
 // opens with Enter or Space, lets Tab walk its links and closes with Esc, putting focus back on the button. The Spanish
-// pages' menu is reached in order too. Every stop shows a focus ring. The map's outlines are not Tab stops (the same
-// states and counties are in the list beside the map); the map itself is one stop.
+// pages' menu is reached in order too, and pages that fill in a result on load (the route finder, the message builder,
+// Local help, the handout) still start Tab at the skip link. Every stop shows a focus ring. The map's outlines are not
+// Tab stops (the same states and counties are in the list beside the map); the map itself is one stop.
 // Target size (WCAG 2.2, 2.5.8): on the axe sample (home, Local help, a state, a country, a topic guide and Spanish
 // pages), at 1280 and 320 px, every link, button, switch and form control is at least 24 by 24 px or has room around
 // it: a 24 px circle on its center touches no other target or another small target's circle. Links inside a line of
@@ -150,6 +151,24 @@ const SMALL = () => {
       for (const href of es) { h = await tab(p); stops++; assert.equal(h.href, href, pg + ': menu link in order'); }
       await p.close();
     }
+
+    // Pages whose script fills in a result on load still start Tab at the skip link, then the menu, even from a deep link
+    // (the route finder used to write #finder into the address on load, which sent the first Tab into the finder).
+    for (const pg of ['mobility-rights.html', 'mobility-rights.html?state=OH&barrier=downtime', 'disability-advocacy.html', 'local-help.html?state=OH&county=Franklin', 'handout.html?state=OH']) {
+      p = await open(desk, pg);
+      await p.waitForTimeout(200);
+      const skip = await p.getAttribute('a.skip', 'href'), first = await p.getAttribute('nav[aria-label="Main"] a', 'href');
+      h = await tab(p);
+      assert.equal(h.href, skip, pg + ': the first Tab reaches the skip link');
+      h = await tab(p);
+      assert.equal(h.href, first, pg + ': then the menu');
+      await p.close();
+    }
+    p = await open(desk, 'mobility-rights.html?state=OH');
+    await p.click('#show-route');
+    assert.equal(await p.evaluate(() => document.activeElement.id), 'route-result', 'Show my next step still moves focus to the result');
+    assert(p.url().endsWith('#finder'), 'and the address still points at the finder');
+    await p.close();
     await desk.close();
 
     // ---- phone: the Menu button ----
@@ -206,6 +225,6 @@ const SMALL = () => {
   }
   console.log('PASS keyboard and targets: Tab walks the skip link, the menu, the "I\'m here as" chooser and its sister-guides switch in order with a focus ring at each of '
     + stops + ' stops; the switch opens with Enter and closes with Space; the phone Menu button opens with Enter or Space and closes with Esc, focus kept; '
-    + 'the Spanish menus are in order; the map is one Tab stop, not one per outline; ' + targets + ' targets on 9 pages at 1280 and 320 px are at least 24 px or spaced ('
+    + 'the Spanish menus are in order; the route finder, message builder, Local help and handout start Tab at the skip link even from a deep link; the map is one Tab stop, not one per outline; ' + targets + ' targets on 9 pages at 1280 and 320 px are at least 24 px or spaced ('
     + smallOk + ' small ones, each with room around it).');
 })().catch((e) => { console.error(e); process.exit(1); });

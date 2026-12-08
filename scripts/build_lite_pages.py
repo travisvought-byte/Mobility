@@ -34,11 +34,12 @@ MAX_INDEX = 24000  # the country list is one line per country
 # GoatCounter as a 43-byte image instead of its script, so the count still works with scripts off (the owner wants a
 # visit counter on every site). Same counter and path prefix as finalize_pages.py.
 COUNT = 'https://vhg-guide.goatcounter.com/count?p=' + quote('/mobilitytalk.org/lite/', safe='/')
-# Kept small and inline: system fonts, high contrast, large tap targets, visible focus.
-CSS = ('body{font:17px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:40em;margin:0 auto;padding:12px;color:#111;background:#fff}'
+# Kept small and inline: system fonts, high contrast, large tap targets, visible focus. Long emails and web addresses wrap,
+# so a 320 px phone (400% zoom) never scrolls sideways.
+CSS = ('body{font:17px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:40em;margin:0 auto;padding:12px;color:#111;background:#fff;overflow-wrap:break-word}'
        'a{color:#0b4f8a}a:focus{outline:3px solid #c25e00;outline-offset:2px}h1{font-size:1.4em;line-height:1.25}h2{font-size:1.15em;margin-top:1.6em;border-top:2px solid #183449;padding-top:.5em}'
        'h3{font-size:1em;margin:1.2em 0 .2em}p{margin:.3em 0}.em{font-size:1.1em;padding:8px;border:2px solid #a00;background:#fff5f5}'
-       '.c a{display:inline-block;margin:4px 12px 4px 0;padding:6px 0;font-weight:600}.m{color:#444;font-size:.9em}')
+       '.c a{display:inline-block;max-width:100%;overflow-wrap:anywhere;margin:4px 12px 4px 0;padding:6px 0;font-weight:600}.m{color:#444;font-size:.9em}')
 THE = ('United Kingdom', 'Philippines', 'Bahamas', 'Netherlands', 'Czech Republic', 'United Arab Emirates', 'Maldives', 'Solomon Islands',
        'Marshall Islands', 'Democratic Republic of the Congo', 'Federated States of Micronesia', 'Dominican Republic', 'Gambia', 'Republic of the Congo')
 

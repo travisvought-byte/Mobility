@@ -235,7 +235,7 @@ svg.ic,svg.tic,svg.hic{display:block;flex:none;box-sizing:border-box;border-radi
 h2.cat-h{display:flex;align-items:center;gap:14px}h2.cat-h .hic{width:46px;height:46px;padding:10px}
 /* program cards: Call, website and email as clear buttons with a small icon */
 .card .contact{gap:8px;margin-top:10px}
-.card .contact a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 16px;border:2px solid var(--green);border-radius:999px;background:var(--card);color:#2a4a3b;font-size:16px;line-height:1.25;text-decoration:none}
+.card .contact a{display:inline-flex;align-items:center;gap:8px;min-height:44px;max-width:100%;overflow-wrap:anywhere;padding:8px 16px;border:2px solid var(--green);border-radius:999px;background:var(--card);color:#2a4a3b;font-size:16px;line-height:1.25;text-decoration:none}
 .card .contact a[href^="tel:"]{background:var(--green);color:#fff}
 .card .contact a::before{content:"";flex:none;width:18px;height:18px;background:currentColor;-webkit-mask:var(--ci,var(--i-ext)) center/contain no-repeat;mask:var(--ci,var(--i-ext)) center/contain no-repeat}
 .card .contact a[href^="tel:"]{--ci:var(--i-phone)}.card .contact a[href^="mailto:"]{--ci:var(--i-mail)}.card .contact a[href^="sms:"]{--ci:var(--i-sms)}
