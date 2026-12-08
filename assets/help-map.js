@@ -79,6 +79,14 @@
     // The page keeps scrolling over the map until someone clicks or tabs into it; the + and - buttons always work.
     map.on('focus click', function () { map.scrollWheelZoom.enable(); });
     map.on('blur', function () { map.scrollWheelZoom.disable(); });
+    // Leaflet listens for focus on each outline to show its tooltip, and Chromium then makes every outline a Tab stop
+    // (56 on the home page, one per county on Local help), with no name and some only a pixel wide. The same states
+    // and counties are buttons in the list beside the map, so the outlines stay out of the Tab order; the map itself
+    // keeps one Tab stop, where the arrow keys pan and + and - zoom.
+    map.on('layeradd', function (e) {
+      var path = e.layer.getElement && e.layer.getElement();
+      if (path && path instanceof SVGElement) path.setAttribute('tabindex', '-1');
+    });
     map.fitBounds(US, { animate: false });
     return map;
   }

@@ -90,7 +90,7 @@ footer{color:#42525b;margin-top:12px}
 .maphit:hover{background:#e8eeea}.maphit:focus-visible{outline:3px solid var(--focus,#8a6420);outline-offset:-3px}
 .maphit[aria-pressed=true]{background:#335947;color:#fff}.maphit[aria-pressed=true] .mh-sub{color:#fff}
 .leaflet-container{font:16px/1.4 system-ui,sans-serif}
-.leaflet-bar a,.leaflet-bar a:hover{width:40px;height:40px;line-height:38px;font-size:24px;color:#183449}
+.leaflet-bar a,.leaflet-bar a:hover{width:40px;height:40px;line-height:38px;font-size:24px;color:#183449}.leaflet-touch .leaflet-bar a{width:40px;height:40px;line-height:38px}
 .leaflet-control-attribution{font-size:13px;background:#fff!important;color:#34454e}.leaflet-control-attribution a{color:#215b76}
 .leaflet-tooltip{font-size:15px;color:#183449;border-color:#abb8b1}
 .has-map .home-map{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px;align-items:start}
