@@ -30,6 +30,12 @@ assert.equal(w.querySelector('link[rel=canonical]').href,'https://mobilitytalk.o
 assert(sm.includes('https://mobilitytalk.org/world.html</loc>'),'world.html in sitemap');
 const li=[...w.querySelectorAll('#country-list li')];
 assert.equal(li.length,W.countries.length,'one row per country');
+// a row of first letters jumps to the first country with each letter, so phones need not scroll the whole list (December 7, 2026)
+{const init=s=>s.normalize('NFD')[0].toUpperCase(),az=[...w.querySelectorAll('nav.az[aria-label="Countries by first letter"] a')];
+ const want=[...new Set(li.map(l=>init(l.querySelector('a').textContent)))];
+ assert.deepEqual(az.map(a=>a.textContent),want,'one letter for each first letter in the list, in order');
+ for(const a of az){const row=w.querySelector(a.getAttribute('href'));assert(row&&row.parentNode.id==='country-list'&&row===li.find(l=>init(l.querySelector('a').textContent)===a.textContent),a.textContent+' goes to the first country with that letter');}
+ assert(w.querySelector('nav.az').compareDocumentPosition(w.getElementById('country-list'))&4,'the letters come before the list');}
 for(const c of W.countries){
  const row=li.find(l=>l.querySelector('a').getAttribute('href')==='countries/'+c.slug+'.html');
  assert(row,'world.html links '+c.slug);

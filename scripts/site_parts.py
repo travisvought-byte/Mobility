@@ -162,6 +162,9 @@ def sister(href):
     raise AssertionError('not a sister guide: ' + href)
 
 
+IAM_MORE = 'More guides on our sister sites: for veterans, moms, Native, Black, Latino and Asian American communities, and more'
+
+
 def iam(items):
     """The home page's "I'm here as" chooser: one link per kind of visitor, each to a page or filter that already exists,
     or to the sister guide made for that visitor, named in the link (`guide`) so nobody is surprised to leave the site."""
@@ -171,6 +174,10 @@ def iam(items):
         name = f' <span class="iam-guide">({E(x["guide"])})</span>' if g else ''
         return (f'<li><a href="{E(x["href"])}"' + (f' lang="{E(x["lang"])}" hreflang="{E(x["lang"])}"' if x.get('lang') else '')
                 + f'>{E(x["label"])}{name}</a></li>')
-    lis = ''.join(li(x) for x in items)
+    # December 7, 2026 (simpler chooser): this site's own pages first, as before; the sister guides follow in one group
+    # behind a "More guides" switch that names who they serve, each still named in its link. Order within each group is kept.
+    here = ''.join(li(x) for x in items if not sister(x['href']))
+    away = ''.join(li(x) for x in items if sister(x['href']))
+    more = (f'<details class="iam-more"><summary>{IAM_MORE}</summary><ul>{away}</ul></details>' if away else '')
     return ('<!--iam--><nav class="iam" aria-labelledby="iam-h"><h2 id="iam-h">I’m here as…</h2>'
-            f'<ul>{lis}</ul></nav><!--/iam-->')
+            f'<ul>{here}</ul>{more}</nav><!--/iam-->')

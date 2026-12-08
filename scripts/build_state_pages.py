@@ -109,7 +109,7 @@ def the(code,name):
 # Short words for the search-result description, most-searched needs first.
 SHORT={'benefits':'benefits','equipment':'equipment repair','ramps_home':'ramps','transportation':'rides','daily_living':'in-home help','housing':'housing','work_school':'jobs','rights_legal':'legal help','sensory':'vision and hearing','children':'kids','independent_living':'independent living centers','peer_support':'peer support','funding':'funding','navigation':'aging help','dd_board':'developmental disability agencies','crisis':'crisis lines'}
 SHORT_ORDER=list(SHORT)
-def fit_desc(lead,items,limit=158):
+def fit_desc(lead,items,limit=155):
     """Search results show about 155 characters, so end on a whole item instead of cutting a word."""
     join=lambda xs:xs[0] if len(xs)==1 else ', '.join(xs[:-1])+' and '+xs[-1]
     for k in range(len(items),0,-1):

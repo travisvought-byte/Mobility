@@ -7,7 +7,7 @@
       "sections": {"help-now": "Crisis y alguien con quien hablar", "start": "Por dónde empezar", "money": "Pagos y beneficios por discapacidad", "equipment-home": "Equipos, cambios en la casa y movilidad", "work": "Trabajo", "rights": "Derechos, discriminación y defensa"},
       "ui": {
         "title": "Ayuda para personas con discapacidad en {place} (solo texto)",
-        "desc": "Versión de solo texto, traducida automáticamente: número de emergencia, líneas de crisis y programas para personas con discapacidad en {place}.",
+        "desc": "Versión de solo texto, traducida automáticamente: número de emergencia, líneas de crisis y ayuda para personas con discapacidad en {place}.",
         "h1": "Ayuda para personas con discapacidad en {place}",
         "mt": "Traducción automática del inglés, hecha por un programa de computadora. Puede contener errores. Los nombres, los números de teléfono y los enlaces no se tradujeron.",
         "english": "Leer en inglés",
@@ -45,7 +45,7 @@
       "sections": {"help-now": "Crise et quelqu’un à qui parler", "start": "Par où commencer", "money": "Allocations et aides liées au handicap", "equipment-home": "Équipement, aménagement du logement et déplacements", "work": "Travail", "rights": "Droits, discrimination et défense des droits"},
       "ui": {
         "title": "Aide aux personnes handicapées : {place} (texte seul)",
-        "desc": "Version texte seul, traduite automatiquement : numéro d’urgence, lignes d’écoute et programmes pour les personnes handicapées ({place}).",
+        "desc": "Version texte seul, traduite automatiquement : numéro d’urgence, lignes d’écoute et aide aux personnes handicapées ({place}).",
         "h1": "Aide aux personnes handicapées : {place}",
         "mt": "Traduction automatique de l’anglais, faite par un logiciel. Elle peut contenir des erreurs. Les noms, les numéros de téléphone et les liens n’ont pas été traduits.",
         "english": "Lire en anglais",

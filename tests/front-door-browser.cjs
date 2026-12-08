@@ -33,8 +33,9 @@ const {chromium}=require('playwright');
    for(const page of ['','states/ohio.html','local-help.html']){await q.goto(base+page);
     assert(await q.locator('.navtoggle').isVisible()&&await q.locator('#site-nav a[lang="es"]').isVisible(),page+' Menu and Español show');
     assert(!(await q.locator('#site-nav a:not([lang])').first().isVisible()),page+' other links folded');
-    if(!page){const iam=await q.$$eval('nav.iam a',as=>as.map(a=>a.getBoundingClientRect().width>0));assert(iam.length>20&&iam.every(Boolean),'every "I’m here as" link shows on a phone; only the main menu folds');
-     assert(await q.$eval('nav.iam',n=>Math.abs(n.querySelector('ul a').getBoundingClientRect().left-n.querySelector('h2').getBoundingClientRect().left)<2),'the chooser links sit under its heading, not in a squeezed column beside it');}
+    if(!page){const shown=()=>q.$$eval('nav.iam > ul a',as=>as.map(a=>a.getBoundingClientRect().width>0));let iam=await shown();assert(iam.length>10&&iam.every(Boolean),'every "I’m here as" link shows on a phone; only the main menu folds');
+     assert(await q.$eval('nav.iam',n=>Math.abs(n.querySelector('ul a').getBoundingClientRect().left-n.querySelector('h2').getBoundingClientRect().left)<2),'the chooser links sit under its heading, not in a squeezed column beside it');
+     await q.click('nav.iam summary');iam=await q.$$eval('nav.iam a',as=>as.map(a=>a.getBoundingClientRect().width>0));assert(iam.length>20&&iam.every(Boolean),'the sister guides open on a phone');}
     await q.click('.navtoggle');assert.equal(await q.getAttribute('.navtoggle','aria-expanded'),'true');assert(await q.locator('#site-nav a:not([lang])').first().isVisible(),page+' menu opens');
     await q.keyboard.press('Escape');assert.equal(await q.getAttribute('.navtoggle','aria-expanded'),'false');assert(await q.evaluate(()=>document.activeElement.classList.contains('navtoggle')),page+' focus back on Menu');}
    await q.setViewportSize({width:1280,height:900});await q.goto(base);assert(!(await q.locator('.navtoggle').isVisible())&&await q.locator('#site-nav a[href="local-help.html"]').isVisible(),'wide screens show the full menu');await m.close();}

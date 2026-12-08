@@ -294,10 +294,13 @@ header .lede{font-size:19px;max-width:780px}
 .iam h2{font:700 17px/1.3 system-ui,sans-serif;color:#e7cc88;margin:0 0 10px;letter-spacing:.2px}
 .iam ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0;max-width:none}
 .iam li{margin:0;max-width:none}
-.iam a{display:inline-flex;align-items:center;min-height:44px;padding:8px 15px;border:1px solid rgba(255,255,255,.65);border-radius:999px;background:rgba(255,255,255,.08);color:#fff;font-weight:600;font-size:16px;line-height:1.25;text-decoration:none}
+.iam a{display:inline-block;min-height:44px;padding:11px 15px;border:1px solid rgba(255,255,255,.65);border-radius:999px;background:rgba(255,255,255,.08);color:#fff;font-weight:600;font-size:16px;line-height:1.25;text-decoration:none}
 .iam a:hover,.iam a:focus-visible{background:#fff;color:#183449;text-decoration:underline}
 .iam .iam-guide{font-weight:400;margin-left:.3em}
-@media(max-width:600px){.iam a{font-size:15px;padding:6px 12px}}
+.az{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 18px}.az a{display:inline-flex;align-items:center;justify-content:center;margin:0;min-width:44px;min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--head);font-weight:700;text-decoration:none}.az a:hover{background:var(--tint);text-decoration:underline}@media print{.az{display:none}}
+.tolist{margin:10px 0 0}.tolist a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.iam-more{margin-top:12px}.iam-more summary{display:inline-flex;align-items:center;gap:.4em;min-height:44px;padding:6px 2px;color:#fff;font-weight:600;font-size:16px;line-height:1.3;text-decoration:underline;text-underline-offset:3px}.iam-more[open] summary{margin-bottom:8px}.iam-more summary::-webkit-details-marker{display:none}.iam-more summary::before{content:"";flex:none;width:0;height:0;border:6px solid transparent;border-left:8px solid currentColor;border-right:0;transition:transform .15s}.iam-more[open] summary::before{transform:rotate(90deg)}@media(prefers-reduced-motion:reduce){.iam-more summary::before{transition:none}}
+@media(max-width:600px){.iam a{font-size:15px;padding:11px 12px}}
 .firstcalls li{margin:6px 0}
 @media print{.iam,.hero-actions{display:none}.lede-list li,.lede-list a{color:black}}
 /* Checklist steps sit under their section heading (an h3 since November 24, 2026), at the size they had as h4. */
