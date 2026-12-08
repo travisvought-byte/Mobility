@@ -233,6 +233,7 @@ def state_page(code,name,recs,national):
         # core topics added November 30, 2026: Medicaid waivers, ABLE accounts, special education, paratransit and voting
         if k=='benefits':s+='<p class="meta">Care at home paid for by Medicaid, waiting lists and how to apply: <a href="../medicaid-waivers.html">Medicaid waivers</a> · Saving without losing SSI or Medicaid: <a href="../able-accounts.html">ABLE accounts</a></p>'
         if k=='children':s+='<p class="meta">IEP and 504 plans, asking the school for an evaluation and what to do when you disagree: <a href="../special-education.html">Special education rights</a></p>'
+        if k=='transportation':s+='<p class="meta">Flying, trains, buses, rental cars and national parks with a disability, and how to ask for help: <a href="../accessible-travel.html">Accessible travel guide</a></p>'
         if k=='transportation':s+='<p class="meta">Who qualifies for ADA paratransit, applying, fares and complaints: <a href="../paratransit.html">ADA paratransit rights</a></p>'
         if k=='rights_legal':s+='<p class="meta">Accessible polling places, help at the polls and voting by mail: <a href="../voting-disability.html">Voting with a disability</a></p>'
         if k=='rights_legal':s+='<p class="meta">Service animal rights in public places, housing and air travel, and where to get a trained dog: <a href="../service-animals.html">Service animals and your rights</a></p>'

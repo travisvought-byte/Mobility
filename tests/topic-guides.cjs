@@ -12,9 +12,9 @@ const digits=s=>String(s||'').replace(/\D/g,'').slice(-10);
 const text=e=>e.textContent.replace(/\s+/g,' ').trim();
 const open=[];const doc=f=>{while(open.length)open.pop().close();const w=new JSDOM(fs.readFileSync(f,'utf8')).window;open.push(w);return w.document;};
 // state page groups each guide is linked from
-// (accessible travel has no state page group; related pages link it instead, checked below. The paid caregiver guide is
+// (accessible travel is linked from the transportation group, and from related pages, checked below. The paid caregiver guide is
 // linked from the caregiver line under every state page's national lines as well, checked below.)
-const GROUP={'accessible-vehicles':['transportation'],'free-medical-equipment':['equipment'],'social-security-disability':['benefits'],'accessible-travel':[],
+const GROUP={'accessible-vehicles':['transportation'],'free-medical-equipment':['equipment'],'social-security-disability':['benefits'],'accessible-travel':['transportation'],
  'paid-family-caregiver':['daily_living'],'home-modifications':['ramps_home','funding'],'disability-housing':['housing'],'disability-jobs':['work_school'],
  'disability-parking':['transportation']};
 const home=doc('index.html'),homeLinks=[...home.querySelectorAll('ul.guidegrid a')].map(a=>a.getAttribute('href'));
