@@ -1,13 +1,31 @@
 #!/usr/bin/env python3
 """Add canonical and social tags and the visit counter to every page, and write sitemap.xml and robots.txt. Idempotent."""
 import html,json,re
+from urllib.parse import quote, unquote
 from pathlib import Path
 from site_parts import icon,LANDING,lede,iam,sprite
 import ads as ADS
 from build_topic_guides import translations
 ROOT=Path(__file__).resolve().parents[1]
 BASE='https://mobilitytalk.org/'
-PAGES=['index.html','mobility-rights.html','local-help.html','know-your-rights.html','ramps-home-access.html','disability-advocacy.html','mobility-independence.html','partner.html','handout.html','about.html','espanol.html','blind-low-vision.html','deaf-hard-of-hearing.html','service-animals.html','caregiver-respite.html','accessible-vehicles.html','free-medical-equipment.html','social-security-disability.html','accessible-travel.html','paid-family-caregiver.html','home-modifications.html','disability-housing.html','disability-jobs.html','disability-parking.html','medicaid-waivers.html','special-education.html','able-accounts.html','paratransit.html','voting-disability.html','vehiculos-adaptados.html','equipo-medico-gratis.html','incapacidad-seguro-social.html','cuidador-familiar-pagado.html','modificaciones-hogar.html','vivienda-discapacidad.html','empleo-discapacidad.html','estacionamiento-discapacidad.html','exenciones-medicaid.html','educacion-especial.html','cuentas-able.html','paratransito.html','votar-discapacidad.html','discapacidad-puerto-rico.html','privacy.html','auction.html','world.html']
+
+def send_kind(subject):
+    """Which section of send.html a mailto subject belongs to; None keeps the email link."""
+    low=subject.lower()
+    if 'advertis' in low or 'privacy' in low:return None
+    if 'add a country' in low:return 'add'
+    if 'how i help' in low:return 'story'
+    if 'accessibility barrier' in low or 'linking open data' in low:return 'other'
+    return 'correction'
+
+def send_link(raw,fpre,name):
+    subject=html.unescape(unquote(raw))
+    kind=send_kind(subject)
+    if kind is None:return 'href="mailto:travis@vethomeguard.org?subject='+raw+'"'
+    about=subject.replace('Correction: ','').replace('Corrección: ','')
+    return 'href="'+fpre+'send.html?about='+quote(about)+'#'+kind+'"'+(' hreflang="en"' if name in ES_PAGES else '')
+
+PAGES=['index.html','send.html','mobility-rights.html','local-help.html','know-your-rights.html','ramps-home-access.html','disability-advocacy.html','mobility-independence.html','partner.html','handout.html','about.html','espanol.html','blind-low-vision.html','deaf-hard-of-hearing.html','service-animals.html','caregiver-respite.html','accessible-vehicles.html','free-medical-equipment.html','social-security-disability.html','accessible-travel.html','paid-family-caregiver.html','home-modifications.html','disability-housing.html','disability-jobs.html','disability-parking.html','medicaid-waivers.html','special-education.html','able-accounts.html','paratransit.html','voting-disability.html','vehiculos-adaptados.html','equipo-medico-gratis.html','incapacidad-seguro-social.html','cuidador-familiar-pagado.html','modificaciones-hogar.html','vivienda-discapacidad.html','empleo-discapacidad.html','estacionamiento-discapacidad.html','exenciones-medicaid.html','educacion-especial.html','cuentas-able.html','paratransito.html','votar-discapacidad.html','discapacidad-puerto-rico.html','privacy.html','auction.html','world.html']
 ABOUT=' · <a href="about.html">About, sources and accessibility</a>'
 MIF=(ROOT/'templates/partials/featured-mif.html').read_text().strip()
 LUUL=(ROOT/'templates/partials/featured-luul.html').read_text().strip()
@@ -199,6 +217,12 @@ for name in ALL+['404.html']:
         t=t.replace('<nav aria-label="Main">','<nav id="site-nav" aria-label="Main">'+NAVBTN,1)
         t=t.replace('</head>','<!--navjs--><script>document.documentElement.classList.add("navjs")</script><!--/navjs--></head>',1)
         t=t.replace('</body>','<!--navjs--><script src="'+pre+'assets/nav.js" defer></script><!--/navjs--></body>',1)
+    # Corrections and reports (owner direction, December 9, 2026): a "Tell us" or "Report a problem" link opens the
+    # site's own form, which saves to the shared Wix intake, with the subject carried along. Plain contact links stay email.
+    if name!='send.html':
+        fpre='/' if name=='404.html' else ('../' if name.startswith(SUB) else '')
+        t=re.sub(r'href="mailto:travis@vethomeguard\.org\?subject=([^"&]*)"',
+                 lambda m:send_link(m.group(1),fpre,name),t)
     # No crisis box on any page (owner direction, November 28, 2026: pages read as ordinary resource guides). The crisis
     # lines stay in the listings, and every footer carries one plain link to where they are listed (once).
     pre='/' if name=='404.html' else ('../' if name.startswith(SUB) else '')

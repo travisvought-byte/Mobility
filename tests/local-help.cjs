@@ -30,7 +30,7 @@ async function load(query=''){
  // a state with only the national baseline still shows federal routes
  p.set('f-state','WY');assert(p.text().includes('Specially Adapted Housing'));assert(p.text().includes('Wyoming P&A System'));assert(!p.$('status').textContent.includes('have not added'));assert(p.d.getElementById('locators').textContent.includes('Centers for Independent Living'));assert(p.$('guide-link').href.includes('state=WY'));
  // links are safe: https only, no javascript:, user text never becomes markup
- for(const a of p.$('results').querySelectorAll('a[href]')){const h=a.getAttribute('href');assert(/^(https?:|tel:|mailto:)/.test(h),'unsafe href '+h);}
+ for(const a of p.$('results').querySelectorAll('a[href]')){const h=a.getAttribute('href');assert(/^(https?:|tel:|mailto:|send\.html\?about=)/.test(h),'unsafe href '+h);}
  p.set('f-q','<img src=x onerror=bad()>');assert.equal(p.$('results').querySelectorAll('img').length,0);
  assert.equal(p.w.localStorage.length+p.w.sessionStorage.length,0);
  // deep link

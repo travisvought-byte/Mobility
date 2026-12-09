@@ -78,7 +78,7 @@ function card(r,s){
   if(r.contact_how){const p=el('p',null,'meta');p.append(el('strong','How to reach them: '),document.createTextNode(r.contact_how));c.append(p);}
   else if(!direct(r)){c.append(el('p','No phone, email or website is listed for this program yet. '+(r.link_kind==='gov'?'The government page linked here has the application steps.':'The link goes to a source, not to the program itself, so call 2-1-1 to confirm how to apply.'),'meta'));}
   const meta=el('p',null,'meta');meta.append(document.createTextNode(r.reviewed_on?'Source page checked '+r.reviewed_on+'. ':'Source page linked. '));
-  const fix=el('a','Report a problem');fix.href='mailto:travis@vethomeguard.org?subject='+encodeURIComponent('Correction: '+r.name)+'&body='+encodeURIComponent('Record: '+r.id+'\n\nWhat should change:\n');meta.append(fix);c.append(meta);
+  const fix=el('a','Report a problem');fix.href='send.html?about='+encodeURIComponent(r.name+' (record '+r.id+')')+'#correction';meta.append(fix);c.append(meta);
   return c;
 }
 // "Before you call": what to have ready and what to ask, for each kind of help
