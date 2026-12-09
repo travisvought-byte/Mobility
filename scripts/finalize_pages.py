@@ -217,6 +217,12 @@ for name in ALL+['404.html']:
         t=t.replace('<nav aria-label="Main">','<nav id="site-nav" aria-label="Main">'+NAVBTN,1)
         t=t.replace('</head>','<!--navjs--><script>document.documentElement.classList.add("navjs")</script><!--/navjs--></head>',1)
         t=t.replace('</body>','<!--navjs--><script src="'+pre+'assets/nav.js" defer></script><!--/navjs--></body>',1)
+    # Every page with <main id="main"> starts with a skip link (December 9, 2026: send.html had none), so keyboard and
+    # screen reader users can pass the menu. Pages whose builder already writes one keep theirs.
+    if '<main id="main"' in t and 'class="skip"' not in t:
+        skip='Saltar al contenido principal' if name in ES_PAGES else 'Skip to main content'
+        t,n=re.subn(r'(<body[^>]*>)',lambda m:m.group(1)+f'<a class="skip" href="#main">{skip}</a>\n',t,count=1)
+        assert n==1,name+' has no body tag for the skip link'
     # Corrections and reports (owner direction, December 9, 2026): a "Tell us" or "Report a problem" link opens the
     # site's own form, which saves to the shared Wix intake, with the subject carried along. Plain contact links stay email.
     if name!='send.html':

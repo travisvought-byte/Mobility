@@ -14,6 +14,12 @@ const PAGES=['index.html','local-help.html?state=OH','local-help.html?state=OH&c
  'partner.html','about.html','privacy.html','espanol.html','equipo-medico-gratis.html','discapacidad-puerto-rico.html','world.html',
  'states/index.html','states/ohio.html','states/puerto-rico.html','countries/canada.html','countries/japan.html','404.html',
  'lite/index.html','lite/kenya.html','lite/es/mexico.html','lite/ar/egypt.html'];
+// Every page on the site is also checked on the desktop (December 9, 2026: 491 pages, about three minutes), so a page
+// outside the sample cannot slip through; the phone and dark mode runs use the sample above.
+const SKIPDIRS=new Set(['node_modules','.git','research','docs','templates','pipeline','data','scripts','tests','dist']);
+const walk=d=>fs.readdirSync(path.join(__dirname,'..',d),{withFileTypes:true}).flatMap(e=>e.isDirectory()?(d===''&&SKIPDIRS.has(e.name)?[]:walk(d+e.name+'/')):
+ (e.name.endsWith('.html')&&!/^google[0-9a-f]{16}\.html$/.test(e.name)?[d+e.name]:[]));
+const EVERY=[...new Set([...PAGES,...walk('')])];
 (async()=>{
  const root=path.resolve(__dirname,'..'),TYPES={'.js':'text/javascript','.css':'text/css','.json':'application/json','.png':'image/png','.svg':'image/svg+xml','.jpg':'image/jpeg','.webp':'image/webp'};
  const server=http.createServer((req,res)=>{let f=decodeURIComponent(new URL(req.url,'http://localhost').pathname);if(f.endsWith('/'))f+='index.html';try{res.setHeader('Content-Type',TYPES[path.extname(f)]||'text/html');res.end(fs.readFileSync(path.join(root,f)))}catch{res.statusCode=404;res.end()}});
@@ -38,7 +44,7 @@ const PAGES=['index.html','local-help.html?state=OH','local-help.html?state=OH&c
    const ctx=await browser.newContext({viewport:mode.viewport,colorScheme:mode.colorScheme});
    await ctx.addInitScript(FAKE_SPEECH);
    await ctx.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
-   for(const pg of PAGES){
+   for(const pg of (mode.name==='desktop'?EVERY:PAGES)){
     const p=await ctx.newPage();
     await p.goto(base+pg);await p.waitForLoadState('networkidle');await p.waitForTimeout(150);
     await axe(p,pg+' ('+mode.name+')');checked++;
@@ -58,5 +64,5 @@ const PAGES=['index.html','local-help.html?state=OH','local-help.html?state=OH&c
    await ctx.close();
   }
  }finally{await browser.close();server.close();}
- console.log('PASS accessibility (axe-core '+require('axe-core/package.json').version+'): '+checked+' checks of '+PAGES.length+' page types on a desktop, a 320 px phone and in dark mode, also with the phone menu open and while reading aloud, find no WCAG 2.2 A or AA or best-practice violations.');
+ console.log('PASS accessibility (axe-core '+require('axe-core/package.json').version+'): '+checked+' checks: all '+EVERY.length+' pages on a desktop and '+PAGES.length+' page types on a 320 px phone and in dark mode, also with the phone menu open and while reading aloud, find no WCAG 2.2 A or AA or best-practice violations.');
 })().catch(e=>{console.error(e);process.exit(1);});
