@@ -1,4 +1,4 @@
-/* Partner page tools. Nothing is saved or sent: links are built in the page and copied by the visitor. */
+/* Partner page tools. Links are built in the page and copied by the visitor; sponsor and giving questions go to send.html. */
 (function(){
   'use strict';
   var BASE='https://mobilitytalk.org/',EMAIL='travis@vethomeguard.org';
@@ -14,10 +14,7 @@
   }
   var ref=clean(new URLSearchParams(location.search).get('ref'));
   var sponsor=$('sponsor-mail');
-  if(sponsor){
-    sponsor.href=mail('Mobility Talk sponsorship'+(ref?' (referred by '+ref+')':''),
-      'Organization or business name:\nLevel (Community $250, Supporting $1,000, Founding $2,500):\nWebsite:\n'+(ref?'\nReferred by: '+ref+'\n':''));
-  }
+  if(sponsor){sponsor.href='send.html'+(ref?'?ref='+encodeURIComponent(ref):'')+'#sponsor';}
   var note=$('ref-note');if(note&&ref){note.textContent='You arrived through a link from '+ref+'. If you sponsor, we will credit the introduction.';note.hidden=false;}
   var sel=$('share-state'),shareLink=$('share-link');
   if(sel&&shareLink){
@@ -38,7 +35,7 @@
     var acct=['veteranhomeguardians','gmail.com'].join('@');
     pp.href='https://www.paypal.com/donate?business='+encodeURIComponent(acct)+'&no_recurring=0&item_name='+encodeURIComponent('Mobility Talk gift to Veteran Home Guardians')+'&currency_code=USD';
     pp.hidden=false;
-    var fb=$('give-fallback');if(fb){fb.textContent='Give another way (email)';fb.className='button secondary';}
+    var fb=$('give-fallback');if(fb){fb.textContent='Ask about another way to give';fb.className='button secondary';}
   }
   document.documentElement.classList.add('js');
 })();

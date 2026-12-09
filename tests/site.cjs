@@ -44,15 +44,15 @@ console.log('PASS site: '+pages.length+' pages have one h1, canonical and social
   assert.equal(d.getElementById('share-link').value,'https://mobilitytalk.org/local-help.html?state=WA','state link');assert.equal(d.getElementById('share-handout').getAttribute('href'),'handout.html?state=WA','handout link follows the state');
   const n=d.getElementById('ref-name');n.value='Pat <b>Smith</b> & Co.';n.dispatchEvent(new w.Event('input'));
   assert.equal(d.getElementById('ref-link').value,'https://mobilitytalk.org/partner.html?ref=Pat-b-Smith-b-Co.','referral code is cleaned');
-  assert(!d.getElementById('sponsor-mail').href.includes('referred'),'no referral without a link');
+  assert(!d.getElementById('sponsor-mail').href.includes('ref='),'no referral without a link');assert(/send\.html#sponsor$/.test(d.getElementById('sponsor-mail').href),'sponsor link opens the form');
   assert(fs2.existsSync('assets/paypal-vhg-qr.png')&&fs2.statSync('assets/paypal-vhg-qr.png').size<120000,'QR image present and light');const qi=d.querySelector('.qr img');assert(qi&&/Veteran Home Guardians/.test(qi.alt)&&qi.getAttribute('src')==='assets/paypal-vhg-qr.png','QR has descriptive alt text');assert(!/Travis Vought/.test(qi.alt+d.querySelector('.qr').textContent),'QR block shows no personal name');
   const pay=d.getElementById('give-paypal');
   assert(!pay.hidden&&pay.href==='https://www.paypal.com/donate?business=veteranhomeguardians%40gmail.com&no_recurring=0&item_name=Mobility%20Talk%20gift%20to%20Veteran%20Home%20Guardians&currency_code=USD','PayPal donate link follows PayPal URL format');
   assert.equal(pay.target,'_blank','PayPal opens in a new tab');
-  assert(/Give another way/.test(d.getElementById('give-fallback').textContent),'email route stays as a second option');
+  assert(/another way to give/.test(d.getElementById('give-fallback').textContent),'second giving route stays');
   ({w,d}=await run('?ref=Podcast%20One%3Cscript%3E'));
   const href=decodeURIComponent(d.getElementById('sponsor-mail').href);
-  assert(href.includes('referred by Podcast-One-script')&&!href.includes('<'),'sponsor email credits the cleaned referral');
+  assert(href.includes('send.html?ref=Podcast-One-script#sponsor')&&!href.includes('<'),'sponsor form credits the cleaned referral');
   assert(!d.getElementById('ref-note').hidden,'referral note shown');
   console.log('PASS partner page: sponsor levels, cleaned referral links, state links, no stored data, no private email, no unapproved percentage, nav link on every page.');
  })().catch(e=>{console.error(e);process.exit(1);});
