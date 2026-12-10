@@ -266,5 +266,5 @@ if AD_CLIENT:(ROOT/'ads.txt').write_text(ADS.ads_txt(AD_CLIENT))
 else:(ROOT/'ads.txt').unlink(missing_ok=True)
 # the shared icon file that the guide and country pages point to (assets/icons.svg), from the same drawings as the inline icons
 (ROOT/'assets/icons.svg').write_text(sprite())
-(ROOT/'robots.txt').write_text(f'User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n')
+(ROOT/'robots.txt').write_text(f'User-agent: *\nAllow: /\nDisallow: /templates/\nSitemap: {BASE}sitemap.xml\n')
 print('Finalized',len(PAGES),'pages,',len(STATE_PAGES),'state pages,',len(COUNTRY_PAGES),'country pages, sitemap.xml and robots.txt.')

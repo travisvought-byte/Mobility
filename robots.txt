@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+Disallow: /templates/
 Sitemap: https://mobilitytalk.org/sitemap.xml
