@@ -2,12 +2,12 @@
  "registry_updated_on": "2026-11-23",
  "us_summary": {
   "places": 56,
-  "listings": 5032,
+  "listings": 5233,
   "evidence": {
-   "directory_listed": 1980,
+   "directory_listed": 2008,
    "news_reported": 13,
-   "official_search_extract_only": 1517,
-   "official_source_reviewed": 1522
+   "official_search_extract_only": 1512,
+   "official_source_reviewed": 1700
   },
   "family_gaps": {
    "local-transit": 9,
@@ -16,9 +16,9 @@
    "nemt": 5,
    "adrc": 4,
    "older-blind": 3,
-   "cil": 2,
    "parking-placard": 2,
-   "talking-book-library": 1
+   "talking-book-library": 1,
+   "cil": 1
   }
  },
  "world_summary": {
@@ -168,7 +168,7 @@
   },
   "AR": {
    "name": "Arkansas",
-   "listings": 53,
+   "listings": 54,
    "county_listings": 18,
    "by_category": {
     "benefits": 1,
@@ -182,7 +182,7 @@
     "independent_living": 7,
     "navigation": 3,
     "ramps_home": 2,
-    "rights_legal": 3,
+    "rights_legal": 4,
     "sensory": 6,
     "transportation": 15,
     "work_school": 1
@@ -257,8 +257,8 @@
   },
   "CO": {
    "name": "Colorado",
-   "listings": 110,
-   "county_listings": 75,
+   "listings": 121,
+   "county_listings": 86,
    "by_category": {
     "benefits": 1,
     "children": 4,
@@ -271,7 +271,7 @@
     "independent_living": 15,
     "navigation": 6,
     "ramps_home": 5,
-    "rights_legal": 4,
+    "rights_legal": 15,
     "sensory": 5,
     "transportation": 24,
     "work_school": 1
@@ -345,8 +345,8 @@
   },
   "DE": {
    "name": "Delaware",
-   "listings": 46,
-   "county_listings": 9,
+   "listings": 50,
+   "county_listings": 13,
    "by_category": {
     "benefits": 1,
     "children": 3,
@@ -360,7 +360,7 @@
     "navigation": 3,
     "peer_support": 1,
     "ramps_home": 3,
-    "rights_legal": 3,
+    "rights_legal": 7,
     "sensory": 6,
     "transportation": 5,
     "work_school": 1
@@ -659,8 +659,8 @@
   },
   "IN": {
    "name": "Indiana",
-   "listings": 117,
-   "county_listings": 77,
+   "listings": 122,
+   "county_listings": 81,
    "by_category": {
     "benefits": 1,
     "children": 3,
@@ -670,11 +670,11 @@
     "equipment": 3,
     "funding": 4,
     "housing": 2,
-    "independent_living": 11,
+    "independent_living": 15,
     "navigation": 5,
     "peer_support": 1,
     "ramps_home": 5,
-    "rights_legal": 3,
+    "rights_legal": 4,
     "sensory": 7,
     "transportation": 59,
     "work_school": 1
@@ -686,7 +686,7 @@
     "dd-council": 1,
     "ucedd": 1,
     "silc": 1,
-    "cil": 10,
+    "cil": 14,
     "at-program": 1,
     "equipment-reuse": 3,
     "ada-center": 1,
@@ -748,8 +748,8 @@
   },
   "KS": {
    "name": "Kansas",
-   "listings": 101,
-   "county_listings": 67,
+   "listings": 179,
+   "county_listings": 145,
    "by_category": {
     "benefits": 1,
     "children": 3,
@@ -763,9 +763,9 @@
     "navigation": 3,
     "peer_support": 1,
     "ramps_home": 2,
-    "rights_legal": 3,
+    "rights_legal": 14,
     "sensory": 6,
-    "transportation": 21,
+    "transportation": 88,
     "work_school": 1
    },
    "families": {
@@ -785,7 +785,7 @@
     "older-blind": 1,
     "section-5310": 1,
     "nemt": 1,
-    "local-transit": 17,
+    "local-transit": 84,
     "parking-placard": 1
    },
    "missing": [],
@@ -793,8 +793,8 @@
   },
   "KY": {
    "name": "Kentucky",
-   "listings": 110,
-   "county_listings": 73,
+   "listings": 117,
+   "county_listings": 80,
    "by_category": {
     "benefits": 1,
     "children": 3,
@@ -804,11 +804,11 @@
     "equipment": 3,
     "funding": 4,
     "housing": 1,
-    "independent_living": 16,
+    "independent_living": 22,
     "navigation": 12,
     "peer_support": 1,
     "ramps_home": 4,
-    "rights_legal": 3,
+    "rights_legal": 4,
     "sensory": 7,
     "transportation": 37,
     "work_school": 1
@@ -820,7 +820,7 @@
     "dd-council": 1,
     "ucedd": 1,
     "silc": 1,
-    "cil": 0,
+    "cil": 6,
     "at-program": 2,
     "equipment-reuse": 2,
     "ada-center": 1,
@@ -833,10 +833,8 @@
     "local-transit": 33,
     "parking-placard": 1
    },
-   "missing": [
-    "cil"
-   ],
-   "score": 0.94
+   "missing": [],
+   "score": 1.0
   },
   "LA": {
    "name": "Louisiana",
@@ -884,8 +882,8 @@
   },
   "ME": {
    "name": "Maine",
-   "listings": 49,
-   "county_listings": 13,
+   "listings": 56,
+   "county_listings": 19,
    "by_category": {
     "benefits": 1,
     "children": 3,
@@ -899,7 +897,7 @@
     "navigation": 4,
     "peer_support": 1,
     "ramps_home": 2,
-    "rights_legal": 3,
+    "rights_legal": 10,
     "sensory": 6,
     "transportation": 13,
     "work_school": 1
@@ -1020,8 +1018,8 @@
   },
   "MI": {
    "name": "Michigan",
-   "listings": 233,
-   "county_listings": 197,
+   "listings": 246,
+   "county_listings": 210,
    "by_category": {
     "benefits": 1,
     "children": 3,
@@ -1030,7 +1028,7 @@
     "equipment": 4,
     "funding": 4,
     "housing": 1,
-    "independent_living": 14,
+    "independent_living": 27,
     "navigation": 24,
     "peer_support": 10,
     "ramps_home": 4,
@@ -1046,7 +1044,7 @@
     "dd-council": 1,
     "ucedd": 1,
     "silc": 1,
-    "cil": 13,
+    "cil": 26,
     "at-program": 1,
     "equipment-reuse": 4,
     "ada-center": 1,
@@ -1064,8 +1062,8 @@
   },
   "MN": {
    "name": "Minnesota",
-   "listings": 76,
-   "county_listings": 37,
+   "listings": 79,
+   "county_listings": 40,
    "by_category": {
     "benefits": 1,
     "children": 4,
@@ -1078,7 +1076,7 @@
     "independent_living": 12,
     "navigation": 6,
     "ramps_home": 2,
-    "rights_legal": 3,
+    "rights_legal": 6,
     "sensory": 7,
     "transportation": 25,
     "work_school": 1
@@ -1108,8 +1106,8 @@
   },
   "MS": {
    "name": "Mississippi",
-   "listings": 58,
-   "county_listings": 22,
+   "listings": 59,
+   "county_listings": 23,
    "by_category": {
     "benefits": 1,
     "children": 3,
@@ -1123,7 +1121,7 @@
     "navigation": 3,
     "peer_support": 1,
     "ramps_home": 1,
-    "rights_legal": 3,
+    "rights_legal": 4,
     "sensory": 5,
     "transportation": 17,
     "work_school": 1
@@ -1153,8 +1151,8 @@
   },
   "MO": {
    "name": "Missouri",
-   "listings": 88,
-   "county_listings": 53,
+   "listings": 97,
+   "county_listings": 62,
    "by_category": {
     "benefits": 1,
     "children": 3,
@@ -1167,7 +1165,7 @@
     "navigation": 5,
     "peer_support": 1,
     "ramps_home": 2,
-    "rights_legal": 4,
+    "rights_legal": 13,
     "sensory": 6,
     "transportation": 20,
     "work_school": 1
@@ -1284,8 +1282,8 @@
   },
   "NV": {
    "name": "Nevada",
-   "listings": 52,
-   "county_listings": 19,
+   "listings": 53,
+   "county_listings": 20,
    "by_category": {
     "benefits": 1,
     "children": 3,
@@ -1298,7 +1296,7 @@
     "independent_living": 4,
     "navigation": 3,
     "ramps_home": 2,
-    "rights_legal": 3,
+    "rights_legal": 4,
     "sensory": 6,
     "transportation": 14,
     "work_school": 1
@@ -1640,8 +1638,8 @@
   },
   "OK": {
    "name": "Oklahoma",
-   "listings": 70,
-   "county_listings": 32,
+   "listings": 83,
+   "county_listings": 45,
    "by_category": {
     "benefits": 1,
     "children": 4,
@@ -1654,7 +1652,7 @@
     "independent_living": 7,
     "navigation": 4,
     "ramps_home": 1,
-    "rights_legal": 3,
+    "rights_legal": 16,
     "sensory": 5,
     "transportation": 30,
     "work_school": 1
@@ -1684,8 +1682,8 @@
   },
   "OR": {
    "name": "Oregon",
-   "listings": 82,
-   "county_listings": 48,
+   "listings": 86,
+   "county_listings": 52,
    "by_category": {
     "benefits": 1,
     "children": 3,
@@ -1697,7 +1695,7 @@
     "housing": 2,
     "independent_living": 13,
     "navigation": 4,
-    "rights_legal": 3,
+    "rights_legal": 7,
     "sensory": 6,
     "transportation": 34,
     "work_school": 1
@@ -1906,8 +1904,8 @@
   },
   "TN": {
    "name": "Tennessee",
-   "listings": 63,
-   "county_listings": 26,
+   "listings": 71,
+   "county_listings": 34,
    "by_category": {
     "benefits": 1,
     "children": 3,
@@ -1923,7 +1921,7 @@
     "ramps_home": 1,
     "rights_legal": 4,
     "sensory": 5,
-    "transportation": 19,
+    "transportation": 27,
     "work_school": 1
    },
    "families": {
@@ -1943,7 +1941,7 @@
     "older-blind": 1,
     "section-5310": 1,
     "nemt": 1,
-    "local-transit": 15,
+    "local-transit": 23,
     "parking-placard": 1
    },
    "missing": [],
@@ -1951,8 +1949,8 @@
   },
   "TX": {
    "name": "Texas",
-   "listings": 159,
-   "county_listings": 120,
+   "listings": 181,
+   "county_listings": 142,
    "by_category": {
     "benefits": 1,
     "children": 6,
@@ -1968,7 +1966,7 @@
     "ramps_home": 3,
     "rights_legal": 6,
     "sensory": 6,
-    "transportation": 45,
+    "transportation": 67,
     "work_school": 1
    },
    "families": {
@@ -1988,7 +1986,7 @@
     "older-blind": 1,
     "section-5310": 1,
     "nemt": 1,
-    "local-transit": 41,
+    "local-transit": 63,
     "parking-placard": 1
    },
    "missing": [],
@@ -1996,8 +1994,8 @@
   },
   "UT": {
    "name": "Utah",
-   "listings": 48,
-   "county_listings": 9,
+   "listings": 53,
+   "county_listings": 13,
    "by_category": {
     "benefits": 1,
     "children": 3,
@@ -2007,10 +2005,10 @@
     "equipment": 4,
     "funding": 6,
     "housing": 1,
-    "independent_living": 7,
+    "independent_living": 11,
     "navigation": 4,
     "ramps_home": 2,
-    "rights_legal": 4,
+    "rights_legal": 5,
     "sensory": 5,
     "transportation": 6,
     "work_school": 1
@@ -2022,7 +2020,7 @@
     "dd-council": 1,
     "ucedd": 1,
     "silc": 1,
-    "cil": 6,
+    "cil": 10,
     "at-program": 4,
     "equipment-reuse": 2,
     "ada-center": 1,
@@ -2085,8 +2083,8 @@
   },
   "VA": {
    "name": "Virginia",
-   "listings": 136,
-   "county_listings": 95,
+   "listings": 137,
+   "county_listings": 96,
    "by_category": {
     "benefits": 1,
     "children": 3,
@@ -2099,7 +2097,7 @@
     "independent_living": 18,
     "navigation": 6,
     "ramps_home": 9,
-    "rights_legal": 4,
+    "rights_legal": 5,
     "sensory": 13,
     "transportation": 27,
     "work_school": 1
@@ -2173,8 +2171,8 @@
   },
   "WV": {
    "name": "West Virginia",
-   "listings": 64,
-   "county_listings": 28,
+   "listings": 68,
+   "county_listings": 31,
    "by_category": {
     "benefits": 1,
     "children": 3,
@@ -2184,10 +2182,10 @@
     "equipment": 3,
     "funding": 2,
     "housing": 1,
-    "independent_living": 4,
+    "independent_living": 7,
     "navigation": 5,
     "ramps_home": 1,
-    "rights_legal": 3,
+    "rights_legal": 4,
     "sensory": 10,
     "transportation": 26,
     "work_school": 1
@@ -2199,7 +2197,7 @@
     "dd-council": 1,
     "ucedd": 1,
     "silc": 1,
-    "cil": 3,
+    "cil": 6,
     "at-program": 2,
     "equipment-reuse": 2,
     "ada-center": 1,
@@ -2352,7 +2350,7 @@
   },
   "GU": {
    "name": "Guam",
-   "listings": 21,
+   "listings": 22,
    "county_listings": 1,
    "by_category": {
     "benefits": 1,
@@ -2362,7 +2360,7 @@
     "housing": 1,
     "independent_living": 1,
     "navigation": 4,
-    "rights_legal": 2,
+    "rights_legal": 3,
     "sensory": 3,
     "transportation": 2,
     "work_school": 1
@@ -2398,7 +2396,7 @@
   },
   "MP": {
    "name": "Northern Mariana Islands",
-   "listings": 19,
+   "listings": 20,
    "county_listings": 2,
    "by_category": {
     "benefits": 1,
@@ -2406,7 +2404,7 @@
     "crisis": 1,
     "equipment": 1,
     "housing": 1,
-    "independent_living": 3,
+    "independent_living": 4,
     "navigation": 2,
     "rights_legal": 2,
     "sensory": 2,
@@ -2420,7 +2418,7 @@
     "dd-council": 1,
     "ucedd": 1,
     "silc": 1,
-    "cil": 2,
+    "cil": 3,
     "at-program": 1,
     "equipment-reuse": 0,
     "ada-center": 1,
@@ -2492,7 +2490,7 @@
   },
   "VI": {
    "name": "U.S. Virgin Islands",
-   "listings": 21,
+   "listings": 23,
    "county_listings": 3,
    "by_category": {
     "benefits": 1,
@@ -2500,7 +2498,7 @@
     "crisis": 1,
     "equipment": 1,
     "housing": 1,
-    "independent_living": 2,
+    "independent_living": 4,
     "navigation": 3,
     "rights_legal": 2,
     "sensory": 3,
@@ -2514,7 +2512,7 @@
     "dd-council": 1,
     "ucedd": 1,
     "silc": 1,
-    "cil": 1,
+    "cil": 3,
     "at-program": 1,
     "equipment-reuse": 0,
     "ada-center": 1,

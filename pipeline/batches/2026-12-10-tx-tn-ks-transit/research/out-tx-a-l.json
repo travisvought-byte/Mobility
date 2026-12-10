@@ -1,0 +1,649 @@
+[
+  {
+    "place": "TX",
+    "family": "local-transit",
+    "category": "transportation",
+    "name": "Alamo Regional Transit (ART)",
+    "org": "Alamo Area Council of Governments",
+    "what": "Public transportation for the non-urbanized areas of the counties listed, including advance-reservation, shared-ride, curb-to-curb demand response service Monday to Friday, 7 a.m. to 6 p.m. Fares vary with distance and the number of county lines crossed.",
+    "next_step": "Call the ART reservation center by noon the day before your trip (up to 30 days ahead) and ask about curb-to-curb service in your county, who qualifies and the fare.",
+    "counties": [
+      "Atascosa",
+      "Bandera",
+      "Comal",
+      "Frio",
+      "Gillespie",
+      "Guadalupe",
+      "Karnes",
+      "Kendall",
+      "Kerr"
+    ],
+    "phone": "(866) 889-7433",
+    "url": "https://aacog.gov/resident-services/transportation-services/",
+    "sources": [
+      "https://aacog.gov/resident-services/transportation-services/",
+      "https://www.txdot.gov/discover/texas-transit-agencies.html"
+    ],
+    "reviewed_on": "2026-12-10",
+    "record_status": "official_source_reviewed",
+    "evidence_note": "AACOG transportation page names Atascosa, Bandera, Comal, Frio, Gillespie, Guadalupe, Karnes, Kendall, Kerr, Medina, McMullen and Wilson; says book by noon the day before, up to 30 days ahead. TxDOT list agrees (spelled 'Guadelupe')."
+  },
+  {
+    "place": "TX",
+    "family": "local-transit",
+    "category": "transportation",
+    "name": "TRAX (ATCOG Rural Public Transit District)",
+    "org": "Ark-Tex Council of Governments",
+    "what": "Rural public transit in Northeast Texas. All vehicles are ADA-compliant with wheelchair lifts. Rides must be booked at least 24 hours ahead, up to two weeks ahead, Monday to Friday 8 a.m. to 3 p.m.",
+    "next_step": "Call TRAX at least 24 hours ahead (Monday to Friday, 8 a.m. to 3 p.m.) and ask which trips run in your region, who qualifies and what a ride costs.",
+    "counties": [
+      "Cass",
+      "Delta",
+      "Franklin",
+      "Hopkins",
+      "Lamar"
+    ],
+    "phone": "903-255-3530",
+    "url": "https://atcog.org/transportation/atcog-rural-public-transit-district-trax/",
+    "sources": [
+      "https://atcog.org/transportation/atcog-rural-public-transit-district-trax/",
+      "https://www.txdot.gov/discover/texas-transit-agencies.html"
+    ],
+    "reviewed_on": "2026-12-10",
+    "record_status": "official_source_reviewed",
+    "evidence_note": "ATCOG TRAX page names Bowie, Cass, Delta, Franklin, Hopkins, Lamar, Morris, Red River and Titus and lists four travel regions; toll-free 1-866-575-9014 also shown."
+  },
+  {
+    "place": "TX",
+    "family": "local-transit",
+    "category": "transportation",
+    "name": "Heart of Texas Rural Transit District (HOTRTD)",
+    "org": "Heart of Texas Council of Governments",
+    "what": "Demand response public ground transportation open to the public of any age in Bosque, Falls, Freestone, Hill and Limestone counties. Trips in McLennan County are served by the McLennan County Transit District instead.",
+    "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+    "counties": [
+      "Bosque",
+      "Falls",
+      "Freestone",
+      "Hill",
+      "Limestone"
+    ],
+    "phone": "(254) 292-1873 (Bosque, Falls, Hill); (254) 729-2625 (Freestone, Limestone)",
+    "url": "https://www.hotcogtx.gov/health-and-human-services/rural-transportation",
+    "sources": [
+      "https://www.hotcogtx.gov/health-and-human-services/rural-transportation",
+      "https://www.txdot.gov/discover/texas-transit-agencies.html"
+    ],
+    "reviewed_on": "2026-12-10",
+    "record_status": "official_source_reviewed",
+    "evidence_note": "HOTCOG rural transportation page names the five counties and gives separate reservation numbers by county."
+  },
+  {
+    "place": "TX",
+    "family": "local-transit",
+    "category": "transportation",
+    "name": "Panhandle Transit",
+    "org": "Panhandle Community Services",
+    "what": "Curb-to-curb, demand-response public transportation across the non-urban Texas Panhandle. Anyone can ride; call at least 24 hours ahead.",
+    "next_step": "Call at least 24 hours ahead and ask about a curb-to-curb ride in your county and what it costs.",
+    "counties": [
+      "Armstrong",
+      "Briscoe",
+      "Carson",
+      "Castro",
+      "Childress",
+      "Collingsworth",
+      "Dallam",
+      "Deaf Smith",
+      "Donley",
+      "Gray",
+      "Hall",
+      "Hansford",
+      "Hartley",
+      "Hemphill",
+      "Hutchinson",
+      "Lipscomb"
+    ],
+    "phone": "800-800-6162",
+    "url": "https://www.pcsvcs.org/services/transit/",
+    "sources": [
+      "https://www.pcsvcs.org/services/transit/",
+      "https://www.txdot.gov/discover/texas-transit-agencies.html"
+    ],
+    "reviewed_on": "2026-12-10",
+    "record_status": "official_source_reviewed",
+    "evidence_note": "Panhandle Community Services transit page lists 26 counties served, including all 16 listed here (the rest are outside this slice)."
+  },
+  {
+    "place": "TX",
+    "family": "local-transit",
+    "category": "transportation",
+    "name": "South East Texas Transit (SETT): Rural Hardin County Transit",
+    "org": "South East Texas Regional Planning Commission",
+    "what": "Rural curb-to-curb demand/response transportation for healthcare, shopping, social services, work, school and recreation for residents of Orange County, Hardin County and rural western Jefferson County.",
+    "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+    "counties": [
+      "Hardin"
+    ],
+    "phone": "(409) 892-4455",
+    "url": "https://www.setrpc.org/south-east-texas-transit/",
+    "sources": [
+      "https://www.setrpc.org/south-east-texas-transit/",
+      "https://www.txdot.gov/discover/texas-transit-agencies.html"
+    ],
+    "reviewed_on": "2026-12-10",
+    "record_status": "official_source_reviewed",
+    "evidence_note": "SETRPC SETT page names Hardin County and lists Rural Hardin County Transit at (409) 892-4455; brochure linked for schedule and fees."
+  },
+  {
+    "place": "TX",
+    "family": "local-transit",
+    "category": "transportation",
+    "name": "SPARTAN Public Transit",
+    "org": "South Plains Community Action Association",
+    "what": "Public transportation in the 17 counties of the South Plains Rural Transit District. Service is generally curb-to-curb, with door-to-door service on request for seniors and people with disabilities; reserve at least 24 hours ahead.",
+    "next_step": "Call at least 24 hours ahead; ask for door-to-door service if you are a senior or have a disability, and ask what the fare is.",
+    "counties": [
+      "Bailey",
+      "Cochran",
+      "Crosby",
+      "Dickens",
+      "Floyd",
+      "Garza",
+      "Hale",
+      "Hockley",
+      "King",
+      "Lamb",
+      "Lynn"
+    ],
+    "phone": "(806) 894-3800",
+    "url": "https://www.spcaa.org/transportation-services",
+    "sources": [
+      "https://www.spcaa.org/transportation-services",
+      "https://www.txdot.gov/discover/texas-transit-agencies.html"
+    ],
+    "reviewed_on": "2026-12-10",
+    "record_status": "official_source_reviewed",
+    "evidence_note": "SPCAA transportation page lists county centers for Bailey, Cochran, Crosby, Dickens, Floyd, Garza, Hale, Hockley, 'Kings' (Guthrie), Lamb, Lynn and others; TxDOT list names King County."
+  },
+  {
+    "place": "TX",
+    "family": "local-transit",
+    "category": "transportation",
+    "name": "Capital Area Rural Transportation System",
+    "org": "CARTS",
+    "what": "Reservation-based and on-demand curb-to-curb country bus service in the rural communities of the CARTS district.",
+    "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+    "counties": [
+      "Blanco",
+      "Burnet",
+      "Fayette",
+      "Lee",
+      "Llano"
+    ],
+    "phone": "512-481-1011",
+    "url": "https://www.ridecarts.com/service-area/blanco/",
+    "sources": [
+      "https://www.ridecarts.com/service-area/blanco/",
+      "https://www.txdot.gov/discover/texas-transit-agencies.html"
+    ],
+    "reviewed_on": "2026-12-10",
+    "record_status": "official_source_reviewed",
+    "evidence_note": "CARTS service-area menu lists Bastrop, Blanco, Burnet, Caldwell, Fayette, Hays, Lee, Llano, Travis and Williamson; TxDOT lists Blanco, Burnet, Fayette, Lee (Llano under HOP on TxDOT).",
+    "extends_existing_listing": true
+  },
+  {
+    "place": "TX",
+    "family": "local-transit",
+    "category": "transportation",
+    "name": "Brazos Transit District",
+    "org": "Brazos Transit District",
+    "what": "Demand & Response service in several cities and counties, including Burleson, Grimes, Houston and Leon counties. New riders call dispatch to book a first trip and set up an online account.",
+    "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+    "counties": [
+      "Burleson",
+      "Grimes",
+      "Houston",
+      "Leon"
+    ],
+    "phone": "979-778-4480",
+    "url": "https://www.btd.org/demand-and-response/service-area/",
+    "sources": [
+      "https://www.btd.org/demand-and-response/service-area/",
+      "https://www.txdot.gov/discover/texas-transit-agencies.html"
+    ],
+    "reviewed_on": "2026-12-10",
+    "record_status": "official_source_reviewed",
+    "evidence_note": "BTD service-area page names Brazos, Burleson, Grimes, Houston, Leon, Madison, Montgomery (outside UZA), Polk, Robertson, San Jacinto, Trinity, Walker, Washington; also 1-800-272-0039.",
+    "extends_existing_listing": true
+  },
+  {
+    "place": "TX",
+    "family": "local-transit",
+    "category": "transportation",
+    "name": "Central Texas Rural Transit District",
+    "org": "City and Rural Rides (CARR)",
+    "what": "Transit open to everyone in the counties listed, with door-to-door service. Trips cannot be booked on the web; call for reservations.",
+    "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+    "counties": [
+      "Brown",
+      "Callahan",
+      "Comanche",
+      "Eastland",
+      "Erath",
+      "Hamilton",
+      "Lampasas"
+    ],
+    "phone": "(800) 710-2277",
+    "url": "https://www.cityandruralrides.com/transportation.html",
+    "sources": [
+      "https://www.cityandruralrides.com/transportation.html",
+      "https://www.txdot.gov/discover/texas-transit-agencies.html"
+    ],
+    "reviewed_on": "2026-12-10",
+    "record_status": "official_source_reviewed",
+    "evidence_note": "CARR transportation page names Brown, Callahan, Coleman, Comanche, Eastland, Erath, Hamilton, Lampasas, Mills, Nolan, Runnels, San Saba, Shackelford, Stephens and rural Taylor; Hamilton and Lampasas listed as service expansions.",
+    "extends_existing_listing": true
+  },
+  {
+    "place": "TX",
+    "family": "local-transit",
+    "category": "transportation",
+    "name": "Concho Valley Transit District: Rural Routes",
+    "org": "Concho Valley Transit District",
+    "what": "Free rides throughout the rural counties of the Concho Valley; no application needed. Book 24 to 48 hours ahead and before 3 p.m. the day before; hours Monday to Friday 7:30 a.m. to 5:30 p.m.",
+    "next_step": "Call 24 to 48 hours ahead, before 3 p.m. the day before, and ask whether the rural route reaches your town and whether door-to-door help is available.",
+    "counties": [
+      "Coke",
+      "Concho",
+      "Crockett",
+      "Irion",
+      "Kimble"
+    ],
+    "phone": "(877) 947-8729",
+    "url": "https://cvtd.org/rural-routes/",
+    "sources": [
+      "https://cvtd.org/rural-routes/",
+      "https://www.txdot.gov/discover/texas-transit-agencies.html"
+    ],
+    "reviewed_on": "2026-12-10",
+    "record_status": "directory_listed",
+    "evidence_note": "CVTD rural-routes page describes free rural rides but names no counties; counties come from the TxDOT list (Concho Valley Transit District - Thunderbird Transit)."
+  },
+  {
+    "place": "TX",
+    "family": "local-transit",
+    "category": "transportation",
+    "name": "Southwest Area Regional Transit District",
+    "org": "SWART",
+    "what": "Rural and urban public transportation for an eight-county region, including demand response, paratransit and micro-transit. Call 24 hours ahead to reserve a ride.",
+    "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+    "counties": [
+      "Dimmit",
+      "Edwards",
+      "Kinney",
+      "La Salle"
+    ],
+    "phone": "(800) 499-1617",
+    "url": "https://paseoswart.org/",
+    "sources": [
+      "https://paseoswart.org/",
+      "https://www.txdot.gov/discover/texas-transit-agencies.html"
+    ],
+    "reviewed_on": "2026-12-10",
+    "record_status": "official_source_reviewed",
+    "evidence_note": "SWART home page names its service area as Dimmit, Edwards, Kinney, La Salle, Maverick, Real, Uvalde and Zavala counties.",
+    "extends_existing_listing": true
+  },
+  {
+    "place": "TX",
+    "family": "local-transit",
+    "category": "transportation",
+    "name": "GoBus",
+    "org": "East Texas Council of Governments",
+    "what": "Rural, demand response public transit for everyone. Fares are $2 per trip and $1 for each extra stop.",
+    "next_step": "Call to book and ask whether GoBus picks up at your door, how far ahead to book and the fare for your trip.",
+    "counties": [
+      "Anderson",
+      "Camp",
+      "Cherokee",
+      "Harrison",
+      "Henderson"
+    ],
+    "phone": "1-800-590-3371",
+    "url": "https://www.etcog.org/transportation-services",
+    "sources": [
+      "https://www.etcog.org/transportation-services",
+      "https://www.txdot.gov/discover/texas-transit-agencies.html"
+    ],
+    "reviewed_on": "2026-12-10",
+    "record_status": "official_source_reviewed",
+    "evidence_note": "ETCOG transportation page names Anderson, Camp, Cherokee, Harrison, Henderson, Marion, Panola, Rains, Rusk, Upshur, Van Zandt, Wood and non-urbanized Gregg and Smith."
+  },
+  {
+    "place": "TX",
+    "family": "local-transit",
+    "category": "transportation",
+    "name": "Golden Crescent Regional Planning Commission Rural Transit",
+    "org": "Golden Crescent Regional Planning Commission",
+    "what": "Curb-to-curb transportation for the general public in the rural transit district. Scheduling hours are Monday to Friday, 8 a.m. to 5 p.m.",
+    "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+    "counties": [
+      "Calhoun",
+      "DeWitt",
+      "Goliad",
+      "Gonzales",
+      "Jackson",
+      "Lavaca"
+    ],
+    "phone": "361-578-1587",
+    "url": "https://gcrpc.org/services-programs/overview/transit-operations/golden-crescent-transit-rural/",
+    "sources": [
+      "https://gcrpc.org/services-programs/overview/transit-operations/golden-crescent-transit-rural/",
+      "https://www.txdot.gov/discover/texas-transit-agencies.html"
+    ],
+    "reviewed_on": "2026-12-10",
+    "record_status": "official_source_reviewed",
+    "evidence_note": "GCRPC rural transit page lists coverage in Calhoun, DeWitt, Goliad, Gonzales, Jackson, Lavaca, Matagorda and Victoria counties; phone is the GCRPC contact line (rides line not separately shown)."
+  },
+  {
+    "place": "TX",
+    "family": "local-transit",
+    "category": "transportation",
+    "name": "REAL Transit",
+    "org": "Rural Economic Assistance League, Inc. (REAL)",
+    "what": "Rural demand-response public transit in the Coastal Bend for the general public, seniors and people with disabilities. Book 24 hours ahead (48 hours for out-of-town trips); same-day rides when there is room.",
+    "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+    "counties": [
+      "Aransas",
+      "Bee",
+      "Brooks",
+      "Duval",
+      "Jim Hogg",
+      "Jim Wells",
+      "Live Oak"
+    ],
+    "phone": "361-668-3158",
+    "url": "https://www.realinc.org/",
+    "sources": [
+      "https://www.realinc.org/",
+      "https://www.beevilletx.gov/transit-real",
+      "https://www.txdot.gov/discover/texas-transit-agencies.html"
+    ],
+    "reviewed_on": "2026-12-10",
+    "record_status": "official_source_reviewed",
+    "evidence_note": "REAL home page lists Aransas, Bee, Brooks, Duval, Jim Hogg, Jim Wells, Live Oak, Refugio and San Patricio; City of Beeville REAL page gives booking rules and 361-668-3158."
+  },
+  {
+    "place": "TX",
+    "family": "local-transit",
+    "category": "transportation",
+    "name": "The Connection Transit",
+    "org": "Senior Center Resources and Public Transit (SCRPT)",
+    "what": "Reservation-based public transit serving all of Hunt County for seniors, people with disabilities and the general public. Reserve ahead by phone, ideally at least one business day ahead.",
+    "next_step": "Call at least one business day ahead and ask whether the driver can help you to the door, and what the fare is.",
+    "counties": [
+      "Hunt"
+    ],
+    "phone": "(903) 454-1444",
+    "url": "https://scrpt.org/faq",
+    "sources": [
+      "https://scrpt.org/faq",
+      "https://www.txdot.gov/discover/texas-transit-agencies.html"
+    ],
+    "reviewed_on": "2026-12-10",
+    "record_status": "official_source_reviewed",
+    "evidence_note": "SCRPT FAQ says The Connection serves all of Hunt County (Greenville, Commerce, Quinlan, Caddo Mills, Wolfe City); reservations 7 a.m. to 3 p.m."
+  },
+  {
+    "place": "TX",
+    "family": "local-transit",
+    "category": "transportation",
+    "name": "Texoma Area Paratransit System, Inc",
+    "org": "TAPS Public Transit",
+    "what": "Get-a-Ride shared-ride, point-to-point, curb-to-curb public transportation for residents of Clay, Cooke, Fannin, Grayson, Montague and Wise counties. Book at least 48 business hours ahead, 7 a.m. to 3 p.m. weekdays.",
+    "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+    "counties": [
+      "Clay",
+      "Cooke",
+      "Fannin"
+    ],
+    "phone": "(844) 603-6048",
+    "url": "https://tapsbus.com/get-a-ride-2/",
+    "sources": [
+      "https://tapsbus.com/get-a-ride-2/",
+      "https://www.txdot.gov/discover/texas-transit-agencies.html"
+    ],
+    "reviewed_on": "2026-12-10",
+    "record_status": "official_source_reviewed",
+    "evidence_note": "TAPS Get-a-Ride page names the six counties served.",
+    "extends_existing_listing": true
+  },
+  {
+    "place": "TX",
+    "family": "local-transit",
+    "category": "transportation",
+    "name": "The Transit System, Inc.",
+    "org": "The Transit System, Inc.",
+    "what": "Curb-to-curb demand response public transportation in and around non-urbanized Somervell and Hood counties, with subsidized fares and same-day service when available.",
+    "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+    "counties": [
+      "Hood"
+    ],
+    "phone": "(817) 573-0575",
+    "url": "https://www.thetransitsystem.com/",
+    "sources": [
+      "https://www.thetransitsystem.com/",
+      "https://www.txdot.gov/discover/texas-transit-agencies.html"
+    ],
+    "reviewed_on": "2026-12-10",
+    "record_status": "official_source_reviewed",
+    "evidence_note": "Provider home page names Somervell and Hood counties; (817) 573-0575 is its Granbury location, (254) 897-2964 also shown.",
+    "extends_existing_listing": true
+  },
+  {
+    "place": "TX",
+    "family": "local-transit",
+    "category": "transportation",
+    "name": "Valley Metro",
+    "org": "Lower Rio Grande Valley Development Council",
+    "what": "Public transportation in urbanized and non-urbanized areas of the lower Rio Grande Valley, with routes in many Hidalgo County communities, typically Monday to Saturday 6 a.m. to 8 p.m.",
+    "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+    "counties": [
+      "Hidalgo"
+    ],
+    "phone": "1.800.574.8322",
+    "url": "https://lrgvdc.org/valleymetro.html",
+    "sources": [
+      "https://lrgvdc.org/valleymetro.html",
+      "https://www.txdot.gov/discover/texas-transit-agencies.html"
+    ],
+    "reviewed_on": "2026-12-10",
+    "record_status": "official_source_reviewed",
+    "evidence_note": "LRGVDC Valley Metro page lists Hidalgo County communities served; demand response is described there for Willacy, Starr and Zapata, not Hidalgo."
+  },
+  {
+    "place": "TX",
+    "family": "local-transit",
+    "category": "transportation",
+    "name": "Metro McAllen",
+    "org": "City of McAllen",
+    "what": "City bus service with 12 routes, Micro McAllen, and a paratransit bus service for eligible patrons.",
+    "next_step": "Call and ask how to apply for paratransit, who qualifies, how far ahead to book and what a ride costs.",
+    "counties": [
+      "Hidalgo"
+    ],
+    "phone": "(956) 681-3510",
+    "url": "https://www.mcallen.net/metro/",
+    "sources": [
+      "https://www.mcallen.net/metro/",
+      "https://www.txdot.gov/discover/texas-transit-agencies.html"
+    ],
+    "reviewed_on": "2026-12-10",
+    "record_status": "official_source_reviewed",
+    "evidence_note": "City page describes paratransit for eligible patrons and links the application; the county (Hidalgo) comes from the TxDOT list."
+  },
+  {
+    "place": "TX",
+    "family": "local-transit",
+    "category": "transportation",
+    "name": "Gulf Coast Transit District",
+    "org": "Gulf Coast Transit District",
+    "what": "Listed by TxDOT as the rural and urban transit provider for Brazoria County. Its own site says to call to book a trip or use its app.",
+    "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+    "counties": [
+      "Brazoria"
+    ],
+    "phone": "1-800-266-2320",
+    "url": "https://www.gulfcoasttransitdistrict.com/",
+    "sources": [
+      "https://www.gulfcoasttransitdistrict.com/",
+      "https://www.txdot.gov/discover/texas-transit-agencies.html"
+    ],
+    "reviewed_on": "2026-12-10",
+    "record_status": "directory_listed",
+    "evidence_note": "Own home page lists micro-transit and gives the booking number but names no county; TxDOT list names Brazoria (rural, and Lake Jackson urban)."
+  },
+  {
+    "place": "TX",
+    "family": "local-transit",
+    "category": "transportation",
+    "name": "STAR Transit",
+    "org": "STAR Transit",
+    "what": "Listed by TxDOT as the rural transit district for Kaufman and Rockwall counties.",
+    "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+    "counties": [
+      "Kaufman"
+    ],
+    "phone": "877-631-5278",
+    "url": "https://www.txdot.gov/discover/texas-transit-agencies.html",
+    "sources": [
+      "https://www.txdot.gov/discover/texas-transit-agencies.html"
+    ],
+    "reviewed_on": "2026-12-10",
+    "record_status": "directory_listed",
+    "evidence_note": "Only the TxDOT list was read; startransit.org returned 403."
+  },
+  {
+    "place": "TX",
+    "family": "local-transit",
+    "category": "transportation",
+    "name": "Community Services, Inc.",
+    "org": "Community Services, Inc.",
+    "what": "Listed by TxDOT as the rural transit provider for Ellis and Navarro counties.",
+    "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+    "counties": [
+      "Ellis"
+    ],
+    "phone": "903-872-2401",
+    "url": "https://www.txdot.gov/discover/texas-transit-agencies.html",
+    "sources": [
+      "https://www.txdot.gov/discover/texas-transit-agencies.html"
+    ],
+    "reviewed_on": "2026-12-10",
+    "record_status": "directory_listed",
+    "evidence_note": "Only the TxDOT list was read; csicorsicana.org did not connect.",
+    "extends_existing_listing": true
+  },
+  {
+    "place": "TX",
+    "family": "local-transit",
+    "category": "transportation",
+    "name": "SHARP Lines Rural Public Transportation",
+    "org": "Rolling Plains Management Corporation",
+    "what": "Listed by TxDOT as the rural public transportation provider for the counties listed.",
+    "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+    "counties": [
+      "Archer",
+      "Baylor",
+      "Cottle",
+      "Foard",
+      "Hardeman",
+      "Jack"
+    ],
+    "phone": "940-684-1571",
+    "url": "https://www.txdot.gov/discover/texas-transit-agencies.html",
+    "sources": [
+      "https://www.txdot.gov/discover/texas-transit-agencies.html"
+    ],
+    "reviewed_on": "2026-12-10",
+    "record_status": "directory_listed",
+    "evidence_note": "Only the TxDOT list was read; rollingplains.org returned 429."
+  },
+  {
+    "place": "TX",
+    "family": "local-transit",
+    "category": "transportation",
+    "name": "Double Mountain Coach",
+    "org": "Aspermont Small Business Development Center, Inc.",
+    "what": "Listed by TxDOT as the rural transit provider for the counties listed.",
+    "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+    "counties": [
+      "Fisher",
+      "Haskell",
+      "Jones",
+      "Kent",
+      "Knox"
+    ],
+    "phone": "940-989-3538",
+    "url": "https://www.txdot.gov/discover/texas-transit-agencies.html",
+    "sources": [
+      "https://www.txdot.gov/discover/texas-transit-agencies.html"
+    ],
+    "reviewed_on": "2026-12-10",
+    "record_status": "directory_listed",
+    "evidence_note": "Only the TxDOT list was read; no working provider site found."
+  },
+  {
+    "place": "TX",
+    "family": "local-transit",
+    "category": "transportation",
+    "name": "Paisano Express",
+    "org": "Kleberg County Human Services",
+    "what": "Listed by TxDOT as the rural transit provider for Kenedy and Kleberg counties.",
+    "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+    "counties": [
+      "Kenedy",
+      "Kleberg"
+    ],
+    "phone": "361-228-1892",
+    "url": "https://www.txdot.gov/discover/texas-transit-agencies.html",
+    "sources": [
+      "https://www.txdot.gov/discover/texas-transit-agencies.html"
+    ],
+    "reviewed_on": "2026-12-10",
+    "record_status": "directory_listed",
+    "evidence_note": "Only the TxDOT list was read; the Kleberg County site page returned 403."
+  },
+  {
+    "place": "TX",
+    "family": "local-transit",
+    "category": "transportation",
+    "name": "WTO I TRAX",
+    "org": "West Texas Opportunities, Inc.",
+    "what": "Listed by TxDOT as the rural transit provider for the counties listed.",
+    "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+    "counties": [
+      "Andrews",
+      "Borden",
+      "Brewster",
+      "Crane",
+      "Culberson",
+      "Dawson",
+      "Gaines",
+      "Glasscock",
+      "Howard",
+      "Hudspeth",
+      "Jeff Davis",
+      "Loving"
+    ],
+    "phone": "806-872-8354",
+    "url": "https://www.txdot.gov/discover/texas-transit-agencies.html",
+    "sources": [
+      "https://www.txdot.gov/discover/texas-transit-agencies.html"
+    ],
+    "reviewed_on": "2026-12-10",
+    "record_status": "directory_listed",
+    "evidence_note": "Only the TxDOT list was read; gowto.org returned 429."
+  }
+]

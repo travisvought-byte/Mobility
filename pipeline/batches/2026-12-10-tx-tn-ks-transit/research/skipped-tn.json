@@ -1,0 +1,26 @@
+[
+  {
+    "place": "TN",
+    "what_was_sought": "Southwest Human Resource Agency transportation page (counties, phone, booking)",
+    "url": "http://www.swhra.org/",
+    "reason": "Returned a bot-check (sgcaptcha) redirect page on 2026-12-10; not worked around. Row kept as directory_listed from the TDOT list only."
+  },
+  {
+    "place": "TN",
+    "what_was_sought": "Lakeway Transit service details (Hamblen and Jefferson)",
+    "url": "https://www.lakewaytransit.com/",
+    "reason": "HTTP 403 on 2026-12-10; not worked around. Jefferson is covered by ETHRA instead."
+  },
+  {
+    "place": "TN",
+    "what_was_sought": "Oak Ridge Transit service area (Anderson County)",
+    "url": "https://oakridgetransit.org/",
+    "reason": "Page loaded but names no county; not listed. Anderson is covered by ETHRA."
+  },
+  {
+    "place": "TN",
+    "what_was_sought": "NET Trans service area page",
+    "url": "https://nettrans.org/index.php/ride/schedule-a-ride/",
+    "reason": "HTTP 404; used the Ride Guide and Fares pages instead."
+  }
+]

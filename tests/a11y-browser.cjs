@@ -13,7 +13,11 @@ const PAGES=['index.html','local-help.html?state=OH','local-help.html?state=OH&c
  'deaf-hard-of-hearing.html','service-animals.html','caregiver-respite.html','paratransit.html','able-accounts.html','handout.html?state=OH',
  'partner.html','about.html','privacy.html','espanol.html','equipo-medico-gratis.html','discapacidad-puerto-rico.html','world.html',
  'states/index.html','states/ohio.html','states/puerto-rico.html','countries/canada.html','countries/japan.html','404.html',
- 'lite/index.html','lite/kenya.html','lite/es/mexico.html','lite/ar/egypt.html'];
+ 'lite/index.html','lite/kenya.html','lite/es/mexico.html','lite/ar/egypt.html',
+ // December 10, 2026: one more of each page kind for the phone and dark mode runs, so every template is in the sample
+ 'mobility-rights.html','send.html','auction.html','accessible-vehicles.html','disability-parking.html','paratransito.html',
+ 'vehiculos-adaptados.html','states/alaska.html','states/guam.html','countries/mexico.html','lite/es/index.html','lite/fr/france.html',
+ 'lite/pt/brazil.html','lite/sw/kenya.html','lite/ar/index.html'];
 // Every page on the site is also checked on the desktop (December 9, 2026: 491 pages, about three minutes), so a page
 // outside the sample cannot slip through; the phone and dark mode runs use the sample above.
 const SKIPDIRS=new Set(['node_modules','.git','research','docs','templates','pipeline','data','scripts','tests','dist']);
@@ -38,6 +42,27 @@ const EVERY=[...new Set([...PAGES,...walk('')])];
    .map(x=>x.id+' ('+x.impact+'): '+x.help+' — '+x.nodes.slice(0,3).map(n=>n.target.join(' ')).join(' | ')),TAGS);
   assert.deepEqual(v,[],label+' has no axe violations');
  };
+ // What axe does not check (December 10, 2026), on every page in every run: the page language matches the folder
+ // (lite/<lang>/ pages their own language, Arabic right to left, Spanish pages "es"); every picture has alt text;
+ // every svg is hidden from screen readers or is a named image; no emoji or symbol character is read out on its own;
+ // headings go down one level at a time.
+ const LANG_OF=pg=>{const m=pg.match(/^lite\/(es|fr|pt|ar|sw)\//);if(m)return m[1];
+  return /^(espanol|discapacidad-puerto-rico|paratransito|vehiculos-adaptados|equipo-medico-gratis|incapacidad-seguro-social|cuidador-familiar-pagado|modificaciones-hogar|vivienda-discapacidad|empleo-discapacidad|estacionamiento-discapacidad|exenciones-medicaid|educacion-especial|cuentas-able|votar-discapacidad)\.html/.test(pg)?'es':'en';};
+ const SEMANTICS=()=>{const o=[],h=document.documentElement;
+  const out=(k,e)=>o.push(k+': '+(e.outerHTML||e.nodeValue||'').slice(0,100));
+  document.querySelectorAll('img:not([alt])').forEach(e=>out('img without alt',e));
+  document.querySelectorAll('svg').forEach(s=>{if(s.closest('[aria-hidden="true"],.leaflet-container'))return;
+   if(!(s.getAttribute('role')==='img'&&(s.getAttribute('aria-label')||s.getAttribute('aria-labelledby')||s.querySelector('title'))))out('svg neither hidden nor named',s);});
+  const EMOJI=/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}\u{2B00}-\u{2BFF}\u{2190}-\u{21FF}]/u,w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+  for(let n;(n=w.nextNode());)if(EMOJI.test(n.nodeValue)&&!n.parentElement.closest('[aria-hidden="true"],script,style,noscript,[hidden],svg[role="img"]'))out('symbol read aloud',n);
+  let last=0;for(const x of document.querySelectorAll('h1,h2,h3,h4,h5,h6')){if(x.closest('[hidden]'))continue;const l=+x.tagName[1];if(l>last+1)out('heading skips from h'+last,x);last=l;}
+  return {lang:h.lang,dir:h.dir,o};};
+ const semantics=async(p,pg,label)=>{
+  const r=await p.evaluate(SEMANTICS);
+  assert.equal(r.lang,LANG_OF(pg),label+' html lang');
+  if(r.lang==='ar')assert.equal(r.dir,'rtl',label+' reads right to left');
+  assert.deepEqual(r.o,[],label+' text alternatives and headings');
+ };
  let checked=0;
  try{
   for(const mode of [{name:'desktop',viewport:{width:1280,height:900},colorScheme:'light'},{name:'phone',viewport:{width:320,height:720},colorScheme:'light'},{name:'dark',viewport:{width:1280,height:900},colorScheme:'dark'}]){
@@ -47,7 +72,7 @@ const EVERY=[...new Set([...PAGES,...walk('')])];
    for(const pg of (mode.name==='desktop'?EVERY:PAGES)){
     const p=await ctx.newPage();
     await p.goto(base+pg);await p.waitForLoadState('networkidle');await p.waitForTimeout(150);
-    await axe(p,pg+' ('+mode.name+')');checked++;
+    await axe(p,pg+' ('+mode.name+')');await semantics(p,pg.split('?')[0],pg+' ('+mode.name+')');checked++;
     await p.close();
    }
    // after use: the phone menu open, a next step found, the page being read aloud
@@ -64,5 +89,5 @@ const EVERY=[...new Set([...PAGES,...walk('')])];
    await ctx.close();
   }
  }finally{await browser.close();server.close();}
- console.log('PASS accessibility (axe-core '+require('axe-core/package.json').version+'): '+checked+' checks: all '+EVERY.length+' pages on a desktop and '+PAGES.length+' page types on a 320 px phone and in dark mode, also with the phone menu open and while reading aloud, find no WCAG 2.2 A or AA or best-practice violations.');
+ console.log('PASS accessibility (axe-core '+require('axe-core/package.json').version+'): '+checked+' checks: all '+EVERY.length+' pages on a desktop and '+PAGES.length+' page types on a 320 px phone and in dark mode, also with the phone menu open and while reading aloud, find no WCAG 2.2 A or AA or best-practice violations; every page has the right language, text alternatives for pictures and symbols, and headings in order.');
 })().catch(e=>{console.error(e);process.exit(1);});

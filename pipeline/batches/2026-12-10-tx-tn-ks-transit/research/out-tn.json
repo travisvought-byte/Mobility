@@ -1,0 +1,320 @@
+[
+  {
+    "place": "TN",
+    "family": "local-transit",
+    "category": "transportation",
+    "name": "Delta HRA Transportation",
+    "org": "Delta Human Resource Agency",
+    "what": "Delta HRA Transportation serves Fayette, Lauderdale, Tipton and non-urban Shelby counties. It runs Monday through Friday from 6 a.m. to 6 p.m.",
+    "next_step": "Call 1-888-477-5226 and ask who qualifies, how far ahead to book and what a ride costs (the agency posts a Ride Fares page).",
+    "counties": [
+      "Fayette",
+      "Lauderdale",
+      "Tipton",
+      "Shelby"
+    ],
+    "phone": "1-888-477-5226",
+    "url": "https://deltahumanresourceagency.com/",
+    "sources": [
+      "https://deltahumanresourceagency.com/",
+      "https://www.tn.gov/tdot/drivers---traffic/redirect-office-of-public-transportation/redirect-public-transit-services.html"
+    ],
+    "reviewed_on": "2026-12-10",
+    "record_status": "official_source_reviewed",
+    "evidence_note": "Own home page: 'Delta HRA Transportation serves the geographical area of Fayette, Lauderdale, Tipton and non-urban Shelby counties' and 'Need a Ride? Call 1-888-477-5226'; TDOT list matches. Shelby is non-urban only."
+  },
+  {
+    "place": "TN",
+    "family": "local-transit",
+    "category": "transportation",
+    "name": "NWTHRA Public Transportation",
+    "org": "Northwest Tennessee Human Resource Agency",
+    "what": "Public transportation for residents of all ages in all nine Northwest Tennessee counties, for medical trips, shopping and school. Weekday service with limited Saturday service; one-way fares start at $1.00 in town and $3.00 in county.",
+    "next_step": "Call 1(877) 577-4337 at least five days ahead, as the agency recommends, and ask whether it covers your trip and what it costs.",
+    "counties": [
+      "Benton",
+      "Carroll",
+      "Crockett",
+      "Dyer",
+      "Gibson",
+      "Henry",
+      "Lake",
+      "Obion",
+      "Weakley"
+    ],
+    "phone": "1(877) 577-4337",
+    "url": "https://nwtdd.org/nwthra/public-transportation-staff/",
+    "sources": [
+      "https://nwtdd.org/nwthra/public-transportation-staff/",
+      "https://www.tn.gov/tdot/drivers---traffic/redirect-office-of-public-transportation/redirect-public-transit-services.html"
+    ],
+    "reviewed_on": "2026-12-10",
+    "record_status": "official_source_reviewed",
+    "evidence_note": "Own page states service in 'all nine Northwest Tennessee counties', reservation number, five-day advance recommendation and fare table, but does not name the counties; county names are from the TDOT Public Transit Services list."
+  },
+  {
+    "place": "TN",
+    "family": "local-transit",
+    "category": "transportation",
+    "name": "SWHRA rural public transportation",
+    "org": "Southwest Human Resource Agency",
+    "what": "TDOT lists Southwest Human Resource Agency as the rural public transportation provider for Chester, Decatur, Hardeman, Hardin, Haywood, Henderson, Madison and McNairy counties.",
+    "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+    "counties": [
+      "Chester",
+      "Decatur",
+      "Hardeman",
+      "Hardin",
+      "Haywood",
+      "Henderson",
+      "Madison",
+      "McNairy"
+    ],
+    "url": "http://www.swhra.org/",
+    "sources": [
+      "https://www.tn.gov/tdot/drivers---traffic/redirect-office-of-public-transportation/redirect-public-transit-services.html"
+    ],
+    "reviewed_on": "2026-12-10",
+    "record_status": "directory_listed",
+    "evidence_note": "Only the TDOT list supports this row; swhra.org returned a bot-check (sgcaptcha) page on 2026-12-10, so the agency's own page was not read. Existing listing already covers Chester; this adds the other counties TDOT names."
+  },
+  {
+    "place": "TN",
+    "family": "local-transit",
+    "category": "transportation",
+    "name": "MCHRA Public Transit",
+    "org": "Mid-Cumberland Human Resource Agency",
+    "what": "MCHRA Public Transit runs rides within Cheatham, Dickson, Houston, Humphreys, Montgomery, Robertson, Rutherford, Stewart, Sumner, Trousdale, Williamson and Wilson counties; it does not serve Davidson County. It asks for reservations 24 hours ahead for local trips and 72 hours ahead for out-of-county trips.",
+    "next_step": "Call 1-800-945-4125 or your county's local number on the MCHRA page, at least 24 hours ahead (72 hours for out-of-county trips), and ask who qualifies and what a ride costs.",
+    "counties": [
+      "Cheatham",
+      "Dickson",
+      "Houston",
+      "Humphreys",
+      "Montgomery",
+      "Robertson",
+      "Rutherford",
+      "Stewart",
+      "Sumner",
+      "Trousdale",
+      "Williamson",
+      "Wilson"
+    ],
+    "phone": "1-800-945-4125",
+    "url": "https://www.mchratransit.org/",
+    "sources": [
+      "https://www.mchratransit.org/",
+      "https://www.tn.gov/tdot/drivers---traffic/redirect-office-of-public-transportation/redirect-public-transit-services.html"
+    ],
+    "reviewed_on": "2026-12-10",
+    "record_status": "official_source_reviewed",
+    "evidence_note": "Own page names the 12 counties and per-county phone numbers and says 'MCHRA does not service Davidson County'; TDOT list includes Davidson for MCHRA, so Davidson was left off this row."
+  },
+  {
+    "place": "TN",
+    "family": "local-transit",
+    "category": "transportation",
+    "name": "WeGo Access",
+    "org": "WeGo Public Transit",
+    "what": "WeGo Access is WeGo's ADA paratransit service: door-to-door rides in accessible vans within Davidson County for people with disabilities who cannot use fixed-route buses. It runs 4:45 a.m. to 1 a.m. seven days a week; a trip costs $3.70.",
+    "next_step": "Call 615-880-3596 to ask about eligibility, then book rides at 615-880-3970 one to seven days ahead (next-day trips by 4:30 p.m.).",
+    "counties": [
+      "Davidson"
+    ],
+    "phone": "615-880-3970",
+    "url": "https://www.wegotransit.com/ride/transit-services/access/",
+    "sources": [
+      "https://www.wegotransit.com/ride/transit-services/access/",
+      "https://www.tn.gov/tdot/drivers---traffic/redirect-office-of-public-transportation/redirect-public-transit-services.html"
+    ],
+    "reviewed_on": "2026-12-10",
+    "record_status": "official_source_reviewed",
+    "evidence_note": "Own Access page: 'Access provides door-to-door service within Davidson County', hours, $3.70 fare, scheduling 615-880-3970, eligibility 615-880-3596; TDOT lists WeGo for Nashville-Davidson County."
+  },
+  {
+    "place": "TN",
+    "family": "local-transit",
+    "category": "transportation",
+    "name": "SCATS (South Central Area Transit Service)",
+    "org": "South Central Tennessee Development District",
+    "what": "SCATS gives curb-to-curb rural public transportation, open to everyone, across a 13-county region, plus trips to Nashville, Murfreesboro and Chattanooga. It runs Monday through Friday, 6 a.m. to 6 p.m., and rides must be booked at least 24 hours ahead.",
+    "next_step": "Call 1-833-806-7228 at least 24 hours ahead and ask what a ride costs (SCATS is now cashless) and whether extra days or hours run in your county.",
+    "counties": [
+      "Bedford",
+      "Coffee",
+      "Franklin",
+      "Giles",
+      "Hickman",
+      "Lawrence",
+      "Lewis",
+      "Lincoln",
+      "Marshall",
+      "Maury",
+      "Moore",
+      "Perry",
+      "Wayne"
+    ],
+    "phone": "833-806-7228",
+    "url": "https://www.sctdd.org/services-information/scats/",
+    "sources": [
+      "https://www.sctdd.org/services-information/scats/",
+      "https://www.sctdd.org/transportation/",
+      "https://www.tn.gov/tdot/drivers---traffic/redirect-office-of-public-transportation/redirect-public-transit-services.html"
+    ],
+    "reviewed_on": "2026-12-10",
+    "record_status": "official_source_reviewed",
+    "evidence_note": "Own pages describe curb-to-curb service for 'our 13-county region', 24-hour booking, hours and the call center number but do not name the counties; county names are from the TDOT list."
+  },
+  {
+    "place": "TN",
+    "family": "local-transit",
+    "category": "transportation",
+    "name": "Ride Upper Cumberland (UCHRA Public Transportation)",
+    "org": "Upper Cumberland Human Resource Agency",
+    "what": "Door-to-door public transportation open to anyone in all 14 Upper Cumberland counties. In-county trips are $2 one-way, with discounted fares for seniors 60+, veterans and people with disabilities; most rides need 72 hours' notice.",
+    "next_step": "Call 1-833-828-7477 or your UCHRA county office at least 72 hours ahead and ask whether you qualify for a discounted fare.",
+    "counties": [
+      "Cannon",
+      "Clay",
+      "Cumberland",
+      "DeKalb",
+      "Fentress",
+      "Jackson",
+      "Macon",
+      "Overton",
+      "Pickett",
+      "Putnam",
+      "Smith",
+      "Van Buren",
+      "Warren",
+      "White"
+    ],
+    "phone": "1-833-828-7477",
+    "url": "https://ucpublictransit.com/ride-upper-cumberland/",
+    "sources": [
+      "https://ucpublictransit.com/ride-upper-cumberland/",
+      "https://ucpublictransit.com/",
+      "https://www.tn.gov/tdot/drivers---traffic/redirect-office-of-public-transportation/redirect-public-transit-services.html"
+    ],
+    "reviewed_on": "2026-12-10",
+    "record_status": "official_source_reviewed",
+    "evidence_note": "Own Ride Upper Cumberland page lists a county office for each of the 14 counties, the $2 in-county fare and discounts; home page states 72-hour notice. Existing listing covers only Putnam, Cumberland and Warren; this row expands it."
+  },
+  {
+    "place": "TN",
+    "family": "local-transit",
+    "category": "transportation",
+    "name": "SETHRA Rural Transportation",
+    "org": "Southeast Tennessee Human Resource Agency",
+    "what": "SETHRA provides public transportation in Bledsoe, Bradley, Grundy, Marion, McMinn, Meigs, Polk, Rhea and Sequatchie counties; TDOT adds the non-urbanized areas of Hamilton County. Since November 9, 2026, riders call or text their local SETHRA county office to book, change or cancel rides.",
+    "next_step": "Call or text your local SETHRA county office (or 423.949.2191 for questions) and ask who qualifies, how far ahead to book and what a ride costs.",
+    "counties": [
+      "Bledsoe",
+      "Bradley",
+      "Grundy",
+      "Marion",
+      "McMinn",
+      "Meigs",
+      "Polk",
+      "Rhea",
+      "Sequatchie",
+      "Hamilton"
+    ],
+    "phone": "423.949.2191",
+    "url": "https://www.sethratransit.org/",
+    "sources": [
+      "https://www.sethratransit.org/",
+      "https://www.tn.gov/tdot/drivers---traffic/redirect-office-of-public-transportation/redirect-public-transit-services.html"
+    ],
+    "reviewed_on": "2026-12-10",
+    "record_status": "official_source_reviewed",
+    "evidence_note": "Own page names nine counties and the Nov 9, 2026 change to county-office booking (old centralized number 423.549.0305 retired); Hamilton (non-urbanized areas only) comes from the TDOT list. Existing listing for this agency includes Hamblen, which neither page names for SETHRA (TDOT puts Hamblen under ETHRA and Lakeway)."
+  },
+  {
+    "place": "TN",
+    "family": "local-transit",
+    "category": "transportation",
+    "name": "CARTA Care-A-Van",
+    "org": "Chattanooga Area Regional Transportation Authority (CARTA)",
+    "what": "Care-A-Van is CARTA's ADA paratransit service, origin-to-destination shared rides for people with disabilities who cannot use fixed-route buses, in CARTA's service area (Chattanooga, Red Bank and East Ridge fare levels). Trips are $3 to $3.50 one-way and can be booked from the day before up to 14 days ahead.",
+    "next_step": "Call Care-A-Van's Eligibility Department at 423-698-9038 for an application, then ask how to book rides.",
+    "counties": [
+      "Hamilton"
+    ],
+    "phone": "423-698-9038",
+    "url": "https://www.gocarta.org/using-carta/services/care-a-van/",
+    "sources": [
+      "https://www.gocarta.org/using-carta/services/care-a-van/",
+      "https://www.gocarta.org/",
+      "https://www.tn.gov/tdot/drivers---traffic/redirect-office-of-public-transportation/redirect-public-transit-services.html"
+    ],
+    "reviewed_on": "2026-12-10",
+    "record_status": "official_source_reviewed",
+    "evidence_note": "Own Care-A-Van page: eligibility, 423-698-9038, fares by level, booking window; CARTA site footer says it serves 'the City of Chattanooga, Hamilton County and the surrounding areas'. TDOT lists CARTA without counties."
+  },
+  {
+    "place": "TN",
+    "family": "local-transit",
+    "category": "transportation",
+    "name": "ETHRA Public Transit",
+    "org": "East Tennessee Human Resource Agency",
+    "what": "ETHRA runs public and medical transportation in 16 East Tennessee counties, Monday through Friday, 7:00 a.m. to 6:00 p.m.",
+    "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+    "counties": [
+      "Anderson",
+      "Blount",
+      "Campbell",
+      "Claiborne",
+      "Cocke",
+      "Grainger",
+      "Hamblen",
+      "Jefferson",
+      "Knox",
+      "Loudon",
+      "Monroe",
+      "Morgan",
+      "Roane",
+      "Scott",
+      "Sevier",
+      "Union"
+    ],
+    "phone": "1-800-232-1565",
+    "url": "https://ethrapublictransit.org/",
+    "sources": [
+      "https://ethrapublictransit.org/",
+      "https://www.tn.gov/tdot/drivers---traffic/redirect-office-of-public-transportation/redirect-public-transit-services.html"
+    ],
+    "reviewed_on": "2026-12-10",
+    "record_status": "official_source_reviewed",
+    "evidence_note": "Own page 'Service Area' names all 16 counties and hours, contact number 1-800-232-1565; TDOT list matches."
+  },
+  {
+    "place": "TN",
+    "family": "local-transit",
+    "category": "transportation",
+    "name": "NET Trans (Northeast Tennessee Rural Public Transit)",
+    "org": "First Tennessee Human Resource Agency",
+    "what": "NET Trans gives door-to-door, non-emergency rides to anyone in an eight-county area, with wheelchair-lift vehicles. It runs Monday through Friday, 6 a.m. to 6 p.m., with limited Saturday service; book by app or call center.",
+    "next_step": "Book through the NET Trans app or call 423-461-8233, and ask what the zone fare is for your trip.",
+    "counties": [
+      "Carter",
+      "Greene",
+      "Hancock",
+      "Hawkins",
+      "Johnson",
+      "Sullivan",
+      "Unicoi",
+      "Washington"
+    ],
+    "phone": "423-461-8233",
+    "url": "https://nettrans.org/index.php/ride/ride-guide/",
+    "sources": [
+      "https://nettrans.org/index.php/ride/ride-guide/",
+      "https://nettrans.org/index.php/ride/fares/",
+      "https://www.tn.gov/tdot/drivers---traffic/redirect-office-of-public-transportation/redirect-public-transit-services.html"
+    ],
+    "reviewed_on": "2026-12-10",
+    "record_status": "official_source_reviewed",
+    "evidence_note": "Own Ride Guide names the eight counties and call center 423-461-8233 (used for trips outside the service area; office line 423.461.8200); fares page says rural areas of those counties plus urbanized areas outside Bristol, Johnson City and Kingsport city limits. TDOT says it is operated by First Tennessee HRA."
+  }
+]

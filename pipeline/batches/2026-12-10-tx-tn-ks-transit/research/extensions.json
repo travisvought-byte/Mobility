@@ -1,0 +1,489 @@
+[
+ {
+  "extends": "tx-local-transit-capital-area-rural-transportat",
+  "row": {
+   "place": "TX",
+   "family": "local-transit",
+   "category": "transportation",
+   "name": "Capital Area Rural Transportation System",
+   "org": "CARTS",
+   "what": "Reservation-based and on-demand curb-to-curb country bus service in the rural communities of the CARTS district.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "counties": [
+    "Blanco",
+    "Burnet",
+    "Fayette",
+    "Lee",
+    "Llano"
+   ],
+   "phone": "512-481-1011",
+   "url": "https://www.ridecarts.com/service-area/blanco/",
+   "sources": [
+    "https://www.ridecarts.com/service-area/blanco/",
+    "https://www.txdot.gov/discover/texas-transit-agencies.html"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "evidence_note": "CARTS service-area menu lists Bastrop, Blanco, Burnet, Caldwell, Fayette, Hays, Lee, Llano, Travis and Williamson; TxDOT lists Blanco, Burnet, Fayette, Lee (Llano under HOP on TxDOT).",
+   "extends_existing_listing": true
+  }
+ },
+ {
+  "extends": "tx-local-transit-brazos-transit-district",
+  "row": {
+   "place": "TX",
+   "family": "local-transit",
+   "category": "transportation",
+   "name": "Brazos Transit District demand and response service",
+   "org": "Brazos Transit District",
+   "what": "Brazos Transit District runs demand and response rides in the counties listed. New riders call the Dispatch Center to book a first trip and set up an online account; in Montgomery County it runs only outside the urbanized area.",
+   "next_step": "Call the Dispatch Center to book your first trip and set up an account. Ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "counties": [
+    "Brazos",
+    "Burleson",
+    "Grimes",
+    "Houston",
+    "Leon",
+    "Madison",
+    "Montgomery",
+    "Polk",
+    "Robertson",
+    "San Jacinto",
+    "Trinity",
+    "Walker",
+    "Washington"
+   ],
+   "phone": "979-778-4480 or 1-800-272-0039",
+   "url": "https://www.btd.org/demand-and-response/service-area/",
+   "sources": [
+    "https://www.btd.org/demand-and-response/service-area/",
+    "https://www.btd.org/",
+    "https://www.txdot.gov/discover/texas-transit-agencies.html"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "evidence_note": "BTD's Demand & Response service-area page names these 13 counties and the dispatch numbers; TxDOT's transit agencies table also lists BTD for them. Already published for Brazos, Angelina, Liberty, Nacogdoches: this row adds counties.",
+   "existing_provider": true
+  }
+ },
+ {
+  "extends": "tx-local-transit-brazos-transit-district",
+  "row": {
+   "place": "TX",
+   "family": "local-transit",
+   "category": "transportation",
+   "name": "Brazos Transit District",
+   "org": "Brazos Transit District",
+   "what": "Demand & Response service in several cities and counties, including Burleson, Grimes, Houston and Leon counties. New riders call dispatch to book a first trip and set up an online account.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "counties": [
+    "Burleson",
+    "Grimes",
+    "Houston",
+    "Leon"
+   ],
+   "phone": "979-778-4480",
+   "url": "https://www.btd.org/demand-and-response/service-area/",
+   "sources": [
+    "https://www.btd.org/demand-and-response/service-area/",
+    "https://www.txdot.gov/discover/texas-transit-agencies.html"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "evidence_note": "BTD service-area page names Brazos, Burleson, Grimes, Houston, Leon, Madison, Montgomery (outside UZA), Polk, Robertson, San Jacinto, Trinity, Walker, Washington; also 1-800-272-0039.",
+   "extends_existing_listing": true
+  }
+ },
+ {
+  "extends": "tx-local-transit-central-texas-rural-transit-di",
+  "row": {
+   "place": "TX",
+   "family": "local-transit",
+   "category": "transportation",
+   "name": "Central Texas Rural Transit District",
+   "org": "City and Rural Rides (CARR)",
+   "what": "Transit open to everyone in the counties listed, with door-to-door service. Trips cannot be booked on the web; call for reservations.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "counties": [
+    "Brown",
+    "Callahan",
+    "Comanche",
+    "Eastland",
+    "Erath",
+    "Hamilton",
+    "Lampasas"
+   ],
+   "phone": "(800) 710-2277",
+   "url": "https://www.cityandruralrides.com/transportation.html",
+   "sources": [
+    "https://www.cityandruralrides.com/transportation.html",
+    "https://www.txdot.gov/discover/texas-transit-agencies.html"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "evidence_note": "CARR transportation page names Brown, Callahan, Coleman, Comanche, Eastland, Erath, Hamilton, Lampasas, Mills, Nolan, Runnels, San Saba, Shackelford, Stephens and rural Taylor; Hamilton and Lampasas listed as service expansions.",
+   "extends_existing_listing": true
+  }
+ },
+ {
+  "extends": "tx-local-transit-central-texas-rural-transit-di",
+  "row": {
+   "place": "TX",
+   "family": "local-transit",
+   "category": "transportation",
+   "name": "City and Rural Rides (CARR)",
+   "org": "Central Texas Rural Transit District",
+   "what": "Central Texas Rural Transit District provides public transportation, with door-to-door service available and on-demand service for elderly and disabled riders. Trips must be scheduled one business day ahead by 12:00 p.m.",
+   "next_step": "Call 1-800-710-2277 by noon one business day before your trip. Ask whether door-to-door service is available in your county, who qualifies and what a ride costs.",
+   "counties": [
+    "Brown",
+    "Callahan",
+    "Coleman",
+    "Comanche",
+    "Eastland",
+    "Erath",
+    "Hamilton",
+    "Lampasas",
+    "Mills",
+    "Nolan",
+    "Runnels",
+    "San Saba",
+    "Shackelford",
+    "Stephens",
+    "Taylor"
+   ],
+   "phone": "1-800-710-2277",
+   "url": "https://www.cityandruralrides.com/",
+   "sources": [
+    "https://www.cityandruralrides.com/",
+    "https://www.txdot.gov/discover/texas-transit-agencies.html"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "evidence_note": "Provider home page 'CARR Services Quick-View' names these counties (Taylor as 'Rural Taylor'), reservations 1-800-710-2277, one business day notice by noon. Already published for Coleman: this row adds counties.",
+   "existing_provider": true
+  }
+ },
+ {
+  "extends": "tx-local-transit-southwest-area-regional-transi",
+  "row": {
+   "place": "TX",
+   "family": "local-transit",
+   "category": "transportation",
+   "name": "Southwest Area Regional Transit District",
+   "org": "SWART",
+   "what": "Rural and urban public transportation for an eight-county region, including demand response, paratransit and micro-transit. Call 24 hours ahead to reserve a ride.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "counties": [
+    "Dimmit",
+    "Edwards",
+    "Kinney",
+    "La Salle"
+   ],
+   "phone": "(800) 499-1617",
+   "url": "https://paseoswart.org/",
+   "sources": [
+    "https://paseoswart.org/",
+    "https://www.txdot.gov/discover/texas-transit-agencies.html"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "evidence_note": "SWART home page names its service area as Dimmit, Edwards, Kinney, La Salle, Maverick, Real, Uvalde and Zavala counties.",
+   "extends_existing_listing": true
+  }
+ },
+ {
+  "extends": "tx-local-transit-southwest-area-regional-transi",
+  "row": {
+   "place": "TX",
+   "family": "local-transit",
+   "category": "transportation",
+   "name": "Southwest Area Regional Transit District (SWART)",
+   "org": "Southwest Area Regional Transit District",
+   "what": "SWART runs demand response and paratransit service; door-to-door service is for elderly or disabled riders and others get curb-to-curb. Call 24 hours ahead to reserve. Its site says some services are also provided in Val Verde County.",
+   "next_step": "Call 24 hours ahead. In Val Verde County, ask which SWART services reach your town; ask about door-to-door help and what a ride costs.",
+   "counties": [
+    "Dimmit",
+    "Edwards",
+    "Kinney",
+    "La Salle",
+    "Maverick",
+    "Real",
+    "Uvalde",
+    "Zavala",
+    "Val Verde"
+   ],
+   "phone": "(800) 499-1617",
+   "url": "https://www.paseoswart.org/",
+   "sources": [
+    "https://www.paseoswart.org/",
+    "https://www.txdot.gov/discover/texas-transit-agencies.html"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "evidence_note": "SWART home page names the eight-county service area and says 'Some services are also provided in the county of Val Verde'; main line (800) 499-1617. Already published for Uvalde and Maverick: this row adds counties.",
+   "existing_provider": true
+  }
+ },
+ {
+  "extends": "tx-local-transit-texoma-area-paratransit-system",
+  "row": {
+   "place": "TX",
+   "family": "local-transit",
+   "category": "transportation",
+   "name": "Texoma Area Paratransit System, Inc",
+   "org": "TAPS Public Transit",
+   "what": "Get-a-Ride shared-ride, point-to-point, curb-to-curb public transportation for residents of Clay, Cooke, Fannin, Grayson, Montague and Wise counties. Book at least 48 business hours ahead, 7 a.m. to 3 p.m. weekdays.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "counties": [
+    "Clay",
+    "Cooke",
+    "Fannin"
+   ],
+   "phone": "(844) 603-6048",
+   "url": "https://tapsbus.com/get-a-ride-2/",
+   "sources": [
+    "https://tapsbus.com/get-a-ride-2/",
+    "https://www.txdot.gov/discover/texas-transit-agencies.html"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "evidence_note": "TAPS Get-a-Ride page names the six counties served.",
+   "extends_existing_listing": true
+  }
+ },
+ {
+  "extends": "tx-local-transit-texoma-area-paratransit-system",
+  "row": {
+   "place": "TX",
+   "family": "local-transit",
+   "category": "transportation",
+   "name": "TAPS Public Transit",
+   "org": "Texoma Area Paratransit System, Inc.",
+   "what": "TxDOT lists TAPS as the rural transit district for seven North Texas counties. TAPS runs Get-A-Ride on-demand curb-to-curb service; call 48 hours ahead, and seniors 60+ and riders with disabilities pay reduced fares.",
+   "next_step": "Call (844) 603-6048 at least 48 hours ahead. Ask whether TAPS serves your town in Montague or Wise County and about reduced fares for riders with disabilities.",
+   "counties": [
+    "Clay",
+    "Collin",
+    "Cooke",
+    "Fannin",
+    "Grayson",
+    "Montague",
+    "Wise"
+   ],
+   "phone": "(844) 603-6048",
+   "url": "https://www.tapsbus.com/",
+   "sources": [
+    "https://www.tapsbus.com/",
+    "https://tapsbus.com/fares/",
+    "https://www.txdot.gov/discover/texas-transit-agencies.html"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "directory_listed",
+   "evidence_note": "TAPS home and fares pages (read today) give phone (844) 603-6048, 48-hour booking and fares but name no counties; counties come from the TxDOT transit agencies table. Already published for Grayson: this row adds Montague and Wise.",
+   "existing_provider": true
+  }
+ },
+ {
+  "extends": "tx-local-transit-the-transit-system-inc",
+  "row": {
+   "place": "TX",
+   "family": "local-transit",
+   "category": "transportation",
+   "name": "The Transit System, Inc.",
+   "org": "The Transit System, Inc.",
+   "what": "Curb-to-curb demand response public transportation in and around non-urbanized Somervell and Hood counties, with subsidized fares and same-day service when available.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "counties": [
+    "Hood"
+   ],
+   "phone": "(817) 573-0575",
+   "url": "https://www.thetransitsystem.com/",
+   "sources": [
+    "https://www.thetransitsystem.com/",
+    "https://www.txdot.gov/discover/texas-transit-agencies.html"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "evidence_note": "Provider home page names Somervell and Hood counties; (817) 573-0575 is its Granbury location, (254) 897-2964 also shown.",
+   "extends_existing_listing": true
+  }
+ },
+ {
+  "extends": "tx-local-transit-community-services-inc",
+  "row": {
+   "place": "TX",
+   "family": "local-transit",
+   "category": "transportation",
+   "name": "Community Services, Inc.",
+   "org": "Community Services, Inc.",
+   "what": "Listed by TxDOT as the rural transit provider for Ellis and Navarro counties.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "counties": [
+    "Ellis"
+   ],
+   "phone": "903-872-2401",
+   "url": "https://www.txdot.gov/discover/texas-transit-agencies.html",
+   "sources": [
+    "https://www.txdot.gov/discover/texas-transit-agencies.html"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "directory_listed",
+   "evidence_note": "Only the TxDOT list was read; csicorsicana.org did not connect.",
+   "extends_existing_listing": true
+  }
+ },
+ {
+  "extends": "tx-local-transit-hill-country-transit-district",
+  "row": {
+   "place": "TX",
+   "family": "local-transit",
+   "category": "transportation",
+   "name": "The HOP rural demand response",
+   "org": "Hill Country Transit District",
+   "what": "The HOP's demand response service operates in Coryell, Bell and Milam counties, within and between counties to approved destinations. Book same day or up to 14 days ahead; the base fare is $4.00, with discounts for seniors, students, people with disabilities and military.",
+   "next_step": "Call 254.933.3700 to book, same day or up to 14 days ahead. Ask about discounted fares if you have a disability or are a senior.",
+   "counties": [
+    "Bell",
+    "Coryell",
+    "Milam"
+   ],
+   "phone": "254.933.3700",
+   "url": "https://www.takethehop.com/rural-demand-response",
+   "sources": [
+    "https://www.takethehop.com/rural-demand-response",
+    "https://www.txdot.gov/discover/texas-transit-agencies.html"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "evidence_note": "HOP rural demand response page names Coryell, Bell and Milam, phone 254.933.3700, $4.00 base fare. TxDOT table also lists Hamilton, Lampasas, Llano, Mason, Mills, San Saba, but the HOP's own page does not, so they are left out. Already published for Bell and Coryell: this row adds Milam.",
+   "existing_provider": true
+  }
+ },
+ {
+  "extends": "tx-local-transit-public-transit-services",
+  "row": {
+   "place": "TX",
+   "family": "local-transit",
+   "category": "transportation",
+   "name": "Public Transit Services",
+   "org": "Public Transit Services",
+   "what": "TxDOT lists Public Transit Services in Mineral Wells as the rural transit district for Palo Pinto and Parker counties.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "counties": [
+    "Palo Pinto",
+    "Parker"
+   ],
+   "phone": "940-328-1391",
+   "url": "https://publictransitservices.org/",
+   "sources": [
+    "https://publictransitservices.org/",
+    "https://www.txdot.gov/discover/texas-transit-agencies.html"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "directory_listed",
+   "evidence_note": "Provider site returned 403 today and was not read; TxDOT transit agencies table lists it for Palo Pinto and Parker, phone 940-328-1391. Already published for Parker: this row adds Palo Pinto.",
+   "existing_provider": true
+  }
+ },
+ {
+  "extends": "tn-local-transit-southeast-tennessee-human-reso",
+  "row": {
+   "place": "TN",
+   "family": "local-transit",
+   "category": "transportation",
+   "name": "SETHRA Rural Transportation",
+   "org": "Southeast Tennessee Human Resource Agency",
+   "what": "SETHRA provides public transportation in Bledsoe, Bradley, Grundy, Marion, McMinn, Meigs, Polk, Rhea and Sequatchie counties; TDOT adds the non-urbanized areas of Hamilton County. Since November 9, 2026, riders call or text their local SETHRA county office to book, change or cancel rides.",
+   "next_step": "Call or text your local SETHRA county office (or 423.949.2191 for questions) and ask who qualifies, how far ahead to book and what a ride costs.",
+   "counties": [
+    "Bledsoe",
+    "Bradley",
+    "Grundy",
+    "Marion",
+    "McMinn",
+    "Meigs",
+    "Polk",
+    "Rhea",
+    "Sequatchie",
+    "Hamilton"
+   ],
+   "phone": "423.949.2191",
+   "url": "https://www.sethratransit.org/",
+   "sources": [
+    "https://www.sethratransit.org/",
+    "https://www.tn.gov/tdot/drivers---traffic/redirect-office-of-public-transportation/redirect-public-transit-services.html"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "evidence_note": "Own page names nine counties and the Nov 9, 2026 change to county-office booking (old centralized number 423.549.0305 retired); Hamilton (non-urbanized areas only) comes from the TDOT list. Existing listing for this agency includes Hamblen, which neither page names for SETHRA (TDOT puts Hamblen under ETHRA and Lakeway)."
+  }
+ },
+ {
+  "extends": "tn-local-transit-upper-cumberland-human-resourc",
+  "row": {
+   "place": "TN",
+   "family": "local-transit",
+   "category": "transportation",
+   "name": "Ride Upper Cumberland (UCHRA Public Transportation)",
+   "org": "Upper Cumberland Human Resource Agency",
+   "what": "Door-to-door public transportation open to anyone in all 14 Upper Cumberland counties. In-county trips are $2 one-way, with discounted fares for seniors 60+, veterans and people with disabilities; most rides need 72 hours' notice.",
+   "next_step": "Call 1-833-828-7477 or your UCHRA county office at least 72 hours ahead and ask whether you qualify for a discounted fare.",
+   "counties": [
+    "Cannon",
+    "Clay",
+    "Cumberland",
+    "DeKalb",
+    "Fentress",
+    "Jackson",
+    "Macon",
+    "Overton",
+    "Pickett",
+    "Putnam",
+    "Smith",
+    "Van Buren",
+    "Warren",
+    "White"
+   ],
+   "phone": "1-833-828-7477",
+   "url": "https://ucpublictransit.com/ride-upper-cumberland/",
+   "sources": [
+    "https://ucpublictransit.com/ride-upper-cumberland/",
+    "https://ucpublictransit.com/",
+    "https://www.tn.gov/tdot/drivers---traffic/redirect-office-of-public-transportation/redirect-public-transit-services.html"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "evidence_note": "Own Ride Upper Cumberland page lists a county office for each of the 14 counties, the $2 in-county fare and discounts; home page states 72-hour notice. Existing listing covers only Putnam, Cumberland and Warren; this row expands it."
+  }
+ },
+ {
+  "extends": "tn-local-transit-southwest-human-resource-agenc",
+  "row": {
+   "place": "TN",
+   "family": "local-transit",
+   "category": "transportation",
+   "name": "SWHRA rural public transportation",
+   "org": "Southwest Human Resource Agency",
+   "what": "TDOT lists Southwest Human Resource Agency as the rural public transportation provider for Chester, Decatur, Hardeman, Hardin, Haywood, Henderson, Madison and McNairy counties.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "counties": [
+    "Chester",
+    "Decatur",
+    "Hardeman",
+    "Hardin",
+    "Haywood",
+    "Henderson",
+    "Madison",
+    "McNairy"
+   ],
+   "url": "http://www.swhra.org/",
+   "sources": [
+    "https://www.tn.gov/tdot/drivers---traffic/redirect-office-of-public-transportation/redirect-public-transit-services.html"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "directory_listed",
+   "evidence_note": "Only the TDOT list supports this row; swhra.org returned a bot-check (sgcaptcha) page on 2026-12-10, so the agency's own page was not read. Existing listing already covers Chester; this adds the other counties TDOT names."
+  }
+ }
+]

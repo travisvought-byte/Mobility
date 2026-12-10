@@ -193,15 +193,38 @@ def t_head(lang, title, desc, slug):
 def t_foot(lang, english, counter):
     u = LANGS[lang]['ui']
     return (f'<hr><p class="m">{E(u["foot"])} <a href="mailto:{CORRECTIONS}?subject=Mobility%20Talk%20({lang})">{E(u["report"])}</a></p>'
-            f'<p class="m"><a href="index.html">{E(u["all"])}</a> · <a href="{english}" lang="en" hreflang="en">{E(u["english"])}</a> · '
+            f'<p class="m"><a href="index.html">{E(u["all"])}</a> · <a href="{english}" hreflang="en">{E(u["english"])}</a> · '
             f'<a href="{BASE}privacy.html" hreflang="en">{E(u["privacy"])}</a></p>{counter}</body></html>\n')
+
+
+# Names and organizations are not translated. Where one is written in English (many records give an English rendering
+# of the agency's name), it is marked lang="en" so a screen reader on a translated page reads it with an English voice
+# (WCAG 3.1.2). Names in the country's own language (Spanish, French, Portuguese...) are left in the page language.
+EN_WORDS = set(('of for the and with people persons ministry national council office support services service card certificate '
+                'program programme line register registration centre centres center centers department secretariat directorate labour '
+                'labor welfare health employment job portal pension parking permit disability disabilities human rights ombudsman equal '
+                'opportunities training products inclusion development social security community committee care common risk your '
+                'autonomous state institutions serving reduced mobility complaints rehabilitation systems municipal child children helpline '
+                'hotline green protection family violence women prevention suicide mental emergency free advice legal assistive devices '
+                'aids wheelchairs payment monthly allowance benefit unit authority cash assistance net safety psychological counselling '
+                'career insurance transport needs special certification lifeline commission').split())
+OTHER_WORDS = set(('de del la las los el y para con por en des du le les et pour avec au aux da do dos das e com na no em '
+                   'ya wa kwa za katika na').split())
+
+
+def name_text(lang, text):
+    words = re.findall(r"[a-zà-ÿ']+", str(text).lower())
+    en, other = sum(w in EN_WORDS for w in words), sum(w in OTHER_WORDS for w in words)
+    if lang != 'en' and en and en > other:
+        return f'<span lang="en">{E(text)}</span>'
+    return E(text)
 
 
 def t_resource(lang, r):
     u = LANGS[lang]['ui']
-    out = [f'<h3>{E(r["name"])}</h3>']
+    out = [f'<h3>{name_text(lang, r["name"])}</h3>']
     if r.get('org') and r['org'].lower() != r['name'].lower():
-        out.append(f'<p class="m">{E(r["org"])}</p>')
+        out.append(f'<p class="m">{name_text(lang, r["org"])}</p>')
     out.append(f'<p>{T(lang, r["what"])}</p>')
     if r.get('how'):
         out.append(f'<p><strong>{E(u["next"])}</strong> {T(lang, r["how"])}</p>')
@@ -237,7 +260,7 @@ def t_country_page(lang, c):
     english = f'../{c["slug"]}.html'
     top, counter = t_head(lang, u['title'].format(place=place), u['desc'].format(place=place), c['slug'] + '.html')
     em = c['emergency']
-    body = [f'<p class="m"><a href="#share">{E(u["send"])}</a> · <a href="{english}" lang="en" hreflang="en">{E(u["english"])}</a> · '
+    body = [f'<p class="m"><a href="#share">{E(u["send"])}</a> · <a href="{english}" hreflang="en">{E(u["english"])}</a> · '
             f'<a href="index.html">{E(u["others"])}</a></p>',
             f'<h1>{E(u["h1"].format(place=place))}</h1>',
             f'<p class="m" data-mt>{E(u["mt"])} <span lang="en">Machine translation from English.</span></p>',
@@ -264,7 +287,7 @@ def t_index_page(lang):
     rows = ''.join(f'<li><a href="{c["slug"]}.html">{E(L["countries"][c["code"]])}</a> · <a href="tel:{E(c["emergency"]["number"])}"><bdi>{E(c["emergency"]["number"])}</bdi></a></li>'
                    for c in cs)
     return (top + f'<h1>{E(u["index_h1"])}</h1><p>{E(u["index_p"])}</p><p class="m" data-mt>{E(u["mt"])}</p><ul>{rows}</ul>'
-            f'<p><a href="../index.html" lang="en" hreflang="en">{E(u["index_en"])}</a></p>' + t_foot(lang, '../index.html', counter))
+            f'<p><a href="../index.html" hreflang="en">{E(u["index_en"])}</a></p>' + t_foot(lang, '../index.html', counter))
 
 
 def check(name, page):

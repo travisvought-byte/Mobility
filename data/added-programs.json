@@ -82282,23 +82282,38 @@
     "Brazos",
     "Angelina",
     "Liberty",
-    "Nacogdoches"
+    "Nacogdoches",
+    "Burleson",
+    "Grimes",
+    "Houston",
+    "Leon",
+    "Madison",
+    "Montgomery",
+    "Polk",
+    "Robertson",
+    "San Jacinto",
+    "Trinity",
+    "Walker",
+    "Washington"
    ],
    "category": "transportation",
    "description": "Public transit provider in Bryan listed in the Federal Transit Administration’s National Transit Database.",
    "next_step": "Call and ask whether it runs door-to-door or ADA paratransit rides in your area, who qualifies and how to apply.",
    "constraints": [],
-   "phone": null,
-   "phone_note": null,
+   "phone": "979-778-4480",
+   "phone_note": "Numbers on the provider page: 979-778-4480 or 1-800-272-0039",
    "email": null,
    "web": null,
-   "url": "http://www.btd.org/",
+   "url": "https://www.btd.org/demand-and-response/service-area/",
    "sources": [
     "https://data.transportation.gov/d/ccvf-fykn",
-    "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_National_Transit_Map_Stops/FeatureServer/0"
+    "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_National_Transit_Map_Stops/FeatureServer/0",
+    "https://www.btd.org/demand-and-response/service-area/",
+    "https://www.btd.org/",
+    "https://www.txdot.gov/discover/texas-transit-agencies.html"
    ],
-   "reviewed_on": "2026-12-01",
-   "record_status": "directory_listed",
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
    "origin": "pipeline/batches/2026-12-01-open-data/candidates.csv"
   },
   {
@@ -82447,7 +82462,8 @@
    "state": "TX",
    "scope": "counties",
    "counties": [
-    "Navarro"
+    "Navarro",
+    "Ellis"
    ],
    "category": "transportation",
    "description": "Public transit provider in Corsicana listed in the Federal Transit Administration’s National Transit Database.",
@@ -82459,7 +82475,8 @@
    "web": null,
    "url": "http://www.csicorsicana.org/",
    "sources": [
-    "https://data.transportation.gov/d/ccvf-fykn"
+    "https://data.transportation.gov/d/ccvf-fykn",
+    "https://www.txdot.gov/discover/texas-transit-agencies.html"
    ],
    "reviewed_on": "2026-12-01",
    "record_status": "directory_listed",
@@ -82659,24 +82676,32 @@
    "counties": [
     "Sequatchie",
     "Bradley",
-    "Hamblen",
-    "McMinn"
+    "McMinn",
+    "Bledsoe",
+    "Grundy",
+    "Marion",
+    "Meigs",
+    "Polk",
+    "Rhea",
+    "Hamilton"
    ],
    "category": "transportation",
    "description": "Public transit provider in Dunlap listed in the Federal Transit Administration’s National Transit Database.",
    "next_step": "Call and ask whether it runs door-to-door or ADA paratransit rides in your area, who qualifies and how to apply.",
    "constraints": [],
-   "phone": null,
+   "phone": "423.949.2191",
    "phone_note": null,
    "email": null,
    "web": null,
-   "url": "http://www.sethra.us/services/transportation",
+   "url": "https://www.sethratransit.org/",
    "sources": [
     "https://data.transportation.gov/d/ccvf-fykn",
-    "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_National_Transit_Map_Stops/FeatureServer/0"
+    "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_National_Transit_Map_Stops/FeatureServer/0",
+    "https://www.sethratransit.org/",
+    "https://www.tn.gov/tdot/drivers---traffic/redirect-office-of-public-transportation/redirect-public-transit-services.html"
    ],
-   "reviewed_on": "2026-12-01",
-   "record_status": "directory_listed",
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
    "origin": "pipeline/batches/2026-12-01-open-data/candidates.csv"
   },
   {
@@ -84546,7 +84571,8 @@
    "state": "TX",
    "scope": "counties",
    "counties": [
-    "Parker"
+    "Parker",
+    "Palo Pinto"
    ],
    "category": "transportation",
    "description": "Public transit provider in Mineral Wells listed in the Federal Transit Administration’s National Transit Database.",
@@ -84558,7 +84584,9 @@
    "web": null,
    "url": "http://www.publictransitservices.org",
    "sources": [
-    "https://data.transportation.gov/d/ccvf-fykn"
+    "https://data.transportation.gov/d/ccvf-fykn",
+    "https://publictransitservices.org/",
+    "https://www.txdot.gov/discover/texas-transit-agencies.html"
    ],
    "reviewed_on": "2026-12-01",
    "record_status": "directory_listed",
@@ -91364,23 +91392,37 @@
    "counties": [
     "Putnam",
     "Cumberland",
-    "Warren"
+    "Warren",
+    "Cannon",
+    "Clay",
+    "DeKalb",
+    "Fentress",
+    "Jackson",
+    "Macon",
+    "Overton",
+    "Pickett",
+    "Smith",
+    "Van Buren",
+    "White"
    ],
    "category": "transportation",
    "description": "Public transit provider in Cookeville listed in the Federal Transit Administration’s National Transit Database.",
    "next_step": "Call and ask whether it runs door-to-door or ADA paratransit rides in your area, who qualifies and how to apply.",
    "constraints": [],
-   "phone": null,
+   "phone": "1-833-828-7477",
    "phone_note": null,
    "email": null,
    "web": null,
-   "url": "http://www.uchra.com",
+   "url": "https://ucpublictransit.com/ride-upper-cumberland/",
    "sources": [
     "https://data.transportation.gov/d/ccvf-fykn",
-    "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_National_Transit_Map_Stops/FeatureServer/0"
+    "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_National_Transit_Map_Stops/FeatureServer/0",
+    "https://ucpublictransit.com/ride-upper-cumberland/",
+    "https://ucpublictransit.com/",
+    "https://www.tn.gov/tdot/drivers---traffic/redirect-office-of-public-transportation/redirect-public-transit-services.html"
    ],
-   "reviewed_on": "2026-12-01",
-   "record_status": "directory_listed",
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
    "origin": "pipeline/batches/2026-12-01-open-data/candidates.csv"
   },
   {
@@ -92805,22 +92847,32 @@
    "state": "TX",
    "scope": "counties",
    "counties": [
-    "Grayson"
+    "Grayson",
+    "Clay",
+    "Cooke",
+    "Fannin",
+    "Collin",
+    "Montague",
+    "Wise"
    ],
    "category": "transportation",
    "description": "Public transit provider in Sherman listed in the Federal Transit Administration’s National Transit Database.",
    "next_step": "Call and ask whether it runs door-to-door or ADA paratransit rides in your area, who qualifies and how to apply.",
    "constraints": [],
-   "phone": null,
+   "phone": "(844) 603-6048",
    "phone_note": null,
    "email": null,
    "web": null,
-   "url": "http://www.tapsbus.com/",
+   "url": "https://tapsbus.com/get-a-ride-2/",
    "sources": [
-    "https://data.transportation.gov/d/ccvf-fykn"
+    "https://data.transportation.gov/d/ccvf-fykn",
+    "https://tapsbus.com/get-a-ride-2/",
+    "https://www.txdot.gov/discover/texas-transit-agencies.html",
+    "https://www.tapsbus.com/",
+    "https://tapsbus.com/fares/"
    ],
-   "reviewed_on": "2026-12-01",
-   "record_status": "directory_listed",
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
    "origin": "pipeline/batches/2026-12-01-open-data/candidates.csv"
   },
   {
@@ -95233,23 +95285,30 @@
     "Caldwell",
     "Hays",
     "Travis",
-    "Williamson"
+    "Williamson",
+    "Blanco",
+    "Burnet",
+    "Fayette",
+    "Lee",
+    "Llano"
    ],
    "category": "transportation",
    "description": "Public transit provider in Cedar Creek listed in the Federal Transit Administration’s National Transit Database.",
    "next_step": "Call and ask whether it runs door-to-door or ADA paratransit rides in your area, who qualifies and how to apply.",
    "constraints": [],
-   "phone": null,
+   "phone": "512-481-1011",
    "phone_note": null,
    "email": null,
    "web": null,
-   "url": "http://www.ridecarts.com/",
+   "url": "https://www.ridecarts.com/service-area/blanco/",
    "sources": [
     "https://data.transportation.gov/d/ccvf-fykn",
-    "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_National_Transit_Map_Stops/FeatureServer/0"
+    "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_National_Transit_Map_Stops/FeatureServer/0",
+    "https://www.ridecarts.com/service-area/blanco/",
+    "https://www.txdot.gov/discover/texas-transit-agencies.html"
    ],
-   "reviewed_on": "2026-12-01",
-   "record_status": "directory_listed",
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
    "origin": "pipeline/batches/2026-12-01-open-data/candidates.csv"
   },
   {
@@ -95581,22 +95640,39 @@
    "state": "TX",
    "scope": "counties",
    "counties": [
-    "Coleman"
+    "Coleman",
+    "Brown",
+    "Callahan",
+    "Comanche",
+    "Eastland",
+    "Erath",
+    "Hamilton",
+    "Lampasas",
+    "Mills",
+    "Nolan",
+    "Runnels",
+    "San Saba",
+    "Shackelford",
+    "Stephens",
+    "Taylor"
    ],
    "category": "transportation",
    "description": "Public transit provider in Coleman listed in the Federal Transit Administration’s National Transit Database.",
    "next_step": "Call and ask whether it runs door-to-door or ADA paratransit rides in your area, who qualifies and how to apply.",
    "constraints": [],
-   "phone": null,
+   "phone": "(800) 710-2277",
    "phone_note": null,
    "email": null,
    "web": null,
-   "url": "http://www.cityandruralrides.com",
+   "url": "https://www.cityandruralrides.com/transportation.html",
    "sources": [
-    "https://data.transportation.gov/d/ccvf-fykn"
+    "https://data.transportation.gov/d/ccvf-fykn",
+    "https://www.cityandruralrides.com/transportation.html",
+    "https://www.txdot.gov/discover/texas-transit-agencies.html",
+    "https://www.cityandruralrides.com/"
    ],
-   "reviewed_on": "2026-12-01",
-   "record_status": "directory_listed",
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
    "origin": "pipeline/batches/2026-12-01-open-data/candidates.csv"
   },
   {
@@ -95713,7 +95789,14 @@
    "state": "TN",
    "scope": "counties",
    "counties": [
-    "Chester"
+    "Chester",
+    "Decatur",
+    "Hardeman",
+    "Hardin",
+    "Haywood",
+    "Henderson",
+    "Madison",
+    "McNairy"
    ],
    "category": "transportation",
    "description": "Public transit provider in Henderson listed in the Federal Transit Administration’s National Transit Database.",
@@ -95725,7 +95808,8 @@
    "web": null,
    "url": "http://www.swhra.org",
    "sources": [
-    "https://data.transportation.gov/d/ccvf-fykn"
+    "https://data.transportation.gov/d/ccvf-fykn",
+    "https://www.tn.gov/tdot/drivers---traffic/redirect-office-of-public-transportation/redirect-public-transit-services.html"
    ],
    "reviewed_on": "2026-12-01",
    "record_status": "directory_listed",
@@ -96615,23 +96699,26 @@
    "scope": "counties",
    "counties": [
     "Bell",
-    "Coryell"
+    "Coryell",
+    "Milam"
    ],
    "category": "transportation",
    "description": "Public transit provider in Belton listed in the Federal Transit Administration’s National Transit Database.",
    "next_step": "Call and ask whether it runs door-to-door or ADA paratransit rides in your area, who qualifies and how to apply.",
    "constraints": [],
-   "phone": null,
+   "phone": "254.933.3700",
    "phone_note": null,
    "email": null,
    "web": null,
-   "url": "http://www.takethehop.com/",
+   "url": "https://www.takethehop.com/rural-demand-response",
    "sources": [
     "https://data.transportation.gov/d/ccvf-fykn",
-    "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_National_Transit_Map_Stops/FeatureServer/0"
+    "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_National_Transit_Map_Stops/FeatureServer/0",
+    "https://www.takethehop.com/rural-demand-response",
+    "https://www.txdot.gov/discover/texas-transit-agencies.html"
    ],
-   "reviewed_on": "2026-12-01",
-   "record_status": "directory_listed",
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
    "origin": "pipeline/batches/2026-12-01-open-data/candidates.csv"
   },
   {
@@ -102999,23 +103086,33 @@
    "scope": "counties",
    "counties": [
     "Uvalde",
-    "Maverick"
+    "Maverick",
+    "Dimmit",
+    "Edwards",
+    "Kinney",
+    "La Salle",
+    "Real",
+    "Zavala",
+    "Val Verde"
    ],
    "category": "transportation",
    "description": "Public transit provider in Uvalde listed in the Federal Transit Administration’s National Transit Database.",
    "next_step": "Call and ask whether it runs door-to-door or ADA paratransit rides in your area, who qualifies and how to apply.",
    "constraints": [],
-   "phone": null,
+   "phone": "(800) 499-1617",
    "phone_note": null,
    "email": null,
    "web": null,
-   "url": "http://www.paseoswart.org",
+   "url": "https://paseoswart.org/",
    "sources": [
     "https://data.transportation.gov/d/ccvf-fykn",
-    "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_National_Transit_Map_Stops/FeatureServer/0"
+    "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_National_Transit_Map_Stops/FeatureServer/0",
+    "https://paseoswart.org/",
+    "https://www.txdot.gov/discover/texas-transit-agencies.html",
+    "https://www.paseoswart.org/"
    ],
-   "reviewed_on": "2026-12-01",
-   "record_status": "directory_listed",
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
    "origin": "pipeline/batches/2026-12-01-open-data/candidates.csv"
   },
   {
@@ -106025,22 +106122,25 @@
    "state": "TX",
    "scope": "counties",
    "counties": [
-    "Somervell"
+    "Somervell",
+    "Hood"
    ],
    "category": "transportation",
    "description": "Public transit provider in Glen Rose listed in the Federal Transit Administration’s National Transit Database.",
    "next_step": "Call and ask whether it runs door-to-door or ADA paratransit rides in your area, who qualifies and how to apply.",
    "constraints": [],
-   "phone": null,
+   "phone": "(817) 573-0575",
    "phone_note": null,
    "email": null,
    "web": null,
-   "url": "http://business.granburychamber.com/list/member/the-transit-system-inc-5007514",
+   "url": "https://www.thetransitsystem.com/",
    "sources": [
-    "https://data.transportation.gov/d/ccvf-fykn"
+    "https://data.transportation.gov/d/ccvf-fykn",
+    "https://www.thetransitsystem.com/",
+    "https://www.txdot.gov/discover/texas-transit-agencies.html"
    ],
-   "reviewed_on": "2026-12-01",
-   "record_status": "directory_listed",
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
    "origin": "pipeline/batches/2026-12-01-open-data/candidates.csv"
   },
   {
@@ -110287,6 +110387,2946 @@
    "reviewed_on": "2026-12-06",
    "record_status": "directory_listed",
    "origin": "pipeline/batches/2026-12-06-state-transit/candidates.csv"
+  },
+  {
+   "id": "tx-local-transit-alamo-regional-transit-art",
+   "family": "local-transit",
+   "name": "Alamo Regional Transit (ART)",
+   "org": "Alamo Area Council of Governments",
+   "state": "TX",
+   "scope": "counties",
+   "counties": [
+    "Atascosa",
+    "Bandera",
+    "Comal",
+    "Frio",
+    "Gillespie",
+    "Guadalupe",
+    "Karnes",
+    "Kendall",
+    "Kerr",
+    "McMullen",
+    "Medina",
+    "Wilson"
+   ],
+   "category": "transportation",
+   "description": "ART provides public transportation in the non-urbanized areas of 12 counties, including shared curb-to-curb Advanced Demand Response. Reserve by noon the day before, up to 30 days ahead; fares start at $2.00 in town, and all buses carry wheelchairs.",
+   "next_step": "Call 866-889-7433 by noon the day before your trip. Ask about senior rides and free rides for veterans if they apply to you.",
+   "constraints": [],
+   "phone": "866-889-7433",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://aacog.gov/alamo-regional-transit",
+   "sources": [
+    "https://aacog.gov/resident-services/transportation-services/",
+    "https://www.txdot.gov/discover/texas-transit-agencies.html",
+    "https://aacog.gov/alamo-regional-transit"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "tx-local-transit-trax-rural-public-transit-ark",
+   "family": "local-transit",
+   "name": "TRAX rural public transit (Ark-Tex)",
+   "org": "Ark-Tex Council of Governments",
+   "state": "TX",
+   "scope": "counties",
+   "counties": [
+    "Cass",
+    "Delta",
+    "Franklin",
+    "Hopkins",
+    "Lamar",
+    "Bowie",
+    "Morris",
+    "Red River",
+    "Titus"
+   ],
+   "category": "transportation",
+   "description": "TRAX runs rural public transit in nine Northeast Texas counties, within four service regions. Rides are booked 24 hours to two weeks ahead; fares run by distance from $1.00, and vehicles have wheelchair lifts.",
+   "next_step": "Call reservations Monday to Friday, 8 a.m. to 3 p.m., at least 24 hours ahead. Ask whether it runs door-to-door rides in your county and who qualifies for free senior rides.",
+   "constraints": [],
+   "phone": "903-255-3530",
+   "phone_note": "Numbers on the provider page: 903-255-3530; toll free 1-866-575-9014",
+   "email": null,
+   "web": null,
+   "url": "https://atcog.org/transportation/atcog-rural-public-transit-district-trax/",
+   "sources": [
+    "https://atcog.org/transportation/atcog-rural-public-transit-district-trax/",
+    "https://www.txdot.gov/discover/texas-transit-agencies.html"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "tx-local-transit-panhandle-transit",
+   "family": "local-transit",
+   "name": "Panhandle Transit",
+   "org": "Panhandle Community Services, Inc.",
+   "state": "TX",
+   "scope": "counties",
+   "counties": [
+    "Armstrong",
+    "Briscoe",
+    "Carson",
+    "Castro",
+    "Childress",
+    "Collingsworth",
+    "Dallam",
+    "Deaf Smith",
+    "Donley",
+    "Gray",
+    "Hall",
+    "Hansford",
+    "Hartley",
+    "Hemphill",
+    "Hutchinson",
+    "Lipscomb",
+    "Moore",
+    "Ochiltree",
+    "Oldham",
+    "Parmer",
+    "Potter",
+    "Randall",
+    "Roberts",
+    "Sherman",
+    "Swisher",
+    "Wheeler"
+   ],
+   "category": "transportation",
+   "description": "Panhandle Transit is curb-to-curb, demand-response public transportation that anyone can ride. Rides are scheduled by need and availability; call at least 24 hours ahead.",
+   "next_step": "Call 800-800-6162 at least 24 hours ahead. Ask what a ride costs and whether the driver can help you to the door.",
+   "constraints": [],
+   "phone": "800-800-6162",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.pcsvcs.org/services/transit/",
+   "sources": [
+    "https://www.pcsvcs.org/services/transit/",
+    "https://www.txdot.gov/discover/texas-transit-agencies.html"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "tx-local-transit-south-east-texas-transit",
+   "family": "local-transit",
+   "name": "South East Texas Transit",
+   "org": "South East Texas Regional Planning Commission",
+   "state": "TX",
+   "scope": "counties",
+   "counties": [
+    "Hardin",
+    "Orange",
+    "Jefferson"
+   ],
+   "category": "transportation",
+   "description": "South East Texas Transit provides curb-to-curb demand/response transportation for residents of Orange County, Hardin County and rural western Jefferson County, and for seniors 65+ and people with disabilities in Groves, Port Neches and Nederland.",
+   "next_step": "Call the line for your county. Ask how far ahead to book and whether the driver can help you to the door.",
+   "constraints": [],
+   "phone": "(409) 745-9511",
+   "phone_note": "Orange County Transit",
+   "email": null,
+   "web": null,
+   "url": "https://www.setrpc.org/south-east-texas-transit/",
+   "sources": [
+    "https://www.setrpc.org/south-east-texas-transit/",
+    "https://www.txdot.gov/discover/texas-transit-agencies.html"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "tx-local-transit-concho-valley-transit-district",
+   "family": "local-transit",
+   "name": "Concho Valley Transit District rural routes",
+   "org": "Concho Valley Transit District",
+   "state": "TX",
+   "scope": "counties",
+   "counties": [
+    "Coke",
+    "Concho",
+    "Crockett",
+    "Irion",
+    "Kimble",
+    "Mason",
+    "McCulloch",
+    "Menard",
+    "Reagan",
+    "Schleicher",
+    "Sterling",
+    "Sutton",
+    "Tom Green"
+   ],
+   "category": "transportation",
+   "description": "Concho Valley Transit District offers free rides throughout the rural counties of the Concho Valley, with no application required. Rides are shared and must be booked 24 to 48 hours ahead, before 3 p.m. the day before.",
+   "next_step": "Call 1.877.947.8729 at least a day ahead, before 3 p.m. Ask whether it runs door-to-door rides in your county and whether a wheelchair-accessible vehicle is available.",
+   "constraints": [],
+   "phone": "1.877.947.8729",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://cvtd.org/rural-routes/",
+   "sources": [
+    "https://cvtd.org/rural-routes/",
+    "https://www.txdot.gov/discover/texas-transit-agencies.html"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "tx-local-transit-gobus",
+   "family": "local-transit",
+   "name": "GoBus",
+   "org": "East Texas Council of Governments",
+   "state": "TX",
+   "scope": "counties",
+   "counties": [
+    "Anderson",
+    "Camp",
+    "Cherokee",
+    "Harrison",
+    "Henderson",
+    "Gregg",
+    "Marion",
+    "Panola",
+    "Rains",
+    "Rusk",
+    "Smith",
+    "Upshur",
+    "Van Zandt",
+    "Wood"
+   ],
+   "category": "transportation",
+   "description": "GoBus is the rural public transit service of the East Texas Council of Governments. Trips are booked by phone or online; the fare is $2 per trip and $1 for each added stop.",
+   "next_step": "Call 1-800-590-3371 or request a trip online. Ask whether it runs door-to-door rides in your county, who qualifies and how far ahead to book.",
+   "constraints": [],
+   "phone": "1-800-590-3371",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://etcog.org/transportation-services",
+   "sources": [
+    "https://www.etcog.org/transportation-services",
+    "https://www.txdot.gov/discover/texas-transit-agencies.html",
+    "https://etcog.org/transportation-services"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "tx-local-transit-golden-crescent-rural-transit",
+   "family": "local-transit",
+   "name": "Golden Crescent rural transit",
+   "org": "Golden Crescent Regional Planning Commission",
+   "state": "TX",
+   "scope": "counties",
+   "counties": [
+    "Calhoun",
+    "DeWitt",
+    "Goliad",
+    "Gonzales",
+    "Jackson",
+    "Lavaca",
+    "Matagorda",
+    "Victoria"
+   ],
+   "category": "transportation",
+   "description": "GCRPC's rural program offers curb-to-curb transportation to the general public through contracted providers. Scheduling hours are Monday to Friday, 8:00 a.m. to 5:00 p.m.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "361-578-8775",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://gcrpc.org/services-programs/overview/transit-operations/golden-crescent-transit-rural",
+   "sources": [
+    "https://gcrpc.org/services-programs/overview/transit-operations/golden-crescent-transit-rural/",
+    "https://www.txdot.gov/discover/texas-transit-agencies.html",
+    "https://gcrpc.org/services-programs/overview/transit-operations/golden-crescent-transit-rural"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "tx-local-transit-real-transit",
+   "family": "local-transit",
+   "name": "REAL Transit",
+   "org": "Rural Economic Assistance League, Inc.",
+   "state": "TX",
+   "scope": "counties",
+   "counties": [
+    "Aransas",
+    "Bee",
+    "Brooks",
+    "Duval",
+    "Jim Hogg",
+    "Jim Wells",
+    "Live Oak",
+    "Refugio",
+    "San Patricio"
+   ],
+   "category": "transportation",
+   "description": "REAL provides general public transportation for any trip purpose, serving the general public, seniors and people with disabilities. Book at least 24 hours ahead (48 hours for out-of-town trips); fares depend on origin and destination.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(361) 668-3158",
+   "phone_note": "Numbers on the provider page: (361) 668-3158; (800) 634-8082",
+   "email": null,
+   "web": null,
+   "url": "https://www.realinc.org/transportation/",
+   "sources": [
+    "https://www.realinc.org/",
+    "https://www.beevilletx.gov/transit-real",
+    "https://www.txdot.gov/discover/texas-transit-agencies.html",
+    "https://www.realinc.org/transportation/"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "tx-local-transit-valley-metro",
+   "family": "local-transit",
+   "name": "Valley Metro",
+   "org": "Lower Rio Grande Valley Development Council",
+   "state": "TX",
+   "scope": "counties",
+   "counties": [
+    "Hidalgo",
+    "Willacy",
+    "Cameron",
+    "Starr",
+    "Zapata"
+   ],
+   "category": "transportation",
+   "description": "Valley Metro runs curb-to-curb demand response service in Willacy County, along with routes and demand response in Hidalgo, Cameron, Starr and Zapata counties. Riders with disabilities, seniors 60+ and veterans pay $1.00.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "1.800.574.8322",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.lrgvdc.org/valleymetro.html",
+   "sources": [
+    "https://lrgvdc.org/valleymetro.html",
+    "https://www.txdot.gov/discover/texas-transit-agencies.html",
+    "https://www.lrgvdc.org/valleymetro.html"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "tx-local-transit-star-transit",
+   "family": "local-transit",
+   "name": "STAR Transit",
+   "org": "STAR Transit",
+   "state": "TX",
+   "scope": "counties",
+   "counties": [
+    "Kaufman",
+    "Rockwall"
+   ],
+   "category": "transportation",
+   "description": "TxDOT lists STAR Transit as the rural transit district for Kaufman and Rockwall counties.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "877-631-5278",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.startransit.org/",
+   "sources": [
+    "https://www.txdot.gov/discover/texas-transit-agencies.html",
+    "https://www.startransit.org/"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "tx-local-transit-sharp-lines-rural-public-trans",
+   "family": "local-transit",
+   "name": "SHARP Lines Rural Public Transportation",
+   "org": "Rolling Plains Management Corporation",
+   "state": "TX",
+   "scope": "counties",
+   "counties": [
+    "Archer",
+    "Baylor",
+    "Cottle",
+    "Foard",
+    "Hardeman",
+    "Jack",
+    "Wichita",
+    "Wilbarger",
+    "Young"
+   ],
+   "category": "transportation",
+   "description": "SHARP Lines provides curb-to-curb rural public transportation. Reservations must be made 48 hours ahead and up to a week in advance; private-pay fares start at $2.00 one way in the same county.",
+   "next_step": "Call dispatch at least 48 hours ahead. Ask who qualifies, whether you need a curb-to-curb or more help, and what your trip will cost.",
+   "constraints": [],
+   "phone": "(940) 684-1572",
+   "phone_note": "Numbers on the provider page: (940) 684-1572; 800-633-0852",
+   "email": null,
+   "web": null,
+   "url": "https://rollingplains.org/rolling-plain-programs/transportation/",
+   "sources": [
+    "https://www.txdot.gov/discover/texas-transit-agencies.html",
+    "https://rollingplains.org/rolling-plain-programs/transportation/"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "tx-local-transit-double-mountain-coach",
+   "family": "local-transit",
+   "name": "Double Mountain Coach",
+   "org": "Aspermont Small Business Development Center, Inc. (Double Mountain Outreach Services)",
+   "state": "TX",
+   "scope": "counties",
+   "counties": [
+    "Fisher",
+    "Haskell",
+    "Jones",
+    "Kent",
+    "Knox",
+    "Stonewall",
+    "Throckmorton"
+   ],
+   "category": "transportation",
+   "description": "Double Mountain Coach provides rural transportation for residents of seven counties. The office is open Monday to Friday, 8:00 AM to 5:00 PM.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(940) 989-2239",
+   "phone_note": "Numbers on the provider page: (940) 989-2239; (800) 722-0137",
+   "email": null,
+   "web": null,
+   "url": "https://www.doublemountainservices.com/double-mountain-coach",
+   "sources": [
+    "https://www.txdot.gov/discover/texas-transit-agencies.html",
+    "https://www.doublemountainservices.com/double-mountain-coach"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "tx-local-transit-trax-west-texas-opportunities",
+   "family": "local-transit",
+   "name": "TRAX (West Texas Opportunities)",
+   "org": "West Texas Opportunities, Inc.",
+   "state": "TX",
+   "scope": "counties",
+   "counties": [
+    "Andrews",
+    "Borden",
+    "Brewster",
+    "Crane",
+    "Culberson",
+    "Dawson",
+    "Gaines",
+    "Glasscock",
+    "Howard",
+    "Hudspeth",
+    "Jeff Davis",
+    "Loving",
+    "Ector",
+    "Martin",
+    "Midland",
+    "Pecos",
+    "Reeves",
+    "Terrell",
+    "Upton",
+    "Ward",
+    "Winkler",
+    "Presidio"
+   ],
+   "category": "transportation",
+   "description": "TRAX is West Texas Opportunities' public transportation program for the general public in non-urbanized areas, and the agency lists a TRAX transportation office in each county shown.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "1-800-245-9028",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.gowto.org/transportation/",
+   "sources": [
+    "https://www.txdot.gov/discover/texas-transit-agencies.html",
+    "https://www.gowto.org/transportation/",
+    "https://www.gowto.org/contact-locations/"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-allen-regional-transit-paola-a",
+   "family": "local-transit",
+   "name": "Allen Regional Transit (Paola area)",
+   "org": "Allen Regional Transit",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Miami",
+    "Allen"
+   ],
+   "category": "transportation",
+   "description": "General public transportation for the Paola area, including but not limited to elderly and disabled riders. Out-of-city fares depend on distance.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "620-380-5288",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://miamicountykansascouncilonaging.com/paola-senior-center/",
+   "sources": [
+    "https://miamicountykansascouncilonaging.com/paola-senior-center/",
+    "https://kutc.ku.edu/allen-regional-transit-art-paola-location",
+    "https://kutc.ku.edu/coordinated-transit-district-5",
+    "https://thriveallencounty.org/transportation/",
+    "https://kutc.ku.edu/allen-regional-transit-0",
+    "https://kutc.ku.edu/coordinated-transit-district-10"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-pratt-county-general-public-tr",
+   "family": "local-transit",
+   "name": "Pratt County General Public Transportation",
+   "org": "Pratt County Council on Aging",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Pratt"
+   ],
+   "category": "transportation",
+   "description": "General public transportation open to all ages in Pratt and Pratt County, with out-of-town trips on at least 24 hours' notice. In-town (Pratt) fare is $1.00.",
+   "next_step": "Call at least a day ahead and ask whether the bus can take you door to door, where it goes on your day and what the trip costs.",
+   "constraints": [],
+   "phone": "620-672-7811",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.prattcounty.org/265/General-Public-Transportation",
+   "sources": [
+    "https://www.prattcounty.org/265/General-Public-Transportation",
+    "https://kutc.ku.edu/pratt-county-council-aging",
+    "https://kutc.ku.edu/coordinated-transit-district-2"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-quivira-transit",
+   "family": "local-transit",
+   "name": "Quivira Transit",
+   "org": "Rice County Council on Aging, Inc.",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Rice"
+   ],
+   "category": "transportation",
+   "description": "General public transportation for all ages from Rice County, with in-county trips and longer trips to towns such as Hutchinson, Great Bend, McPherson, Wichita, Salina and Hays. It is also a Medicaid transportation provider.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "620-257-5153",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.ricecountycouncilonaging.com/transportation",
+   "sources": [
+    "https://www.ricecountycouncilonaging.com/transportation",
+    "https://kutc.ku.edu/rice-county-council-aging",
+    "https://kutc.ku.edu/coordinated-transit-district-2"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-sunflower-diversified-services",
+   "family": "local-transit",
+   "name": "Sunflower Diversified Services General Public Transportation",
+   "org": "Sunflower Diversified Services",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Barton",
+    "Pawnee",
+    "Rice",
+    "Rush",
+    "Stafford"
+   ],
+   "category": "transportation",
+   "description": "General public transportation with scheduled routes in Rice, Rush and Stafford counties and service in Barton County; the agency says it serves Barton, Pawnee, Rice, Rush and Stafford counties. Fare is $3.00 per one-way trip.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "620-792-7797",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.sunflowerdiv.com/general-transportation",
+   "sources": [
+    "https://www.sunflowerdiv.com/general-transportation",
+    "https://www.sunflowerdiv.com/",
+    "https://kutc.ku.edu/sunflower-diversified-services",
+    "https://kutc.ku.edu/coordinated-transit-district-2"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-mcds-general-public-transporta",
+   "family": "local-transit",
+   "name": "MCDS General Public Transportation",
+   "org": "Multi Community Diversified Services, Inc.",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "McPherson"
+   ],
+   "category": "transportation",
+   "description": "General public transportation with a fleet of vehicles and trained drivers. The state transit directory lists fixed routes with deviation in McPherson County and medical rides by appointment with 24 hours' notice.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "620-241-6693",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.mcds-ks.org/transportation",
+   "sources": [
+    "https://www.mcds-ks.org/transportation",
+    "https://kutc.ku.edu/multi-community-diversified-services-inc",
+    "https://kutc.ku.edu/coordinated-transit-district-2"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-doniphan-county-public-transpo",
+   "family": "local-transit",
+   "name": "Doniphan County Public Transportation",
+   "org": "Doniphan County (Council on Aging)",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Doniphan"
+   ],
+   "category": "transportation",
+   "description": "General public transportation Monday to Friday, 8 a.m. to 5 p.m., for Doniphan County residents. The fleet of four minivans and a lift-equipped van is wheelchair accessible; local round trips are $10 and out-of-area round trips are $35.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "785-985-2380",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.dpcountyks.com/county-directory/departments/aging-department/services-information/public-transportation",
+   "sources": [
+    "https://www.dpcountyks.com/county-directory/departments/aging-department/services-information/public-transportation",
+    "https://kutc.ku.edu/doniphan-county-transportation",
+    "https://kutc.ku.edu/coordinated-transit-district-3"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-ata-bus-demand-response-and-ru",
+   "family": "local-transit",
+   "name": "ATA Bus demand response and rural service",
+   "org": "Flint Hills Area Transportation Agency",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Geary",
+    "Riley"
+   ],
+   "category": "transportation",
+   "description": "Fixed routes in Manhattan and Junction City plus curb-to-curb demand-response rides, including service for rural Geary County and northern Riley County. ADA paratransit and demand response are for riders who qualify as disabled under the ADA or are 60 or older and cannot use the fixed routes, after an application.",
+   "next_step": "Ask whether you need to apply for paratransit or demand response, and book by 5 p.m. the day before.",
+   "constraints": [],
+   "phone": "(785) 537-6345",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.fhata.org/demand-response",
+   "sources": [
+    "https://www.fhata.org/demand-response",
+    "https://www.fhata.org/regional-services",
+    "https://kutc.ku.edu/flint-hills-area-transportation-agency-inc",
+    "https://kutc.ku.edu/coordinated-transit-district-4"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-louisburg-area-senior-citizens",
+   "family": "local-transit",
+   "name": "Louisburg Area Senior Citizens Center transportation",
+   "org": "Louisburg Area Senior Citizens, Inc.",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Miami"
+   ],
+   "category": "transportation",
+   "description": "Transportation for the general public, equipped to carry disabled passengers. Round trips are $4 inside Louisburg, $6 elsewhere in Miami County and $25 outside the county.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "913-837-5113",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://louisburgkansas.gov/211/Public-Transportation",
+   "sources": [
+    "https://louisburgkansas.gov/211/Public-Transportation",
+    "https://kutc.ku.edu/louisburg-area-senior-citizens-inc",
+    "https://kutc.ku.edu/coordinated-transit-district-5"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-coffey-county-transportation",
+   "family": "local-transit",
+   "name": "Coffey County Transportation",
+   "org": "Coffey County Transportation",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Coffey"
+   ],
+   "category": "transportation",
+   "description": "All Coffey County residents may ride the bus to medical appointments or for shopping; three buses are lift-equipped. Book by noon the day before.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "620-364-1935",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://burlingtonkansas.gov/around-burlington/public-transportation/",
+   "sources": [
+    "https://burlingtonkansas.gov/around-burlington/public-transportation/",
+    "https://kutc.ku.edu/coffey-county-transportation",
+    "https://kutc.ku.edu/coordinated-transit-district-5"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-lyon-county-area-transportatio",
+   "family": "local-transit",
+   "name": "Lyon County Area Transportation (LCAT)",
+   "org": "Lyon County",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Lyon"
+   ],
+   "category": "transportation",
+   "description": "County public transportation with buses in Emporia, rides outside the city limits and regional trips. Round trips to destinations outside the city limits are $10, not counting regional service.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "620-343-4207",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.lyoncountyks.gov/176/LCAT",
+   "sources": [
+    "https://www.lyoncountyks.gov/176/LCAT",
+    "https://kutc.ku.edu/lyon-county-area-transportation",
+    "https://kutc.ku.edu/coordinated-transit-district-5"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-city-of-dodge-city",
+   "family": "local-transit",
+   "name": "Dodge City Public Transportation (D-TRAN, Para-TRAN, R-TRAN)",
+   "org": "City of Dodge City",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Ford"
+   ],
+   "category": "transportation",
+   "description": "Three fixed bus routes in Dodge City, door-to-door Para-TRAN for people who cannot use the bus because of a disability (application required), and R-TRAN door-to-door rides up to 2 miles beyond the city limits. Reservations are needed 24 hours ahead.",
+   "next_step": "Call a day ahead; ask for a Para-TRAN application if a disability keeps you from using the bus.",
+   "constraints": [],
+   "phone": "620-225-8119",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.dodgecity.org/727/Public-Transportation",
+   "sources": [
+    "https://www.dodgecity.org/727/Public-Transportation",
+    "https://kutc.ku.edu/city-dodge-city",
+    "https://kutc.ku.edu/coordinated-transit-district-6"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-finney-county-transit",
+   "family": "local-transit",
+   "name": "Finney County Transit",
+   "org": "Finney County Committee on Aging, Inc.",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Finney"
+   ],
+   "category": "transportation",
+   "description": "Four fixed routes for the general public, demand response for county riders, and mini-buses for people with disabilities. Open Monday to Friday, 6 a.m. to 7 p.m.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "620-272-3626",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://finneycountytransit.org/",
+   "sources": [
+    "https://finneycountytransit.org/",
+    "https://kutc.ku.edu/finney-county-committee-aging-inc",
+    "https://kutc.ku.edu/coordinated-transit-district-6"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-hodgeman-county-health-center",
+   "family": "local-transit",
+   "name": "Hodgeman County Health Center free transportation bus",
+   "org": "Hodgeman County Health Center",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Hodgeman"
+   ],
+   "category": "transportation",
+   "description": "Free bus rides for Hodgeman County residents to and from clinic appointments and outpatient services such as wound care, imaging and outpatient surgery.",
+   "next_step": "Call to book a ride to your appointment and ask whether it can pick you up at your door.",
+   "constraints": [],
+   "phone": "(620) 357-8361",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.hchconline.org/transportation",
+   "sources": [
+    "https://www.hchconline.org/transportation",
+    "https://kutc.ku.edu/hodgeman-county-health-center",
+    "https://kutc.ku.edu/coordinated-transit-district-6"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-southwest-health-transport",
+   "family": "local-transit",
+   "name": "Southwest Health Transport",
+   "org": "Southwest Health Transport, Inc.",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Grant"
+   ],
+   "category": "transportation",
+   "description": "A 14-passenger bus from Ulysses to Garden City on Monday, Wednesday and Friday for elderly people and people with disabilities; others with a medical need may ride if seats are open. One-way fare is $10.",
+   "next_step": "Call at least 24 hours ahead to reserve a seat on the Garden City bus.",
+   "constraints": [],
+   "phone": "620-952-9667",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://southwesthealthtransport.multiscreensite.com/",
+   "sources": [
+    "https://southwesthealthtransport.multiscreensite.com/",
+    "https://southwesthealthtransport.multiscreensite.com/bus-fares",
+    "https://kutc.ku.edu/southwest-health-transport-inc",
+    "https://kutc.ku.edu/coordinated-transit-district-6"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-occk-regional-paratransit",
+   "family": "local-transit",
+   "name": "OCCK Regional Paratransit",
+   "org": "OCCK, Inc. (OCCK Transportation)",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Clay",
+    "Cloud",
+    "Dickinson",
+    "Ellsworth",
+    "Jewell",
+    "Mitchell",
+    "Lincoln",
+    "Marion",
+    "McPherson",
+    "Osborne",
+    "Ottawa",
+    "Republic",
+    "Saline",
+    "Smith"
+   ],
+   "category": "transportation",
+   "description": "Origin-to-destination, on-demand rides for the general public across north central Kansas, including riders with disabilities and seniors. Fares are $2 each way in Saline County and 10 cents a mile outside it; personal assistants ride free.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "785-826-1583",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://salinacitygo.com/regional-paratransit-demand-response-services/",
+   "sources": [
+    "https://salinacitygo.com/regional-paratransit-demand-response-services/",
+    "https://kutc.ku.edu/occk-inc",
+    "https://kutc.ku.edu/coordinated-transit-district-7"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-solomon-valley-transportation",
+   "family": "local-transit",
+   "name": "Solomon Valley Transportation",
+   "org": "Solomon Valley Transportation, Inc.",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Jewell",
+    "Mitchell",
+    "Osborne"
+   ],
+   "category": "transportation",
+   "description": "Demand-response service for the general public, including passengers with disabilities and seniors, to medical appointments, work, shopping, airports and more. Suggested donation is $1.50 each way within the three counties.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "785-534-2395",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.solvaltrans.com/",
+   "sources": [
+    "https://www.solvaltrans.com/about-us",
+    "https://www.solvaltrans.com/bus-fares",
+    "https://kutc.ku.edu/solomon-valley-transportation-inc",
+    "https://kutc.ku.edu/coordinated-transit-district-7"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-sc-public-transportation-commu",
+   "family": "local-transit",
+   "name": "SC Public Transportation Community Connection",
+   "org": "City of Smith Center",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Smith"
+   ],
+   "category": "transportation",
+   "description": "Wheelchair-accessible vans for anyone, first come, first served, in Smith Center and throughout Smith County, Monday to Friday 8 to 4. City rides are $1 one way; county rides start at $2.50 one way.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "785-282-3812",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.smithcenterks.com/public-transportation",
+   "sources": [
+    "https://www.smithcenterks.com/public-transportation",
+    "https://kutc.ku.edu/city-smith-center-general-public-transportation",
+    "https://kutc.ku.edu/coordinated-transit-district-8"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-decatur-county-transportation",
+   "family": "local-transit",
+   "name": "Decatur County Transportation Bus",
+   "org": "Decatur County",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Decatur"
+   ],
+   "category": "transportation",
+   "description": "Public transit for the Decatur County community, first come, first served, for all ages (15 or older to ride alone). Riders who need help from curb to home need a personal attendant.",
+   "next_step": "Call and ask whether the bus can bring a helper along and what a ride costs.",
+   "constraints": [],
+   "phone": "785-475-8102",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.dccoks.org/transportation-bus",
+   "sources": [
+    "https://www.dccoks.org/transportation-bus",
+    "https://kutc.ku.edu/decatur-county-transportation",
+    "https://kutc.ku.edu/coordinated-transit-district-8"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-access-transportation",
+   "family": "local-transit",
+   "name": "ACCESS Transportation",
+   "org": "Developmental Services of Northwest Kansas (DSNWK)",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Ellis"
+   ],
+   "category": "transportation",
+   "description": "On-demand transportation for the general public in Hays and Ellis County, Monday to Friday 6 a.m. to 9:30 p.m. and Saturday 6 a.m. to 3:30 p.m. One-way fares are $3 in Hays and $5 elsewhere in Ellis County.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "785-628-1052",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://sites.google.com/mydsnwk.org/access",
+   "sources": [
+    "https://sites.google.com/mydsnwk.org/access",
+    "https://kutc.ku.edu/developmental-services-nw-kansas",
+    "https://kutc.ku.edu/coordinated-transit-district-8"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-gcmc-general-public-transporta",
+   "family": "local-transit",
+   "name": "GCMC General Public Transportation Vans",
+   "org": "Gove County Medical Center",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Cheyenne",
+    "Decatur",
+    "Ellis",
+    "Gove",
+    "Graham",
+    "Logan",
+    "Norton",
+    "Osborne",
+    "Phillips",
+    "Rawlins",
+    "Rooks",
+    "Rush",
+    "Russell",
+    "Sheridan",
+    "Sherman",
+    "Smith",
+    "Thomas",
+    "Trego",
+    "Wallace"
+   ],
+   "category": "transportation",
+   "description": "Two wheelchair-accessible vans take the public to destinations within a 90-mile radius of Quinter, Kansas only, for appointments, shopping and errands. A free-will donation is asked.",
+   "next_step": "Call (785) 754-5141 and ask whether your pickup point is within 90 miles of Quinter.",
+   "constraints": [],
+   "phone": "(785) 754-5141",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://gcmc.org/patients-and-visitors/transportation/",
+   "sources": [
+    "https://gcmc.org/patients-and-visitors/transportation/",
+    "https://kutc.ku.edu/gove-county-medical-center",
+    "https://kutc.ku.edu/coordinated-transit-district-8"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-walt-wellington-area-local-tra",
+   "family": "local-transit",
+   "name": "WALT (Wellington Area Local Transit)",
+   "org": "Futures Unlimited, Inc.",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Sumner"
+   ],
+   "category": "transportation",
+   "description": "Wheelchair-accessible shuttle for the general public in Wellington at $2 a ride, Monday to Friday 7:30 to 4:30; riders 60 and older pay half fare and aides ride free.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "620-326-9996",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://futures-unlimited.org/transportation/",
+   "sources": [
+    "https://futures-unlimited.org/transportation/",
+    "https://kutc.ku.edu/futures-unlimited-inc",
+    "https://kutc.ku.edu/coordinated-transit-district-9"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-twin-rivers-general-public-tra",
+   "family": "local-transit",
+   "name": "Twin Rivers General Public Transportation",
+   "org": "Twin Rivers Developmental Supports, Inc.",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Cowley"
+   ],
+   "category": "transportation",
+   "description": "General public transportation Monday to Friday, 9 a.m. to 4 p.m., with 24 hours' notice, in the Arkansas City and Winfield area. Fares are $2 each way in city limits and $4 each way outside them.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "620-442-3575",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://twinriversdevelopmental.com/facility-services/",
+   "sources": [
+    "https://twinriversdevelopmental.com/facility-services/",
+    "https://kutc.ku.edu/twin-rivers-developmental-supports-inc",
+    "https://kutc.ku.edu/coordinated-transit-district-9"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-connections-transportation",
+   "family": "local-transit",
+   "name": "Connections Transportation",
+   "org": "Four County Mental Health Center",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Chautauqua",
+    "Cowley",
+    "Elk",
+    "Montgomery",
+    "Wilson"
+   ],
+   "category": "transportation",
+   "description": "First come, first served shared-ride transportation for the public; book by phone two business days ahead. Children under 17 must ride with a parent or guardian.",
+   "next_step": "Call two business days ahead and ask whether a driver can help you to the door and what the ride costs.",
+   "constraints": [],
+   "phone": "(620) 332-1976",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.fourcounty.com/services/mental-health-support/transportation-assistance/",
+   "sources": [
+    "https://www.fourcounty.com/services/mental-health-support/transportation-assistance/",
+    "https://kutc.ku.edu/four-county-mental-health",
+    "https://kutc.ku.edu/coordinated-transit-district-10"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-class-public-transportation",
+   "family": "local-transit",
+   "name": "CLASS public transportation",
+   "org": "Class LTD",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Cherokee",
+    "Crawford",
+    "Labette",
+    "Montgomery"
+   ],
+   "category": "transportation",
+   "description": "Public transportation services in Cherokee, Crawford, Labette and Montgomery counties. The state directory lists general public service in Parsons and demand response to Columbus, Pittsburg, Independence and Coffeyville.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "888-657-2107",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.classltd.org/class-services/transportation/",
+   "sources": [
+    "https://www.classltd.org/class-services/transportation/",
+    "https://kutc.ku.edu/class-ltd",
+    "https://kutc.ku.edu/coordinated-transit-district-10"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-carevan",
+   "family": "local-transit",
+   "name": "CareVan",
+   "org": "Community Health Center of Southeast Kansas",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Bourbon",
+    "Crawford",
+    "Cherokee"
+   ],
+   "category": "transportation",
+   "description": "General public and non-emergency medical transportation, first come, first served, in Bourbon, Crawford and Cherokee counties. All vehicles are wheelchair accessible; rides can be booked up to 3 months ahead.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(833) 228-7433",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://chcsek.org/compassionate-care/carevan/",
+   "sources": [
+    "https://chcsek.org/compassionate-care/carevan/",
+    "https://kutc.ku.edu/community-health-center-southeast-kansas",
+    "https://kutc.ku.edu/coordinated-transit-district-10"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-sek-cap-general-public-transpo",
+   "family": "local-transit",
+   "name": "SEK-CAP General Public Transportation",
+   "org": "Southeast Kansas Community Action Program, Inc.",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Bourbon",
+    "Crawford",
+    "Neosho"
+   ],
+   "category": "transportation",
+   "description": "Demand-response general public transportation with a suggested $1 donation; no one is refused for not paying. Service runs in Bourbon (BbGo, Mon/Wed/Fri), Crawford and Neosho counties; rides from Neosho County can go to any bordering county.",
+   "next_step": "Call at least a day ahead (620-724-6350) and ask whether the driver can help you to the door.",
+   "constraints": [],
+   "phone": "620-724-6350",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://sek-cap.com/services/transportation/",
+   "sources": [
+    "https://sek-cap.com/services/transportation/",
+    "https://kutc.ku.edu/southeast-kansas-community-action-program-inc",
+    "https://kutc.ku.edu/coordinated-transit-district-10"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-elk-county-council-on-aging",
+   "family": "local-transit",
+   "name": "Elk County Council on Aging Public Transportation",
+   "org": "Elk County Council on Aging",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Elk"
+   ],
+   "category": "transportation",
+   "description": "Transportation for all Elk County residents; fares depend on the town. The council lists a separate public transportation phone line.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "620-647-6335",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.sckaaa.org/elk-county/",
+   "sources": [
+    "https://www.sckaaa.org/elk-county/",
+    "https://kutc.ku.edu/elk-county-council-aging",
+    "https://kutc.ku.edu/coordinated-transit-district-10"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-mcpherson-county-council-on-ag",
+   "family": "local-transit",
+   "name": "McPherson County Council on Aging transportation",
+   "org": "McPherson County Council on Aging",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "McPherson"
+   ],
+   "category": "transportation",
+   "description": "Demand-response rides for elderly, disabled and general public riders in McPherson County, $1.00 each way, per the state transit directory.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "620-241-4383",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://kutc.ku.edu/mcpherson-county-council-aging",
+   "sources": [
+    "https://kutc.ku.edu/mcpherson-county-council-aging",
+    "https://kutc.ku.edu/coordinated-transit-district-2"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-reno-county-area-transit-rcat",
+   "family": "local-transit",
+   "name": "Reno County Area Transit (RCAT)",
+   "org": "Reno County Public Transportation Department",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Reno"
+   ],
+   "category": "transportation",
+   "description": "Fixed route, demand response and paratransit for elderly, disabled and general public riders; the state directory lists a $1.00 fare and $8 rural on-demand fare.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "620-694-2913",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://kutc.ku.edu/reno-county-public-transportation-department",
+   "sources": [
+    "https://kutc.ku.edu/reno-county-public-transportation-department",
+    "https://kutc.ku.edu/coordinated-transit-district-2"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-hilltop-community-center-trans",
+   "family": "local-transit",
+   "name": "Hilltop Community Center transportation",
+   "org": "City of Herington / Hilltop Community Center",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Dickinson"
+   ],
+   "category": "transportation",
+   "description": "Demand-response general public rides within the city limits of Herington, $1.50 one way, per the state transit directory.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "785-258-2956",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://kutc.ku.edu/city-heringtonhilltop-community-center",
+   "sources": [
+    "https://kutc.ku.edu/city-heringtonhilltop-community-center",
+    "https://kutc.ku.edu/coordinated-transit-district-4"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-jefferson-county-service-organ",
+   "family": "local-transit",
+   "name": "Jefferson County Service Organization transportation",
+   "org": "Jefferson County Service Organization",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Jefferson"
+   ],
+   "category": "transportation",
+   "description": "Demand-response rides for Jefferson County residents to Lawrence, Topeka, Leavenworth and Atchison within 50 miles, by donation, per the state transit directory.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "785-863-2637",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://kutc.ku.edu/jefferson-county-service-organization",
+   "sources": [
+    "https://kutc.ku.edu/jefferson-county-service-organization",
+    "https://kutc.ku.edu/coordinated-transit-district-3"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-prairie-band-potawatomi-nation",
+   "family": "local-transit",
+   "name": "Prairie Band Potawatomi Nation transit",
+   "org": "Prairie Band Potawatomi Nation",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Jackson",
+    "Shawnee"
+   ],
+   "category": "transportation",
+   "description": "Demand-response rides for elderly, disabled and general public riders; $2.00, $1.00 for seniors, per the state transit directory.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "785-966-8069",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://kutc.ku.edu/prairie-band-potawatomi-nation",
+   "sources": [
+    "https://kutc.ku.edu/prairie-band-potawatomi-nation",
+    "https://kutc.ku.edu/coordinated-transit-district-3"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-project-concern-transportation",
+   "family": "local-transit",
+   "name": "Project Concern transportation",
+   "org": "Project Concern",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Atchison"
+   ],
+   "category": "transportation",
+   "description": "Demand-response general public rides within Atchison County with one day's notice; $3 round trip in city limits, per the state transit directory.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "913-367-4655",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://kutc.ku.edu/project-concern",
+   "sources": [
+    "https://kutc.ku.edu/project-concern",
+    "https://kutc.ku.edu/coordinated-transit-district-3"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-the-guidance-center-transporta",
+   "family": "local-transit",
+   "name": "The Guidance Center transportation",
+   "org": "The Guidance Center",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Leavenworth",
+    "Atchison",
+    "Jefferson"
+   ],
+   "category": "transportation",
+   "description": "Demand-response rides for elderly, disabled and general public riders in Leavenworth, Atchison and Jefferson counties, no fare, per the state transit directory.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "913-426-1311",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://kutc.ku.edu/guidance-center",
+   "sources": [
+    "https://kutc.ku.edu/guidance-center",
+    "https://kutc.ku.edu/coordinated-transit-district-3"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-clay-county-task-force-transpo",
+   "family": "local-transit",
+   "name": "Clay County Task Force transportation",
+   "org": "Clay County Task Force, Inc.",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Clay"
+   ],
+   "category": "transportation",
+   "description": "Demand-response general public rides in Clay Center, $2.00, weekdays and Saturdays, per the state transit directory.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "785-447-3675",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://kutc.ku.edu/clay-county-task-force-inc",
+   "sources": [
+    "https://kutc.ku.edu/clay-county-task-force-inc",
+    "https://kutc.ku.edu/coordinated-transit-district-4"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-community-healthcare-system-tr",
+   "family": "local-transit",
+   "name": "Community HealthCare System transportation",
+   "org": "Community HealthCare System, Inc.",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Jackson",
+    "Marshall",
+    "Nemaha",
+    "Pottawatomie"
+   ],
+   "category": "transportation",
+   "description": "Rides based at the Onaga hospital, mainly to medical appointments; fares based on distance, per the state transit directory.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "785-889-4274",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://kutc.ku.edu/community-healthcare-system-inc",
+   "sources": [
+    "https://kutc.ku.edu/community-healthcare-system-inc",
+    "https://kutc.ku.edu/coordinated-transit-district-4"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-geary-county-senior-center-tra",
+   "family": "local-transit",
+   "name": "Geary County Senior Center transportation",
+   "org": "Geary County Senior Center",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Geary"
+   ],
+   "category": "transportation",
+   "description": "Rides for elderly and disabled people within 6 miles of the senior center in Junction City, $2.00 a ride, per the state transit directory.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "785-238-4015",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://kutc.ku.edu/geary-county-senior-center",
+   "sources": [
+    "https://kutc.ku.edu/geary-county-senior-center",
+    "https://kutc.ku.edu/coordinated-transit-district-4"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-marshall-county-agency-on-agin",
+   "family": "local-transit",
+   "name": "Marshall County Agency on Aging general public transportation",
+   "org": "Marshall County Agency on Aging",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Marshall"
+   ],
+   "category": "transportation",
+   "description": "General public rides anywhere in Marshall County, with out-of-county trips on set dates to places such as Manhattan, Topeka and Lincoln, NE, per the state transit directory.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "785-562-2020",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://kutc.ku.edu/marshall-county-agency-aging",
+   "sources": [
+    "https://kutc.ku.edu/marshall-county-agency-aging",
+    "https://kutc.ku.edu/coordinated-transit-district-4"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-community-senior-service-cente",
+   "family": "local-transit",
+   "name": "Community Senior Service Center transportation",
+   "org": "Community Senior Service Center, Inc.",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Miami"
+   ],
+   "category": "transportation",
+   "description": "General public rides from Osawatomie to Paola and the southern 40% of Miami County, $2 per stop, per the state transit directory.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "913-755-4786",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://kutc.ku.edu/community-senior-service-center-inc",
+   "sources": [
+    "https://kutc.ku.edu/community-senior-service-center-inc",
+    "https://kutc.ku.edu/coordinated-transit-district-5"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-franklin-county-services-for-t",
+   "family": "local-transit",
+   "name": "Franklin County Services for the Elderly transportation",
+   "org": "Franklin County Services for the Elderly",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Franklin"
+   ],
+   "category": "transportation",
+   "description": "Demand-response rides in Franklin County for elderly, disabled and general public riders; $1.50 in city, $3.00 in county, per the state transit directory.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "785-242-7440",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://kutc.ku.edu/franklin-county-services-elderly",
+   "sources": [
+    "https://kutc.ku.edu/franklin-county-services-elderly",
+    "https://kutc.ku.edu/coordinated-transit-district-5"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-linn-county-transportation",
+   "family": "local-transit",
+   "name": "Linn County Transportation",
+   "org": "Linn County",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Linn"
+   ],
+   "category": "transportation",
+   "description": "Rides for elderly, disabled and general public riders from Linn County; free within the county, per the state transit directory.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "913-795-2279",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://kutc.ku.edu/linn-county-transportation",
+   "sources": [
+    "https://kutc.ku.edu/linn-county-transportation",
+    "https://kutc.ku.edu/coordinated-transit-district-5"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-greeley-county-health-services",
+   "family": "local-transit",
+   "name": "Greeley County Health Services transportation",
+   "org": "Greeley County Health Services",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Greeley"
+   ],
+   "category": "transportation",
+   "description": "Demand-response medical trips for elderly, disabled, general public and Medicaid riders, per the state transit directory.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "620-376-4221",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://kutc.ku.edu/greeley-county-health-services",
+   "sources": [
+    "https://kutc.ku.edu/greeley-county-health-services",
+    "https://kutc.ku.edu/coordinated-transit-district-6"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-ness-county-hospital-transport",
+   "family": "local-transit",
+   "name": "Ness County Hospital transportation",
+   "org": "Ness County Hospital",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Ness"
+   ],
+   "category": "transportation",
+   "description": "Listed for medical trips; the directory's description says the service is for clients who are mentally disabled.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "785-798-2291",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://kutc.ku.edu/ness-county-hospital",
+   "sources": [
+    "https://kutc.ku.edu/ness-county-hospital",
+    "https://kutc.ku.edu/coordinated-transit-district-6"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-protection-valley-manor-transp",
+   "family": "local-transit",
+   "name": "Protection Valley Manor transportation",
+   "org": "Protection Valley Manor, Inc.",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Comanche"
+   ],
+   "category": "transportation",
+   "description": "Rides for residents and local elderly or disabled people to doctor and other appointments within 40-70 miles of Protection, no fare, per the state transit directory.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "620-622-4261",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://kutc.ku.edu/protection-valley-manor-inc",
+   "sources": [
+    "https://kutc.ku.edu/protection-valley-manor-inc",
+    "https://kutc.ku.edu/coordinated-transit-district-6"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-city-of-goodland-public-transp",
+   "family": "local-transit",
+   "name": "City of Goodland Public Transportation",
+   "org": "City of Goodland",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Sherman"
+   ],
+   "category": "transportation",
+   "description": "Demand-response rides within Goodland city limits, $1.50 per destination, per the state transit directory.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "785-890-4500",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://kutc.ku.edu/city-goodland",
+   "sources": [
+    "https://kutc.ku.edu/city-goodland",
+    "https://kutc.ku.edu/coordinated-transit-district-8"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-trego-county-transportation",
+   "family": "local-transit",
+   "name": "Trego County Transportation",
+   "org": "City of WaKeeney",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Trego"
+   ],
+   "category": "transportation",
+   "description": "One vehicle serves the county and one serves in-town trips, within 60 miles of WaKeeney; $1.75 one way, per the state transit directory.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "785-743-5791",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://kutc.ku.edu/city-wakeeney",
+   "sources": [
+    "https://kutc.ku.edu/city-wakeeney",
+    "https://kutc.ku.edu/coordinated-transit-district-8"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-rawlins-county-transportation",
+   "family": "local-transit",
+   "name": "Rawlins County transportation",
+   "org": "Rawlins County",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Rawlins"
+   ],
+   "category": "transportation",
+   "description": "Demand-response rides in Rawlins County by donation, per the state transit directory.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "785-626-3351",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://kutc.ku.edu/county-rawlins",
+   "sources": [
+    "https://kutc.ku.edu/county-rawlins",
+    "https://kutc.ku.edu/coordinated-transit-district-8"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-logan-county-transportation",
+   "family": "local-transit",
+   "name": "Logan County Transportation",
+   "org": "Logan County Hospital",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Logan"
+   ],
+   "category": "transportation",
+   "description": "Demand-response rides, $2 per trip and $1.67 for disabled or elderly riders, service area 'County/City only', per the state transit directory.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "785-672-3211",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://kutc.ku.edu/logan-county-hospital",
+   "sources": [
+    "https://kutc.ku.edu/logan-county-hospital",
+    "https://kutc.ku.edu/coordinated-transit-district-8"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-norton-county-senior-citizens",
+   "family": "local-transit",
+   "name": "Norton County Senior Citizens + Community Center transportation",
+   "org": "Norton County Senior Citizens + Community Center",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Norton"
+   ],
+   "category": "transportation",
+   "description": "A handicap-accessible van and bus, 8 a.m. to 3 p.m., in Norton County; suggested donation $2 in town, $10 in county, per the state transit directory.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "785-877-5352",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://kutc.ku.edu/norton-county-senior-citizens-community-center",
+   "sources": [
+    "https://kutc.ku.edu/norton-county-senior-citizens-community-center",
+    "https://kutc.ku.edu/coordinated-transit-district-8"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-rooks-county-transportation-se",
+   "family": "local-transit",
+   "name": "Rooks County Transportation Services",
+   "org": "Rooks County Health Center",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Rooks"
+   ],
+   "category": "transportation",
+   "description": "Curb-to-curb general public rides for Rooks County residents, Monday to Friday 8 to 5, within the county and to Graham, Phillips, Osborne and Ellis counties, per the state transit directory.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "785-688-4429",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://kutc.ku.edu/rooks-county-transportation",
+   "sources": [
+    "https://kutc.ku.edu/rooks-county-transportation",
+    "https://kutc.ku.edu/coordinated-transit-district-8"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-harvey-county-transportation",
+   "family": "local-transit",
+   "name": "Harvey County Transportation",
+   "org": "Harvey County",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Harvey"
+   ],
+   "category": "transportation",
+   "description": "Demand-response rides for all Harvey County residents in the county and surrounding counties; $12 in county, $20 out of county, per the state transit directory.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "316-284-6802",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://kutc.ku.edu/harvey-county-transportation",
+   "sources": [
+    "https://kutc.ku.edu/harvey-county-transportation",
+    "https://kutc.ku.edu/coordinated-transit-district-9"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-thanks-program-transportation",
+   "family": "local-transit",
+   "name": "THANKS Program transportation",
+   "org": "Thanks Program, Inc.",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Wilson"
+   ],
+   "category": "transportation",
+   "description": "Rides for elderly and disabled people originating in Wilson County, with medical trips to Chanute, Independence and Parsons, per the state transit directory.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "620-378-2000",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://kutc.ku.edu/thanks-program-inc",
+   "sources": [
+    "https://kutc.ku.edu/thanks-program-inc",
+    "https://kutc.ku.edu/coordinated-transit-district-10"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "tn-local-transit-delta-hra-transportation",
+   "family": "local-transit",
+   "name": "Delta HRA Transportation",
+   "org": "Delta Human Resource Agency",
+   "state": "TN",
+   "scope": "counties",
+   "counties": [
+    "Fayette",
+    "Lauderdale",
+    "Tipton",
+    "Shelby"
+   ],
+   "category": "transportation",
+   "description": "Delta HRA Transportation serves Fayette, Lauderdale, Tipton and non-urban Shelby counties. It runs Monday through Friday from 6 a.m. to 6 p.m.",
+   "next_step": "Call 1-888-477-5226 and ask who qualifies, how far ahead to book and what a ride costs (the agency posts a Ride Fares page).",
+   "constraints": [],
+   "phone": "1-888-477-5226",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://deltahumanresourceagency.com/",
+   "sources": [
+    "https://deltahumanresourceagency.com/",
+    "https://www.tn.gov/tdot/drivers---traffic/redirect-office-of-public-transportation/redirect-public-transit-services.html"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "tn-local-transit-nwthra-public-transportation",
+   "family": "local-transit",
+   "name": "NWTHRA Public Transportation",
+   "org": "Northwest Tennessee Human Resource Agency",
+   "state": "TN",
+   "scope": "counties",
+   "counties": [
+    "Benton",
+    "Carroll",
+    "Crockett",
+    "Dyer",
+    "Gibson",
+    "Henry",
+    "Lake",
+    "Obion",
+    "Weakley"
+   ],
+   "category": "transportation",
+   "description": "Public transportation for residents of all ages in all nine Northwest Tennessee counties, for medical trips, shopping and school. Weekday service with limited Saturday service; one-way fares start at $1.00 in town and $3.00 in county.",
+   "next_step": "Call 1(877) 577-4337 at least five days ahead, as the agency recommends, and ask whether it covers your trip and what it costs.",
+   "constraints": [],
+   "phone": "1(877) 577-4337",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://nwtdd.org/nwthra/public-transportation-staff/",
+   "sources": [
+    "https://nwtdd.org/nwthra/public-transportation-staff/",
+    "https://www.tn.gov/tdot/drivers---traffic/redirect-office-of-public-transportation/redirect-public-transit-services.html"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "tn-local-transit-mchra-public-transit",
+   "family": "local-transit",
+   "name": "MCHRA Public Transit",
+   "org": "Mid-Cumberland Human Resource Agency",
+   "state": "TN",
+   "scope": "counties",
+   "counties": [
+    "Cheatham",
+    "Dickson",
+    "Houston",
+    "Humphreys",
+    "Montgomery",
+    "Robertson",
+    "Rutherford",
+    "Stewart",
+    "Sumner",
+    "Trousdale",
+    "Williamson",
+    "Wilson"
+   ],
+   "category": "transportation",
+   "description": "MCHRA Public Transit runs rides within Cheatham, Dickson, Houston, Humphreys, Montgomery, Robertson, Rutherford, Stewart, Sumner, Trousdale, Williamson and Wilson counties; it does not serve Davidson County. It asks for reservations 24 hours ahead for local trips and 72 hours ahead for out-of-county trips.",
+   "next_step": "Call 1-800-945-4125 or your county's local number on the MCHRA page, at least 24 hours ahead (72 hours for out-of-county trips), and ask who qualifies and what a ride costs.",
+   "constraints": [],
+   "phone": "1-800-945-4125",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.mchratransit.org/",
+   "sources": [
+    "https://www.mchratransit.org/",
+    "https://www.tn.gov/tdot/drivers---traffic/redirect-office-of-public-transportation/redirect-public-transit-services.html"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "tn-local-transit-wego-access",
+   "family": "local-transit",
+   "name": "WeGo Access",
+   "org": "WeGo Public Transit",
+   "state": "TN",
+   "scope": "counties",
+   "counties": [
+    "Davidson"
+   ],
+   "category": "transportation",
+   "description": "WeGo Access is WeGo's ADA paratransit service: door-to-door rides in accessible vans within Davidson County for people with disabilities who cannot use fixed-route buses. It runs 4:45 a.m. to 1 a.m. seven days a week; a trip costs $3.70.",
+   "next_step": "Call 615-880-3596 to ask about eligibility, then book rides at 615-880-3970 one to seven days ahead (next-day trips by 4:30 p.m.).",
+   "constraints": [],
+   "phone": "615-880-3970",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.wegotransit.com/ride/transit-services/access/",
+   "sources": [
+    "https://www.wegotransit.com/ride/transit-services/access/",
+    "https://www.tn.gov/tdot/drivers---traffic/redirect-office-of-public-transportation/redirect-public-transit-services.html"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "tn-local-transit-scats-south-central-area-trans",
+   "family": "local-transit",
+   "name": "SCATS (South Central Area Transit Service)",
+   "org": "South Central Tennessee Development District",
+   "state": "TN",
+   "scope": "counties",
+   "counties": [
+    "Bedford",
+    "Coffee",
+    "Franklin",
+    "Giles",
+    "Hickman",
+    "Lawrence",
+    "Lewis",
+    "Lincoln",
+    "Marshall",
+    "Maury",
+    "Moore",
+    "Perry",
+    "Wayne"
+   ],
+   "category": "transportation",
+   "description": "SCATS gives curb-to-curb rural public transportation, open to everyone, across a 13-county region, plus trips to Nashville, Murfreesboro and Chattanooga. It runs Monday through Friday, 6 a.m. to 6 p.m., and rides must be booked at least 24 hours ahead.",
+   "next_step": "Call 1-833-806-7228 at least 24 hours ahead and ask what a ride costs (SCATS is now cashless) and whether extra days or hours run in your county.",
+   "constraints": [],
+   "phone": "833-806-7228",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.sctdd.org/services-information/scats/",
+   "sources": [
+    "https://www.sctdd.org/services-information/scats/",
+    "https://www.sctdd.org/transportation/",
+    "https://www.tn.gov/tdot/drivers---traffic/redirect-office-of-public-transportation/redirect-public-transit-services.html"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "tn-local-transit-carta-care-a-van",
+   "family": "local-transit",
+   "name": "CARTA Care-A-Van",
+   "org": "Chattanooga Area Regional Transportation Authority (CARTA)",
+   "state": "TN",
+   "scope": "counties",
+   "counties": [
+    "Hamilton"
+   ],
+   "category": "transportation",
+   "description": "Care-A-Van is CARTA's ADA paratransit service, origin-to-destination shared rides for people with disabilities who cannot use fixed-route buses, in CARTA's service area (Chattanooga, Red Bank and East Ridge fare levels). Trips are $3 to $3.50 one-way and can be booked from the day before up to 14 days ahead.",
+   "next_step": "Call Care-A-Van's Eligibility Department at 423-698-9038 for an application, then ask how to book rides.",
+   "constraints": [],
+   "phone": "423-698-9038",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.gocarta.org/using-carta/services/care-a-van/",
+   "sources": [
+    "https://www.gocarta.org/using-carta/services/care-a-van/",
+    "https://www.gocarta.org/",
+    "https://www.tn.gov/tdot/drivers---traffic/redirect-office-of-public-transportation/redirect-public-transit-services.html"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "tn-local-transit-ethra-public-transit",
+   "family": "local-transit",
+   "name": "ETHRA Public Transit",
+   "org": "East Tennessee Human Resource Agency",
+   "state": "TN",
+   "scope": "counties",
+   "counties": [
+    "Anderson",
+    "Blount",
+    "Campbell",
+    "Claiborne",
+    "Cocke",
+    "Grainger",
+    "Hamblen",
+    "Jefferson",
+    "Knox",
+    "Loudon",
+    "Monroe",
+    "Morgan",
+    "Roane",
+    "Scott",
+    "Sevier",
+    "Union"
+   ],
+   "category": "transportation",
+   "description": "ETHRA runs public and medical transportation in 16 East Tennessee counties, Monday through Friday, 7:00 a.m. to 6:00 p.m.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "1-800-232-1565",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://ethrapublictransit.org/",
+   "sources": [
+    "https://ethrapublictransit.org/",
+    "https://www.tn.gov/tdot/drivers---traffic/redirect-office-of-public-transportation/redirect-public-transit-services.html"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "tn-local-transit-first-tennessee-human-resource",
+   "family": "local-transit",
+   "name": "NET Trans (Northeast Tennessee Rural Public Transit)",
+   "org": "First Tennessee Human Resource Agency",
+   "state": "TN",
+   "scope": "counties",
+   "counties": [
+    "Carter",
+    "Greene",
+    "Hancock",
+    "Hawkins",
+    "Johnson",
+    "Sullivan",
+    "Unicoi",
+    "Washington"
+   ],
+   "category": "transportation",
+   "description": "NET Trans gives door-to-door, non-emergency rides to anyone in an eight-county area, with wheelchair-lift vehicles. It runs Monday through Friday, 6 a.m. to 6 p.m., with limited Saturday service; book by app or call center.",
+   "next_step": "Book through the NET Trans app or call 423-461-8233, and ask what the zone fare is for your trip.",
+   "constraints": [],
+   "phone": "423-461-8233",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://nettrans.org/index.php/ride/ride-guide/",
+   "sources": [
+    "https://nettrans.org/index.php/ride/ride-guide/",
+    "https://nettrans.org/index.php/ride/fares/",
+    "https://www.tn.gov/tdot/drivers---traffic/redirect-office-of-public-transportation/redirect-public-transit-services.html"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "tx-local-transit-heart-of-texas-council-of-gove",
+   "family": "local-transit",
+   "name": "Heart of Texas Rural Transit District (HOTRTD)",
+   "org": "Heart of Texas Council of Governments",
+   "state": "TX",
+   "scope": "counties",
+   "counties": [
+    "Bosque",
+    "Falls",
+    "Freestone",
+    "Hill",
+    "Limestone"
+   ],
+   "category": "transportation",
+   "description": "Demand response public ground transportation open to the public of any age in Bosque, Falls, Freestone, Hill and Limestone counties. Trips in McLennan County are served by the McLennan County Transit District instead.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(254) 292-1873",
+   "phone_note": "Numbers on the provider page: (254) 292-1873 (Bosque, Falls, Hill); (254) 729-2625 (Freestone, Limestone)",
+   "email": null,
+   "web": null,
+   "url": "https://www.hotcogtx.gov/health-and-human-services/rural-transportation",
+   "sources": [
+    "https://www.hotcogtx.gov/health-and-human-services/rural-transportation",
+    "https://www.txdot.gov/discover/texas-transit-agencies.html"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "tx-local-transit-the-connection-transit",
+   "family": "local-transit",
+   "name": "The Connection Transit",
+   "org": "Senior Center Resources and Public Transit (SCRPT)",
+   "state": "TX",
+   "scope": "counties",
+   "counties": [
+    "Hunt"
+   ],
+   "category": "transportation",
+   "description": "Reservation-based public transit serving all of Hunt County for seniors, people with disabilities and the general public. Reserve ahead by phone, ideally at least one business day ahead.",
+   "next_step": "Call at least one business day ahead and ask whether the driver can help you to the door, and what the fare is.",
+   "constraints": [],
+   "phone": "(903) 454-1444",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://scrpt.org/faq",
+   "sources": [
+    "https://scrpt.org/faq",
+    "https://www.txdot.gov/discover/texas-transit-agencies.html"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "tx-local-transit-metro-mcallen",
+   "family": "local-transit",
+   "name": "Metro McAllen",
+   "org": "City of McAllen",
+   "state": "TX",
+   "scope": "counties",
+   "counties": [
+    "Hidalgo"
+   ],
+   "category": "transportation",
+   "description": "City bus service with 12 routes, Micro McAllen, and a paratransit bus service for eligible patrons.",
+   "next_step": "Call and ask how to apply for paratransit, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "(956) 681-3510",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.mcallen.net/metro/",
+   "sources": [
+    "https://www.mcallen.net/metro/",
+    "https://www.txdot.gov/discover/texas-transit-agencies.html"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "tx-local-transit-gulf-coast-transit-district",
+   "family": "local-transit",
+   "name": "Gulf Coast Transit District",
+   "org": "Gulf Coast Transit District",
+   "state": "TX",
+   "scope": "counties",
+   "counties": [
+    "Brazoria"
+   ],
+   "category": "transportation",
+   "description": "Listed by TxDOT as the rural and urban transit provider for Brazoria County. Its own site says to call to book a trip or use its app.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "1-800-266-2320",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.gulfcoasttransitdistrict.com/",
+   "sources": [
+    "https://www.gulfcoasttransitdistrict.com/",
+    "https://www.txdot.gov/discover/texas-transit-agencies.html"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "tx-local-transit-paisano-express",
+   "family": "local-transit",
+   "name": "Paisano Express",
+   "org": "Kleberg County Human Services",
+   "state": "TX",
+   "scope": "counties",
+   "counties": [
+    "Kenedy",
+    "Kleberg"
+   ],
+   "category": "transportation",
+   "description": "Listed by TxDOT as the rural transit provider for Kenedy and Kleberg counties.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "361-228-1892",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.txdot.gov/discover/texas-transit-agencies.html",
+   "sources": [
+    "https://www.txdot.gov/discover/texas-transit-agencies.html"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "tx-local-transit-brazos-transit-district-2",
+   "family": "local-transit",
+   "name": "Brazos Transit District (Deep East Texas region)",
+   "org": "Brazos Transit District",
+   "state": "TX",
+   "scope": "counties",
+   "counties": [
+    "Newton",
+    "Sabine",
+    "San Augustine",
+    "Shelby",
+    "Tyler"
+   ],
+   "category": "transportation",
+   "description": "The Deep East Texas Council of Governments says Brazos Transit District is the general public transportation provider for its 11-county region, and TxDOT lists Brazos Transit District for Shelby County.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "1-800-272-0039",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.btd.org/",
+   "sources": [
+    "https://www.btd.org/",
+    "https://www.detcog.gov/",
+    "https://www.txdot.gov/discover/texas-transit-agencies.html"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "tx-local-transit-city-of-del-rio-transportation",
+   "family": "local-transit",
+   "name": "City of Del Rio transportation",
+   "org": "City of Del Rio",
+   "state": "TX",
+   "scope": "counties",
+   "counties": [
+    "Val Verde"
+   ],
+   "category": "transportation",
+   "description": "TxDOT lists the City of Del Rio as the rural transit district for Val Verde County.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "830-703-5324",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.cityofdelrio.com/government/departments/transportation",
+   "sources": [
+    "https://www.cityofdelrio.com/government/departments/transportation",
+    "https://www.txdot.gov/discover/texas-transit-agencies.html"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "tx-local-transit-spartan-public-transit",
+   "family": "local-transit",
+   "name": "SPARTAN public transit",
+   "org": "South Plains Community Action Association",
+   "state": "TX",
+   "scope": "counties",
+   "counties": [
+    "Bailey",
+    "Cochran",
+    "Crosby",
+    "Dickens",
+    "Floyd",
+    "Garza",
+    "Hale",
+    "Hockley",
+    "King",
+    "Lamb",
+    "Lynn",
+    "Lubbock",
+    "Mitchell",
+    "Motley",
+    "Scurry",
+    "Terry",
+    "Yoakum"
+   ],
+   "category": "transportation",
+   "description": "SPARTAN provides public transportation in the 17 counties of the South Plains Rural Transit District. Standard service is curb-to-curb demand response, door-to-door service is available on request for elderly riders and people with disabilities, and reservations are asked for at least 24 hours ahead.",
+   "next_step": "Call at least 24 hours ahead. Ask for door-to-door service if you need it, and ask what a ride costs.",
+   "constraints": [],
+   "phone": "(806) 894-3800",
+   "phone_note": "Numbers on the provider page: (806) 894-3800; (800) 462-8747",
+   "email": null,
+   "web": null,
+   "url": "https://www.spcaa.org/transportation-services",
+   "sources": [
+    "https://www.spcaa.org/transportation-services",
+    "https://www.txdot.gov/discover/texas-transit-agencies.html"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-nekaaa-general-public-transpor",
+   "family": "local-transit",
+   "name": "NEKAAA General Public Transportation",
+   "org": "Northeast Kansas Area Agency on Aging",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Atchison",
+    "Brown",
+    "Doniphan",
+    "Jackson",
+    "Marshall",
+    "Nemaha",
+    "Washington"
+   ],
+   "category": "transportation",
+   "description": "First come, first served on-demand rides for people of all ages and abilities in northeast Kansas, booked one day ahead. Fares vary with mileage.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "785-742-7153",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://nekaaa.org/transportation/general-public-transportation/",
+   "sources": [
+    "https://nekaaa.org/transportation/general-public-transportation/",
+    "https://nekaaa.org",
+    "https://kutc.ku.edu/northeast-kansas-area-agency-aging-nekaaa",
+    "https://kutc.ku.edu/coordinated-transit-district-4"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-pottawatomie-county",
+   "family": "local-transit",
+   "name": "Pottawatomie County General Public Transportation",
+   "org": "Pottawatomie County",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Pottawatomie"
+   ],
+   "category": "transportation",
+   "description": "Demand-response rides throughout the county for medical, grocery, financial, social service and recreation trips, with trips to Manhattan and Topeka on scheduled days. Suggested donations run from $1 to $5.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "877-728-0433",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.pottcounty.org/157/Public-Transportation",
+   "sources": [
+    "https://www.pottcounty.org/157/Public-Transportation",
+    "https://kutc.ku.edu/pottawatomie-county-transportation",
+    "https://kutc.ku.edu/coordinated-transit-district-4"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-chase-county-general-public-tr",
+   "family": "local-transit",
+   "name": "Chase County General Public Transportation",
+   "org": "Chase County Senior Center",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Chase"
+   ],
+   "category": "transportation",
+   "description": "General public transportation within Chase County for most any reason, Monday to Friday, 8 a.m. to 5 p.m.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "620-273-8511",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://chasecountyks.com/index.php/health-emergency-services/senior-center",
+   "sources": [
+    "https://chasecountyks.com/index.php/health-emergency-services/senior-center",
+    "https://kutc.ku.edu/chase-county-senior-center",
+    "https://kutc.ku.edu/coordinated-transit-district-5"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-morris-county-general-public-t",
+   "family": "local-transit",
+   "name": "Morris County General Public Transportation",
+   "org": "Morris County",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Morris"
+   ],
+   "category": "transportation",
+   "description": "Demand-response service open to all residents of Morris County, with one vehicle for local trips around Council Grove and three on out-of-county trips. Medical trips are usually booked weeks ahead.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "620-767-5426",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.cityofcouncilgrove.com/public-transport",
+   "sources": [
+    "https://www.cityofcouncilgrove.com/public-transport",
+    "https://kutc.ku.edu/morris-county-general-public-transportation",
+    "https://kutc.ku.edu/coordinated-transit-district-5"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-osage-county-general-public-tr",
+   "family": "local-transit",
+   "name": "Osage County General Public Transportation",
+   "org": "Osage County",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Osage"
+   ],
+   "category": "transportation",
+   "description": "First come, first served transportation for work, medical appointments, physical therapy, dialysis, shopping and school. Fees are based on miles.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "785-528-4906",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.osageco.org/217/General-Public-Transportation",
+   "sources": [
+    "https://www.osageco.org/217/General-Public-Transportation",
+    "https://kutc.ku.edu/osage-county-general-public-transportation",
+    "https://kutc.ku.edu/coordinated-transit-district-5"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-cheyenne-county-public-transpo",
+   "family": "local-transit",
+   "name": "Cheyenne County Public Transportation",
+   "org": "Cheyenne County",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Cheyenne"
+   ],
+   "category": "transportation",
+   "description": "Rides that start in Cheyenne County, free within the county (donations accepted), $25 round trip to Sherman or Rawlins counties and by mileage for other Kansas trips. Book Monday to Friday, 8 to 5, up to two weeks ahead.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "785-772-1053",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://cncoks.us/rides/",
+   "sources": [
+    "https://cncoks.us/rides/",
+    "https://kutc.ku.edu/cheyenne-county-0",
+    "https://kutc.ku.edu/coordinated-transit-district-8"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-harper-county-public-transport",
+   "family": "local-transit",
+   "name": "Harper County Public Transportation Services",
+   "org": "Harper County Department on Aging & Transportation",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Harper"
+   ],
+   "category": "transportation",
+   "description": "Curb-to-curb rides for elderly, disabled and general public passengers, in town, in county and out of county within 70 miles, Monday to Friday 8:30 to 4:30. Round trips are $4 in town, $7 in county and $20 out of county.",
+   "next_step": "Call ahead; drivers provide curb-to-curb service, so ask whether you should bring a helper.",
+   "constraints": [],
+   "phone": "620-842-5104",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.harpercountyks.gov/aging-transportation",
+   "sources": [
+    "https://www.harpercountyks.gov/aging-transportation",
+    "https://kutc.ku.edu/harper-county-department-aging",
+    "https://kutc.ku.edu/coordinated-transit-district-9"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-rush-county-public-transportat",
+   "family": "local-transit",
+   "name": "Rush County Public Transportation",
+   "org": "Rush County",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Rush"
+   ],
+   "category": "transportation",
+   "description": "First come, first served rides serving all of Rush County, Monday to Friday 7:30 to 4:00, within a 60-mile radius. Fares are $2 in La Crosse, $5 elsewhere in the county and $8 on Tuesday trips to Hays or Great Bend.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "785-222-3537",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://rushcountykansas.org/rush-county-public-works/rush-county-public-works-public-transportation/",
+   "sources": [
+    "https://rushcountykansas.org/rush-county-public-works/rush-county-public-works-public-transportation/",
+    "https://kutc.ku.edu/rush-county-public-transportation",
+    "https://kutc.ku.edu/coordinated-transit-district-8"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-anderson-county-council-on-agi",
+   "family": "local-transit",
+   "name": "Anderson County Council on Aging transportation",
+   "org": "Anderson County Council on Aging",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Anderson"
+   ],
+   "category": "transportation",
+   "description": "Demand-response rides for elderly and disabled riders; $3 in town, $7 in county, $10 out of county, per the state transit directory.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "785-448-6841",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://kutc.ku.edu/anderson-county-council-aging-0",
+   "sources": [
+    "https://kutc.ku.edu/anderson-county-council-aging-0",
+    "https://kutc.ku.edu/coordinated-transit-district-5"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-greenwood-county-council-on-ag",
+   "family": "local-transit",
+   "name": "Greenwood County Council on Aging transportation",
+   "org": "Greenwood County Council on Aging",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Greenwood"
+   ],
+   "category": "transportation",
+   "description": "Demand-response rides within Greenwood County, $1.00 per ride, per the state transit directory.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "620-583-5453",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://kutc.ku.edu/greenwood-county-council-aging",
+   "sources": [
+    "https://kutc.ku.edu/greenwood-county-council-aging",
+    "https://kutc.ku.edu/coordinated-transit-district-5"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-wabaunsee-county-public-transp",
+   "family": "local-transit",
+   "name": "Wabaunsee County Public Transportation",
+   "org": "Wabaunsee County",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Wabaunsee"
+   ],
+   "category": "transportation",
+   "description": "General public rides within and outside the county by appointment; $10 to surrounding counties, per the state transit directory.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "785-765-2421",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://kutc.ku.edu/wabaunsee-county",
+   "sources": [
+    "https://kutc.ku.edu/wabaunsee-county",
+    "https://kutc.ku.edu/coordinated-transit-district-5"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-lincoln-county-transportation",
+   "family": "local-transit",
+   "name": "Lincoln County Transportation Bus",
+   "org": "Lincoln County",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Lincoln"
+   ],
+   "category": "transportation",
+   "description": "General public rides anywhere in Lincoln County, $2 a ride, with trips to Salina, Ellsworth, Wilson, Beloit, Hunter and Minneapolis, per the state transit directory.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "785-384-0015",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://kutc.ku.edu/lincoln-county-transportation",
+   "sources": [
+    "https://kutc.ku.edu/lincoln-county-transportation",
+    "https://kutc.ku.edu/coordinated-transit-district-7"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-city-of-phillipsburg-public-tr",
+   "family": "local-transit",
+   "name": "City of Phillipsburg public transportation",
+   "org": "City of Phillipsburg",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Phillips"
+   ],
+   "category": "transportation",
+   "description": "General public rides in Phillips County and to and from Kensington and Stockton; $1 in town, $2 out of town, per the state transit directory.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "785-543-5234",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://kutc.ku.edu/city-phillipsburg",
+   "sources": [
+    "https://kutc.ku.edu/city-phillipsburg",
+    "https://kutc.ku.edu/coordinated-transit-district-8"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-city-of-kingman-public-transpo",
+   "family": "local-transit",
+   "name": "City of Kingman public transportation",
+   "org": "City of Kingman",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Kingman"
+   ],
+   "category": "transportation",
+   "description": "First come, first served rides within Kingman city limits, $1.00 a ride, per the state transit directory.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "620-532-3111",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://kutc.ku.edu/city-kingman",
+   "sources": [
+    "https://kutc.ku.edu/city-kingman",
+    "https://kutc.ku.edu/coordinated-transit-district-9"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-kingman-county-council-on-agin",
+   "family": "local-transit",
+   "name": "Kingman County Council on Aging transportation",
+   "org": "Kingman County Council on Aging",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Kingman"
+   ],
+   "category": "transportation",
+   "description": "Demand-response rides in Kingman County and to Wichita, Hutchinson, Pratt, Andover, Harper and Anthony; $14 round trip, per the state transit directory.",
+   "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "620-532-5744",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://kutc.ku.edu/kingman-county-council-aging",
+   "sources": [
+    "https://kutc.ku.edu/kingman-county-council-aging",
+    "https://kutc.ku.edu/coordinated-transit-district-9"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
+  },
+  {
+   "id": "tx-local-transit-victoria-transit-paratransit",
+   "family": "local-transit",
+   "name": "Victoria Transit paratransit",
+   "org": "Golden Crescent Regional Planning Commission",
+   "state": "TX",
+   "scope": "counties",
+   "counties": [
+    "Victoria"
+   ],
+   "category": "transportation",
+   "description": "Victoria Transit runs ADA paratransit, a shared-ride, demand-responsive service for eligible people who cannot use the fixed-route bus in the City of Victoria. Riders apply with a certification form and book at least one day ahead.",
+   "next_step": "Ask for the ADA paratransit eligibility form, then call 361-578-8775 at least one day ahead to book. Ask what a ride costs.",
+   "constraints": [],
+   "phone": "361-578-8775",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.gcrpc.org/services-programs/overview/transit-operations/victoria-transit-urban/",
+   "sources": [
+    "https://www.gcrpc.org/services-programs/overview/transit-operations/victoria-transit-urban/"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-10-tx-tn-ks-transit/candidates.csv"
   }
  ]
 }

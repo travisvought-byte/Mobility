@@ -1,0 +1,290 @@
+[
+ {
+  "place": "KS",
+  "what_was_sought": "KDOT public transit / rural transit provider list",
+  "url": "https://www.ksdot.gov/bureaus/burTransPlan/transit/default.asp",
+  "reason": "HTTP 403 Forbidden to the fetch tool; not worked around."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "KDOT Public Transportation division page",
+  "url": "https://ksdot.gov/about/our-organization/divisions/multimodal-transportation-and-innovation/public-transportation",
+  "reason": "HTTP 403 Forbidden; not worked around. The Kansas RTAP directory at kutc.ku.edu was used as the state-level list."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "Reno County Area Transit own page",
+  "url": "https://www.renogov.org/222/Reno-County-Area-Transit-RCAT",
+  "reason": "HTTP 403 Forbidden (curl and fetch tool); listed from RTAP directory only."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "Harvey County Transportation own page",
+  "url": "https://www.harveycounty.gov/interurban-transportation",
+  "reason": "HTTP 403 Forbidden (curl and fetch tool); listed from RTAP directory only."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "Coffey County Transportation listed page",
+  "url": "https://coffeycountychamber.com/business/coffey-county-transportation/",
+  "reason": "HTTP 403; used the City of Burlington official page instead."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "Prairie Band Potawatomi Nation transit page",
+  "url": "https://www.pbpindiantribe.com/",
+  "reason": "HTTP 403; listed from RTAP directory only."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "MCDS services page (old link)",
+  "url": "http://www.mcds-ks.org/services.html",
+  "reason": "HTTP 404 Not Found."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "Hilltop Community Center (Herington)",
+  "url": "https://www.cityofherington.com/hilltop-community-center",
+  "reason": "HTTP 404 Not Found."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "Project Concern (Atchison)",
+  "url": "https://growatchison.com/business/project-concern/",
+  "reason": "HTTP 404 Not Found."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "Linn County Transportation",
+  "url": "http://www.linncountyks.com/departments/transportation",
+  "reason": "HTTP 404 Not Found."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "Lyon County LCAT (old link)",
+  "url": "http://lyoncounty.org/index/government/departments/lcat/",
+  "reason": "HTTP 404 Not Found."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "Morris County public transportation",
+  "url": "https://www.morriscountyks.org/public-transportation",
+  "reason": "HTTP 404 Not Found."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "Wabaunsee County public transportation",
+  "url": "https://www.wbcounty.org/clerk/pages/public-transportation",
+  "reason": "HTTP 404 Not Found."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "Lakemary Center transportation",
+  "url": "https://lakemary.org/our-services/transportation/",
+  "reason": "HTTP 404 Not Found."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "Hodgeman County Health Center (old link)",
+  "url": "https://hchconline.org/transportation-bus/",
+  "reason": "HTTP 404 Not Found."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "City of Goodland public transportation",
+  "url": "https://cityofgoodland.org/about-goodland/public-transportation/",
+  "reason": "HTTP 404 Not Found."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "Rush County public transportation (old link)",
+  "url": "http://www.rushcountykansas.org/Department/PublicWorks/PublicTransportation/tabid/8721/Default.aspx",
+  "reason": "HTTP 404 Not Found."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "Allen County Services to the Elderly Van",
+  "url": "http://www.allencounty.org/elderly_serv.html",
+  "reason": "HTTP 404 Not Found."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "Clay County Task Force",
+  "url": "https://www.gatherforgoodcc.com/nonprofits/Clay-County-Task-Force",
+  "reason": "No response (connection failed or timed out)."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "Marshall County Agency on Aging",
+  "url": "http://ks-marshall.manatron.com/OTHER/AgencyonAging/tabid/7757/Default.aspx",
+  "reason": "No response (connection failed or timed out)."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "Lincoln County Transportation Bus",
+  "url": "http://www.lincolncoks.com/Community/TransportationBus/tabid/7312/Default.aspx",
+  "reason": "No response (connection failed or timed out)."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "Allen Regional Transit own site",
+  "url": "https://allenregionaltransit.org/",
+  "reason": "No response (connection failed or timed out)."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "The Guidance Center transportation",
+  "url": "http://www.theguidance-ctr.org/",
+  "reason": "Home page loaded but does not mention transportation; listed from RTAP directory only."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "Greeley County Health Services transportation",
+  "url": "https://greeley.health/",
+  "reason": "Home page loaded but does not mention transportation; listed from RTAP directory only."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "Logan County Hospital transportation",
+  "url": "https://logancountyhospital.org/services/transportation/",
+  "reason": "Page loaded with no transportation text; listed from RTAP directory only."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "Rooks County Transportation Services",
+  "url": "http://rookscountyhealthcenter.com/health-services-2/transportation-services/",
+  "reason": "Page returned no content (HTTP 202, empty)."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "Norton senior center listing",
+  "url": "https://www.discovernorton.com/list/member/norton-senior-citizen-center-233",
+  "reason": "Page returned no content."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "Trego County transportation",
+  "url": "https://www.tregocountyks.com/2729/Trego-Community-General-Public-Transport",
+  "reason": "Redirects to county home page with no transportation text."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "City of Kingman public transportation",
+  "url": "https://www.cityofkingman.com/page/general-public-transportation",
+  "reason": "Page loaded but the service text did not render (script-built page)."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "Pottawatomie County transportation (home page)",
+  "url": "https://www.pottcounty.org",
+  "reason": "Home page had no transport text; the county's /157/Public-Transportation page was found and used."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "McPherson and Greenwood councils on aging (area agency pages)",
+  "url": "https://www.sckaaa.org/greenwood-county/",
+  "reason": "Pages showed no transportation text; listed from RTAP directory only."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "Geary County Senior Center, Community HealthCare System, Community Senior Service Center, Protection Valley Manor, Ness County Hospital, City of Phillipsburg, Rawlins County",
+  "url": "https://kutc.ku.edu/coordinated-transit-district-4",
+  "reason": "Own pages loaded but showed no transportation text (several are script-built); listed from RTAP directory only."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "Arrowhead West transportation (Barber County lead)",
+  "url": "https://www.arrowheadwest.org/transportation.html",
+  "reason": "Own page says rides are for the agency's adult clients only, inside city limits of towns where it runs programs; not a public service, so not listed. Barber stays uncovered."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "Dodge City service in Gray County",
+  "url": "https://www.dodgecity.org/727/Public-Transportation",
+  "reason": "RTAP directory tags Gray, but the city page limits service to 2 miles beyond Dodge City; Gray not listed."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "SEK-CAP service in Cherokee, Labette and Montgomery",
+  "url": "https://sek-cap.com/services/transportation/",
+  "reason": "Provider page says these counties are suspended until further notice; left off the row."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "Client-only disability agencies (Tri-Valley Developmental Services, Southeast Kansas Mental Health Center, Kanza, Pawnee Mental Health, Big Lakes, Hetlinger, Tri-Ko, COF, Riverside, Quest, Capper, Arrowhead West)",
+  "url": "https://kutc.ku.edu/provider-directory/Woodson",
+  "reason": "Listed in the RTAP directory as serving their own clients with disabilities, not the public; not submitted. Woodson County has only these."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "Any public or senior transit provider for Clark County",
+  "url": "https://kutc.ku.edu/provider-directory/Clark",
+  "reason": "RTAP county directory lists no provider; web searches turned up only leads (APTA/old KDOT lists), nothing confirmable on an official page."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "Any public or senior transit provider for Edwards County",
+  "url": "https://kutc.ku.edu/provider-directory/Edwards",
+  "reason": "RTAP county directory lists no provider; web searches turned up only leads (APTA/old KDOT lists), nothing confirmable on an official page."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "Any public or senior transit provider for Hamilton County",
+  "url": "https://kutc.ku.edu/provider-directory/Hamilton",
+  "reason": "RTAP county directory lists no provider; web searches turned up only leads (APTA/old KDOT lists), nothing confirmable on an official page."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "Any public or senior transit provider for Haskell County",
+  "url": "https://kutc.ku.edu/provider-directory/Haskell",
+  "reason": "RTAP county directory lists no provider; web searches turned up only leads (APTA/old KDOT lists), nothing confirmable on an official page."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "Any public or senior transit provider for Kearny County",
+  "url": "https://kutc.ku.edu/provider-directory/Kearny",
+  "reason": "RTAP county directory lists no provider; web searches turned up only leads (APTA/old KDOT lists), nothing confirmable on an official page."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "Any public or senior transit provider for Kiowa County",
+  "url": "https://kutc.ku.edu/provider-directory/Kiowa",
+  "reason": "RTAP county directory lists no provider; web searches turned up only leads (APTA/old KDOT lists), nothing confirmable on an official page."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "Any public or senior transit provider for Meade County",
+  "url": "https://kutc.ku.edu/provider-directory/Meade",
+  "reason": "RTAP county directory lists no provider; web searches turned up only leads (APTA/old KDOT lists), nothing confirmable on an official page."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "Any public or senior transit provider for Morton County",
+  "url": "https://kutc.ku.edu/provider-directory/Morton",
+  "reason": "RTAP county directory lists no provider; web searches turned up only leads (APTA/old KDOT lists), nothing confirmable on an official page."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "Any public or senior transit provider for Scott County",
+  "url": "https://kutc.ku.edu/provider-directory/Scott",
+  "reason": "RTAP county directory lists no provider; web searches turned up only leads (APTA/old KDOT lists), nothing confirmable on an official page."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "Any public or senior transit provider for Stanton County",
+  "url": "https://kutc.ku.edu/provider-directory/Stanton",
+  "reason": "RTAP county directory lists no provider; web searches turned up only leads (APTA/old KDOT lists), nothing confirmable on an official page."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "Any public or senior transit provider for Stevens County",
+  "url": "https://kutc.ku.edu/provider-directory/Stevens",
+  "reason": "RTAP county directory lists no provider; web searches turned up only leads (APTA/old KDOT lists), nothing confirmable on an official page."
+ },
+ {
+  "place": "KS",
+  "what_was_sought": "Any public transit provider for Wichita County",
+  "url": "https://kutc.ku.edu/provider-directory/Wichita",
+  "reason": "Only Logan County Hospital is tagged, and its own profile says County/City only; nothing confirmable."
+ }
+]

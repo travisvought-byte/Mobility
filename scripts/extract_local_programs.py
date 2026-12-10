@@ -111,6 +111,11 @@ DUPLICATE_OF={
     'ri-at-act':('ri-atap',{'phone':'(401) 871-1145','phone_note':'Main line from the AT3 Center national directory; confirm before calling'}),
     'ky-hearing':('ky-deaf-hard-of-hearing-agency',{}),
     'nc-relay':('nc-deaf-hard-of-hearing-agency',{}),
+    # The guide added the same center from the ILRU directory (December 2026); keep the one read on its own page.
+    'ut-cil-active-re-entry':('ut-cil-active-reentry',{}),
+    'ut-cil-options-for-independence':('ut-cil-options',{}),
+    'ut-cil-roads-to-independence':('ut-cil-roads',{}),
+    'ut-cil-red-rock-center-for-independence':('ut-cil-rrci',{'phone':'435-673-7501','phone_note':'From the ILRU national directory; confirm before calling'}),
 }
 for dup,(keep,fill) in DUPLICATE_OF.items():
     d=out.pop(dup,None);k=out.get(keep)

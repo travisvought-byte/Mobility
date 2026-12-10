@@ -37,6 +37,15 @@ for(const [lang,L] of Object.entries(C)){
   assert(d.querySelector('h1').textContent.includes(local),f+' names the country in '+lang);
   assert(idx.querySelector(`a[href="${c.slug}.html"]`),lang+' list links '+c.slug);
   assert(d.querySelector(`a[href="../${c.slug}.html"][hreflang="en"]`),f+' links the English page');
+  // WCAG 3.1.2 (December 10, 2026): the links to the English page are worded in the page's language, so they must not be
+  // marked lang="en"; English text left untranslated (the machine-translation note, cached gaps, English names) is.
+  for(const a of d.querySelectorAll('a[hreflang="en"]'))assert(!a.closest('[lang="en"]'),f+' link "'+a.textContent+'" is in '+lang+', not marked English');
+  assert(d.querySelector('[data-mt] [lang="en"]'),f+' marks its English note as English');
+  for(const h of d.querySelectorAll('h3')){
+   const r=c.resources.find(x=>x.name===h.textContent);
+   if(r&&/\b(of|for|the|and|with)\b/.test(r.name)&&!/\b(de|del|la|las|los|des|du|le|les|et|pour|da|do|dos|das|na|ya|wa|kwa)\b/i.test(r.name))
+    assert(h.querySelector('[lang="en"]'),f+' marks the English name "'+r.name+'" as English');
+  }
   const en=new JSDOM(read(`lite/${c.slug}.html`)).window.document;
   assert(en.querySelector(`a[href="${lang}/${c.slug}.html"][hreflang="${lang}"]`),c.slug+' English page links its '+lang+' copy');
   const dials=x=>[...x.querySelectorAll('a[href^="tel:"]')].map(a=>a.getAttribute('href')).sort();

@@ -1,0 +1,931 @@
+{
+ "TX": {
+  "missing": [
+   "Anderson",
+   "Andrews",
+   "Aransas",
+   "Archer",
+   "Armstrong",
+   "Atascosa",
+   "Bailey",
+   "Bandera",
+   "Baylor",
+   "Bee",
+   "Blanco",
+   "Borden",
+   "Bosque",
+   "Brazoria",
+   "Brewster",
+   "Briscoe",
+   "Brooks",
+   "Brown",
+   "Burleson",
+   "Burnet",
+   "Calhoun",
+   "Callahan",
+   "Camp",
+   "Carson",
+   "Cass",
+   "Castro",
+   "Chambers",
+   "Cherokee",
+   "Childress",
+   "Clay",
+   "Cochran",
+   "Coke",
+   "Collingsworth",
+   "Comal",
+   "Comanche",
+   "Concho",
+   "Cooke",
+   "Cottle",
+   "Crane",
+   "Crockett",
+   "Crosby",
+   "Culberson",
+   "Dallam",
+   "Dawson",
+   "DeWitt",
+   "Deaf Smith",
+   "Delta",
+   "Dickens",
+   "Dimmit",
+   "Donley",
+   "Duval",
+   "Eastland",
+   "Edwards",
+   "Ellis",
+   "Erath",
+   "Falls",
+   "Fannin",
+   "Fayette",
+   "Fisher",
+   "Floyd",
+   "Foard",
+   "Franklin",
+   "Freestone",
+   "Frio",
+   "Gaines",
+   "Garza",
+   "Gillespie",
+   "Glasscock",
+   "Goliad",
+   "Gonzales",
+   "Gray",
+   "Grimes",
+   "Guadalupe",
+   "Hale",
+   "Hall",
+   "Hamilton",
+   "Hansford",
+   "Hardeman",
+   "Hardin",
+   "Harrison",
+   "Hartley",
+   "Haskell",
+   "Hemphill",
+   "Henderson",
+   "Hidalgo",
+   "Hill",
+   "Hockley",
+   "Hood",
+   "Hopkins",
+   "Houston",
+   "Howard",
+   "Hudspeth",
+   "Hunt",
+   "Hutchinson",
+   "Irion",
+   "Jack",
+   "Jackson",
+   "Jasper",
+   "Jeff Davis",
+   "Jim Hogg",
+   "Jim Wells",
+   "Jones",
+   "Karnes",
+   "Kaufman",
+   "Kendall",
+   "Kenedy",
+   "Kent",
+   "Kerr",
+   "Kimble",
+   "King",
+   "Kinney",
+   "Kleberg",
+   "Knox",
+   "La Salle",
+   "Lamar",
+   "Lamb",
+   "Lampasas",
+   "Lavaca",
+   "Lee",
+   "Leon",
+   "Limestone",
+   "Lipscomb",
+   "Live Oak",
+   "Llano",
+   "Loving",
+   "Lynn",
+   "Madison",
+   "Marion",
+   "Martin",
+   "Mason",
+   "Matagorda",
+   "McCulloch",
+   "McMullen",
+   "Medina",
+   "Menard",
+   "Milam",
+   "Mills",
+   "Mitchell",
+   "Montague",
+   "Moore",
+   "Morris",
+   "Motley",
+   "Newton",
+   "Nolan",
+   "Ochiltree",
+   "Oldham",
+   "Orange",
+   "Palo Pinto",
+   "Panola",
+   "Parmer",
+   "Pecos",
+   "Polk",
+   "Presidio",
+   "Rains",
+   "Reagan",
+   "Real",
+   "Red River",
+   "Reeves",
+   "Refugio",
+   "Roberts",
+   "Robertson",
+   "Rockwall",
+   "Runnels",
+   "Rusk",
+   "Sabine",
+   "San Augustine",
+   "San Jacinto",
+   "San Saba",
+   "Schleicher",
+   "Scurry",
+   "Shackelford",
+   "Shelby",
+   "Sherman",
+   "Stephens",
+   "Sterling",
+   "Stonewall",
+   "Sutton",
+   "Swisher",
+   "Terrell",
+   "Terry",
+   "Throckmorton",
+   "Titus",
+   "Trinity",
+   "Tyler",
+   "Upshur",
+   "Upton",
+   "Val Verde",
+   "Van Zandt",
+   "Victoria",
+   "Walker",
+   "Ward",
+   "Washington",
+   "Wheeler",
+   "Wilbarger",
+   "Willacy",
+   "Wilson",
+   "Winkler",
+   "Wise",
+   "Wood",
+   "Yoakum",
+   "Young",
+   "Zavala"
+  ],
+  "existing": [
+   {
+    "name": "Brazos Transit District",
+    "url": "http://www.btd.org/",
+    "counties": [
+     "Brazos",
+     "Angelina",
+     "Liberty",
+     "Nacogdoches"
+    ]
+   },
+   {
+    "name": "Capital Area Rural Transportation System",
+    "url": "http://www.ridecarts.com/",
+    "counties": [
+     "Bastrop",
+     "Caldwell",
+     "Hays",
+     "Travis",
+     "Williamson"
+    ]
+   },
+   {
+    "name": "Capital Metropolitan Transportation Authority",
+    "url": "http://www.capmetro.org/",
+    "counties": [
+     "Travis",
+     "Williamson"
+    ]
+   },
+   {
+    "name": "Central Texas Rural Transit District",
+    "url": "http://www.cityandruralrides.com",
+    "counties": [
+     "Coleman"
+    ]
+   },
+   {
+    "name": "City of Abilene",
+    "url": "http://www.abilenetx.gov/citylink",
+    "counties": [
+     "Taylor"
+    ]
+   },
+   {
+    "name": "City of Amarillo",
+    "url": "https://www.amarillotransit.com",
+    "counties": [
+     "Potter",
+     "Randall"
+    ]
+   },
+   {
+    "name": "City of Arlington",
+    "url": "http://www.arlingtontx.gov/transportation",
+    "counties": [
+     "Tarrant"
+    ]
+   },
+   {
+    "name": "City of Beaumont",
+    "url": "http://www.beaumonttransit.com/",
+    "counties": [
+     "Jefferson"
+    ]
+   },
+   {
+    "name": "City of Brownsville",
+    "url": "http://btxmetro.org",
+    "counties": [
+     "Cameron"
+    ]
+   },
+   {
+    "name": "City of Cleburne",
+    "url": "http://www.cleburne.net/index.aspx?NID=148",
+    "counties": [
+     "Johnson",
+     "Tarrant"
+    ]
+   },
+   {
+    "name": "City of El Paso",
+    "url": "http://www.sunmetro.net",
+    "counties": [
+     "El Paso"
+    ]
+   },
+   {
+    "name": "City of Galveston",
+    "url": "https://galvestontx.gov/393/Transportation",
+    "counties": [
+     "Galveston"
+    ]
+   },
+   {
+    "name": "City of Laredo",
+    "url": "http://www.elmetrotransit.com",
+    "counties": [
+     "Webb"
+    ]
+   },
+   {
+    "name": "City of Longview",
+    "url": "http://www.longviewtransit.com/",
+    "counties": [
+     "Gregg"
+    ]
+   },
+   {
+    "name": "City of Lubbock",
+    "url": "http://www.citibus.com/",
+    "counties": [
+     "Lubbock"
+    ]
+   },
+   {
+    "name": "City of Round Rock",
+    "url": "https://www.roundrocktransit.com",
+    "counties": [
+     "Williamson",
+     "Travis"
+    ]
+   },
+   {
+    "name": "City of Tyler",
+    "url": "http://www.tylerbus.org/",
+    "counties": [
+     "Smith"
+    ]
+   },
+   {
+    "name": "City of Wichita Falls",
+    "url": "http://www.wichitafallstx.gov/339/Falls-Ride---Public-Transportation",
+    "counties": [
+     "Wichita"
+    ]
+   },
+   {
+    "name": "Colorado Valley Transit District",
+    "url": "http://www.gotransit.org",
+    "counties": [
+     "Colorado",
+     "Austin",
+     "Waller",
+     "Wharton",
+     "Tom Green"
+    ]
+   },
+   {
+    "name": "Community Services, Inc.",
+    "url": "http://www.csicorsicana.org/",
+    "counties": [
+     "Navarro"
+    ]
+   },
+   {
+    "name": "Corpus Christi Regional Transportation Authority",
+    "url": "http://www.ccrta.org/",
+    "counties": [
+     "Nueces",
+     "San Patricio"
+    ]
+   },
+   {
+    "name": "Dallas Area Rapid Transit",
+    "url": "http://www.dart.org/",
+    "counties": [
+     "Dallas",
+     "Collin",
+     "Denton",
+     "Tarrant"
+    ]
+   },
+   {
+    "name": "Denton County Transportation Authority",
+    "url": "http://www.dcta.net/",
+    "counties": [
+     "Denton"
+    ]
+   },
+   {
+    "name": "Fort Bend County, Texas",
+    "url": "http://www.FBCTransit.org/",
+    "counties": [
+     "Fort Bend",
+     "Harris"
+    ]
+   },
+   {
+    "name": "Harris County",
+    "url": "http://www.harriscountytransit.com/",
+    "counties": [
+     "Harris"
+    ]
+   },
+   {
+    "name": "Hill Country Transit District",
+    "url": "http://www.takethehop.com/",
+    "counties": [
+     "Bell",
+     "Coryell"
+    ]
+   },
+   {
+    "name": "Kirby Senior Center",
+    "url": "https://www.kirbytx.org",
+    "counties": [
+     "Bexar"
+    ]
+   },
+   {
+    "name": "McKinney Avenue Transit Authority",
+    "url": "http://www.mata.org/",
+    "counties": [
+     "Dallas"
+    ]
+   },
+   {
+    "name": "McLennan County",
+    "url": "http://www.co.mclennan.tx.us/595/McLennan-County-Rural-Transit-District",
+    "counties": [
+     "McLennan"
+    ]
+   },
+   {
+    "name": "Metropolitan Transit Authority of Harris County, Texas",
+    "url": "http://www.ridemetro.org/",
+    "counties": [
+     "Harris",
+     "Fort Bend"
+    ]
+   },
+   {
+    "name": "Midland-Odessa Urban Transit District",
+    "url": "http://www.ez-rider.org/",
+    "counties": [
+     "Ector",
+     "Midland"
+    ]
+   },
+   {
+    "name": "Montgomery County Meals On Wheels",
+    "url": "https://www.mowmc.org",
+    "counties": [
+     "Montgomery"
+    ]
+   },
+   {
+    "name": "Mounting Horizons",
+    "url": "https://www.mountinghorizons.org",
+    "counties": [
+     "Harris"
+    ]
+   },
+   {
+    "name": "Public Transit Services",
+    "url": "http://www.publictransitservices.org",
+    "counties": [
+     "Parker"
+    ]
+   },
+   {
+    "name": "SPAN, Incorporated",
+    "url": "http://span-transit.org/",
+    "counties": [
+     "Denton"
+    ]
+   },
+   {
+    "name": "Southwest Area Regional Transit District",
+    "url": "http://www.paseoswart.org",
+    "counties": [
+     "Uvalde",
+     "Maverick"
+    ]
+   },
+   {
+    "name": "Starr County",
+    "url": "http://www.co.starr.tx.us/",
+    "counties": [
+     "Starr"
+    ]
+   },
+   {
+    "name": "Texarkana Urban Transit District",
+    "url": "http://www.t-linebus.org/",
+    "counties": [
+     "Bowie"
+    ]
+   },
+   {
+    "name": "Texoma Area Paratransit System, Inc",
+    "url": "http://www.tapsbus.com/",
+    "counties": [
+     "Grayson"
+    ]
+   },
+   {
+    "name": "The Transit System, Inc.",
+    "url": "http://business.granburychamber.com/list/member/the-transit-system-inc-5007514",
+    "counties": [
+     "Somervell"
+    ]
+   },
+   {
+    "name": "Zapata County",
+    "url": "http://www.co.zapata.tx.us/",
+    "counties": [
+     "Zapata"
+    ]
+   }
+  ]
+ },
+ "TN": {
+  "missing": [
+   "Anderson",
+   "Bedford",
+   "Benton",
+   "Bledsoe",
+   "Blount",
+   "Campbell",
+   "Cannon",
+   "Carroll",
+   "Cheatham",
+   "Claiborne",
+   "Clay",
+   "Cocke",
+   "Coffee",
+   "Crockett",
+   "Davidson",
+   "DeKalb",
+   "Decatur",
+   "Dickson",
+   "Dyer",
+   "Fayette",
+   "Fentress",
+   "Franklin",
+   "Gibson",
+   "Giles",
+   "Grainger",
+   "Greene",
+   "Grundy",
+   "Hamilton",
+   "Hancock",
+   "Hardeman",
+   "Hardin",
+   "Haywood",
+   "Henderson",
+   "Henry",
+   "Hickman",
+   "Houston",
+   "Humphreys",
+   "Jackson",
+   "Jefferson",
+   "Johnson",
+   "Lake",
+   "Lauderdale",
+   "Lawrence",
+   "Lewis",
+   "Lincoln",
+   "Loudon",
+   "Macon",
+   "Marion",
+   "Marshall",
+   "Maury",
+   "McNairy",
+   "Meigs",
+   "Monroe",
+   "Moore",
+   "Morgan",
+   "Obion",
+   "Overton",
+   "Perry",
+   "Pickett",
+   "Polk",
+   "Rhea",
+   "Roane",
+   "Robertson",
+   "Scott",
+   "Smith",
+   "Stewart",
+   "Sumner",
+   "Tipton",
+   "Trousdale",
+   "Unicoi",
+   "Union",
+   "Van Buren",
+   "Wayne",
+   "Weakley",
+   "White",
+   "Wilson"
+  ],
+  "existing": [
+   {
+    "name": "City of Bristol Tennessee",
+    "url": "http://www.bristoltn.org/142/Transit",
+    "counties": [
+     "Sullivan"
+    ]
+   },
+   {
+    "name": "City of Clarksville",
+    "url": "http://www.ridects.com",
+    "counties": [
+     "Montgomery"
+    ]
+   },
+   {
+    "name": "City of Gatlinburg",
+    "url": "http://www.gatlinburgtrolley.org",
+    "counties": [
+     "Sevier"
+    ]
+   },
+   {
+    "name": "City of Johnson City",
+    "url": "http://www.johnsoncitytransit.org/",
+    "counties": [
+     "Washington",
+     "Carter"
+    ]
+   },
+   {
+    "name": "City of Kingsport",
+    "url": "http://www.kingsporttransit.org/",
+    "counties": [
+     "Sullivan",
+     "Hawkins"
+    ]
+   },
+   {
+    "name": "City of Knoxville",
+    "url": "http://www.katbus.com/",
+    "counties": [
+     "Knox"
+    ]
+   },
+   {
+    "name": "City of Memphis",
+    "url": "http://www.matatransit.com/",
+    "counties": [
+     "Shelby"
+    ]
+   },
+   {
+    "name": "City of Murfreesboro",
+    "url": "http://www.murfreesborotn.gov/248/Public-Transit---Rover-Bus-System",
+    "counties": [
+     "Rutherford"
+    ]
+   },
+   {
+    "name": "City of Pigeon Forge",
+    "url": "http://www.pigeonforgetrolley.org",
+    "counties": [
+     "Sevier"
+    ]
+   },
+   {
+    "name": "Jackson Transit Authority",
+    "url": "http://www.ridejta.com/",
+    "counties": [
+     "Madison"
+    ]
+   },
+   {
+    "name": "Knoxville-Knox County Community Action Committee",
+    "url": "http://www.knoxcac.org/newweb/programs-services/knox-county-cac-transit",
+    "counties": [
+     "Knox"
+    ]
+   },
+   {
+    "name": "Southeast Tennessee Human Resource Agency",
+    "url": "http://www.sethra.us/services/transportation",
+    "counties": [
+     "Sequatchie",
+     "Bradley",
+     "Hamblen",
+     "McMinn"
+    ]
+   },
+   {
+    "name": "Southwest Human Resource Agency",
+    "url": "http://www.swhra.org",
+    "counties": [
+     "Chester"
+    ]
+   },
+   {
+    "name": "The Transportation Management Association Group",
+    "url": "http://www.tmagroup.org/",
+    "counties": [
+     "Williamson"
+    ]
+   },
+   {
+    "name": "Upper-Cumberland Human Resource Agency",
+    "url": "http://www.uchra.com",
+    "counties": [
+     "Putnam",
+     "Cumberland",
+     "Warren"
+    ]
+   }
+  ]
+ },
+ "KS": {
+  "missing": [
+   "Allen",
+   "Anderson",
+   "Atchison",
+   "Barber",
+   "Bourbon",
+   "Brown",
+   "Chase",
+   "Chautauqua",
+   "Cherokee",
+   "Cheyenne",
+   "Clark",
+   "Clay",
+   "Cloud",
+   "Coffey",
+   "Comanche",
+   "Cowley",
+   "Crawford",
+   "Decatur",
+   "Dickinson",
+   "Doniphan",
+   "Edwards",
+   "Elk",
+   "Ellis",
+   "Finney",
+   "Ford",
+   "Franklin",
+   "Geary",
+   "Gove",
+   "Graham",
+   "Grant",
+   "Gray",
+   "Greeley",
+   "Greenwood",
+   "Hamilton",
+   "Harper",
+   "Harvey",
+   "Haskell",
+   "Hodgeman",
+   "Jackson",
+   "Jefferson",
+   "Jewell",
+   "Kearny",
+   "Kingman",
+   "Kiowa",
+   "Labette",
+   "Leavenworth",
+   "Lincoln",
+   "Linn",
+   "Logan",
+   "Lyon",
+   "Marion",
+   "Marshall",
+   "McPherson",
+   "Meade",
+   "Miami",
+   "Mitchell",
+   "Morris",
+   "Morton",
+   "Neosho",
+   "Ness",
+   "Norton",
+   "Osage",
+   "Osborne",
+   "Pawnee",
+   "Phillips",
+   "Pottawatomie",
+   "Pratt",
+   "Rawlins",
+   "Reno",
+   "Rice",
+   "Riley",
+   "Rooks",
+   "Rush",
+   "Saline",
+   "Scott",
+   "Sheridan",
+   "Sherman",
+   "Smith",
+   "Stafford",
+   "Stanton",
+   "Stevens",
+   "Sumner",
+   "Trego",
+   "Wabaunsee",
+   "Wallace",
+   "Washington",
+   "Wichita",
+   "Wilson",
+   "Woodson"
+  ],
+  "existing": [
+   {
+    "name": "Butler, County of",
+    "url": "https://www.bucoks.com/index.aspx?nid=158",
+    "counties": [
+     "Butler"
+    ]
+   },
+   {
+    "name": "City of Derby",
+    "url": "http://www.derbyweb.com/",
+    "counties": [
+     "Sedgwick"
+    ]
+   },
+   {
+    "name": "City of Great Bend",
+    "url": "http://www.greatbendks.net/index.aspx?nid=158",
+    "counties": [
+     "Barton"
+    ]
+   },
+   {
+    "name": "City of Lawrence",
+    "url": "http://www.lawrencetransit.org/",
+    "counties": [
+     "Douglas"
+    ]
+   },
+   {
+    "name": "City of Liberal",
+    "url": "http://cityofliberal.org/208/City-Bus",
+    "counties": [
+     "Seward"
+    ]
+   },
+   {
+    "name": "City of Russell",
+    "url": "http://www.russellcity.org/188/Public-Transit-Program",
+    "counties": [
+     "Russell"
+    ]
+   },
+   {
+    "name": "City of Wichita",
+    "url": "http://www.wichitatransit.org/",
+    "counties": [
+     "Sedgwick"
+    ]
+   },
+   {
+    "name": "County of Sedgwick",
+    "url": "http://www.sedgwickcounty.org/aging",
+    "counties": [
+     "Sedgwick"
+    ]
+   },
+   {
+    "name": "Ellsworth County",
+    "url": "http://www.ellsworthcounty.org/residents/county_information/index.php",
+    "counties": [
+     "Ellsworth"
+    ]
+   },
+   {
+    "name": "Four County",
+    "url": "http://fourcountytransit.org/",
+    "counties": [
+     "Montgomery"
+    ]
+   },
+   {
+    "name": "Johnson County Kansas",
+    "url": "http://www.jocogov.org/dept/transit/home",
+    "counties": [
+     "Johnson",
+     "Douglas",
+     "Wyandotte"
+    ]
+   },
+   {
+    "name": "Lane County",
+    "url": "http://www.lanecountyks.org/transportation-bus.htm",
+    "counties": [
+     "Lane"
+    ]
+   },
+   {
+    "name": "Nemaha County",
+    "url": "http://nemahacountypublictransit.org",
+    "counties": [
+     "Nemaha"
+    ]
+   },
+   {
+    "name": "Ottawa County",
+    "url": "http://octapublictransit.org/",
+    "counties": [
+     "Ottawa"
+    ]
+   },
+   {
+    "name": "Republic County",
+    "url": "http://republiccounty.org/main/transportation",
+    "counties": [
+     "Republic"
+    ]
+   },
+   {
+    "name": "Thomas County",
+    "url": "http://thomascountyks.gov/index.php/features/transportation-van",
+    "counties": [
+     "Thomas"
+    ]
+   },
+   {
+    "name": "Topeka Metropolitan Transit Authority",
+    "url": "http://www.topekametro.org/",
+    "counties": [
+     "Shawnee"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "place": "TX",
+    "what_was_sought": "City of Del Rio transit page (Val Verde County)",
+    "url": "https://www.cityofdelrio.com/government/departments/transportation",
+    "reason": "HTTP 403 Forbidden; not read. Row kept as directory_listed from TxDOT table."
+  },
+  {
+    "place": "TX",
+    "what_was_sought": "Public Transit Services own site (Palo Pinto County)",
+    "url": "https://publictransitservices.org/",
+    "reason": "HTTP 403 Forbidden; not read. Row kept as directory_listed from TxDOT table."
+  },
+  {
+    "place": "TX",
+    "what_was_sought": "STAR Transit own site (Rockwall County)",
+    "url": "https://www.startransit.org/",
+    "reason": "HTTP 403 Forbidden; not read. Row kept as directory_listed from TxDOT table."
+  },
+  {
+    "place": "TX",
+    "what_was_sought": "Concho Valley Transit services page and rural schedule",
+    "url": "https://conchovalleytransit-org.cvcog.org/services-classic.html",
+    "reason": "HTTP 503 and certificate name mismatch; not read. Used cvtd.org/rural-routes instead."
+  },
+  {
+    "place": "TX",
+    "what_was_sought": "CVT rural schedule PDF on Mason County site",
+    "url": "https://newtools.cira.state.tx.us/upload/page/7311/CVT%20Rural%20Schedule%20-%20English.pdf",
+    "reason": "HTTP 404."
+  },
+  {
+    "place": "TX",
+    "what_was_sought": "West Texas Opportunities (guessed domain)",
+    "url": "https://www.wtoinc.org/",
+    "reason": "Host did not resolve; correct site is gowto.org, which was read."
+  },
+  {
+    "place": "TX",
+    "what_was_sought": "Concho Valley Transit (guessed domain)",
+    "url": "https://www.conchovalleytransit.org/",
+    "reason": "Host did not resolve; cvtd.org was read instead."
+  },
+  {
+    "place": "TX",
+    "what_was_sought": "Provider for Newton, Sabine, San Augustine, Tyler counties on a provider's own page",
+    "url": "https://www.btd.org/demand-and-response/service-area/",
+    "reason": "BTD's own county list omits these four (and Shelby); only DETCOG's page ties BTD to its region. Listed as directory_listed; needs a phone check."
+  },
+  {
+    "place": "TX",
+    "what_was_sought": "Hill Country Transit (The HOP) service in Mason, Mills, San Saba",
+    "url": "https://www.takethehop.com/rural-demand-response",
+    "reason": "TxDOT lists these for the HOP but the HOP's own page names only Bell, Coryell, Milam; not listed under HOP (these counties are covered by CVTD and CARR rows)."
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "place": "TX",
+    "what_was_sought": "STAR Transit service area (Kaufman)",
+    "url": "https://www.startransit.org/",
+    "reason": "HTTP 403 (blocked); not worked around. Row kept as directory_listed from TxDOT."
+  },
+  {
+    "place": "TX",
+    "what_was_sought": "Rolling Plains Management Corp. / SHARP Lines service area",
+    "url": "https://www.rollingplains.org/",
+    "reason": "HTTP 429 Too Many Requests; not worked around. Row kept as directory_listed from TxDOT."
+  },
+  {
+    "place": "TX",
+    "what_was_sought": "West Texas Opportunities TRAX service area",
+    "url": "https://www.gowto.org/",
+    "reason": "HTTP 429 Too Many Requests; not worked around. Row kept as directory_listed from TxDOT."
+  },
+  {
+    "place": "TX",
+    "what_was_sought": "Community Services, Inc. (Corsicana) transit page",
+    "url": "https://www.csicorsicana.org/",
+    "reason": "Connection failed. Row kept as directory_listed from TxDOT."
+  },
+  {
+    "place": "TX",
+    "what_was_sought": "Double Mountain Coach provider site",
+    "url": "https://doublemountainservices.com/",
+    "reason": "Domain redirects to a parked /lander page, not a provider page. Row kept as directory_listed from TxDOT."
+  },
+  {
+    "place": "TX",
+    "what_was_sought": "Kleberg County Human Services / Paisano Express page",
+    "url": "https://www.co.kleberg.tx.us/page/kleberg.Human.Services",
+    "reason": "HTTP 403; not worked around. Row kept as directory_listed from TxDOT."
+  },
+  {
+    "place": "TX",
+    "what_was_sought": "Corpus Christi RTA rural transportation page (Paisano lead)",
+    "url": "https://www.ccrta.org/services/rural-transportation",
+    "reason": "HTTP 429; not used."
+  },
+  {
+    "place": "TX",
+    "what_was_sought": "Gulf Coast Transit District county list",
+    "url": "https://www.gulfcoasttransitdistrict.com/",
+    "reason": "Home page names no county; Brazoria taken from TxDOT list (row is directory_listed). gctdtx.gov did not connect."
+  },
+  {
+    "place": "TX",
+    "what_was_sought": "Concho Valley Transit rural county list",
+    "url": "https://cvtd.org/rural-routes/",
+    "reason": "Page names no counties; counties taken from TxDOT list (row is directory_listed)."
+  },
+  {
+    "place": "TX",
+    "what_was_sought": "Hill Country Transit District (The HOP) for Hamilton, Lampasas, Llano",
+    "url": "https://takethehop.com/",
+    "reason": "HOP's own site now names only Bell, Coryell and Milam, conflicting with TxDOT (which adds Hamilton, Lampasas, Llano, Mason, Mills, San Saba). No HOP row made; those three counties are covered by CARR and CARTS rows from their own pages."
+  },
+  {
+    "place": "TX",
+    "what_was_sought": "ETCOG GoBus dedicated page",
+    "url": "https://www.etcog.org/gobus",
+    "reason": "404; used https://www.etcog.org/transportation-services instead."
+  },
+  {
+    "place": "TX",
+    "what_was_sought": "GCRPC transit page",
+    "url": "https://www.gcrpc.org/transit",
+    "reason": "404; used gcrpc.org rural transit page instead."
+  },
+  {
+    "place": "TX",
+    "what_was_sought": "Rural/local transit for Chambers County",
+    "url": "https://www.txdot.gov/discover/texas-transit-agencies.html",
+    "reason": "No provider on the TxDOT list names Chambers County; nothing found."
+  },
+  {
+    "place": "TX",
+    "what_was_sought": "Rural/local transit for Jasper County",
+    "url": "https://www.txdot.gov/discover/texas-transit-agencies.html",
+    "reason": "No provider on the TxDOT list names Jasper County, and the BTD and SETT pages read today do not name it. Lead only (not read): DETCOG regional study PDF on detcog.gov lists Jasper County providers."
+  }
+]
