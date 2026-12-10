@@ -147,6 +147,17 @@ The site follows WCAG 2.2 AA. A review on December 7, 2026 combined automated ch
   - December 8, 2026: in Chromium, every state or county outline on the map was its own Tab stop (56 on the home page, one per county on Local help), with no name and some only a pixel wide, because Leaflet listens for focus on each outline to show its tooltip. `assets/help-map.js` now takes the outlines out of the Tab order (`tabindex="-1"`); the map itself stays one Tab stop, where the arrow keys pan and + and - zoom, and the list beside it holds the same states and counties as buttons. The map's zoom buttons were 30 pixels, not the 40 this README promised, because Leaflet's own `.leaflet-touch .leaflet-bar a` rule won; `site.css` now covers that rule too.
 - **Still not done:** testing with people who use screen readers, switches, voice control or magnifiers, and a review by an outside auditor. About 50 sentences in sourced listings run past 40 words, mostly lists of program names; they are left as written because each one is checked against its source and, where there is one, its Spanish version.
 
+## Phone app feed
+
+`app/v1/` is the data the free Mobility Talk phone app (the shared guide-app template, also used by Afromaps and the Veteran Resource Guide) downloads, in the family's common "guide-feed" version 1 format. `scripts/app_feed.py` writes it at the end of `npm run build` from `data/local-programs.json`, `data/county-veterans-offices.json` and `data/world.json`; never edit it by hand.
+
+- `app/v1/manifest.json`: the guide, its categories (the directory's kinds of help, plus the worldwide page's groups), and one entry per region with its file, listing count, size, SHA-1, box and newest check date. `edition` changes whenever any region file changes.
+- `app/v1/regions/<code>.json`: one file per state, D.C. and territory, `us` for help open across the U.S., and `world` for help outside the U.S. (each country's listings and the help that works in any country).
+- Every listing keeps every field its record has (the ones the app shows, the rest under `more`), its source page and the date it was checked. Programs for named counties carry a point at the area-weighted middle of each county outline in `data/geo/<ST>.json`, labeled as a county middle; nothing is placed at a street address, and statewide, national and worldwide help has no point. Falls Church, Virginia has no outline, so it gets no point.
+- Compact JSON with sorted keys and no clock times, so a build with no data change writes the same bytes. The folder is served like any other file (robots.txt does not block it) and is not in the sitemap.
+
+`tests/app-feed.cjs` checks the counts, sizes and SHA-1s against the manifest, every listing's source and date, categories, that points fall inside their region's box, and that the files are exactly what the builder makes (`python3 scripts/app_feed.py --check`).
+
 ## Help map
 
 The home page and the local help page have a real map (November 21, 2026), built in the style of Nina's Map: real state and county outlines over OpenStreetMap's map pictures, with the same places listed beside the map. `assets/help-map.js` draws it with Leaflet 1.9.4, which is served from this site (`assets/vendor/`, BSD license in `assets/vendor/LICENSE-leaflet.txt`); nothing loads from a code CDN.
