@@ -8,6 +8,7 @@ import html,json,re
 from pathlib import Path
 from build_mobility_routes import STATES,TERRITORIES
 from site_parts import RELAY,ABOUT_LINK,guides,prep_html,tel,icon,LANDING,lede
+from family_states import state_section
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'states'
 BASE='https://mobilitytalk.org/'
@@ -283,6 +284,9 @@ def state_page(code,name,recs,national):
       +''.join(secs)+everywhere
       +'<!--mif-->'+MIF+'<!--/mif-->'
       +nonprofits(code,place)
+      # The same state on the family's other free guides, in the same words on every guide (scripts/family_states.py,
+      # December 10, 2026). States and D.C. only: the other guides have no territory pages.
+      +('' if terr else state_section(code,place,p,leave_out=('mob',),cls='panel',icon=icon('map_pin','hic')))
       +f'<section><p>Missing a program or see something out of date? <a href="mailto:travis@vethomeguard.org?subject={E("Correction: "+name)}">Tell us</a> and it will be checked against the program’s own page.</p></section></main>{FOOT}</body></html>')
     n=len(mine)
     return path,head(f'Disability and mobility resources in {place}',desc,path,ES_VERSION.get(code))+body,n

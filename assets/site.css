@@ -232,7 +232,7 @@ svg.ic,svg.tic,svg.hic{display:block;flex:none;box-sizing:border-box;border-radi
 .toc.tiles a{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:12px;align-items:center;min-height:68px;padding:10px 14px;background:var(--card);border:1px solid var(--line);border-radius:12px;color:var(--head);font-size:16px;line-height:1.3;transition:transform .12s,box-shadow .12s,border-color .12s}
 .toc.tiles .tic{grid-row:1/span 2;width:42px;height:42px;padding:9px}.toc.tiles .tl{align-self:end;font-weight:700;overflow-wrap:anywhere}.toc.tiles .tn{align-self:start;font-weight:400;font-size:14px;color:var(--muted)}
 .toc.tiles a:hover,.toc.tiles a:focus-visible{background:var(--card);color:var(--head);border-color:var(--green);box-shadow:0 4px 12px rgba(24,52,73,.12);transform:translateY(-1px)}.toc.tiles a:hover .tl{text-decoration:underline;text-underline-offset:3px}
-h2.cat-h{display:flex;align-items:center;gap:14px}h2.cat-h .hic{width:46px;height:46px;padding:10px}
+h2.cat-h,#family-states-h{display:flex;align-items:center;gap:14px}h2.cat-h .hic,#family-states-h .hic{width:46px;height:46px;padding:10px}
 /* program cards: Call, website and email as clear buttons with a small icon */
 .card .contact{gap:8px;margin-top:10px}
 .card .contact a{display:inline-flex;align-items:center;gap:8px;min-height:44px;max-width:100%;overflow-wrap:anywhere;padding:8px 16px;border:2px solid var(--green);border-radius:999px;background:var(--card);color:#2a4a3b;font-size:16px;line-height:1.25;text-decoration:none}
@@ -242,9 +242,9 @@ h2.cat-h{display:flex;align-items:center;gap:14px}h2.cat-h .hic{width:46px;heigh
 .card .contact a:hover{text-decoration:underline;text-underline-offset:3px;background:var(--tint)}.card .contact a[href^="tel:"]:hover{background:#2a4a3b}
 @media(max-width:600px){.needgrid a{grid-template-columns:minmax(0,1fr);row-gap:6px;align-content:start}.needgrid a .ic{grid-row:auto;width:32px;height:32px;padding:6px;border-radius:9px}.needgrid a span{grid-column:1}
 .toc.tiles{grid-template-columns:minmax(0,1fr);gap:6px}.toc.tiles a{grid-template-columns:auto minmax(0,1fr) auto;min-height:52px;padding:6px 12px;font-size:16px}.toc.tiles .tic{grid-row:auto;width:34px;height:34px;padding:7px}.toc.tiles .tl,.toc.tiles .tn{align-self:center}.toc.tiles .tn{white-space:nowrap}
-h2.cat-h{gap:10px}h2.cat-h .hic{width:40px;height:40px;padding:8px}.card .contact a{font-size:15px;padding:8px 14px}}
+h2.cat-h,#family-states-h{gap:10px}h2.cat-h .hic,#family-states-h .hic{width:40px;height:40px;padding:8px}.card .contact a{font-size:15px;padding:8px 14px}}
 @media(forced-colors:active){.card .contact a::before{display:none}svg.ic,svg.tic,svg.hic{background:none}}
-@media print{.toc.tiles{display:none}h2.cat-h .hic,.needgrid .ic{display:none}.card .contact a{border:0;padding:0;min-height:0;background:none;color:#000}.card .contact a::before{display:none}}
+@media print{.toc.tiles{display:none}h2.cat-h .hic,#family-states-h .hic,.needgrid .ic{display:none}.card .contact a{border:0;padding:0;min-height:0;background:none;color:#000}.card .contact a::before{display:none}}
 /* Anything marked hidden stays hidden, whatever display a class gives it (the handout's empty sheet showed before a state was chosen) */
 [hidden]{display:none!important}
 /* Dark mode follows the visitor's device setting (screen only; printing stays black on white). Every pair of text and
