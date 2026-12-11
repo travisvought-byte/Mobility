@@ -241,6 +241,15 @@
         {"label": "Complaints", "href": "#complaints"}
       ]
     },
+    "dental-coverage.html": {
+      "audience": "A person on Medicare or Medicaid, a person with a disability, or a family member, who needs dental work before a transplant, heart valve surgery, cancer treatment or dialysis, or who lives in a nursing home.",
+      "intro": "Told Medicare doesn’t cover dental care? Original Medicare does pay for dental work, including pulling infected teeth, before or during certain treatments. Here is when, how to get it paid, and what Medicare Advantage, Medicaid and nursing homes cover. Each statement links to the CMS, HHS or federal regulation page it comes from.",
+      "actions": [
+        {"label": "When Medicare pays", "href": "#medicare"},
+        {"label": "Get it paid", "href": "#get-it-paid"},
+        {"label": "Nursing homes", "href": "#nursing-homes"}
+      ]
+    },
     "voting-disability.html": {
       "audience": "A voter with a disability, or someone helping them, who wants to know what the polling place must provide, who can help them vote, how to vote by mail, and who to call about a problem.",
       "intro": "Voting with a disability? Here is what every polling place must have, who you can bring to help you vote, curbside voting, accessible ways to vote by mail, registering, and who to call if something goes wrong. Each statement links to the Vote.gov, ADA.gov or Election Assistance Commission page it comes from.",

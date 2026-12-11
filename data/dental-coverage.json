@@ -1,0 +1,321 @@
+{
+ "note": "Medicare, Medicare Advantage, Medicaid and nursing home dental coverage, national (December 11, 2026). Every statement names the CMS, HHS or eCFR page it comes from (sources below), each read on the date in checked. Original Medicare pays for dental services that are inextricably linked to the clinical success of another covered treatment (the CY 2023 and later Physician Fee Schedule rules); the list of treatments is the one CMS's dental coverage page shows. The CY 2026 and CY 2027 rules made no change to it, so the list is current as of the checked date. Veterans are sent to the Veteran Resource Guide's dental page for VA dental classes and VADIP.",
+ "page": "dental-coverage.html",
+ "title": "Medicare dental coverage: when Medicare pays, Medicaid and nursing homes",
+ "h1": "Dental care with Medicare or Medicaid",
+ "description": "When Original Medicare pays for dental work, like pulling infected teeth before a transplant or cancer care, and what Medicaid and nursing homes cover.",
+ "eyebrow": "DENTAL · MEDICARE · MEDICAID · NURSING HOMES",
+ "correction_subject": "Dental coverage page",
+ "footer_note": "This is general information, not legal or medical advice.",
+ "checked_on": "2026-12-11",
+ "checked_label": "December 11, 2026",
+ "start": "Most people are told Medicare doesn’t cover dental care. That’s only partly true. Original Medicare pays for dental work, including pulling infected teeth, when your mouth has to be cleared before or during certain medical treatments. Here is when, how to get it paid, and what Medicare Advantage, Medicaid and nursing homes cover.",
+ "start_paths": [
+  {
+   "icon": "medical",
+   "who": "Facing surgery, cancer care or dialysis?",
+   "text": "when Medicare pays the dentist.",
+   "href": "#medicare"
+  },
+  {
+   "icon": "document",
+   "who": "Need Medicare to pay?",
+   "text": "four steps for you and your doctors.",
+   "href": "#get-it-paid"
+  },
+  {
+   "icon": "benefits",
+   "who": "On Medicaid?",
+   "text": "what your state may cover.",
+   "href": "#medicaid"
+  },
+  {
+   "icon": "housing",
+   "who": "Living in a nursing home?",
+   "text": "what the home must do.",
+   "href": "#nursing-homes"
+  }
+ ],
+ "sources": {
+  "cms-dental": {
+   "title": "Medicare dental coverage",
+   "publisher": "Centers for Medicare & Medicaid Services",
+   "url": "https://www.cms.gov/MedicareDentalCoverage/",
+   "page_date": "no date shown on the page",
+   "checked": "2026-12-11"
+  },
+  "hhs-medicaid-dental": {
+   "title": "Does Medicaid cover dental care?",
+   "publisher": "U.S. Department of Health and Human Services",
+   "url": "https://www.hhs.gov/answers/medicare-and-medicaid/does-medicaid-cover-dental-care/index.html",
+   "page_date": "content last reviewed February 20, 2026",
+   "checked": "2026-12-11"
+  },
+  "ecfr-483-55": {
+   "title": "42 CFR 483.55, Dental services",
+   "publisher": "Electronic Code of Federal Regulations",
+   "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-G/part-483/subpart-B/section-483.55",
+   "page_date": "current regulation as shown on eCFR",
+   "checked": "2026-12-11"
+  }
+ },
+ "sections": [
+  {
+   "id": "medicare",
+   "title": "When Original Medicare pays for dental care",
+   "icon": "medical",
+   "lead": "Original Medicare (Part A and Part B) pays for dental care when it is inextricably linked to the clinical success of another Medicare-covered treatment: when that treatment can’t safely go ahead until your mouth is free of infection.",
+   "lead_src": [
+    "cms-dental"
+   ],
+   "points": [
+    {
+     "text": "An organ transplant, including a stem cell or bone marrow transplant.",
+     "src": [
+      "cms-dental"
+     ]
+    },
+    {
+     "text": "Heart valve replacement or valvuloplasty.",
+     "src": [
+      "cms-dental"
+     ]
+    },
+    {
+     "text": "Cancer treatment with chemotherapy, CAR T-cell therapy, or high-dose antiresorptive therapy.",
+     "src": [
+      "cms-dental"
+     ]
+    },
+    {
+     "text": "Head and neck cancer treated with radiation, chemotherapy, surgery or a combination, including treating dental problems caused by that treatment afterward.",
+     "src": [
+      "cms-dental"
+     ]
+    },
+    {
+     "text": "Dialysis for end-stage renal disease (ESRD).",
+     "src": [
+      "cms-dental"
+     ]
+    },
+    {
+     "text": "Rebuilding the jaw ridge during tumor removal surgery, stabilizing teeth when a broken jaw is set, and dental splints as part of treating a covered condition such as a dislocated jaw.",
+     "src": [
+      "cms-dental"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "what-is-paid",
+   "title": "What Medicare pays for in those cases",
+   "icon": "yes",
+   "lead": "In those cases Medicare pays for the dental exam before your treatment and for clearing a mouth or tooth infection before or during it. Pulling infected teeth (extractions) is often how a dentist clears that infection.",
+   "lead_src": [
+    "cms-dental"
+   ],
+   "points": [
+    {
+     "text": "Medicare also pays for the anesthesia, the x-rays and the operating room that go with that dental care.",
+     "src": [
+      "cms-dental"
+     ]
+    },
+    {
+     "text": "Medicare pays for more than one visit when the care needs it.",
+     "src": [
+      "cms-dental"
+     ]
+    },
+    {
+     "text": "Medicare still doesn’t pay for routine dental care, pulling an impacted tooth, or work to prepare your mouth for dentures.",
+     "src": [
+      "cms-dental"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "get-it-paid",
+   "title": "How to get Medicare to pay",
+   "icon": "document",
+   "lead": "Medicare pays only when your doctor and your dentist work together and the dentist is enrolled in Medicare.",
+   "lead_src": [
+    "cms-dental"
+   ],
+   "steps_title": "Steps to get Medicare to pay for dental care",
+   "steps": [
+    {
+     "text": "Tell the doctor running your treatment (the transplant, heart, cancer or dialysis team) that you need dental care first, and ask them to send you to a dentist.",
+     "src": [
+      "cms-dental"
+     ]
+    },
+    {
+     "text": "Use a dentist who is enrolled in Medicare. Ask before your visit; a hospital dental clinic or an oral surgeon is often the easiest place to find one.",
+     "src": [
+      "cms-dental"
+     ]
+    },
+    {
+     "text": "Your doctor and your dentist have to coordinate your care, and that has to be written in your medical record. Medicare won’t pay without it.",
+     "src": [
+      "cms-dental"
+     ]
+    },
+    {
+     "text": "Ask the dentist to bill Medicare first. If Medicare denies the claim, the dentist can send it on to your other coverage, such as Medicaid.",
+     "src": [
+      "cms-dental"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "medicare-advantage",
+   "title": "Medicare Advantage plans",
+   "icon": "benefits",
+   "lead": "Some Medicare Advantage (Part C) plans cover routine dental care, such as cleanings, fillings or dentures, as an added benefit. Check with your plan before you book.",
+   "lead_src": [
+    "cms-dental"
+   ],
+   "points": [
+    {
+     "text": "What a plan covers, and how much it pays, differs from plan to plan.",
+     "src": [
+      "cms-dental"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "medicaid",
+   "title": "Medicaid and dental care",
+   "icon": "benefits",
+   "lead": "Medicaid dental coverage for adults is up to each state. Federal law sets no minimum for adults.",
+   "lead_src": [
+    "hhs-medicaid-dental"
+   ],
+   "points": [
+    {
+     "text": "Most states cover at least emergency dental care for adults, and fewer than half cover comprehensive dental care.",
+     "src": [
+      "hhs-medicaid-dental"
+     ]
+    },
+    {
+     "text": "For children and teens on Medicaid, dental care can’t be limited to emergencies; at a minimum it includes relief of pain and infections.",
+     "src": [
+      "hhs-medicaid-dental"
+     ]
+    },
+    {
+     "text": "Some states cover routine dental care for people who have both Medicare and Medicaid. Ask your state Medicaid agency what it covers.",
+     "src": [
+      "cms-dental"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nursing-homes",
+   "title": "If you live in a nursing home",
+   "icon": "housing",
+   "lead": "Federal rules require every Medicare and Medicaid nursing home to provide or obtain routine and 24-hour emergency dental care for its residents.",
+   "lead_src": [
+    "ecfr-483-55"
+   ],
+   "points": [
+    {
+     "text": "If needed or asked, the home must help make dental appointments and arrange transportation.",
+     "src": [
+      "ecfr-483-55"
+     ]
+    },
+    {
+     "text": "Lost or broken dentures: the home must refer the resident within 3 days, and it can’t charge for dentures lost or damaged when its own policy says that was the home’s responsibility.",
+     "src": [
+      "ecfr-483-55"
+     ]
+    },
+    {
+     "text": "A Medicaid nursing facility must help residents apply to have dental bills counted as an incurred medical expense under the state Medicaid plan.",
+     "src": [
+      "ecfr-483-55"
+     ]
+    },
+    {
+     "text": "A skilled nursing facility may charge a Medicare resident for routine and emergency dental care, so ask about cost first.",
+     "src": [
+      "ecfr-483-55"
+     ]
+    }
+   ],
+   "after": "<p>Veterans: VA dental care has its own classes, and veterans enrolled in VA health care can buy lower-cost dental insurance through VADIP. Our sister guide explains both: <a href=\"https://guide.vethomeguard.org/dental-care.html\">dental care for veterans</a>.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Does Medicare cover tooth extractions?",
+   "a": "Original Medicare pays to clear a mouth or tooth infection, which often means pulling infected teeth, when that has to happen before or during a covered treatment such as an organ transplant, heart valve surgery, cancer treatment or dialysis. It doesn’t pay for routine extractions or pulling an impacted tooth.",
+   "src": [
+    "cms-dental"
+   ]
+  },
+  {
+   "q": "Does Medicare pay for a dental exam before heart valve surgery?",
+   "a": "Yes. Medicare pays for a dental or oral exam as part of the workup before heart valve replacement or valvuloplasty, and for treating an infection the exam finds.",
+   "src": [
+    "cms-dental"
+   ]
+  },
+  {
+   "q": "Does any dentist work for Medicare dental claims?",
+   "a": "No. The dentist must be enrolled in Medicare, and your doctor and dentist must coordinate your care and record it in your medical record.",
+   "src": [
+    "cms-dental"
+   ]
+  },
+  {
+   "q": "Does Medicaid cover dental care for adults?",
+   "a": "It depends on your state. Federal law sets no minimum for adults. Most states cover at least emergency dental care, and fewer than half cover comprehensive care.",
+   "src": [
+    "hhs-medicaid-dental"
+   ]
+  },
+  {
+   "q": "Does a nursing home have to help with dental care?",
+   "a": "Yes. A Medicare or Medicaid nursing home must provide or obtain routine and 24-hour emergency dental care, help with appointments and transportation, and refer a resident with lost or broken dentures within 3 days.",
+   "src": [
+    "ecfr-483-55"
+   ]
+  }
+ ],
+ "related": [
+  {
+   "icon": "benefits",
+   "href": "medicaid-waivers.html",
+   "label": "Medicaid waivers",
+   "text": "care at home paid for by Medicaid"
+  },
+  {
+   "icon": "benefits",
+   "href": "social-security-disability.html",
+   "label": "Social Security disability",
+   "text": "SSDI, which leads to Medicare"
+  },
+  {
+   "icon": "equipment",
+   "href": "free-medical-equipment.html",
+   "label": "Free and low-cost equipment",
+   "text": "borrowing, reusing or paying for equipment"
+  },
+  {
+   "icon": "benefits",
+   "href": "local-help.html?category=benefits",
+   "label": "Benefits and health coverage in your state",
+   "text": "Medicaid and free benefits counseling"
+  }
+ ]
+}

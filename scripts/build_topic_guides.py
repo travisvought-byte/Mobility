@@ -19,6 +19,7 @@ Security guide's appeal section instead of a page of their own:
   able-accounts.html               data/able-accounts.json              ABLE accounts: who can open one (before age 46 from 2026), limits, SSI and Medicaid
   paratransit.html                 data/paratransit.json                ADA paratransit: what it must provide, eligibility, applying, fares, complaints
   voting-disability.html           data/voting-disability.json          accessible voting, help at the polls, voting by mail, reporting problems
+  dental-coverage.html             data/dental-coverage.json            when Medicare pays for dental work, Medicare Advantage, Medicaid, nursing homes (December 11, 2026)
 
 A section may list one line per state from the directory's own records ("directory_list": a record id pattern, the state
 page group to link and the link's words), so a by-state list never repeats or contradicts the state pages.
@@ -82,7 +83,7 @@ STATE_NAMES=dict(s.split(':',1) for s in ('AL:Alabama|AK:Alaska|AS:American Samo
   'WV:West Virginia|WI:Wisconsin|WY:Wyoming').split('|'))
 GUIDES=['accessible-vehicles','free-medical-equipment','social-security-disability','accessible-travel','paid-family-caregiver','home-modifications',
         'disability-housing','disability-jobs','disability-parking',
-        'medicaid-waivers','special-education','able-accounts','paratransit','voting-disability']
+        'medicaid-waivers','special-education','able-accounts','paratransit','voting-disability','dental-coverage']
 ES_GUIDES=['vehiculos-adaptados','equipo-medico-gratis','incapacidad-seguro-social','cuidador-familiar-pagado','modificaciones-hogar',
            'vivienda-discapacidad','empleo-discapacidad','estacionamiento-discapacidad',
            'exenciones-medicaid','educacion-especial','cuentas-able','paratransito','votar-discapacidad']

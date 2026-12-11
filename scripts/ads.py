@@ -36,7 +36,7 @@ TOPICS = ['know-your-rights', 'ramps-home-access', 'mobility-rights', 'mobility-
           'blind-low-vision', 'deaf-hard-of-hearing', 'service-animals', 'caregiver-respite',
           'accessible-vehicles', 'free-medical-equipment', 'social-security-disability', 'accessible-travel',
           'paid-family-caregiver', 'home-modifications', 'disability-housing', 'disability-jobs', 'disability-parking',
-          'medicaid-waivers', 'special-education', 'able-accounts', 'paratransit', 'voting-disability',
+          'medicaid-waivers', 'special-education', 'able-accounts', 'paratransit', 'voting-disability', 'dental-coverage',
           'vehiculos-adaptados', 'equipo-medico-gratis', 'incapacidad-seguro-social', 'cuidador-familiar-pagado',
           'modificaciones-hogar', 'vivienda-discapacidad', 'empleo-discapacidad',
           'estacionamiento-discapacidad', 'exenciones-medicaid', 'educacion-especial', 'cuentas-able', 'paratransito',
