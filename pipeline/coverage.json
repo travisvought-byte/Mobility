@@ -20,13 +20,13 @@
  },
  "world_summary": {
   "countries": 164,
-  "listings": 778,
+  "listings": 815,
   "section_gaps": {
-   "work": 96,
-   "equipment-home": 82,
-   "start": 42,
-   "money": 37,
-   "rights": 23
+   "work": 79,
+   "equipment-home": 72,
+   "start": 38,
+   "money": 33,
+   "rights": 21
   }
  },
  "us": {
@@ -2555,17 +2555,16 @@
   },
   "IE": {
    "name": "Ireland",
-   "listings": 5,
+   "listings": 6,
    "by_section": {
     "equipment-home": 1,
     "help-now": 1,
     "money": 1,
     "rights": 1,
-    "start": 1
+    "start": 1,
+    "work": 1
    },
-   "missing": [
-    "work"
-   ],
+   "missing": [],
    "directory_only": 0
   },
   "NZ": {
@@ -2584,32 +2583,30 @@
   },
   "PH": {
    "name": "Philippines",
-   "listings": 5,
+   "listings": 6,
    "by_section": {
     "equipment-home": 1,
     "help-now": 1,
     "money": 1,
     "rights": 1,
-    "start": 1
+    "start": 1,
+    "work": 1
    },
-   "missing": [
-    "work"
-   ],
+   "missing": [],
    "directory_only": 1
   },
   "ZA": {
    "name": "South Africa",
-   "listings": 6,
+   "listings": 7,
    "by_section": {
     "equipment-home": 1,
     "help-now": 1,
     "money": 2,
     "rights": 1,
-    "start": 1
+    "start": 1,
+    "work": 1
    },
-   "missing": [
-    "work"
-   ],
+   "missing": [],
    "directory_only": 1
   },
   "GB": {
@@ -2628,17 +2625,16 @@
   },
   "JM": {
    "name": "Jamaica",
-   "listings": 5,
+   "listings": 6,
    "by_section": {
     "equipment-home": 1,
     "help-now": 1,
     "money": 1,
     "rights": 1,
-    "start": 1
+    "start": 1,
+    "work": 1
    },
-   "missing": [
-    "work"
-   ],
+   "missing": [],
    "directory_only": 0
   },
   "KE": {
@@ -2714,14 +2710,14 @@
   },
   "GH": {
    "name": "Ghana",
-   "listings": 4,
+   "listings": 5,
    "by_section": {
     "help-now": 1,
+    "money": 1,
     "rights": 2,
     "start": 1
    },
    "missing": [
-    "money",
     "equipment-home",
     "work"
    ],
@@ -2729,28 +2725,27 @@
   },
   "UG": {
    "name": "Uganda",
-   "listings": 6,
+   "listings": 7,
    "by_section": {
+    "equipment-home": 1,
     "help-now": 1,
     "money": 1,
     "rights": 2,
     "start": 1,
     "work": 1
    },
-   "missing": [
-    "equipment-home"
-   ],
+   "missing": [],
    "directory_only": 1
   },
   "TZ": {
    "name": "Tanzania",
-   "listings": 4,
+   "listings": 5,
    "by_section": {
     "help-now": 2,
-    "rights": 2
+    "rights": 2,
+    "start": 1
    },
    "missing": [
-    "start",
     "money",
     "equipment-home",
     "work"
@@ -2803,32 +2798,30 @@
   },
   "BD": {
    "name": "Bangladesh",
-   "listings": 5,
+   "listings": 6,
    "by_section": {
     "equipment-home": 1,
-    "help-now": 1,
-    "money": 1,
-    "start": 1,
-    "work": 1
-   },
-   "missing": [
-    "rights"
-   ],
-   "directory_only": 0
-  },
-  "TT": {
-   "name": "Trinidad and Tobago",
-   "listings": 5,
-   "by_section": {
     "help-now": 1,
     "money": 1,
     "rights": 1,
     "start": 1,
     "work": 1
    },
-   "missing": [
-    "equipment-home"
-   ],
+   "missing": [],
+   "directory_only": 0
+  },
+  "TT": {
+   "name": "Trinidad and Tobago",
+   "listings": 6,
+   "by_section": {
+    "equipment-home": 1,
+    "help-now": 1,
+    "money": 1,
+    "rights": 1,
+    "start": 1,
+    "work": 1
+   },
+   "missing": [],
    "directory_only": 1
   },
   "BB": {
@@ -2862,17 +2855,16 @@
   },
   "DE": {
    "name": "Germany",
-   "listings": 7,
+   "listings": 8,
    "by_section": {
+    "equipment-home": 1,
     "help-now": 1,
     "money": 1,
     "rights": 1,
     "start": 3,
     "work": 1
    },
-   "missing": [
-    "equipment-home"
-   ],
+   "missing": [],
    "directory_only": 0
   },
   "FR": {
@@ -2919,47 +2911,44 @@
   },
   "NL": {
    "name": "Netherlands",
-   "listings": 5,
+   "listings": 6,
    "by_section": {
     "equipment-home": 1,
     "help-now": 1,
     "money": 1,
     "rights": 1,
-    "start": 1
+    "start": 1,
+    "work": 1
    },
-   "missing": [
-    "work"
-   ],
+   "missing": [],
    "directory_only": 0
   },
   "PL": {
    "name": "Poland",
-   "listings": 6,
+   "listings": 7,
    "by_section": {
     "equipment-home": 2,
     "help-now": 1,
     "money": 1,
     "rights": 1,
-    "start": 1
+    "start": 1,
+    "work": 1
    },
-   "missing": [
-    "work"
-   ],
+   "missing": [],
    "directory_only": 0
   },
   "BR": {
    "name": "Brazil",
-   "listings": 5,
+   "listings": 6,
    "by_section": {
     "equipment-home": 1,
     "help-now": 1,
     "money": 1,
     "rights": 1,
-    "start": 1
+    "start": 1,
+    "work": 1
    },
-   "missing": [
-    "work"
-   ],
+   "missing": [],
    "directory_only": 0
   },
   "AR": {
@@ -2993,17 +2982,16 @@
   },
   "CL": {
    "name": "Chile",
-   "listings": 5,
+   "listings": 6,
    "by_section": {
     "equipment-home": 1,
     "help-now": 1,
     "money": 1,
+    "rights": 1,
     "start": 1,
     "work": 1
    },
-   "missing": [
-    "rights"
-   ],
+   "missing": [],
    "directory_only": 0
   },
   "PE": {
@@ -3037,17 +3025,16 @@
   },
   "BE": {
    "name": "Belgium",
-   "listings": 6,
+   "listings": 7,
    "by_section": {
+    "equipment-home": 1,
     "help-now": 2,
     "money": 1,
     "rights": 1,
     "start": 1,
     "work": 1
    },
-   "missing": [
-    "equipment-home"
-   ],
+   "missing": [],
    "directory_only": 0
   },
   "SE": {
@@ -3094,32 +3081,30 @@
   },
   "CH": {
    "name": "Switzerland",
-   "listings": 5,
+   "listings": 6,
    "by_section": {
     "equipment-home": 1,
     "help-now": 1,
     "money": 1,
     "rights": 1,
-    "start": 1
+    "start": 1,
+    "work": 1
    },
-   "missing": [
-    "work"
-   ],
+   "missing": [],
    "directory_only": 0
   },
   "AT": {
    "name": "Austria",
-   "listings": 5,
+   "listings": 6,
    "by_section": {
     "equipment-home": 1,
     "help-now": 1,
     "money": 1,
     "rights": 1,
-    "start": 1
+    "start": 1,
+    "work": 1
    },
-   "missing": [
-    "work"
-   ],
+   "missing": [],
    "directory_only": 0
   },
   "JP": {
@@ -3209,17 +3194,16 @@
   },
   "GR": {
    "name": "Greece",
-   "listings": 7,
+   "listings": 8,
    "by_section": {
     "equipment-home": 1,
     "help-now": 2,
     "money": 1,
     "rights": 1,
-    "start": 2
+    "start": 2,
+    "work": 1
    },
-   "missing": [
-    "work"
-   ],
+   "missing": [],
    "directory_only": 1
   },
   "CZ": {
@@ -3238,17 +3222,16 @@
   },
   "RO": {
    "name": "Romania",
-   "listings": 5,
+   "listings": 6,
    "by_section": {
+    "equipment-home": 1,
     "help-now": 1,
     "money": 1,
     "rights": 1,
     "start": 1,
     "work": 1
    },
-   "missing": [
-    "equipment-home"
-   ],
+   "missing": [],
    "directory_only": 0
   },
   "TR": {
@@ -3267,21 +3250,6 @@
   },
   "AE": {
    "name": "United Arab Emirates",
-   "listings": 4,
-   "by_section": {
-    "help-now": 1,
-    "money": 1,
-    "rights": 1,
-    "start": 1
-   },
-   "missing": [
-    "equipment-home",
-    "work"
-   ],
-   "directory_only": 1
-  },
-  "EG": {
-   "name": "Egypt",
    "listings": 5,
    "by_section": {
     "help-now": 1,
@@ -3293,6 +3261,20 @@
    "missing": [
     "equipment-home"
    ],
+   "directory_only": 1
+  },
+  "EG": {
+   "name": "Egypt",
+   "listings": 6,
+   "by_section": {
+    "equipment-home": 1,
+    "help-now": 1,
+    "money": 1,
+    "rights": 1,
+    "start": 1,
+    "work": 1
+   },
+   "missing": [],
    "directory_only": 1
   },
   "ID": {
@@ -3312,6 +3294,21 @@
   },
   "TH": {
    "name": "Thailand",
+   "listings": 5,
+   "by_section": {
+    "equipment-home": 1,
+    "help-now": 1,
+    "money": 1,
+    "rights": 1,
+    "start": 1
+   },
+   "missing": [
+    "work"
+   ],
+   "directory_only": 0
+  },
+  "VN": {
+   "name": "Vietnam",
    "listings": 4,
    "by_section": {
     "help-now": 1,
@@ -3320,21 +3317,6 @@
     "start": 1
    },
    "missing": [
-    "equipment-home",
-    "work"
-   ],
-   "directory_only": 0
-  },
-  "VN": {
-   "name": "Vietnam",
-   "listings": 3,
-   "by_section": {
-    "help-now": 1,
-    "money": 1,
-    "rights": 1
-   },
-   "missing": [
-    "start",
     "equipment-home",
     "work"
    ],
@@ -3357,15 +3339,15 @@
   },
   "GT": {
    "name": "Guatemala",
-   "listings": 4,
+   "listings": 5,
    "by_section": {
     "help-now": 1,
     "money": 1,
     "rights": 1,
+    "start": 1,
     "work": 1
    },
    "missing": [
-    "start",
     "equipment-home"
    ],
    "directory_only": 0
@@ -3401,30 +3383,29 @@
   },
   "UA": {
    "name": "Ukraine",
-   "listings": 5,
+   "listings": 6,
    "by_section": {
     "equipment-home": 1,
     "help-now": 1,
     "money": 1,
     "rights": 1,
-    "start": 1
+    "start": 1,
+    "work": 1
    },
-   "missing": [
-    "work"
-   ],
+   "missing": [],
    "directory_only": 0
   },
   "SA": {
    "name": "Saudi Arabia",
-   "listings": 4,
+   "listings": 5,
    "by_section": {
     "equipment-home": 1,
     "help-now": 1,
     "money": 1,
-    "start": 1
+    "start": 1,
+    "work": 1
    },
    "missing": [
-    "work",
     "rights"
    ],
    "directory_only": 0
@@ -3460,14 +3441,14 @@
   },
   "NP": {
    "name": "Nepal",
-   "listings": 3,
+   "listings": 4,
    "by_section": {
     "help-now": 1,
+    "money": 1,
     "rights": 1,
     "start": 1
    },
    "missing": [
-    "money",
     "equipment-home",
     "work"
    ],
@@ -3475,45 +3456,43 @@
   },
   "TW": {
    "name": "Taiwan",
-   "listings": 5,
-   "by_section": {
-    "equipment-home": 1,
-    "help-now": 1,
-    "rights": 1,
-    "start": 1,
-    "work": 1
-   },
-   "missing": [
-    "money"
-   ],
-   "directory_only": 0
-  },
-  "SK": {
-   "name": "Slovakia",
-   "listings": 5,
+   "listings": 6,
    "by_section": {
     "equipment-home": 1,
     "help-now": 1,
     "money": 1,
     "rights": 1,
-    "start": 1
+    "start": 1,
+    "work": 1
    },
-   "missing": [
-    "work"
-   ],
+   "missing": [],
+   "directory_only": 0
+  },
+  "SK": {
+   "name": "Slovakia",
+   "listings": 6,
+   "by_section": {
+    "equipment-home": 1,
+    "help-now": 1,
+    "money": 1,
+    "rights": 1,
+    "start": 1,
+    "work": 1
+   },
+   "missing": [],
    "directory_only": 1
   },
   "BG": {
    "name": "Bulgaria",
-   "listings": 5,
+   "listings": 6,
    "by_section": {
     "equipment-home": 1,
     "help-now": 1,
     "money": 2,
-    "rights": 1
+    "rights": 1,
+    "start": 1
    },
    "missing": [
-    "start",
     "work"
    ],
    "directory_only": 1
@@ -3535,17 +3514,16 @@
   },
   "RS": {
    "name": "Serbia",
-   "listings": 6,
+   "listings": 7,
    "by_section": {
+    "equipment-home": 1,
     "help-now": 1,
     "money": 1,
     "rights": 1,
     "start": 2,
     "work": 1
    },
-   "missing": [
-    "equipment-home"
-   ],
+   "missing": [],
    "directory_only": 1
   },
   "QA": {
@@ -3669,17 +3647,16 @@
   },
   "LV": {
    "name": "Latvia",
-   "listings": 5,
+   "listings": 6,
    "by_section": {
     "equipment-home": 1,
     "help-now": 1,
     "money": 1,
     "rights": 1,
-    "start": 1
+    "start": 1,
+    "work": 1
    },
-   "missing": [
-    "work"
-   ],
+   "missing": [],
    "directory_only": 0
   },
   "SI": {
@@ -3816,17 +3793,16 @@
   },
   "KZ": {
    "name": "Kazakhstan",
-   "listings": 5,
+   "listings": 6,
    "by_section": {
+    "equipment-home": 1,
     "help-now": 1,
     "money": 1,
     "rights": 1,
     "start": 1,
     "work": 1
    },
-   "missing": [
-    "equipment-home"
-   ],
+   "missing": [],
    "directory_only": 0
   },
   "AL": {
@@ -4113,32 +4089,31 @@
   },
   "CN": {
    "name": "China",
-   "listings": 4,
+   "listings": 5,
    "by_section": {
     "help-now": 1,
     "money": 1,
     "rights": 1,
-    "start": 1
+    "start": 1,
+    "work": 1
    },
    "missing": [
-    "equipment-home",
-    "work"
+    "equipment-home"
    ],
    "directory_only": 1
   },
   "RU": {
    "name": "Russia",
-   "listings": 5,
+   "listings": 6,
    "by_section": {
     "equipment-home": 1,
     "help-now": 1,
     "money": 1,
     "rights": 1,
-    "start": 1
+    "start": 1,
+    "work": 1
    },
-   "missing": [
-    "work"
-   ],
+   "missing": [],
    "directory_only": 0
   },
   "BY": {
@@ -4708,13 +4683,13 @@
   },
   "DZ": {
    "name": "Algeria",
-   "listings": 2,
+   "listings": 3,
    "by_section": {
     "help-now": 1,
+    "money": 1,
     "start": 1
    },
    "missing": [
-    "money",
     "equipment-home",
     "work",
     "rights"
@@ -4888,15 +4863,15 @@
   },
   "MA": {
    "name": "Morocco",
-   "listings": 4,
+   "listings": 5,
    "by_section": {
+    "equipment-home": 1,
     "help-now": 1,
     "money": 1,
     "rights": 1,
     "start": 1
    },
    "missing": [
-    "equipment-home",
     "work"
    ],
    "directory_only": 0
