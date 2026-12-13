@@ -230,7 +230,10 @@
    "applies_to": "us",
    "expect": 1,
    "match": {
-    "id": "adrc|nwd"
+    "id": "adrc|nwd",
+    "ids": [
+     "ny-connects"
+    ]
    },
    "category": "navigation",
    "cadence_days": 365,
