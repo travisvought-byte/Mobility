@@ -2,23 +2,20 @@
  "registry_updated_on": "2026-11-23",
  "us_summary": {
   "places": 56,
-  "listings": 5233,
+  "listings": 5257,
   "evidence": {
-   "directory_listed": 2008,
+   "directory_listed": 2010,
    "news_reported": 13,
    "official_search_extract_only": 1512,
-   "official_source_reviewed": 1700
+   "official_source_reviewed": 1722
   },
   "family_gaps": {
    "local-transit": 9,
-   "equipment-reuse": 6,
-   "section-5310": 5,
-   "nemt": 5,
-   "adrc": 4,
-   "older-blind": 3,
-   "parking-placard": 2,
-   "talking-book-library": 1,
-   "cil": 1
+   "section-5310": 3,
+   "adrc": 1,
+   "older-blind": 1,
+   "cil": 1,
+   "equipment-reuse": 1
   }
  },
  "world_summary": {
@@ -1489,7 +1486,7 @@
     "at-program": 4,
     "equipment-reuse": 9,
     "ada-center": 1,
-    "adrc": 0,
+    "adrc": 1,
     "talking-book-library": 3,
     "phone-equipment": 1,
     "older-blind": 2,
@@ -1498,10 +1495,8 @@
     "local-transit": 39,
     "parking-placard": 1
    },
-   "missing": [
-    "adrc"
-   ],
-   "score": 0.94
+   "missing": [],
+   "score": 1.0
   },
   "NC": {
    "name": "North Carolina",
@@ -1770,7 +1765,7 @@
   },
   "RI": {
    "name": "Rhode Island",
-   "listings": 40,
+   "listings": 41,
    "county_listings": 4,
    "by_category": {
     "benefits": 1,
@@ -1778,7 +1773,7 @@
     "crisis": 2,
     "daily_living": 1,
     "dd_board": 1,
-    "equipment": 3,
+    "equipment": 4,
     "funding": 2,
     "housing": 2,
     "independent_living": 5,
@@ -1798,7 +1793,7 @@
     "silc": 1,
     "cil": 4,
     "at-program": 2,
-    "equipment-reuse": 1,
+    "equipment-reuse": 2,
     "ada-center": 1,
     "adrc": 1,
     "talking-book-library": 1,
@@ -1810,10 +1805,9 @@
     "parking-placard": 1
    },
    "missing": [
-    "equipment-reuse",
     "local-transit"
    ],
-   "score": 0.89
+   "score": 0.94
   },
   "SC": {
    "name": "South Carolina",
@@ -2303,17 +2297,18 @@
   },
   "AS": {
    "name": "American Samoa",
-   "listings": 14,
+   "listings": 19,
    "county_listings": 0,
    "by_category": {
     "benefits": 1,
     "children": 3,
     "crisis": 1,
-    "equipment": 1,
+    "equipment": 3,
     "independent_living": 2,
     "navigation": 2,
     "rights_legal": 2,
-    "sensory": 1,
+    "sensory": 2,
+    "transportation": 2,
     "work_school": 1
    },
    "families": {
@@ -2324,183 +2319,39 @@
     "ucedd": 1,
     "silc": 1,
     "cil": 1,
-    "at-program": 1,
-    "equipment-reuse": 0,
+    "at-program": 3,
+    "equipment-reuse": 2,
     "ada-center": 1,
     "adrc": 0,
-    "talking-book-library": 0,
+    "talking-book-library": 1,
     "phone-equipment": 1,
     "older-blind": 0,
     "section-5310": 0,
-    "nemt": 0,
+    "nemt": 1,
     "local-transit": 0,
-    "parking-placard": 0
+    "parking-placard": 1
    },
    "missing": [
-    "equipment-reuse",
     "adrc",
-    "talking-book-library",
     "older-blind",
     "section-5310",
-    "nemt",
-    "local-transit",
-    "parking-placard"
+    "local-transit"
    ],
-   "score": 0.56
+   "score": 0.78
   },
   "GU": {
    "name": "Guam",
-   "listings": 22,
+   "listings": 25,
    "county_listings": 1,
    "by_category": {
     "benefits": 1,
     "children": 3,
     "crisis": 2,
-    "equipment": 1,
+    "equipment": 3,
     "housing": 1,
     "independent_living": 1,
     "navigation": 4,
     "rights_legal": 3,
-    "sensory": 3,
-    "transportation": 2,
-    "work_school": 1
-   },
-   "families": {
-    "medicaid-agency": 1,
-    "vr-agency": 1,
-    "pa-agency": 1,
-    "dd-council": 1,
-    "ucedd": 1,
-    "silc": 1,
-    "cil": 0,
-    "at-program": 1,
-    "equipment-reuse": 0,
-    "ada-center": 1,
-    "adrc": 2,
-    "talking-book-library": 1,
-    "phone-equipment": 1,
-    "older-blind": 1,
-    "section-5310": 0,
-    "nemt": 0,
-    "local-transit": 1,
-    "parking-placard": 1
-   },
-   "missing": [
-    "cil",
-    "equipment-reuse",
-    "section-5310",
-    "nemt",
-    "local-transit"
-   ],
-   "score": 0.72
-  },
-  "MP": {
-   "name": "Northern Mariana Islands",
-   "listings": 20,
-   "county_listings": 2,
-   "by_category": {
-    "benefits": 1,
-    "children": 3,
-    "crisis": 1,
-    "equipment": 1,
-    "housing": 1,
-    "independent_living": 4,
-    "navigation": 2,
-    "rights_legal": 2,
-    "sensory": 2,
-    "transportation": 2,
-    "work_school": 1
-   },
-   "families": {
-    "medicaid-agency": 1,
-    "vr-agency": 1,
-    "pa-agency": 1,
-    "dd-council": 1,
-    "ucedd": 1,
-    "silc": 1,
-    "cil": 3,
-    "at-program": 1,
-    "equipment-reuse": 0,
-    "ada-center": 1,
-    "adrc": 0,
-    "talking-book-library": 1,
-    "phone-equipment": 1,
-    "older-blind": 0,
-    "section-5310": 0,
-    "nemt": 0,
-    "local-transit": 2,
-    "parking-placard": 0
-   },
-   "missing": [
-    "equipment-reuse",
-    "adrc",
-    "older-blind",
-    "section-5310",
-    "nemt",
-    "local-transit",
-    "parking-placard"
-   ],
-   "score": 0.61
-  },
-  "PR": {
-   "name": "Puerto Rico",
-   "listings": 23,
-   "county_listings": 4,
-   "by_category": {
-    "benefits": 1,
-    "children": 4,
-    "crisis": 1,
-    "equipment": 1,
-    "housing": 1,
-    "independent_living": 4,
-    "navigation": 2,
-    "rights_legal": 2,
-    "sensory": 2,
-    "transportation": 4,
-    "work_school": 1
-   },
-   "families": {
-    "medicaid-agency": 1,
-    "vr-agency": 1,
-    "pa-agency": 1,
-    "dd-council": 1,
-    "ucedd": 1,
-    "silc": 1,
-    "cil": 3,
-    "at-program": 1,
-    "equipment-reuse": 0,
-    "ada-center": 1,
-    "adrc": 0,
-    "talking-book-library": 1,
-    "phone-equipment": 1,
-    "older-blind": 0,
-    "section-5310": 0,
-    "nemt": 0,
-    "local-transit": 3,
-    "parking-placard": 1
-   },
-   "missing": [
-    "equipment-reuse",
-    "adrc",
-    "older-blind",
-    "section-5310",
-    "nemt"
-   ],
-   "score": 0.72
-  },
-  "VI": {
-   "name": "U.S. Virgin Islands",
-   "listings": 23,
-   "county_listings": 3,
-   "by_category": {
-    "benefits": 1,
-    "children": 3,
-    "crisis": 1,
-    "equipment": 1,
-    "housing": 1,
-    "independent_living": 4,
-    "navigation": 3,
-    "rights_legal": 2,
     "sensory": 3,
     "transportation": 3,
     "work_school": 1
@@ -2512,26 +2363,151 @@
     "dd-council": 1,
     "ucedd": 1,
     "silc": 1,
+    "cil": 0,
+    "at-program": 3,
+    "equipment-reuse": 2,
+    "ada-center": 1,
+    "adrc": 2,
+    "talking-book-library": 1,
+    "phone-equipment": 1,
+    "older-blind": 1,
+    "section-5310": 0,
+    "nemt": 1,
+    "local-transit": 1,
+    "parking-placard": 1
+   },
+   "missing": [
+    "cil",
+    "section-5310",
+    "local-transit"
+   ],
+   "score": 0.83
+  },
+  "MP": {
+   "name": "Northern Mariana Islands",
+   "listings": 25,
+   "county_listings": 2,
+   "by_category": {
+    "benefits": 1,
+    "children": 3,
+    "crisis": 1,
+    "equipment": 2,
+    "housing": 1,
+    "independent_living": 4,
+    "navigation": 3,
+    "rights_legal": 2,
+    "sensory": 3,
+    "transportation": 4,
+    "work_school": 1
+   },
+   "families": {
+    "medicaid-agency": 1,
+    "vr-agency": 1,
+    "pa-agency": 1,
+    "dd-council": 1,
+    "ucedd": 1,
+    "silc": 1,
     "cil": 3,
-    "at-program": 1,
-    "equipment-reuse": 0,
+    "at-program": 2,
+    "equipment-reuse": 1,
     "ada-center": 1,
     "adrc": 1,
     "talking-book-library": 1,
     "phone-equipment": 1,
     "older-blind": 1,
     "section-5310": 0,
-    "nemt": 0,
+    "nemt": 1,
     "local-transit": 2,
     "parking-placard": 1
    },
    "missing": [
     "equipment-reuse",
     "section-5310",
-    "nemt",
     "local-transit"
    ],
-   "score": 0.78
+   "score": 0.83
+  },
+  "PR": {
+   "name": "Puerto Rico",
+   "listings": 29,
+   "county_listings": 4,
+   "by_category": {
+    "benefits": 1,
+    "children": 4,
+    "crisis": 1,
+    "equipment": 3,
+    "housing": 1,
+    "independent_living": 4,
+    "navigation": 3,
+    "rights_legal": 2,
+    "sensory": 3,
+    "transportation": 6,
+    "work_school": 1
+   },
+   "families": {
+    "medicaid-agency": 1,
+    "vr-agency": 1,
+    "pa-agency": 1,
+    "dd-council": 1,
+    "ucedd": 1,
+    "silc": 1,
+    "cil": 3,
+    "at-program": 3,
+    "equipment-reuse": 2,
+    "ada-center": 1,
+    "adrc": 1,
+    "talking-book-library": 1,
+    "phone-equipment": 1,
+    "older-blind": 1,
+    "section-5310": 1,
+    "nemt": 1,
+    "local-transit": 3,
+    "parking-placard": 1
+   },
+   "missing": [],
+   "score": 1.0
+  },
+  "VI": {
+   "name": "U.S. Virgin Islands",
+   "listings": 27,
+   "county_listings": 3,
+   "by_category": {
+    "benefits": 1,
+    "children": 3,
+    "crisis": 1,
+    "equipment": 3,
+    "housing": 1,
+    "independent_living": 4,
+    "navigation": 3,
+    "rights_legal": 2,
+    "sensory": 3,
+    "transportation": 5,
+    "work_school": 1
+   },
+   "families": {
+    "medicaid-agency": 1,
+    "vr-agency": 1,
+    "pa-agency": 1,
+    "dd-council": 1,
+    "ucedd": 1,
+    "silc": 1,
+    "cil": 3,
+    "at-program": 3,
+    "equipment-reuse": 2,
+    "ada-center": 1,
+    "adrc": 1,
+    "talking-book-library": 1,
+    "phone-equipment": 1,
+    "older-blind": 1,
+    "section-5310": 1,
+    "nemt": 1,
+    "local-transit": 2,
+    "parking-placard": 1
+   },
+   "missing": [
+    "local-transit"
+   ],
+   "score": 0.94
   }
  },
  "countries": {

@@ -61,7 +61,8 @@
   "deafblind": "personas sordociegas",
   "idd": "personas con discapacidad intelectual o del desarrollo",
   "mental_health": "personas con una condición de salud mental",
-  "children": "niños, jóvenes y familias"
+  "children": "niños, jóvenes y familias",
+  "older": "personas de edad avanzada"
  },
  "first_calls": {
   "rights_legal": "Problemas con sus derechos por discapacidad",
@@ -454,6 +455,42 @@
     "Algunas agencias tienen lista de espera u orden de selección."
    ],
    "phone_note": "Según el directorio AskJAN de agencias de rehabilitación vocacional"
+  },
+  "pr-equipment-reuse-pratp-prestamo-equipos": {
+   "name": "Préstamo de equipos: tome prestada tecnología de asistencia por dos semanas (Programa de Asistencia Tecnológica de Puerto Rico, PRATP)",
+   "org": "Programa de Asistencia Tecnológica de Puerto Rico (PRATP), Universidad de Puerto Rico",
+   "description": "El PRATP presta equipos de tecnología de asistencia por dos semanas a personas con impedimentos, familiares, patronos, agencias públicas y otras entidades; el préstamo puede extenderse hasta dos semanas adicionales, según la demanda. Oficina: Edificio de La Editorial UPR, Jardín Botánico Norte, Carr. #1 Km 12.0, Río Piedras, PR 00927; correo postal: Escuela de Profesiones de la Salud, RCM, PO Box 365067, San Juan, PR 00936-5067. Libre de costo 1-855-449-2999; servicio para personas sordas 787-523-8681. Horario: lunes a viernes de 7:30 a. m. a mediodía y de 1:00 a 4:00 p. m.",
+   "next_step": "Llame al PRATP al 787-474-9999 (libre de costo 1-855-449-2999) o escriba por correo electrónico, diga qué tipo de equipo quiere probar y pregunte cómo tomarlo prestado."
+  },
+  "pr-equipment-reuse-pratp-reuso-equipos": {
+   "name": "Reúso de equipos: intercambio, reutilización y reparación de tecnología de asistencia (PRATP)",
+   "org": "Programa de Asistencia Tecnológica de Puerto Rico (PRATP), Universidad de Puerto Rico",
+   "description": "El servicio de reúso del PRATP hace llegar equipos de tecnología de asistencia donados mediante intercambios, reutilización o reparación, lo que puede reducir o eliminar el costo de conseguir un equipo. Su informe federal de 2023 cuenta 236 personas que recibieron un equipo reutilizado. Oficina: Edificio de La Editorial UPR, Jardín Botánico Norte, Carr. #1 Km 12.0, Río Piedras, PR 00927; correo postal: Escuela de Profesiones de la Salud, RCM, PO Box 365067, San Juan, PR 00936-5067. Libre de costo 1-855-449-2999; servicio para personas sordas 787-523-8681. Horario: lunes a viernes de 7:30 a. m. a mediodía y de 1:00 a 4:00 p. m.",
+   "next_step": "Llame al PRATP al 787-474-9999 y pregunte si hay disponible un equipo donado o reparado como el que necesita, o cómo donar uno."
+  },
+  "pr-adrc-oppea": {
+   "name": "Oficina del Procurador de las Personas de Edad Avanzada (OPPEA): la oficina \"Sin Puerta Equivocada\" (No Wrong Door) de Puerto Rico para servicios de envejecimiento",
+   "org": "Oficina del Procurador de las Personas de Edad Avanzada (OPPEA)",
+   "description": "El directorio federal No Wrong Door nombra a la OPPEA como el contacto de Puerto Rico para encontrar servicios de largo plazo para personas de edad avanzada. La OPPEA coordina servicios para personas de edad avanzada y sus cuidadores, atiende querellas por violaciones a sus derechos y es la Procuraduría de los Residentes en Establecimientos de Cuidado de Larga Duración. Oficina: Avenida Ponce de León Parada 16, Edificio 1064, tercer piso, Santurce, San Juan, PR 00907; correo postal: PO Box 191179, San Juan, PR 00919-1179. Oficinas regionales: Ponce (787) 841-1180, Guayama (787) 866-6971, Mayagüez (787) 986-7105.",
+   "next_step": "Llame al (787) 721-6121 o a la oficina regional más cercana, describa la ayuda que necesita la persona de edad avanzada o su cuidador y pregunte qué programa o agencia puede evaluarla."
+  },
+  "pr-older-blind-program": {
+   "name": "Servicios de vida independiente para personas de edad avanzada con pérdida de visión en Puerto Rico (Administración de Rehabilitación Vocacional)",
+   "org": "Administración de Rehabilitación Vocacional (ARV)",
+   "description": "La Administración de Rehabilitación Vocacional administra directamente el programa federal para personas ciegas de edad avanzada (OIB) en Puerto Rico. Los servicios incluyen destrezas de vida independiente, orientación y movilidad, información y referido, evaluaciones visuales y de baja visión, tecnología de asistencia y cernimientos de visión en la comunidad. Su informe federal de 2025 cuenta 242 personas atendidas, todas de 55 años o más. Oficinas regionales: Centro Este 787-704-0605, Metro Este 787-294-4860, Norte 787-815-7000, Norte Centro 787-779-7400, Oeste 787-832-7685, Sur 787-842-6122; horario de 8:00 a. m. a 4:30 p. m.",
+   "next_step": "Llame al nivel central o a su oficina regional y pregunte por los servicios de vida independiente para personas de edad avanzada ciegas o con baja visión."
+  },
+  "pr-nemt-plan-vital": {
+   "name": "Transportación de Medicaid a citas médicas en Puerto Rico (Plan Vital)",
+   "org": "Administración de Seguros de Salud (ASES) y el Programa Medicaid de Puerto Rico",
+   "description": "Puerto Rico añadió la transportación médica que no es de emergencia (NEMT) a su plan estatal de Medicaid mediante la enmienda PR-24-0010, aprobada por el gobierno federal el 20 de noviembre de 2024 y vigente desde el 1 de julio de 2024. Un manual anterior para beneficiarios del Plan Vital decía que la transportación se evaluaba caso a caso y que su plan o su municipio pueden ayudar si no tiene otra forma de llegar a la cita. Centro de llamadas del Programa Medicaid de Puerto Rico: 787-641-4224.",
+   "next_step": "Llame a su plan médico del Plan Vital (el número está en su tarjeta) o a la línea del Plan Vital y pregunte cómo coordinar transportación a una cita cubierta y con cuánta anticipación debe llamar."
+  },
+  "pr-5310-transportation-funding": {
+   "name": "Fondos de la Sección 5310 para transportación de personas de edad avanzada y personas con impedimentos en Puerto Rico (Autoridad de Carreteras y Transportación)",
+   "org": "Autoridad de Carreteras y Transportación de Puerto Rico (ACT)",
+   "description": "La Autoridad de Carreteras y Transportación recibe los fondos federales de la Sección 5310 de Puerto Rico. Las entidades sin fines de lucro registradas en el Departamento de Estado de Puerto Rico, y las entidades públicas aprobadas para coordinar servicios, pueden solicitar autobuses y vans, elevadores para sillas de ruedas, rampas, gerencia de movilidad, transportación contratada, adiestramiento para viajar, programas de conductores voluntarios y accesos a las paradas de autobús. Los solicitantes necesitan cartas de endoso de la Oficina del Procurador de las Personas de Edad Avanzada (OPPEA) y del Departamento de la Familia. Plan revisado el 4 de septiembre de 2025.",
+   "next_step": "Si necesita transportación: pregunte a su municipio o a una organización local de personas de edad avanzada o con impedimentos si opera una van financiada con fondos 5310. Si es una organización: lea el plan coordinado y comuníquese con la Autoridad sobre la próxima convocatoria."
   }
  },
  "link_lang": {
@@ -473,7 +510,11 @@
    "pr-mental-health-agency",
    "pr-dd-council",
    "pr-protection-advocacy",
-   "pr-vr-agency"
+   "pr-vr-agency",
+   "pr-equipment-reuse-pratp-prestamo-equipos",
+   "pr-equipment-reuse-pratp-reuso-equipos",
+   "pr-adrc-oppea",
+   "pr-older-blind-program"
   ]
  },
  "national": {

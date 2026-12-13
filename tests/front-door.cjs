@@ -287,7 +287,10 @@ const TERR=['AS','GU','MP','PR','VI'];
    assert(r.category==='transportation'&&r.audience.join()==='mobility'&&r.url===r.web&&/Who can certify the disability: \S/.test(r.description)&&r.contact_how,st+' placard listing in the state shape');
    assert.equal(r.constraints[r.constraints.length-1],'Forms, fees and rules change. Check the agency’s page before you apply.');}
   assert(/\.gov\b|guamtax\.com/.test(byId.get('gu-disabled-parking-placard').url)&&/bmv\.vi\.gov/.test(byId.get('vi-disabled-parking-placard').url)&&/pr\.gov/.test(byId.get('pr-disabled-parking-placard').url),'territory placards cite government sources');
-  assert(!byId.get('as-disabled-parking-placard')&&!byId.get('mp-disabled-parking-placard'),'American Samoa and the Northern Mariana Islands still rely on the national entry');}
+  // round ten (2026-12-13): American Samoa (OPAD, Administrative Code Title 44) and the Northern Mariana Islands (BMV, 9 CMC 5653) now have their own placard listings
+  for(const st of ['AS','MP']){const r=byId.get(st.toLowerCase()+'-disabled-parking-placard');assert(r&&r.category==='transportation'&&r.audience.join()==='mobility'&&r.url===r.web&&/Who can certify the disability: \S/.test(r.description)&&r.contact_how,st+' placard listing in the state shape');
+   assert.equal(r.constraints[r.constraints.length-1],'Forms, fees and rules change. Check the agency’s page before you apply.');}
+  assert(/osas\.as\//.test(byId.get('as-disabled-parking-placard').url)&&/cnmilaw\.gov\//.test(byId.get('mp-disabled-parking-placard').url),'American Samoa and Northern Mariana Islands placards cite the territory codes');}
   // ---- round twenty (2026-11-17): finding an accessible rental; mitochondrial disease and retinal disease help lines
  {const h=byId.get('us-housing-search-network');assert(h&&h.category==='housing'&&h.phone==='1-877-428-8844'&&/40 accessibility fields/.test(h.description)&&/myhousingsearch\.com/.test(h.url),'national housing search network');
   const ma=byId.get('ma-mass-access-housing-registry');assert(ma&&ma.state==='MA'&&!ma.phone&&ma.contact_how&&/2011/.test(ma.constraints.join(' '))&&/massaccesshousingregistry\.org/.test(ma.web),'Mass Access registry, with the age of its source');
