@@ -20,12 +20,12 @@
  },
  "world_summary": {
   "countries": 164,
-  "listings": 770,
+  "listings": 778,
   "section_gaps": {
-   "work": 100,
-   "equipment-home": 84,
-   "start": 43,
-   "money": 38,
+   "work": 96,
+   "equipment-home": 82,
+   "start": 42,
+   "money": 37,
    "rights": 23
   }
  },
@@ -2513,47 +2513,44 @@
  "countries": {
   "AU": {
    "name": "Australia",
-   "listings": 4,
-   "by_section": {
-    "help-now": 1,
-    "money": 1,
-    "rights": 1,
-    "start": 1
-   },
-   "missing": [
-    "equipment-home",
-    "work"
-   ],
-   "directory_only": 0
-  },
-  "CA": {
-   "name": "Canada",
    "listings": 6,
-   "by_section": {
-    "help-now": 1,
-    "money": 2,
-    "rights": 1,
-    "start": 2
-   },
-   "missing": [
-    "equipment-home",
-    "work"
-   ],
-   "directory_only": 0
-  },
-  "IN": {
-   "name": "India",
-   "listings": 5,
    "by_section": {
     "equipment-home": 1,
     "help-now": 1,
+    "money": 1,
     "rights": 1,
     "start": 1,
     "work": 1
    },
-   "missing": [
-    "money"
-   ],
+   "missing": [],
+   "directory_only": 0
+  },
+  "CA": {
+   "name": "Canada",
+   "listings": 8,
+   "by_section": {
+    "equipment-home": 1,
+    "help-now": 1,
+    "money": 2,
+    "rights": 1,
+    "start": 2,
+    "work": 1
+   },
+   "missing": [],
+   "directory_only": 0
+  },
+  "IN": {
+   "name": "India",
+   "listings": 6,
+   "by_section": {
+    "equipment-home": 1,
+    "help-now": 1,
+    "money": 1,
+    "rights": 1,
+    "start": 1,
+    "work": 1
+   },
+   "missing": [],
    "directory_only": 0
   },
   "IE": {
@@ -2617,17 +2614,16 @@
   },
   "GB": {
    "name": "United Kingdom",
-   "listings": 7,
+   "listings": 8,
    "by_section": {
     "equipment-home": 2,
     "help-now": 1,
     "money": 2,
     "rights": 1,
+    "start": 1,
     "work": 1
    },
-   "missing": [
-    "start"
-   ],
+   "missing": [],
    "directory_only": 0
   },
   "JM": {
@@ -2895,32 +2891,30 @@
   },
   "ES": {
    "name": "Spain",
-   "listings": 6,
+   "listings": 7,
    "by_section": {
     "equipment-home": 1,
     "help-now": 1,
     "money": 1,
     "rights": 2,
-    "start": 1
+    "start": 1,
+    "work": 1
    },
-   "missing": [
-    "work"
-   ],
+   "missing": [],
    "directory_only": 1
   },
   "IT": {
    "name": "Italy",
-   "listings": 5,
+   "listings": 6,
    "by_section": {
     "equipment-home": 1,
     "help-now": 1,
     "money": 1,
     "rights": 1,
-    "start": 1
+    "start": 1,
+    "work": 1
    },
-   "missing": [
-    "work"
-   ],
+   "missing": [],
    "directory_only": 1
   },
   "NL": {

@@ -131,6 +131,36 @@
       "https://www.humanrights.gov.au/complaints/complaint-guides/what-you-can-complain-about/complaints-under-disability-discrimination"
      ],
      "reviewed_on": "2026-11-19"
+    },
+    {
+     "id": "au-world-work-jobaccess-employment-assistance-fund",
+     "section": "work",
+     "name": "JobAccess and the Employment Assistance Fund: free advice and money for workplace changes",
+     "org": "JobAccess, Australian Government",
+     "what": "JobAccess is the Australian Government’s free disability employment advice service. Its Employment Assistance Fund pays for workplace changes and equipment for eligible workers with disability: assistive technology and software, changes to a work vehicle, work equipment, physical changes such as ramps and automatic doors (after a free workplace assessment), Auslan interpreting, and related training. Costs are refunded after the application is approved.",
+     "how": "Call JobAccess on 1800 464 800 (Monday to Friday, 9am to 7pm AET) or apply for the fund through the JobAccess website.",
+     "phone": "1800 464 800",
+     "dial": "1800464800",
+     "url": "https://www.jobaccess.gov.au/what-eaf-can-cover",
+     "sources": [
+      "https://www.jobaccess.gov.au/what-eaf-can-cover"
+     ],
+     "reviewed_on": "2026-12-13"
+    },
+    {
+     "id": "au-world-equipment-home-ndis-home-modifications",
+     "section": "equipment-home",
+     "name": "NDIS home modifications",
+     "org": "National Disability Insurance Agency (NDIA)",
+     "what": "The NDIS can fund changes to where a participant lives so they can get around and use the home: minor changes (generally under $25,000, such as lever handles and simple ramps) and complex changes (generally over $25,000, such as permanent ramps, lifts and structural work, with a building practitioner funded to oversee them). The home must be owned by the participant or the owner must agree. Pools, spas and making the home bigger are not funded.",
+     "how": "Talk to your my NDIS contact about including home modifications in your plan, or call the NDIS on 1800 800 110.",
+     "phone": "1800 800 110",
+     "dial": "1800800110",
+     "url": "https://www.ndis.gov.au/participants/home-and-living/home-modifications-explained",
+     "sources": [
+      "https://www.ndis.gov.au/participants/home-and-living/home-modifications-explained"
+     ],
+     "reviewed_on": "2026-12-13"
     }
    ]
   },
@@ -243,6 +273,33 @@
       "https://www.canada.ca/en/employment-social-development/programs/social-development-partnerships/disabilities/organizations-benefits.html"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "ca-world-work-opportunities-fund",
+     "section": "work",
+     "name": "Opportunities Fund for Persons with Disabilities",
+     "org": "Employment and Social Development Canada",
+     "what": "A federal program that pays community organizations across Canada to give people with disabilities skills training, job placements, self-employment support and other employment and wrap-around help, including help to advance in a career. In Quebec the program is run by the provincial labour ministry (MTESS, 1-877-767-8773).",
+     "how": "Ask the program by email which funded organization serves your area, or ask a local employment services office; in Quebec call 1-877-767-8773.",
+     "email": "ESDC.NA-OPPORTUNITIES.FUND-FONDS.DINTEGRATION.EDSC@hrsdc-rhdcc.gc.ca",
+     "url": "https://www.canada.ca/en/employment-social-development/programs/opportunity-fund-disability.html",
+     "sources": [
+      "https://www.canada.ca/en/employment-social-development/programs/opportunity-fund-disability.html"
+     ],
+     "reviewed_on": "2026-12-13"
+    },
+    {
+     "id": "ca-world-equipment-home-home-accessibility-tax-credit",
+     "section": "equipment-home",
+     "name": "Home Accessibility Tax Credit (line 31285): money back for making a home accessible",
+     "org": "Canada Revenue Agency",
+     "what": "A non-refundable federal tax credit for lasting renovations that improve access, mobility or function in the home, or lower the risk of harm, for a person who qualifies for the disability tax credit or is 65 or older. Up to $20,000 a year in eligible costs (materials, fixtures, equipment rentals, plans, permits and professional labour). Appliances, routine maintenance and work done mainly to raise the home’s value do not count.",
+     "how": "Keep the invoices and receipts, fill in the line 31285 chart on Worksheet 5000-D1 and enter the result on line 31285 of your federal return.",
+     "url": "https://www.canada.ca/line-31285",
+     "sources": [
+      "https://www.canada.ca/line-31285"
+     ],
+     "reviewed_on": "2026-12-13"
     }
    ]
   },
@@ -336,6 +393,19 @@
       "https://ncs.gov.in/"
      ],
      "reviewed_on": "2026-12-02"
+    },
+    {
+     "id": "in-world-money-indira-gandhi-disability-pension",
+     "section": "money",
+     "name": "Indira Gandhi National Disability Pension Scheme (IGNDPS)",
+     "org": "Ministry of Rural Development, Government of India (National Social Assistance Programme)",
+     "what": "A monthly pension under the National Social Assistance Programme for people over 18 with a disability of 80% or more who belong to a Below Poverty Line household. Many states add their own amount to the central pension.",
+     "how": "Apply through your state social welfare or rural development department, or start on the myScheme page; have your disability certificate and BPL card ready.",
+     "url": "https://myscheme.gov.in/schemes/igndps",
+     "sources": [
+      "https://myscheme.gov.in/schemes/igndps"
+     ],
+     "reviewed_on": "2026-12-13"
     }
    ]
   },
@@ -887,6 +957,19 @@
       "https://www.citizensadvice.org.uk/wales/law-and-courts/discrimination/check-if-youre-protected-from-discrimination/equality-advisory-support-service-discrimination-helpline/"
      ],
      "reviewed_on": "2026-11-19"
+    },
+    {
+     "id": "gb-world-start-govuk-disabled-people",
+     "section": "start",
+     "name": "GOV.UK: Disabled people",
+     "org": "UK Government (GOV.UK)",
+     "what": "The UK government’s starting page for disabled people and carers, with sections on benefits and financial help, caring for someone, disability equipment and transport (including the Blue Badge and Disabled Students’ Allowance), disability rights under the Equality Act 2010, and work (reasonable adjustments and Access to Work). It also links the benefits calculators.",
+     "how": "Open the page, pick the section that fits, and use the benefits calculators to see what you may be able to claim.",
+     "url": "https://www.gov.uk/browse/disabilities",
+     "sources": [
+      "https://www.gov.uk/browse/disabilities"
+     ],
+     "reviewed_on": "2026-12-13"
     }
    ]
   },
@@ -2851,6 +2934,19 @@
       "https://www.cermi.es/es/orientacion"
      ],
      "reviewed_on": "2026-11-21"
+    },
+    {
+     "id": "es-world-work-empleo-discapacidad",
+     "section": "work",
+     "name": "Empleo y discapacidad: job quotas, special employment centres and supported employment",
+     "org": "Ministerio de Derechos Sociales, Consumo y Agenda 2030",
+     "what": "For employment measures, a person with a recognised disability of 33% or more counts as disabled. Companies with 50 or more staff must reserve 2% of jobs for disabled people (or take approved alternative measures), and all public administrations reserve 7% of posts, with reasonable adjustments in entrance exams. Special employment centres (Centros Especiales de Empleo) and supported employment with job coaches help people into work. Ministry address: Paseo del Prado, 18-20, 28014 Madrid.",
+     "how": "Register as a job seeker with your autonomous community’s public employment service and say you have a recognised disability, and ask about special employment centres and supported employment near you.",
+     "url": "https://www.dsca.gob.es/es/derechos-sociales/discapacidad/empleo",
+     "sources": [
+      "https://www.dsca.gob.es/es/derechos-sociales/discapacidad/empleo"
+     ],
+     "reviewed_on": "2026-12-13"
     }
    ]
   },
@@ -2940,6 +3036,20 @@
       "https://www.disabilita.governo.it/it/dipartimento-per-le-politiche-in-favore-delle-persone-con-disabilita/funzioni-e-competenze/"
      ],
      "reviewed_on": "2026-12-03"
+    },
+    {
+     "id": "it-world-work-collocamento-mirato",
+     "section": "work",
+     "name": "Collocamento mirato: targeted job placement for disabled people (Law 68/1999)",
+     "org": "Ministry of Labour and Social Policies, with the regional job centres (Centri per l’impiego)",
+     "what": "Under Law 68 of 12 March 1999, as reformed in 2015, the collocamento mirato offices at regional job centres assess disabled job seekers, match them with local employers that must hire under the law, arrange training and follow people into work. Regions add their own measures, such as training vouchers, transport contributions and sign language interpreting.",
+     "how": "Register with the collocamento mirato office at your local Centro per l’impiego, bringing your disability assessment.",
+     "url": "https://lavoro.gov.it/node/5552",
+     "sources": [
+      "https://lavoro.gov.it/node/5552",
+      "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/cpi-centri-per-l-impiego/red-scopri-i-servizi-del-collocamento-mirato"
+     ],
+     "reviewed_on": "2026-12-13"
     }
    ]
   },
