@@ -2,12 +2,12 @@
  "registry_updated_on": "2026-11-23",
  "us_summary": {
   "places": 56,
-  "listings": 5257,
+  "listings": 5263,
   "evidence": {
-   "directory_listed": 2010,
+   "directory_listed": 2015,
    "news_reported": 13,
    "official_search_extract_only": 1512,
-   "official_source_reviewed": 1722
+   "official_source_reviewed": 1723
   },
   "family_gaps": {
    "local-transit": 9,
@@ -745,8 +745,8 @@
   },
   "KS": {
    "name": "Kansas",
-   "listings": 179,
-   "county_listings": 145,
+   "listings": 182,
+   "county_listings": 148,
    "by_category": {
     "benefits": 1,
     "children": 3,
@@ -762,7 +762,7 @@
     "ramps_home": 2,
     "rights_legal": 14,
     "sensory": 6,
-    "transportation": 88,
+    "transportation": 91,
     "work_school": 1
    },
    "families": {
@@ -782,7 +782,7 @@
     "older-blind": 1,
     "section-5310": 1,
     "nemt": 1,
-    "local-transit": 84,
+    "local-transit": 87,
     "parking-placard": 1
    },
    "missing": [],
@@ -1943,8 +1943,8 @@
   },
   "TX": {
    "name": "Texas",
-   "listings": 181,
-   "county_listings": 142,
+   "listings": 184,
+   "county_listings": 145,
    "by_category": {
     "benefits": 1,
     "children": 6,
@@ -1960,7 +1960,7 @@
     "ramps_home": 3,
     "rights_legal": 6,
     "sensory": 6,
-    "transportation": 67,
+    "transportation": 70,
     "work_school": 1
    },
    "families": {
@@ -1979,8 +1979,8 @@
     "phone-equipment": 2,
     "older-blind": 1,
     "section-5310": 1,
-    "nemt": 1,
-    "local-transit": 63,
+    "nemt": 2,
+    "local-transit": 65,
     "parking-placard": 1
    },
    "missing": [],

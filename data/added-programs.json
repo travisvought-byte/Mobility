@@ -113936,6 +113936,185 @@
    "reviewed_on": "2026-12-13",
    "record_status": "official_source_reviewed",
    "origin": "pipeline/batches/2026-12-13-territory-family-gaps/candidates.csv"
+  },
+  {
+   "id": "tx-local-transit-senior-citizens-project-of-cha",
+   "family": "local-transit",
+   "name": "Senior Citizens Project of Chambers County",
+   "org": "Senior Citizens Project of Chambers County",
+   "state": "TX",
+   "scope": "counties",
+   "counties": [
+    "Chambers"
+   ],
+   "category": "transportation",
+   "description": "Rides for older adults and people with disabilities who live in Chambers County, Monday to Friday. Veterans and youth can also ask. Mailing address P.O. Box 609, Anahuac, TX 77514.",
+   "next_step": "Call 409-267-3559 and ask whether it can drive you door to door, who qualifies, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "409-267-3559",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": null,
+   "sources": [
+    "https://www.h-gac.com/Kentico.PageBuilder/Widgets/en-US/HGAC.Widgets.Transportation.MobilityLinks/Search",
+    "https://h-gac.com/mobility-links",
+    "https://ftp.txdot.gov/pub/txdot-info/ptn/programs/section5310-contact-list.pdf"
+   ],
+   "reviewed_on": "2026-12-14",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-14-tx-ks-ride-gaps/candidates.csv"
+  },
+  {
+   "id": "tx-local-transit-chambers-county-west-side-tran",
+   "family": "local-transit",
+   "name": "Chambers County West Side Transportation",
+   "org": "Chambers County",
+   "state": "TX",
+   "scope": "counties",
+   "counties": [
+    "Chambers"
+   ],
+   "category": "transportation",
+   "description": "Free door-to-door rides from the west side of Chambers County for older adults, people with disabilities and people with low incomes, Monday to Friday 8 a.m. to 5 p.m., including trips to Harris and Galveston counties, the Houston Medical Center and the VA hospital. Donations accepted. Office: 10616 Eagle Dr, Mont Belvieu, TX 77523. Wheelchair-accessible minivan.",
+   "next_step": "Call 281-576-2243 and ask whether it can drive you from your address, how far ahead to book and which destinations it serves.",
+   "constraints": [],
+   "phone": "281-576-2243",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.co.chambers.tx.us/",
+   "sources": [
+    "https://www.h-gac.com/Kentico.PageBuilder/Widgets/en-US/HGAC.Widgets.Transportation.MobilityLinks/Search",
+    "https://h-gac.com/getmedia/ae0046b8-7725-49cc-9100-9bbd39ccbfb9/RCTP-Appendix-1-Provider-Inventory"
+   ],
+   "reviewed_on": "2026-12-14",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-14-tx-ks-ride-gaps/candidates.csv"
+  },
+  {
+   "id": "tx-nemt-east-texas-support-services-in",
+   "family": "nemt",
+   "name": "East Texas Support Services, Inc. (Medicaid medical rides)",
+   "org": "East Texas Support Services, Inc.",
+   "state": "TX",
+   "scope": "counties",
+   "counties": [
+    "Jasper",
+    "Hardin",
+    "Jefferson",
+    "Orange"
+   ],
+   "category": "transportation",
+   "description": "Dial-a-ride to medical appointments for people on Medicaid programs, based in Jasper and covering Deep East Texas plus Hardin, Jefferson and Orange counties. Hours 5 a.m. to 7 p.m., Monday to Saturday. Office: 109 W Water St, Jasper, TX 75951.",
+   "next_step": "If you have Medicaid, call your health plan's ride line and ask whether East Texas Support Services can take you; you can also call 409-384-9006 and ask who qualifies and how to book.",
+   "constraints": [],
+   "phone": "409-384-9006",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": null,
+   "sources": [
+    "https://www.detcog.gov/_files/ugd/a7f184_61a1428764984fcda997c45e8b850e6d.pdf",
+    "https://www.detcog.gov/_files/ugd/a7f184_8d3aefa323aa4d70892db1049d625fb8.pdf"
+   ],
+   "reviewed_on": "2026-12-14",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-14-tx-ks-ride-gaps/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-arrowhead-west-inc-transportat",
+   "family": "local-transit",
+   "name": "Arrowhead West, Inc. transportation",
+   "org": "Arrowhead West, Inc.",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Barber",
+    "Ford",
+    "Pratt",
+    "Sedgwick"
+   ],
+   "category": "transportation",
+   "description": "Rides for adults with developmental disabilities enrolled in Arrowhead West's programs, 6 a.m. to 10 p.m. daily, inside the city limits of the towns where it runs day or residential services: Dodge City, Pratt, Medicine Lodge and Wichita. Fare $2.50 one way or $25 a month. Office: 1100 E. Wyatt Earp Blvd., Dodge City, KS 67801.",
+   "next_step": "If you or your family member gets Arrowhead West services, call 620-227-8803 and ask about rides in your town; if not, ask how to apply for its services.",
+   "constraints": [],
+   "phone": "620-227-8803",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.arrowheadwest.org/transportation.html",
+   "sources": [
+    "https://www.arrowheadwest.org/transportation.html",
+    "https://kutc.ku.edu/arrowhead-west-inc",
+    "https://kutc.ku.edu/provider-directory/Barber",
+    "https://ksdot.gov/home/showpublisheddocument/10166/638741067681230000"
+   ],
+   "reviewed_on": "2026-12-14",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-14-tx-ks-ride-gaps/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-tri-valley-developmental-servi",
+   "family": "local-transit",
+   "name": "Tri-Valley Developmental Services transportation",
+   "org": "Tri-Valley Developmental Services, Inc.",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Allen",
+    "Bourbon",
+    "Neosho",
+    "Woodson"
+   ],
+   "category": "transportation",
+   "description": "Rides for people with disabilities served by Tri-Valley in Allen, Bourbon, Neosho and Woodson counties, mostly to its workshops and jobs and also to medical visits, shopping and recreation. Service hours 8:00 a.m. to 4:50 p.m. Cost $50 a month or donations. Office: 521 West 35th St., Chanute, KS 66720 (P.O. Box 518).",
+   "next_step": "Call 620-431-7401 and ask whether you qualify for its services and rides, and how to set up a ride from your town.",
+   "constraints": [],
+   "phone": "620-431-7401",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.tvds.org/",
+   "sources": [
+    "https://kutc.ku.edu/tri-valley-developmental-services-inc",
+    "https://kutc.ku.edu/provider-directory/Woodson"
+   ],
+   "reviewed_on": "2026-12-14",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-14-tx-ks-ride-gaps/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-southeast-kansas-mental-health",
+   "family": "local-transit",
+   "name": "Southeast Kansas Mental Health Center transportation",
+   "org": "Southeast Kansas Mental Health Center",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Allen",
+    "Anderson",
+    "Bourbon",
+    "Linn",
+    "Neosho",
+    "Woodson"
+   ],
+   "category": "transportation",
+   "description": "Free rides for people in treatment with Southeast Kansas Mental Health Center when the ride is part of their treatment plan, in Allen, Anderson, Bourbon, Linn, Neosho and Woodson counties. Hours 8:00 a.m. to 5:00 p.m. Office: 1106 S. 9th St, Humboldt, KS 66748.",
+   "next_step": "If you get care from the center, call 620-228-1693 and ask your case manager whether rides can be added to your treatment plan.",
+   "constraints": [],
+   "phone": "620-228-1693",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.sekmhc.org/",
+   "sources": [
+    "https://kutc.ku.edu/southeast-kansas-mental-health-center",
+    "https://kutc.ku.edu/provider-directory/Woodson"
+   ],
+   "reviewed_on": "2026-12-14",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-14-tx-ks-ride-gaps/candidates.csv"
   }
  ]
 }
