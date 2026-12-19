@@ -1,5 +1,5 @@
 {
- "note": "Disability parking placards and plates, national: who qualifies, placards and plates, temporary placards, the medical certification, renewal and reciprocity from the federal Uniform System for Parking for Persons with Disabilities (23 CFR Part 1235); what the ADA requires of the spaces from ADA.gov; examples of how states differ from the California, Oregon, Nevada, Virginia, Hawaii, Utah, Wisconsin, New York and Kansas pages; disabled veteran plates and parking from Kansas and Washington; and a list linking the official placard page or form of every state and DC, each opened and confirmed on the date checked. Left out on purpose: fees and prices (they differ by state and change), phone numbers and the lung test values in the federal definition.",
+ "note": "Disability parking placards and plates, national: who qualifies, placards and plates, temporary placards, the medical certification, renewal and reciprocity from the federal Uniform System for Parking for Persons with Disabilities (23 CFR Part 1235); what the ADA requires of the spaces from ADA.gov; examples of how states differ from the California, Oregon, Nevada, Virginia, Hawaii, Utah, Wisconsin, New York and Kansas pages; disabled veteran plates and parking from Kansas and Washington; and a list linking the official placard page or form of every state and DC, each opened and confirmed on the date checked. Left out on purpose: fees and prices (they differ by state and change), phone numbers and the lung test values in the federal definition. December 19, 2026: the Iowa and West Virginia links were replaced after the old addresses stopped working (a browser got 404): Iowa DOT's Disability Parking & Services page and the DMV-41-TR form (Rev. 06/2023) at its new WVDOT address, both opened that day.",
  "page": "disability-parking.html",
  "title": "Disability parking placards and plates: who qualifies and every state",
  "h1": "Disability parking placards and plates",
@@ -491,8 +491,8 @@
      "code": "IA",
      "state": "Iowa",
      "agency": "Iowa Department of Transportation",
-     "title": "Persons with Disabilities Parking",
-     "url": "https://iowadot.gov/mvd/vehicleregistration/persons-with-disabilites"
+     "title": "Disability Parking & Services",
+     "url": "https://iowadot.gov/registration-plates/disability-parking-services"
     },
     {
      "code": "KS",
@@ -723,7 +723,7 @@
      "state": "West Virginia",
      "agency": "West Virginia Division of Motor Vehicles",
      "title": "Parking Application for a Mobility Impaired Person (form DMV-41-TR, PDF)",
-     "url": "https://transportation.wv.gov/dmv/dmvformsearch/dmv-41-tr-wf.pdf"
+     "url": "https://webapps.transportation.wv.gov/TWS/WVDOTDocumentStorageMigration/PDF/Transportation/DMV/DMVFormSearch/DMV-41-TR-wf.pdf"
     },
     {
      "code": "WI",

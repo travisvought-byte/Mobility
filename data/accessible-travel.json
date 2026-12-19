@@ -23,7 +23,7 @@
     "dot-bor": {"title": "Airline Passengers with Disabilities Bill of Rights", "publisher": "U.S. Department of Transportation, Office of Aviation Consumer Protection", "url": "https://www.transportation.gov/airconsumer/disabilitybillofrights", "page_date": "page last updated February 5, 2025", "checked": "2026-11-27"},
     "dot-hotline": {"title": "Toll-Free Hotline for Air Travelers with Disabilities", "publisher": "U.S. Department of Transportation", "url": "https://www.transportation.gov/airconsumer/toll-free-hotline-air-travelers-disabilities", "page_date": "page last updated February 8, 2022", "checked": "2026-11-27"},
     "tsa-support": {"title": "Passenger Support", "publisher": "Transportation Security Administration", "url": "https://www.tsa.gov/travel/passenger-support", "page_date": "no date shown on the page", "checked": "2026-11-27"},
-    "tsa-mobility": {"title": "Mobility Disabilities, Aids and Devices", "publisher": "Transportation Security Administration", "url": "https://www.tsa.gov/travel/tsa-cares/disabilities-and-medical-conditions/mobility-disabilities-aids-devices", "page_date": "no date shown on the page", "checked": "2026-11-27"},
+    "tsa-mobility": {"title": "Disabilities and Medical Conditions (mobility disabilities, aids and devices)", "publisher": "Transportation Security Administration", "url": "https://www.tsa.gov/travel/tsa-cares/disabilities-and-medical-conditions", "page_date": "no date shown on the page", "checked": "2026-12-19"},
     "amtrak-res": {"title": "Making Reservations for Customers with a Disability", "publisher": "Amtrak", "url": "https://www.amtrak.com/planning-booking/accessible-travel-services/making-reservations-for-passengers-with-a-disability", "page_date": "no date shown on the page", "checked": "2026-11-27"},
     "amtrak-disc": {"title": "Discounts for Customers with Disabilities and Companions", "publisher": "Amtrak", "url": "https://www.amtrak.com/passengers-with-disabilities-discounts", "page_date": "no date shown on the page", "checked": "2026-11-27"},
     "ecfr-37-h": {"title": "49 CFR Part 37, Subpart H: Over-the-Road Buses (OTRBs)", "publisher": "Electronic Code of Federal Regulations", "url": "https://www.ecfr.gov/current/title-49/subtitle-A/part-37/subpart-H", "page_date": "eCFR text up to date as of October 6, 2026", "checked": "2026-11-27"},
@@ -104,7 +104,7 @@
           "phone_src": "tsa-support",
           "links": [
             {"label": "TSA Cares and passenger support", "href": "https://www.tsa.gov/travel/passenger-support"},
-            {"label": "Screening with mobility aids", "href": "https://www.tsa.gov/travel/tsa-cares/disabilities-and-medical-conditions/mobility-disabilities-aids-devices"}
+            {"label": "Screening with mobility aids", "href": "https://www.tsa.gov/travel/tsa-cares/disabilities-and-medical-conditions"}
           ],
           "src": ["tsa-support", "tsa-mobility"]
         }

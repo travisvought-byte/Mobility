@@ -8,8 +8,8 @@ United States and territories: 5,270 listings in 56 places. Other countries: 815
 
 - `directory_listed`: 2,015
 - `news_reported`: 13
-- `official_search_extract_only`: 1,512
-- `official_source_reviewed`: 1,730
+- `official_search_extract_only`: 1,511
+- `official_source_reviewed`: 1,731
 
 ## US source families: places still missing each
 
