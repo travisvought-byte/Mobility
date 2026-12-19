@@ -11,6 +11,7 @@ in that country. No crisis box is shown on these pages (owner direction, Novembe
 resource guides); each country's emergency number opens its crisis lines group, the last group of listings.
 """
 import html, json, re, unicodedata
+from urllib.parse import quote
 from pathlib import Path
 from site_parts import ABOUT_LINK, icon_use
 
@@ -119,8 +120,13 @@ def foot(pre):
             'This is general information, not legal or medical advice, and it does not decide eligibility. Nothing you choose here is saved or sent.</p></footer>')
 
 
-def country_head(c, title, desc):
+def country_head(c, title, desc, checked):
     url = f'{BASE}countries/{c["slug"]}.html'
+    # the page itself, with the date its listings were last checked, so search engines can show how fresh it is
+    page_ld = {'@context': 'https://schema.org', '@type': 'WebPage', '@id': url, 'url': url, 'name': title, 'description': desc,
+               'inLanguage': 'en', 'dateModified': checked, 'about': {'@type': 'Country', 'name': c['name']},
+               'isPartOf': {'@type': 'WebSite', 'name': 'Mobility Talk', 'url': BASE}}
+    PLD = json.dumps(page_ld, ensure_ascii=False).replace('<', '\\u003c')
     ld = {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
         {'@type': 'ListItem', 'position': 1, 'name': 'Mobility Talk', 'item': BASE},
         {'@type': 'ListItem', 'position': 2, 'name': 'Worldwide', 'item': BASE + 'world.html'},
@@ -132,7 +138,7 @@ def country_head(c, title, desc):
             f'<link rel="canonical" href="{url}"><meta property="og:type" content="website"><meta property="og:site_name" content="Mobility Talk">'
             f'<meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url}">'
             f'<meta property="og:image" content="{BASE}assets/social-card.png"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#183449">'
-            f'<script type="application/ld+json">{LD}</script></head>\n'
+            f'<script type="application/ld+json">{LD}</script><script type="application/ld+json">{PLD}</script></head>\n'
             '<body><a class="skip" href="#main">Skip to main content</a>\n')
 
 
@@ -186,11 +192,69 @@ def fit_desc(lead, items, limit=155, tail='', sep=', '):
 # search and true to what the page lists. The page heading stays the same. Portugal (November 28, 2026): Search Console
 # showed it at about position 3 for "disability insurance" (407 impressions, 0 clicks, Nov 15-26); the page lists the
 # state disability payment, so the title and description say what the state pays.
+# Ireland, Croatia and Belgium (December 19, 2026): the same search, shown with impressions in Search Console; each line
+# is taken from the payment's own card on the page.
 SEARCH_HEAD = {
     'portugal': ('Disability insurance in Portugal: state benefits',
                  'Disability insurance in Portugal: the state Social Benefit for Inclusion (PSI) at 60% incapacity or more. '
                  'Who qualifies, how to apply, free advice.'),
+    'ireland': ('Disability insurance in Ireland: Disability Allowance',
+                'Disability insurance in Ireland: the state Disability Allowance, a weekly means-tested payment for ages 16 to 65. '
+                'Who qualifies, how to apply, free advice.'),
+    'croatia': ('Disability insurance in Croatia: inclusive allowance',
+                'Disability insurance in Croatia: the state inclusive allowance (inkluzivni dodatak), €138 to €720 a month. '
+                'Who qualifies and where to apply.'),
+    'belgium': ('Disability insurance in Belgium: federal allowances',
+                'Disability insurance in Belgium: the federal income replacement and integration allowances for disabled '
+                'adults. Who qualifies and who to call.'),
 }
+
+
+def first_sentence(t):
+    """The opening sentence of a listing's plain-language summary: up to the first full stop that is followed by a
+    capital letter, so amounts such as 1.5 and short forms inside a sentence do not cut it."""
+    m = re.match(r'(.{25,}?[.!?])\s+(?=[A-Z€£$(])', t)
+    return m.group(1) if m else t
+
+
+def contact_links(r, web='Official page'):
+    bits = []
+    if r.get('phone'):
+        bits.append(f'<a href="tel:{E(r["dial"])}">Call {E(r["phone"])}</a>')
+    if r.get('url'):
+        bits.append(f'<a href="{E(r["url"])}" rel="noopener" target="_blank">{E(web)}{NEW_TAB}</a>')
+    if r.get('email') and not r.get('phone'):
+        bits.append(f'<a href="mailto:{E(r["email"])}">Email</a>')
+    return '<div class="contact">' + ''.join(bits) + '</div>'
+
+
+def run_by(r):
+    return (f'<p class="meta">Run by: {E(r["org"])}</p>' if r.get('org') and r['org'].lower() not in r['name'].lower() else '')
+
+
+def answer_box(c, checked):
+    """The short answer at the top of a country page (December 19, 2026), benchmarked on gov.uk, Citizens Information
+    and Expatica: the main disability payment, who to ask first, and a call button for each, from the cards below and in
+    their words. Nothing here is not on a card further down the page."""
+    place = the(c['name'])
+    money = [r for r in c['resources'] if r['section'] == 'money']
+    start = [r for r in c['resources'] if r['section'] == 'start']
+    rows = []
+    if money:
+        r = money[0]
+        more = (f' <a href="#money">{len(money) - 1} more payment{"s" if len(money) > 2 else ""} below</a>.' if len(money) > 1 else '')
+        rows.append(f'<li>{icon_use("funding", "aic", "../")}<div><p><strong>Main disability payment:</strong> {E(r["name"])}</p>{run_by(r)}'
+                    f'<p>{E(first_sentence(r["what"]))}{more}</p>{contact_links(r)}</div></li>')
+    if start:
+        r = start[0]
+        rows.append(f'<li>{icon_use("navigation", "aic", "../")}<div><p><strong>Where to start:</strong> {E(r["name"])}</p>{run_by(r)}'
+                    f'<p>{E(first_sentence(r["what"]))}</p>{contact_links(r, "Website")}</div></li>')
+    if not rows:
+        return ''
+    return (f'<section class="panel answer" id="short-answer" aria-labelledby="answer-h"><h2 id="answer-h" class="cat-h">{icon_use("benefits", "hic", "../")}Disability benefits in {E(place)}: the short answer</h2>'
+            f'<ul class="answer-list">{"".join(rows)}</ul>'
+            f'<p class="small">Taken from the official pages listed on each card below, most recently checked on {E(checked)}. '
+            'Every listing has its sources and the date it was checked.</p></section>')
 
 
 # The Veteran Resource Guide's country pages (guide.vethomeguard.org/world/<slug>.html), by this site's country slug.
@@ -208,6 +272,9 @@ def country_page(c):
     kinds = [SECTIONS[k].lower() for k in SECTIONS if any(r['section'] == k for r in c['resources'])]
     # A country that shares its name with a U.S. state (Georgia) says which one it is in its title and links the state page.
     title = f'Disability resources in {c.get("title_name", place)}'
+    # The search title says what most people type, "disability benefits", where the page lists a payment (December 19, 2026).
+    has_money = any(r['section'] == 'money' for r in c['resources'])
+    search_title = f'Disability benefits and help in {c.get("title_name", place)}' if has_money else title
     have = [SHORT_SECTIONS[k] for k in SECTIONS if any(r['section'] == k for r in c['resources'])]
     # the description names what is listed for this country, not a generic list
     named = [r['name'] for k in ORDER[:-1] for r in c['resources'] if r['section'] == k][:4]
@@ -235,6 +302,9 @@ def country_page(c):
     # up top; how far the listings go, how to dial and links to other countries sit in one panel after the listings (home page and country pages reordered, November 22, 2026).
     # U.S. veterans living abroad: the Veteran Resource Guide's page for the same country, where it has one (owner direction,
     # November 28, 2026: guides link to each other by how visitors identify). Its slugs, read from guide.vethomeguard.org/world/.
+    page_url = f'{BASE}countries/{c["slug"]}.html'
+    share_subject = quote(f'Disability help in {place}')
+    share_body = quote(f'Disability help in {place}, with phone numbers and official links: {page_url}')
     vhg = VHG_WORLD.get(c['slug'])
     vets = (f'<p>A U.S. veteran living in {E(place)}? Our sister guide, the Veteran Resource Guide, has a page on '
             f'<a href="https://guide.vethomeguard.org/world/{vhg}.html">help for U.S. veterans in {E(c["name"])}</a>, including VA help abroad.</p>') if vhg else ''
@@ -246,19 +316,22 @@ def country_page(c):
         intro += (f'<p>This page is for the country of {E(place)}. Looking for the U.S. state? '
                   f'<a href="../states/{E(c["us_state_slug"])}.html">{E(c["name"])} (U.S. state)</a>.</p>')
     body = (f'<header>{nav("../", "world.html")}<small>{E(c["name"].upper())} · DISABILITY RESOURCES</small><h1>{E(title)}</h1>{country_lede(c)}{intro}</header>\n'
-            f'<main id="main">{relay}'
+            f'<main id="main">{answer_box(c, checked)}{relay}'
             + ''.join(secs)
             + f'{vets}<section class="panel" aria-labelledby="about-h"><h2 id="about-h">About these listings</h2>{about}'
               f'<p>Numbers are written the way they are dialed inside {E(place)}. Calling from another country? Use the country code, and note that some free numbers only work inside the country.</p>'
               f'<div class="actions"><a class="button secondary" href="../world.html">Other countries</a><a class="button secondary" href="../states/index.html">United States: every state</a>'
               f'<a class="button secondary" href="../lite/{E(c["slug"])}.html">Text-only, low-data version</a></div>'
+              # share the page as anyone would on a benefits portal: the visitor's own email or text app, nothing sent by us
+              f'<p class="share">Share this page: <a href="mailto:?subject={share_subject}&amp;body={share_body}">Email it</a> · '
+              f'<a href="sms:?&amp;body={share_body}">Text it</a></p>'
               '<p class="small">Slow or costly connection? The text-only version is one small page with no pictures or scripts, '
               'and it has a ready-made text message to send these numbers to someone.</p></section>'
             + f'<section><p>Know a national or local service in {E(place)} that should be here, or see something out of date? '
               f'<a href="mailto:{CORRECTIONS}?subject={E("Mobility Talk: " + c["name"])}">Tell us</a> and it will be checked against the program’s own page.</p></section>'
             f'</main>{foot("../")}</body></html>\n')
-    head_title, head_desc = SEARCH_HEAD.get(c['slug'], (title, desc))
-    return country_head(c, head_title, head_desc) + body
+    head_title, head_desc = SEARCH_HEAD.get(c['slug'], (search_title, desc))
+    return country_head(c, head_title, head_desc, checked) + body
 
 
 def world_page():
