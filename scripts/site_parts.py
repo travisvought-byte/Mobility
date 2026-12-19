@@ -126,12 +126,22 @@ def icon_use(name, cls='ic', pre=''):
 LANDING = json.loads((ROOT / 'data/landing.json').read_text())['pages']
 
 
-def lede(intro, actions, plain=False):
+def lede(intro, actions, plain=False, zip_search=False):
     """The opening a page speaks to its visitor with: one or two sentences, then the actions they most likely came for.
-    `plain` uses the button classes of the pages that do not load site.css (the route finder and advocacy pages)."""
+    `plain` uses the button classes of the pages that do not load site.css (the route finder and advocacy pages).
+    `zip_search` (the home page, December 19, 2026) puts a ZIP code search first, the way findhelp, 211 and the
+    Eldercare Locator open; it sends the ZIP to the local help page, which looks it up inside the browser. The page's
+    own actions then follow as quieter buttons."""
     out = f'<p class="lede">{E(intro)}</p>'
+    if zip_search:
+        out += ('<form class="herozip" action="local-help.html" method="get" role="search" aria-label="Find help by ZIP code">'
+                '<label for="hero-zip">Find help near me</label>'
+                '<div class="zipbox"><input id="hero-zip" name="zip" type="text" inputmode="numeric" autocomplete="postal-code" '
+                'maxlength="10" required aria-describedby="hero-zip-help"><button type="submit" class="button gold">Search</button></div>'
+                '<p class="small" id="hero-zip-help">Type your ZIP code to see programs for your county and state.</p>'
+                '<p class="status" id="hero-zip-status" role="status" aria-live="polite"></p></form>')
     if actions:
-        cls = (lambda i: 'button' if i == 0 else 'button secondary') if plain else (lambda i: 'button gold' if i == 0 else 'button ghost')
+        cls = (lambda i: 'button' if i == 0 else 'button secondary') if plain else (lambda i: 'button ghost' if zip_search or i else 'button gold')
         out += '<div class="actions hero-actions">' + ''.join(
             f'<a class="{cls(i)}" href="{E(a["href"])}"' + (f' lang="{E(a["lang"])}"' if a.get('lang') else '') + f'>{E(a["label"])}</a>'
             for i, a in enumerate(actions)) + '</div>'

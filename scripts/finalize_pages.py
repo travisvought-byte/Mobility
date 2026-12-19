@@ -111,7 +111,7 @@ for name in PAGES:
         if L.get('description'):t=re.sub(r'<meta name="description" content="[^"]*">',lambda m:'<meta name="description" content="'+html.escape(L['description'],quote=True)+'">',t,count=1)
         if L.get('h1'):t=re.sub(r'(<h1[^>]*>).*?(</h1>)',lambda m:m.group(1)+L['h1']+m.group(2),t,count=1,flags=re.S)
         assert t.count('<!--lede-->')==1,name+' needs one <!--lede--> block for its landing copy'
-        t=re.sub(r'<!--lede-->.*?<!--/lede-->',lambda m:lede(L['intro'],L.get('actions',[]),plain='assets/site.css' not in t and name!='index.html'),t,count=1,flags=re.S)
+        t=re.sub(r'<!--lede-->.*?<!--/lede-->',lambda m:lede(L['intro'],L.get('actions',[]),plain='assets/site.css' not in t and name!='index.html',zip_search=bool(L.get('zip_search'))),t,count=1,flags=re.S)
         if L.get('iam'):
             assert t.count('<!--iam-->')==1,name+' needs one <!--iam--> block'
             t=re.sub(r'<!--iam-->.*?<!--/iam-->',lambda m:iam(L['iam']),t,count=1,flags=re.S)

@@ -4,7 +4,8 @@
     "index.html": {
       "audience": "Anyone with a disability, or helping someone who has one, who is not yet sure where to start.",
       "intro": "Wheelchair broken? Coverage denied? Need a ramp, a ride, help at home or an interpreter? You are not the only one. Pick your state and what you need, and we will show you who can help, what to have ready and what the rules say.",
-      "actions": [{"label": "Find help near me", "href": "#needs"}],
+      "zip_search": true,
+      "actions": [{"label": "Or choose your state and what you need", "href": "#needs"}],
       "iam": [
         {"label": "Wheelchair or mobility aid user", "href": "local-help.html?audience=mobility"},
         {"label": "Blind or low vision", "href": "blind-low-vision.html"},

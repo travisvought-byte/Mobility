@@ -435,3 +435,11 @@ table.data th,table.data td{border:1px solid var(--line);padding:8px 12px;text-a
 .helpline-list small{font-size:14px;color:#52665c}.helpline-list .ic{flex:0 0 auto;color:#335947;margin-top:3px}
 @media print{.helpline-list .callbtn{display:none}.helpline-list li{break-inside:avoid}}
 @media screen and (prefers-color-scheme:dark){.helpline-list li{background:var(--card)}.helpline-list span,.helpline-list small{color:var(--muted)}.helpline-list .ic{color:var(--icon)}}
+/* Home: ZIP code search at the top of the page (December 19, 2026) */
+.herozip{margin:18px 0 4px;max-width:560px}.herozip label{color:#fff;font-size:20px}.herozip .zipbox input[type=text]{background:#fff;color:#20313a;border-color:#fff;font-size:20px}
+.herozip .zipbox button{padding:10px 22px}.herozip p.small{margin:8px 0 0;color:#e3eaed}
+@media print{.herozip{display:none}}
+.herozip .status{color:#fff;margin:6px 0 0}.herozip .status:empty{display:none}
+/* Local help: the share and print buttons fold into one line until opened, so phones reach the list sooner */
+.sharebox{margin:12px 0 0}.sharebox summary{padding:10px 0;min-height:44px}.sharebox .tools{margin-top:4px}
+@media print{.sharebox{display:none}}

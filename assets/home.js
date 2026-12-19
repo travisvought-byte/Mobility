@@ -25,6 +25,21 @@
   // ZIP code is not sent; without the lookup the form simply opens the local help page, which does the same.
   var zf=document.getElementById('need-zip-form'),zin=document.getElementById('need-zip'),zst=document.getElementById('need-zip-status');
   function cname(st,c){if(/\bcity$/i.test(c)||st==='AK'||st==='DC')return c;return c+(st==='LA'?' Parish':' County');}
+  // The ZIP search at the top: look the ZIP up here and open local help for that state and county, so the ZIP code
+  // itself never goes into a page address. Without the lookup the form still opens local-help.html?zip=.
+  var hf=document.querySelector('form.herozip'),hin=document.getElementById('hero-zip'),hst=document.getElementById('hero-zip-status');
+  if(hf&&hin&&hst&&window.MTZip&&window.fetch){
+    hf.addEventListener('submit',function(e){
+      var z=window.MTZip.clean(hin.value);e.preventDefault();
+      if(!z){hst.textContent='A ZIP code has five numbers, like 43334.';hin.focus();return;}
+      hst.textContent='Looking up '+z+'…';
+      window.MTZip.find(z).then(function(hit){
+        if(!hit||!sel.querySelector('option[value="'+hit.state+'"]')){hst.textContent='We could not find ZIP code '+z+'. Choose your state below instead; ZIP codes in Puerto Rico and the other U.S. territories are not in this lookup yet.';return;}
+        var q=new URLSearchParams();q.set('state',hit.state);if(hit.county)q.set('county',hit.county);
+        location.href='local-help.html?'+q.toString();
+      },function(){hf.submit();});
+    });
+  }
   if(zf&&zin&&zst&&window.MTZip&&window.fetch){
     zf.addEventListener('submit',function(e){
       e.preventDefault();
