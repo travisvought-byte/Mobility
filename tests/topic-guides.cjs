@@ -52,7 +52,7 @@ for(const slug of Object.keys(GROUP)){
  assert(new RegExp('Sources checked '+data.checked_label+'\\.').test(d.getElementById('checked-line').textContent),F+' checked line under the heading');
  const ids=Object.keys(data.sources);
  for(const id of ids){const li=d.getElementById('src-'+id),s=data.sources[id];assert(li,F+' source listed: '+id);assert(s.url.startsWith('https://'),F+' secure source '+id);
-  assert.equal(s.checked,data.checked_on,F+' '+id+' read on the checked date');assert(li.querySelector(`a[href="${s.url}"]`),F+' source link '+id);assert(li.textContent.includes('checked '+s.checked),F+' as-of date '+id);}
+  assert(s.checked>=data.checked_on&&/^\d{4}-\d\d-\d\d$/.test(s.checked),F+' '+id+' read on the checked date or rechecked since');assert(li.querySelector(`a[href="${s.url}"]`),F+' source link '+id);assert(li.textContent.includes('checked '+s.checked),F+' as-of date '+id);}
  assert.equal(d.querySelectorAll('#sources li').length,ids.length,F+' no extra sources');
  for(const a of d.querySelectorAll('a.cite'))assert(d.getElementById(a.getAttribute('href').slice(1)),F+' citation target '+a.getAttribute('href'));
  // sections: every statement and step cites exactly its sources; every card cites at least one; jump tile per section

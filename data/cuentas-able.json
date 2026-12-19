@@ -19,6 +19,7 @@
   {"icon": "document", "who": "¿Listo para abrir una?", "text": "Elija un plan estatal y solicite en línea.", "href": "#open"}
  ],
  "sources": {
+  "irs-rp27": {"publisher": "Servicio de Impuestos Internos (IRS)", "page_date": "publicado el 5 de noviembre de 2026"},
   "irs-able": {"publisher": "Servicio de Impuestos Internos (IRS)", "page_date": "página revisada o actualizada por última vez el 17 de noviembre de 2026"},
   "ssa-able": {"publisher": "Administración del Seguro Social", "page_date": "edición de 2026", "es": {"url": "https://www.ssa.gov/es/ssi/get-more-help", "title": "Programas para recibir más ayuda mientras recibe SSI", "page_date": "la página no muestra fecha; según sus propios datos, publicada el 4 de agosto de 2023 y modificada por última vez el 18 de noviembre de 2024", "related": true}},
   "ablenrc-what": {"publisher": "Centro Nacional de Recursos ABLE (ABLE National Resource Center)", "page_date": "la página no muestra fecha; según sus propios datos, modificada por última vez el 14 de septiembre de 2026"},
@@ -67,6 +68,7 @@
     "src": ["irs-able", "ssa-able", "ablenrc-faq"]
    },
    "points": [
+    {"text": "El límite sigue siendo de $20,000 en 2027.", "src": ["irs-rp27"]},
     {"text": "Si usted trabaja, puede depositar más del límite anual con su propio sueldo: hasta lo que ganó o hasta el nivel federal de pobreza para una persona, lo que sea menor. Esto no aplica si su empleador puso dinero para usted en ciertos planes de retiro ese año.", "src": ["irs-able", "ssa-able"]},
     {"text": "El límite de saldo de un plan estatal es igual al límite de ese estado para los planes 529 de ahorro para la educación.", "src": ["ablenrc-faq"]},
     {"text": "Es posible que pueda reclamar el Crédito por Aportaciones a Cuentas de Ahorro para la Jubilación (Saver’s Credit) por el dinero que deposite en su propia cuenta ABLE.", "src": ["irs-able"]},
@@ -108,7 +110,7 @@
  ],
  "faq": [
   {"q": "¿Cuál es el límite de edad para una cuenta ABLE en 2026?", "a": "Desde el 1 de enero de 2026, su discapacidad o ceguera debe haber empezado antes de los 46 años. Antes de 2026 tenía que haber empezado antes de los 26 años.", "src": ["irs-able", "ssa-able"]},
-  {"q": "¿Cuánto puedo depositar en una cuenta ABLE en 2026?", "a": "El total de depósitos por lo general tiene un límite de $20,000 en 2026. Si usted trabaja, es posible que pueda depositar más de su propio sueldo.", "src": ["irs-able"]},
+  {"q": "¿Cuánto puedo depositar en una cuenta ABLE en 2026?", "a": "El total de depósitos por lo general tiene un límite de $20,000 en 2026, y el límite sigue siendo de $20,000 en 2027. Si usted trabaja, es posible que pueda depositar más de su propio sueldo.", "src": ["irs-able", "irs-rp27"]},
   {"q": "¿Una cuenta ABLE afecta mi SSI?", "a": "El Seguro Social no cuenta los primeros $100,000. Si pasa de esa cantidad, los pagos de SSI se suspenden hasta que sus recursos contables vuelvan a estar por debajo del límite, y Medicaid sigue.", "src": ["ssa-able"]},
   {"q": "¿Tengo que recibir SSI o SSDI para abrir una cuenta ABLE?", "a": "No. Si su discapacidad empezó antes de los 46 años, también puede calificar con una certificación de discapacidad firmada por un médico con licencia.", "src": ["ablenrc-what"]},
   {"q": "¿Puedo abrir una cuenta ABLE en otro estado?", "a": "La mayoría de los planes aceptan a personas de otros estados, pero mire primero el plan de su propio estado, porque puede ofrecerle un crédito o una deducción en los impuestos estatales.", "src": ["ablenrc-what"]}

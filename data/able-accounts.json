@@ -17,6 +17,7 @@
   {"icon": "document", "who": "Ready to open one?", "text": "pick a state plan and apply online.", "href": "#open"}
  ],
  "sources": {
+  "irs-rp27": {"title": "Revenue Procedure 2026-35: inflation adjustments for 2027 (section 3.36, ABLE accounts)", "publisher": "Internal Revenue Service", "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf", "page_date": "released November 5, 2026", "checked": "2026-12-18"},
   "irs-able": {"title": "ABLE accounts: tax benefit for people with disabilities", "publisher": "Internal Revenue Service", "url": "https://www.irs.gov/government-entities/federal-state-local-governments/able-accounts-tax-benefit-for-people-with-disabilities", "page_date": "page last reviewed or updated November 17, 2026", "checked": "2026-11-30"},
   "ssa-able": {"title": "Spotlight on Achieving a Better Life Experience (ABLE) Accounts", "publisher": "Social Security Administration", "url": "https://www.ssa.gov/ssi/spotlights/spot-able.html", "page_date": "2026 edition", "checked": "2026-11-30"},
   "ablenrc-what": {"title": "What are ABLE Accounts?", "publisher": "ABLE National Resource Center", "url": "https://www.ablenrc.org/what-is-able/what-are-able-accounts/", "page_date": "no date shown on the page; last modified September 14, 2026, by the page’s own data", "checked": "2026-11-30"},
@@ -65,6 +66,7 @@
     "src": ["irs-able", "ssa-able", "ablenrc-faq"]
    },
    "points": [
+    {"text": "The limit stays at $20,000 for 2027.", "src": ["irs-rp27"]},
     {"text": "If you work, you may put in more than the yearly limit from your own pay: up to the lesser of what you earned or the federal poverty level for one person. This does not apply if your employer put money into certain retirement plans for you that year.", "src": ["irs-able", "ssa-able"]},
     {"text": "A state plan’s balance limit matches that state’s limit for 529 education savings plans.", "src": ["ablenrc-faq"]},
     {"text": "You may be able to claim the Saver’s Credit for money you put into your own ABLE account.", "src": ["irs-able"]},
@@ -106,7 +108,7 @@
  ],
  "faq": [
   {"q": "What is the age limit for an ABLE account in 2026?", "a": "Starting January 1, 2026, your disability or blindness must have begun before age 46. Before 2026 it had to begin before age 26.", "src": ["irs-able", "ssa-able"]},
-  {"q": "How much can I put in an ABLE account in 2026?", "a": "Total contributions are generally limited to $20,000 for 2026. If you work, you may be able to put in more from your own pay.", "src": ["irs-able"]},
+  {"q": "How much can I put in an ABLE account in 2026?", "a": "Total contributions are generally limited to $20,000 for 2026, and the limit stays at $20,000 for 2027. If you work, you may be able to put in more from your own pay.", "src": ["irs-able", "irs-rp27"]},
   {"q": "Will an ABLE account affect my SSI?", "a": "Social Security does not count the first $100,000. Above that, SSI payments are suspended until your countable resources are back under the limit, and Medicaid continues.", "src": ["ssa-able"]},
   {"q": "Do I have to be on SSI or SSDI to open an ABLE account?", "a": "No. If your disability began before age 46, you can also qualify with a disability certification signed by a licensed physician.", "src": ["ablenrc-what"]},
   {"q": "Can I open an ABLE account in another state?", "a": "Most plans let people from other states open an account, but look at your own state’s plan first, since it may offer a state tax credit or deduction.", "src": ["ablenrc-what"]}

@@ -340,10 +340,14 @@ const TERR=['AS','GU','MP','PR','VI'];
   const MDL=recs.filter(r=>/^md-lots-/.test(r.id)),mdNames=new Set(JSON.parse(fs.readFileSync('data/geo/MD.json','utf8')).counties.map(c=>c.n));
   assert(MDL.length>=15,'Maryland county transit systems');for(const r of MDL){assert(r.scope==='counties'&&r.counties.every(c=>mdNames.has(c))&&r.url==='https://www.mta.maryland.gov/lots'&&r.contact_how,r.id+' Maryland county system');if(r.web)assert(/^https:\/\//.test(r.web),r.id+' link');}
   // energy assistance: one public inquiry line per state that the federal list gives one for; the national listing stays visible
-  const LI=recs.filter(r=>/-liheap-energy-assistance$/.test(r.id));assert.equal(LI.length,43,'43 state energy assistance lines');
+  // December 19, 2026: seven of the eight states the federal list gives no line for now have a listing read from the state's own page
+  const OWN={MD:'dhs.maryland.gov',ID:'healthandwelfare.idaho.gov',MO:'dss.mo.gov',NC:'www.ncdhhs.gov',NH:'www.energy.nh.gov',SC:'oeo.sc.gov',WA:'www.commerce.wa.gov'};
+  const LI=recs.filter(r=>/-liheap-energy-assistance$/.test(r.id)&&!OWN[r.state]);assert.equal(LI.length,43,'43 state energy assistance lines');
+  for(const [st,host] of Object.entries(OWN)){const r=byId.get(st.toLowerCase()+'-liheap-energy-assistance');assert(r&&r.category==='daily_living'&&new URL(r.url).hostname===host&&r.record_status==='official_source_reviewed'&&/^2026-12-1\d$/.test(r.reviewed_on),st+' energy help from the state page');
+   assert(!r.phone||/^\d{3}-\d{3}-\d{4}$/.test(r.phone),st+' phone');assert(!/@/.test(JSON.stringify(r)),st+' carries no staff email');}
   for(const r of LI){assert(r.category==='daily_living'&&/^\d{3}-\d{3}-\d{4}$/.test(r.phone)&&/federal LIHEAP state contact list/.test(r.phone_note)&&r.url==='https://acf.gov/ocs/map/liheap-map-state-and-territory-contact-listing'&&!r.web,r.id+' energy line');
    assert(!/@/.test(JSON.stringify(r)),r.id+' carries no staff email');}
-  for(const st of ['MD','MO','NH','SC','WA','NC','MI','ID'])assert(!byId.get(st.toLowerCase()+'-liheap-energy-assistance'),st+' has no public inquiry number on the federal list, so the national listing serves it');
+  assert(!byId.get('mi-liheap-energy-assistance'),'Michigan: the state page could not be read, so the national listing serves it');
   assert(!byId.get('us-liheap-energy-bills').hide_if_state_has,'national energy listing, with the referral line, stays visible');
   for(const id of ['tx-section-811-pra','or-section-811-pra']){const r=byId.get(id);assert(r&&r.category==='housing'&&/Section 811/.test(r.name)&&(r.phone||r.contact_how),id);}
   assert(/Qualified Referral Agent/.test(byId.get('tx-section-811-pra').next_step),'Texas says a referral agent must refer you');

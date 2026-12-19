@@ -56,12 +56,12 @@ for(const [slug,want] of Object.entries(PAGES)){
   if(frag&&path.endsWith('.html'))assert(new RegExp(`id="${frag}"`).test(fs.readFileSync(path,'utf8')),F+' internal anchor '+h);}
  const allIds=[...d.querySelectorAll('[id]')].map(e=>e.id);assert.equal(new Set(allIds).size,allIds.length,F+' ids are unique');
  assert(/not (medical or )?legal|not legal, tax/.test(d.querySelector('footer').textContent),F+' footer says it is general information');
- // sources: official sites only, every one read on November 30, 2026, listed once, linked, with its page date
+ // sources: official sites only, every one read on November 30, 2026 (or rechecked since, with that date), listed once, linked, with its page date
  assert(new RegExp('Sources checked '+LABEL+'\\.').test(d.getElementById('checked-line').textContent),F+' checked line under the heading');
  const ids=Object.keys(data.sources);
  for(const id of ids){const li=d.getElementById('src-'+id),s=data.sources[id];assert(li,F+' source listed: '+id);
   const u=new URL(s.url);assert.equal(u.protocol,'https:',F+' secure source '+id);assert(want.hosts.test(u.hostname),F+' '+id+' comes from an official site: '+u.hostname);
-  assert.equal(s.checked,CHECKED,F+' '+id+' read on the checked date');assert(li.querySelector(`a[href="${s.url}"]`),F+' source link '+id);assert(li.textContent.includes('checked '+CHECKED),F+' as-of date '+id);}
+  assert(s.checked>=CHECKED&&/^\d{4}-\d\d-\d\d$/.test(s.checked),F+' '+id+' read on the checked date or rechecked since');assert(li.querySelector(`a[href="${s.url}"]`),F+' source link '+id);assert(li.textContent.includes('checked '+s.checked),F+' as-of date '+id);}
  assert.equal(d.querySelectorAll('#sources li').length,ids.length,F+' no extra sources');
  // structured data: breadcrumb, FAQ built from the questions shown on the page
  const lds=[...d.querySelectorAll('script[type="application/ld+json"]')].map(s=>JSON.parse(s.textContent));

@@ -219,7 +219,7 @@ def build(slug):
     recs={r['id']:r for r in json.loads((ROOT/'data/local-programs.json').read_text())['records']}
     S=d['sources']
     for k,s in S.items():
-        assert s['url'].startswith('https://') and s.get('checked')==d['checked_on'] and s.get('page_date') and s.get('title') and s.get('publisher'),k
+        assert s['url'].startswith('https://') and s.get('checked')>=d['checked_on'] and s.get('page_date') and s.get('title') and s.get('publisher'),k
     order=[]
     def cite(ids):
         assert ids,'every statement needs a source'

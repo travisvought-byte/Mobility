@@ -2,12 +2,12 @@
  "registry_updated_on": "2026-11-23",
  "us_summary": {
   "places": 56,
-  "listings": 5263,
+  "listings": 5270,
   "evidence": {
    "directory_listed": 2015,
    "news_reported": 13,
    "official_search_extract_only": 1512,
-   "official_source_reviewed": 1723
+   "official_source_reviewed": 1730
   },
   "family_gaps": {
    "local-transit": 9,
@@ -569,12 +569,13 @@
   },
   "ID": {
    "name": "Idaho",
-   "listings": 89,
+   "listings": 90,
    "county_listings": 56,
    "by_category": {
     "benefits": 1,
     "children": 3,
     "crisis": 2,
+    "daily_living": 1,
     "dd_board": 7,
     "equipment": 3,
     "funding": 2,
@@ -924,12 +925,13 @@
   },
   "MD": {
    "name": "Maryland",
-   "listings": 77,
+   "listings": 78,
    "county_listings": 41,
    "by_category": {
     "benefits": 1,
     "children": 3,
     "crisis": 2,
+    "daily_living": 1,
     "dd_board": 5,
     "equipment": 3,
     "funding": 3,
@@ -1148,12 +1150,13 @@
   },
   "MO": {
    "name": "Missouri",
-   "listings": 97,
+   "listings": 98,
    "county_listings": 62,
    "by_category": {
     "benefits": 1,
     "children": 3,
     "crisis": 2,
+    "daily_living": 1,
     "dd_board": 13,
     "equipment": 3,
     "funding": 4,
@@ -1323,12 +1326,13 @@
   },
   "NH": {
    "name": "New Hampshire",
-   "listings": 49,
+   "listings": 50,
    "county_listings": 13,
    "by_category": {
     "benefits": 1,
     "children": 3,
     "crisis": 2,
+    "daily_living": 1,
     "dd_board": 1,
     "equipment": 5,
     "funding": 4,
@@ -1500,12 +1504,13 @@
   },
   "NC": {
    "name": "North Carolina",
-   "listings": 127,
+   "listings": 128,
    "county_listings": 90,
    "by_category": {
     "benefits": 1,
     "children": 3,
     "crisis": 2,
+    "daily_living": 1,
     "dd_board": 4,
     "equipment": 5,
     "funding": 4,
@@ -1811,12 +1816,13 @@
   },
   "SC": {
    "name": "South Carolina",
-   "listings": 92,
+   "listings": 93,
    "county_listings": 58,
    "by_category": {
     "benefits": 1,
     "children": 3,
     "crisis": 2,
+    "daily_living": 1,
     "dd_board": 33,
     "equipment": 3,
     "funding": 2,
@@ -2121,12 +2127,13 @@
   },
   "WA": {
    "name": "Washington",
-   "listings": 75,
+   "listings": 76,
    "county_listings": 43,
    "by_category": {
     "benefits": 1,
     "children": 3,
     "crisis": 2,
+    "daily_living": 1,
     "dd_board": 3,
     "equipment": 3,
     "funding": 4,
