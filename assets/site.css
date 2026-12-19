@@ -426,3 +426,12 @@ table.data th,table.data td{border:1px solid var(--line);padding:8px 12px;text-a
 .savehint{margin:10px 0 0}
 @media print{.card .save,.savehint{display:none}}
 @media screen and (prefers-color-scheme:dark){.card .save{background:var(--card);color:var(--ink);border-color:#8fcbe8}.card .save:hover{background:var(--tint);color:var(--ink)}.card .save[aria-pressed=true]{background:#8fcbe8;color:#10181d}}
+/* Home: free national helplines inside "What do you need help with?" (December 19, 2026) */
+.helplines{margin-top:26px}.helplines h3{margin-bottom:10px}
+.helpline-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.helpline-list li{margin:0;display:flex;gap:12px;align-items:flex-start;background:white;border:1px solid var(--line);border-radius:8px;padding:14px 16px}
+.helpline-list li>div{display:flex;flex-direction:column;gap:4px;min-width:0}.helpline-list span{color:#3d5149;font-size:16px}
+.helpline-list .callbtn{align-self:flex-start;margin-top:4px;padding:10px 14px;min-height:44px;font-size:16px}
+.helpline-list small{font-size:14px;color:#52665c}.helpline-list .ic{flex:0 0 auto;color:#335947;margin-top:3px}
+@media print{.helpline-list .callbtn{display:none}.helpline-list li{break-inside:avoid}}
+@media screen and (prefers-color-scheme:dark){.helpline-list li{background:var(--card)}.helpline-list span,.helpline-list small{color:var(--muted)}.helpline-list .ic{color:var(--icon)}}
