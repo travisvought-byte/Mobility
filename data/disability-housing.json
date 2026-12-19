@@ -525,17 +525,17 @@
      "id": "hud-complaint-card",
      "name": "File a fair housing complaint with HUD",
      "org": "U.S. Department of Housing and Urban Development, Office of Fair Housing and Equal Opportunity",
-     "text": "File online, by phone, or by mailing a form or a letter, if a landlord, seller or housing provider refused a reasonable accommodation or modification or treated you unfairly because of a disability.",
+     "text": "Report online, by phone, or by printing HUD’s form and mailing it, if a landlord, seller or housing provider refused a reasonable accommodation or modification or treated you unfairly because of a disability.",
      "next": "Write down what you asked for, when, and how the provider answered, then file.",
      "phone": "1-800-669-9777",
-     "phone_on_source": "1 (800) 669-9777",
+     "phone_on_source": "1-800-669-9777",
      "phone_src": "hud-complaint",
-     "phone_label": "Toll-free, as listed on HUD’s complaint page",
+     "phone_label": "Toll-free FHEO intake line, as listed on HUD’s page for reporting housing discrimination",
      "record": "us-hud-fair-housing-complaint",
      "links": [
       {
        "label": "HUD’s complaint page",
-       "href": "https://hud.gov/i_want_to/file_a_fair_housing_discrimination_complaint"
+       "href": "https://www.hud.gov/reporthousingdiscrimination"
       },
       {
        "label": "Our housing rights steps and deadline",
@@ -555,7 +555,7 @@
      ]
     },
     {
-     "text": "A letter to HUD should give your name and address, the name and address of the person you are complaining about, the address of the home, the date it happened and a short description of what happened.",
+     "text": "When you report, give your name and address, the name and address of the person or organization you are complaining about, the address of the home, the date it happened and a short description of what happened.",
      "src": [
       "hud-complaint"
      ]
@@ -691,7 +691,7 @@
   },
   {
    "q": "How do I file a housing discrimination complaint with HUD?",
-   "a": "Use HUD’s online form, call 1-800-669-9777, or mail a form or a letter. You must tell HUD within one year, or within one year of the last incident if it happened more than once or is still going on.",
+   "a": "Use HUD’s online form, call 1-800-669-9777, or print HUD’s form and mail it to your regional office. You must tell HUD within one year, or within one year of the last incident if it happened more than once or is still going on.",
    "src": [
     "hud-complaint",
     "cfr-103-35"
@@ -913,11 +913,11 @@
    "checked": "2026-11-27"
   },
   "hud-complaint": {
-   "title": "File a Fair Housing Discrimination Complaint",
+   "title": "Report Housing Discrimination",
    "publisher": "U.S. Department of Housing and Urban Development",
-   "url": "https://hud.gov/i_want_to/file_a_fair_housing_discrimination_complaint",
+   "url": "https://www.hud.gov/reporthousingdiscrimination",
    "page_date": "no date shown on the page",
-   "checked": "2026-11-27"
+   "checked": "2026-12-18"
   },
   "cfr-103-35": {
    "title": "24 CFR 103.35, is there a time limit on when I can file?",

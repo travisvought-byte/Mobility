@@ -241,15 +241,15 @@
           "id": "hud-complaint-card",
           "name": "Presente una queja de vivienda justa ante HUD",
           "org": "Departamento de Vivienda y Desarrollo Urbano de EE. UU., Oficina de Vivienda Justa e Igualdad de Oportunidades",
-          "text": "Presente la queja en línea, por teléfono o enviando por correo un formulario o una carta, si un arrendador, vendedor o proveedor de vivienda le negó una adaptación o modificación razonable o lo trató injustamente por una discapacidad.",
+          "text": "Repórtelo en línea, por teléfono o imprimiendo el formulario de HUD y enviándolo por correo, si un arrendador, vendedor o proveedor de vivienda le negó una adaptación o modificación razonable o lo trató injustamente por una discapacidad.",
           "next": "Anote lo que pidió, cuándo lo pidió y cómo le respondió el proveedor, y luego presente la queja.",
           "phone": "1-800-669-9777",
-          "phone_on_source": "1 (800) 669-9777",
+          "phone_on_source": "1-800-669-9777",
           "phone_src": "hud-complaint",
-          "phone_label": "Línea gratuita, como aparece en la página de quejas de HUD",
+          "phone_label": "Línea gratuita de admisión de la FHEO, como aparece en la página de HUD para reportar discriminación en la vivienda",
           "record": "us-hud-fair-housing-complaint",
           "links": [
-            {"label": "La página de quejas de HUD", "href": "https://hud.gov/i_want_to/file_a_fair_housing_discrimination_complaint", "lang": "en"},
+            {"label": "La página de HUD para reportar discriminación en la vivienda", "href": "https://www.hud.gov/reporthousingdiscrimination", "lang": "en"},
             {"label": "Nuestros pasos y el plazo para quejas de vivienda", "href": "know-your-rights.html#housing", "lang": "en"}
           ],
           "src": ["hud-complaint"]
@@ -257,7 +257,7 @@
       ],
       "points": [
         {"text": "En la vivienda privada, el arrendador debe permitirle hacer una modificación razonable según la Ley de Vivienda Justa, pero puede exigir que usted la pague.", "src": ["hud-ra-faq"]},
-        {"text": "Una carta a HUD debe dar su nombre y dirección, el nombre y la dirección de la persona de quien se queja, la dirección de la vivienda, la fecha en que ocurrió y una descripción breve de lo que pasó.", "src": ["hud-complaint"]},
+        {"text": "Al reportarlo, dé su nombre y dirección, el nombre y la dirección de la persona u organización de quien se queja, la dirección de la vivienda, la fecha en que ocurrió y una descripción breve de lo que pasó.", "src": ["hud-complaint"]},
         {"text": "Debe avisar a HUD dentro de un año. Si la discriminación ocurrió más de una vez o todavía continúa, HUD debe recibir su queja dentro de un año desde el último incidente.", "src": ["cfr-103-35"]}
       ],
       "after": "<p class=\"meta\">El derecho de los inquilinos a hacer cambios, y quién ayuda a pagarlos: <a href=\"modificaciones-hogar.html#renters\">Ayuda para pagar modificaciones del hogar</a> · Animales de servicio y de asistencia en la vivienda: <a href=\"service-animals.html\" hreflang=\"en\">Animales de servicio y sus derechos</a> (en inglés)</p>"
@@ -301,7 +301,7 @@
     {"q": "¿Cuánto alquiler pagaré con un vale de vivienda?", "a": "Por lo general, la cantidad más alta entre el 30 por ciento de su ingreso mensual ajustado, el 10 por ciento de su ingreso mensual o el alquiler mínimo de la agencia. Una familia con discapacidad recibe una deducción fija de sus ingresos y puede deducir los gastos de salud y atención médica que superen el 10 por ciento del ingreso anual.", "src": ["cfr-5-628", "cfr-5-611"]},
     {"q": "¿El SSI o el SSDI cuentan como ingreso para la Sección 8?", "a": "Sí. HUD cuenta el SSI y los beneficios por incapacidad del Seguro Social como ingreso. Los pagos atrasados, en un solo pago o en cantidades mensuales posteriores, no cuentan, y tampoco el dinero apartado en un Plan para lograr la autosuficiencia del SSI. Una familia con discapacidad también recibe una deducción fija de sus ingresos.", "src": ["cfr-5-609", "cfr-5-611"]},
     {"q": "¿Mi arrendador tiene que pagar una rampa?", "a": "En la vivienda con asistencia federal, como la vivienda pública, el proveedor paga las adaptaciones razonables y no puede hacer que usted las pague. En la vivienda privada, el arrendador debe permitirle hacer una modificación razonable, pero puede exigir que usted la pague.", "src": ["hud-ra-faq"]},
-    {"q": "¿Cómo presento ante HUD una queja por discriminación en la vivienda?", "a": "Use el formulario en línea de HUD, llame al 1-800-669-9777, o envíe por correo un formulario o una carta. Debe avisar a HUD dentro de un año, o dentro de un año desde el último incidente si ocurrió más de una vez o todavía continúa.", "src": ["hud-complaint", "cfr-103-35"]},
+    {"q": "¿Cómo presento ante HUD una queja por discriminación en la vivienda?", "a": "Use el formulario en línea de HUD, llame al 1-800-669-9777, o imprima el formulario de HUD y envíelo por correo a su oficina regional. Debe avisar a HUD dentro de un año, o dentro de un año desde el último incidente si ocurrió más de una vez o todavía continúa.", "src": ["hud-complaint", "cfr-103-35"]},
     {"q": "¿Puedo recibir ayuda para pagar la factura de electricidad o de calefacción?", "a": "LIHEAP ayuda a pagar las facturas de calefacción y aire acondicionado, y en algunos lugares las de electricidad. Cada estado fija sus propias reglas; busque la oficina de LIHEAP de su estado o territorio para solicitar.", "src": ["usagov-energy"]}
   ],
   "related": [
