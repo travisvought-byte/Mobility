@@ -33,7 +33,7 @@
     "ecfr-71": {"publisher": "Código Electrónico de Regulaciones Federales (eCFR)", "page_date": "texto del eCFR actualizado al 16 de junio de 2026"},
     "va-vdc": {"publisher": "Departamento de Asuntos de Veteranos de EE. UU. (VA), Geriatría y Atención Extendida", "page_date": "página actualizada por última vez el 6 de marzo de 2026"},
     "va-aa": {"publisher": "Departamento de Asuntos de Veteranos de EE. UU. (VA)", "page_date": "página actualizada por última vez el 8 de mayo de 2026"},
-    "va-rates": {"publisher": "Departamento de Asuntos de Veteranos de EE. UU. (VA)", "page_date": "página actualizada por última vez el 18 de diciembre de 2025"},
+    "va-rates": {"publisher": "Departamento de Asuntos de Veteranos de EE. UU. (VA)", "page_date": "página actualizada por última vez el 15 de diciembre de 2026"},
     "dol-fmla": {"publisher": "Departamento de Trabajo de EE. UU., División de Horas y Salarios", "page_date": "página actualizada por última vez el 26 de enero de 2026",
       "es": {"url": "https://www.dol.gov/agencies/whd/fmla/faq-spanish", "title": "Preguntas frecuentes sobre la FMLA", "page_date": "la página no muestra fecha", "related": true}},
     "irs-dofc": {"publisher": "Servicio de Impuestos Internos (IRS)", "page_date": "página revisada o actualizada por última vez el 29 de abril de 2026"},
@@ -116,7 +116,7 @@
         {"text": "Los veteranos inscritos pueden recibir la Atención Dirigida por el Veterano si califican para la atención en la comunidad, cumplen los criterios clínicos y el programa está disponible donde viven. Pregunte al trabajador social del VA que atiende al veterano.", "src": ["va-vdc"]},
         {"text": "Ayuda y Asistencia (Aid and Attendance) agrega pagos mensuales a la pensión del VA para veteranos y sobrevivientes que califican. USAGov señala que ayuda a cubrir los costos de un cuidador, que puede ser un familiar.", "src": ["va-aa", "usagov-caregiver"]},
         {"text": "Para calificar, debe recibir una pensión del VA y cumplir al menos un requisito, como necesitar que otra persona le ayude con actividades diarias como bañarse, comer y vestirse. No puede recibir Ayuda y Asistencia y el beneficio para personas confinadas en casa (Housebound) al mismo tiempo.", "src": ["va-aa"]},
-        {"text": "Lo máximo que un veterano sin dependientes puede recibir de pensión del VA con Ayuda y Asistencia es $29,093 al año, o $34,488 con un dependiente, según las tarifas que el VA publica desde el 1 de diciembre de 2025.", "src": ["va-rates"]},
+        {"text": "Lo máximo que un veterano sin dependientes puede recibir de pensión del VA con Ayuda y Asistencia es $30,141 al año, o $35,730 con un dependiente, según las tarifas que el VA publica desde el 1 de diciembre de 2026.", "src": ["va-rates"]},
         {"text": "El VA paga la diferencia entre sus ingresos para fines del VA y ese máximo. Los gastos médicos que su seguro no cubre pueden reducir sus ingresos para fines del VA.", "src": ["va-rates"]},
         {"text": "Puede solicitar en línea, por correo o en persona. Para solicitar por correo, llene el Formulario VA 21-2680 (examen para la condición de confinado en casa o la necesidad permanente de ayuda y asistencia regular).", "src": ["va-aa"]}
       ],
