@@ -443,3 +443,10 @@ table.data th,table.data td{border:1px solid var(--line);padding:8px 12px;text-a
 /* Local help: the share and print buttons fold into one line until opened, so phones reach the list sooner */
 .sharebox{margin:12px 0 0}.sharebox summary{padding:10px 0;min-height:44px}.sharebox .tools{margin-top:4px}
 @media print{.sharebox{display:none}}
+/* Country pages: the short answer at the top (December 19, 2026): the main payment and where to start, with call buttons */
+.answer{margin-bottom:28px}.answer h2{margin-top:0}
+.answer-list{list-style:none;padding:0;margin:0}.answer-list>li{display:flex;gap:14px;align-items:flex-start;margin:0 0 16px;max-width:none}
+.answer-list p{margin:0}.aic{flex:none;width:40px;height:40px;padding:8px;border-radius:12px;background:var(--card);color:var(--icon)}
+.share{margin:14px 0 0}
+@media print{.answer .contact a[href^="http"],.share{display:none}}
+.answer-list p.meta{color:var(--muted);font-size:15px;margin:2px 0 6px}
