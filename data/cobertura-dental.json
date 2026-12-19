@@ -1,0 +1,118 @@
+{
+ "note": "Spanish version of data/dental-coverage.json (December 19, 2026). The facts, numbers, citations and sources are the English guide's; build_topic_guides.py stops the build if any differ, and takes each source's address, title and checked date from the English file. CMS's Medicare dental coverage page, HHS's Medicaid dental answer and the eCFR text of 42 CFR 483.55 were not found in a Spanish version of the same text, so every source is the English page, marked as English. Written in Spanish and not yet reviewed by a fluent speaker.",
+ "lang": "es",
+ "translation_of": "dental-coverage",
+ "page": "cobertura-dental.html",
+ "title": "Cobertura dental de Medicare: cuándo paga Medicare, Medicaid y hogares de ancianos",
+ "h1": "Atención dental con Medicare o Medicaid",
+ "description": "Cuándo Medicare Original paga trabajo dental, como sacar dientes infectados antes de un trasplante o de tratar el cáncer, y qué cubren Medicaid y asilos.",
+ "eyebrow": "DENTAL · MEDICARE · MEDICAID · HOGARES DE ANCIANOS",
+ "correction_subject": "Página de cobertura dental (español)",
+ "footer_note": "Esta es información general, no asesoría legal ni médica.",
+ "checked_on": "2026-12-11",
+ "checked_label": "11 de diciembre de 2026",
+ "start": "A muchas personas les dicen que Medicare no cubre la atención dental. Eso es cierto solo en parte. Medicare Original paga trabajo dental, como sacar dientes infectados, cuando hay que limpiar la boca de infección antes o durante ciertos tratamientos médicos. Aquí está cuándo, cómo lograr que lo pague y qué cubren Medicare Advantage, Medicaid y los hogares de ancianos.",
+ "start_paths": [
+  {"icon": "medical", "who": "¿Le van a hacer una cirugía, tratamiento del cáncer o diálisis?", "text": "cuándo Medicare le paga al dentista.", "href": "#medicare"},
+  {"icon": "document", "who": "¿Necesita que Medicare pague?", "text": "cuatro pasos para usted y sus médicos.", "href": "#get-it-paid"},
+  {"icon": "benefits", "who": "¿Tiene Medicaid?", "text": "lo que su estado puede cubrir.", "href": "#medicaid"},
+  {"icon": "housing", "who": "¿Vive en un hogar de ancianos?", "text": "lo que el hogar debe hacer.", "href": "#nursing-homes"}
+ ],
+ "sources": {
+  "cms-dental": {"publisher": "Centros de Servicios de Medicare y Medicaid (CMS)", "page_date": "la página no muestra fecha"},
+  "hhs-medicaid-dental": {"publisher": "Departamento de Salud y Servicios Humanos de EE. UU. (HHS)", "page_date": "contenido revisado por última vez el 20 de febrero de 2026"},
+  "ecfr-483-55": {"publisher": "Código Electrónico de Regulaciones Federales (eCFR)", "page_date": "reglamento vigente, como aparece en el eCFR"}
+ },
+ "sections": [
+  {
+   "id": "medicare",
+   "title": "Cuándo Medicare Original paga la atención dental",
+   "icon": "medical",
+   "lead": "Medicare Original (Parte A y Parte B) paga la atención dental cuando está inseparablemente ligada al éxito clínico de otro tratamiento que Medicare cubre: cuando ese tratamiento no puede seguir de forma segura hasta que su boca esté libre de infección.",
+   "lead_src": ["cms-dental"],
+   "points": [
+    {"text": "Un trasplante de órgano, incluido un trasplante de células madre o de médula ósea.", "src": ["cms-dental"]},
+    {"text": "El reemplazo de una válvula del corazón o una valvuloplastia.", "src": ["cms-dental"]},
+    {"text": "El tratamiento del cáncer con quimioterapia, terapia de células CAR T o terapia antirresortiva en dosis altas.", "src": ["cms-dental"]},
+    {"text": "El cáncer de cabeza y cuello tratado con radiación, quimioterapia, cirugía o una combinación, incluido el tratamiento posterior de problemas dentales causados por ese tratamiento.", "src": ["cms-dental"]},
+    {"text": "La diálisis por enfermedad renal en etapa terminal (ESRD).", "src": ["cms-dental"]},
+    {"text": "Reconstruir el reborde de la mandíbula durante una cirugía para quitar un tumor, estabilizar los dientes cuando se acomoda una mandíbula fracturada y las férulas dentales como parte del tratamiento de una condición cubierta, como una mandíbula dislocada.", "src": ["cms-dental"]}
+   ]
+  },
+  {
+   "id": "what-is-paid",
+   "title": "Lo que Medicare paga en esos casos",
+   "icon": "yes",
+   "lead": "En esos casos Medicare paga el examen dental antes de su tratamiento y la limpieza de una infección de la boca o de un diente antes o durante el tratamiento. Sacar los dientes infectados (extracciones) es a menudo la forma en que el dentista elimina esa infección.",
+   "lead_src": ["cms-dental"],
+   "points": [
+    {"text": "Medicare también paga la anestesia, las radiografías y el quirófano que acompañan esa atención dental.", "src": ["cms-dental"]},
+    {"text": "Medicare paga más de una visita cuando la atención lo necesita.", "src": ["cms-dental"]},
+    {"text": "Medicare sigue sin pagar la atención dental de rutina, la extracción de un diente impactado (retenido) ni el trabajo para preparar la boca para dentaduras postizas.", "src": ["cms-dental"]}
+   ]
+  },
+  {
+   "id": "get-it-paid",
+   "title": "Cómo lograr que Medicare pague",
+   "icon": "document",
+   "lead": "Medicare paga solo cuando su médico y su dentista trabajan juntos y el dentista está inscrito en Medicare.",
+   "lead_src": ["cms-dental"],
+   "steps_title": "Pasos para que Medicare pague la atención dental",
+   "steps": [
+    {"text": "Dígale al médico a cargo de su tratamiento (el equipo de trasplante, del corazón, del cáncer o de diálisis) que primero necesita atención dental, y pídale que lo envíe a un dentista.", "src": ["cms-dental"]},
+    {"text": "Use un dentista inscrito en Medicare. Pregunte antes de su visita; una clínica dental de hospital o un cirujano oral suele ser el lugar más fácil para encontrar uno.", "src": ["cms-dental"]},
+    {"text": "Su médico y su dentista tienen que coordinar su atención, y eso tiene que quedar escrito en su expediente médico. Medicare no paga sin eso.", "src": ["cms-dental"]},
+    {"text": "Pídale al dentista que primero le cobre a Medicare. Si Medicare niega el reclamo, el dentista puede enviarlo a su otra cobertura, como Medicaid.", "src": ["cms-dental"]}
+   ]
+  },
+  {
+   "id": "medicare-advantage",
+   "title": "Planes Medicare Advantage",
+   "icon": "benefits",
+   "lead": "Algunos planes Medicare Advantage (Parte C) cubren atención dental de rutina, como limpiezas, empastes o dentaduras postizas, como un beneficio adicional. Consulte con su plan antes de hacer una cita.",
+   "lead_src": ["cms-dental"],
+   "points": [
+    {"text": "Lo que cubre un plan, y cuánto paga, cambia de un plan a otro.", "src": ["cms-dental"]}
+   ]
+  },
+  {
+   "id": "medicaid",
+   "title": "Medicaid y la atención dental",
+   "icon": "benefits",
+   "lead": "La cobertura dental de Medicaid para adultos depende de cada estado. La ley federal no fija un mínimo para adultos.",
+   "lead_src": ["hhs-medicaid-dental"],
+   "points": [
+    {"text": "La mayoría de los estados cubren por lo menos la atención dental de emergencia para adultos, y menos de la mitad cubren atención dental completa.", "src": ["hhs-medicaid-dental"]},
+    {"text": "Para niños y adolescentes con Medicaid, la atención dental no puede limitarse a emergencias; como mínimo incluye aliviar el dolor y las infecciones.", "src": ["hhs-medicaid-dental"]},
+    {"text": "Algunos estados cubren atención dental de rutina para personas que tienen Medicare y Medicaid a la vez. Pregunte a la agencia de Medicaid de su estado qué cubre.", "src": ["cms-dental"]}
+   ]
+  },
+  {
+   "id": "nursing-homes",
+   "title": "Si vive en un hogar de ancianos",
+   "icon": "housing",
+   "lead": "Las reglas federales exigen que todo hogar de ancianos de Medicare y Medicaid dé o consiga atención dental de rutina y de emergencia las 24 horas para sus residentes.",
+   "lead_src": ["ecfr-483-55"],
+   "points": [
+    {"text": "Si hace falta o si se lo piden, el hogar debe ayudar a hacer las citas dentales y a conseguir el transporte.", "src": ["ecfr-483-55"]},
+    {"text": "Dentaduras postizas perdidas o rotas: el hogar debe enviar al residente al dentista dentro de 3 días, y no puede cobrar por dentaduras perdidas o dañadas cuando su propia política dice que eso era responsabilidad del hogar.", "src": ["ecfr-483-55"]},
+    {"text": "Un centro de enfermería de Medicaid debe ayudar a los residentes a solicitar que las cuentas dentales se cuenten como un gasto médico incurrido bajo el plan de Medicaid del estado.", "src": ["ecfr-483-55"]},
+    {"text": "Un centro de enfermería especializada puede cobrarle a un residente con Medicare la atención dental de rutina y de emergencia, así que pregunte el costo primero.", "src": ["ecfr-483-55"]}
+   ],
+   "after": "<p>Veteranos: la atención dental del VA tiene sus propias clases, y los veteranos inscritos en el cuidado de salud del VA pueden comprar un seguro dental de menor costo por medio de VADIP. Nuestra guía hermana explica las dos cosas: <a href=\"https://guide.vethomeguard.org/dental-care.html\" hreflang=\"en\">atención dental para veteranos</a> (en inglés).</p>"
+  }
+ ],
+ "faq": [
+  {"q": "¿Medicare cubre las extracciones de dientes?", "a": "Medicare Original paga para limpiar una infección de la boca o de un diente, lo que a menudo significa sacar los dientes infectados, cuando eso tiene que hacerse antes o durante un tratamiento cubierto, como un trasplante de órgano, una cirugía de válvula del corazón, el tratamiento del cáncer o la diálisis. No paga extracciones de rutina ni la extracción de un diente impactado.", "src": ["cms-dental"]},
+  {"q": "¿Medicare paga un examen dental antes de una cirugía de válvula del corazón?", "a": "Sí. Medicare paga un examen dental u oral como parte de la evaluación antes del reemplazo de una válvula del corazón o una valvuloplastia, y el tratamiento de una infección que encuentre el examen.", "src": ["cms-dental"]},
+  {"q": "¿Cualquier dentista puede hacer reclamos dentales a Medicare?", "a": "No. El dentista debe estar inscrito en Medicare, y su médico y su dentista deben coordinar su atención y anotarla en su expediente médico.", "src": ["cms-dental"]},
+  {"q": "¿Medicaid cubre la atención dental para adultos?", "a": "Depende de su estado. La ley federal no fija un mínimo para adultos. La mayoría de los estados cubren por lo menos la atención dental de emergencia, y menos de la mitad cubren atención completa.", "src": ["hhs-medicaid-dental"]},
+  {"q": "¿Un hogar de ancianos tiene que ayudar con la atención dental?", "a": "Sí. Un hogar de ancianos de Medicare o Medicaid debe dar o conseguir atención dental de rutina y de emergencia las 24 horas, ayudar con las citas y el transporte, y enviar al dentista dentro de 3 días a un residente con dentaduras postizas perdidas o rotas.", "src": ["ecfr-483-55"]}
+ ],
+ "related": [
+  {"icon": "benefits", "href": "exenciones-medicaid.html", "label": "Exenciones de Medicaid", "text": "atención en el hogar pagada por Medicaid"},
+  {"icon": "benefits", "href": "incapacidad-seguro-social.html", "label": "Incapacidad del Seguro Social", "text": "el SSDI, que lleva a Medicare"},
+  {"icon": "equipment", "href": "equipo-medico-gratis.html", "label": "Equipo gratis o de bajo costo", "text": "pedir prestado, reutilizar o pagar el equipo"},
+  {"icon": "benefits", "href": "local-help.html?category=benefits", "label": "Beneficios y cobertura de salud en su estado", "text": "Medicaid y asesoría gratis sobre beneficios", "lang": "en"}
+ ]
+}

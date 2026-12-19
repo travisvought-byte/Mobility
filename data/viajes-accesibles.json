@@ -1,0 +1,180 @@
+{
+ "note": "Spanish version of data/accessible-travel.json (December 19, 2026). The facts, numbers, citations, phone numbers and directory records are the English guide's; build_topic_guides.py stops the build if any differ, and takes each source's address, title and checked date from the English file. No Spanish version of the same DOT, TSA, Amtrak, FMCSA, eCFR, National Park Service or USGS pages was cited, so every source is the English page, marked as English. Written in Spanish and not yet reviewed by a fluent speaker.",
+ "lang": "es",
+ "translation_of": "accessible-travel",
+ "page": "viajes-accesibles.html",
+ "title": "Volar en silla de ruedas y viajes accesibles: aerolíneas, TSA, Amtrak, autobuses",
+ "h1": "Viajes accesibles: aviones, trenes, autobuses y parques",
+ "description": "Volar en silla de ruedas: sus derechos con las aerolíneas, la ayuda de TSA Cares, reservas y descuentos de Amtrak, autobuses y el pase gratis de parques.",
+ "eyebrow": "AVIONES · SEGURIDAD DEL AEROPUERTO · AMTRAK · AUTOBUSES · AUTOS DE ALQUILER · PARQUES",
+ "correction_subject": "Página de viajes accesibles (español)",
+ "footer_note": "Esta es información general, no asesoría legal.",
+ "checked_on": "2026-11-27",
+ "checked_label": "27 de noviembre de 2026",
+ "start": "Casi toda la ayuda funciona mejor si la pide con tiempo: comuníquese con TSA Cares por lo menos 72 horas antes de volar y reserve con anticipación un espacio accesible en el tren. Si algo sale mal en el aeropuerto, pida de inmediato hablar con el funcionario de resolución de quejas de la aerolínea.",
+ "start_paths": [
+  {"icon": "plane", "who": "¿Va a volar?", "text": "las aerolíneas deben ayudarle a abordar y a hacer conexiones, y cuidar su silla de ruedas.", "href": "#flying"},
+  {"icon": "shield", "who": "¿Va a pasar por la seguridad del aeropuerto?", "text": "TSA Cares puede conseguirle un oficial con entrenamiento especial para ayudarle.", "href": "#tsa"},
+  {"icon": "navigation", "who": "¿Va a tomar el tren?", "text": "reserve un espacio accesible y pida el descuento por discapacidad.", "href": "#amtrak"},
+  {"icon": "transportation", "who": "¿Va a tomar un autobús entre ciudades?", "text": "se exigen autobuses accesibles y ayuda para subir.", "href": "#buses"},
+  {"icon": "map_pin", "who": "¿Va a visitar parques nacionales?", "text": "el Access Pass es gratis con una discapacidad permanente.", "href": "#parks"},
+  {"icon": "rights_legal", "who": "¿Algo salió mal?", "text": "a quién avisar y los plazos.", "href": "#complaints"}
+ ],
+ "sources": {
+  "dot-acaa": {"publisher": "Departamento de Transporte de EE. UU. (DOT), Oficina de Protección al Consumidor de Aviación", "page_date": "página actualizada por última vez el 16 de septiembre de 2025"},
+  "dot-bor": {"publisher": "Departamento de Transporte de EE. UU. (DOT), Oficina de Protección al Consumidor de Aviación", "page_date": "página actualizada por última vez el 5 de febrero de 2025"},
+  "dot-hotline": {"publisher": "Departamento de Transporte de EE. UU. (DOT)", "page_date": "página actualizada por última vez el 8 de febrero de 2022"},
+  "tsa-support": {"publisher": "Administración de Seguridad en el Transporte (TSA)", "page_date": "la página no muestra fecha"},
+  "tsa-mobility": {"publisher": "Administración de Seguridad en el Transporte (TSA)", "page_date": "la página no muestra fecha"},
+  "amtrak-res": {"publisher": "Amtrak", "page_date": "la página no muestra fecha"},
+  "amtrak-disc": {"publisher": "Amtrak", "page_date": "la página no muestra fecha"},
+  "ecfr-37-h": {"publisher": "Código Electrónico de Regulaciones Federales (eCFR)", "page_date": "texto del eCFR al día al 6 de octubre de 2026"},
+  "fmcsa-complaints": {"publisher": "Administración Federal de Seguridad de Autotransportes (FMCSA)", "page_date": "página actualizada por última vez el 8 de octubre de 2026"},
+  "ecfr-36-304": {"publisher": "Código Electrónico de Regulaciones Federales (eCFR)", "page_date": "texto del eCFR al día al 21 de octubre de 2026"},
+  "nps-access": {"publisher": "Servicio de Parques Nacionales (NPS)", "page_date": "página actualizada por última vez el 11 de agosto de 2026"},
+  "nps-passes": {"publisher": "Servicio de Parques Nacionales (NPS)", "page_date": "página actualizada por última vez el 9 de octubre de 2026"},
+  "usgs-store": {"publisher": "Tienda del Servicio Geológico de EE. UU. (USGS)", "page_date": "la página no muestra fecha"}
+ },
+ "sections": [
+  {
+   "id": "flying",
+   "title": "Volar en silla de ruedas o con otra discapacidad",
+   "icon": "plane",
+   "lead": "La regla de la Ley de Acceso a Transportistas Aéreos (Air Carrier Access Act) se aplica a todos los vuelos de las aerolíneas de EE. UU. y a los vuelos de aerolíneas extranjeras que salen de Estados Unidos o llegan al país.",
+   "lead_src": ["dot-acaa"],
+   "points": [
+    {"text": "Las aerolíneas deben ayudarle desde la acera hasta su vuelo de salida, y entre puertas para hacer una conexión.", "src": ["dot-bor"]},
+    {"text": "Una aerolínea no puede dejarle solo más de 30 minutos en una silla de ruedas u otro aparato que usted no puede mover por su cuenta.", "src": ["dot-bor"]},
+    {"text": "Las aerolíneas deben recibir su silla de ruedas u otro aparato de asistencia en la puerta de embarque y devolvérselo en la puerta a tiempo, para que lo pueda usar en la terminal.", "src": ["dot-bor"]},
+    {"text": "Las sillas de ruedas plegables y otros aparatos de asistencia tienen prioridad de espacio en la cabina, y los aparatos de asistencia no cuentan en el límite de equipaje de mano.", "src": ["dot-acaa"]},
+    {"text": "Si una aerolínea pierde, daña o destruye su silla de ruedas u otro aparato de asistencia, debe pagar una compensación de hasta el precio original de compra del aparato.", "src": ["dot-bor"]},
+    {"text": "La mayoría de los aviones con 19 asientos o más deben tener una rampa o un elevador mecánico para abordar en los aeropuertos con más de 10,000 abordajes al año.", "src": ["dot-acaa"]},
+    {"text": "Las aerolíneas no pueden impedirle sentarse en un asiento por su discapacidad, a menos que una regla de seguridad de la FAA o de un gobierno extranjero lo exija, como puede pasar en las filas de salida.", "src": ["dot-acaa"]},
+    {"text": "Los aviones nuevos con 30 asientos o más deben tener apoyabrazos movibles en la mitad de los asientos de pasillo, y los aviones nuevos con 100 asientos o más deben tener un espacio prioritario en la cabina para una silla de ruedas plegable.", "src": ["dot-acaa"]},
+    {"text": "Por lo general, las aerolíneas no pueden exigir aviso previo, pero pueden pedir hasta 48 horas de aviso para cierta ayuda, como conectar un respirador a la electricidad del avión o llevar una silla de ruedas eléctrica en un avión con menos de 60 asientos.", "src": ["dot-acaa"]}
+   ],
+   "cards": [
+    {"id": "dot-hotline-card", "name": "Línea del DOT para viajeros aéreos con discapacidades", "org": "Departamento de Transporte de EE. UU.", "text": "Da información general sobre sus derechos como viajero aéreo con una discapacidad y ayuda con problemas urgentes que hay que resolver en el momento.", "next": "Llame mientras está pasando el problema. Para que el DOT investigue, envíe después una queja por escrito o por correo electrónico.", "record": "us-dot-air-travel-disability-hotline", "phone": "1-800-778-4838", "phone_on_source": "1-800-778-4838", "phone_label": "De 9 a.m. a 5 p.m., hora del Este, de lunes a viernes, excepto días feriados federales. Si es sordo, tiene dificultad para oír o una discapacidad del habla: marque 711 para el servicio de relevo", "phone_src": "dot-hotline", "links": [{"label": "Sobre la línea", "href": "https://www.transportation.gov/airconsumer/toll-free-hotline-air-travelers-disabilities", "lang": "en"}, {"label": "Presentar una queja ante el DOT", "href": "https://www.transportation.gov/airconsumer/file-consumer-complaint", "lang": "en"}], "src": ["dot-hotline"]}
+   ],
+   "after": "<p>Volar con un perro de servicio tiene sus propias reglas y formularios: vea <a href=\"service-animals.html#air-travel\" hreflang=\"en\">viajar en avión con un animal de servicio</a> (en inglés).</p>"
+  },
+  {
+   "id": "tsa",
+   "title": "La seguridad del aeropuerto: TSA Cares y la revisión",
+   "icon": "shield",
+   "lead": "TSA Cares puede conseguirle un Especialista de Apoyo al Pasajero (Passenger Support Specialist), un oficial de la TSA con entrenamiento especial para ayudar y comunicarse con viajeros que tienen discapacidades o condiciones médicas.",
+   "lead_src": ["tsa-support"],
+   "steps_title": "Antes de llegar y en el punto de revisión",
+   "steps": [
+    {"text": "Comuníquese con TSA Cares por lo menos 72 horas antes de su vuelo, por teléfono o con su formulario de solicitud en línea.", "src": ["tsa-support"]},
+    {"text": "En el punto de revisión, pida a un oficial o supervisor de la TSA un Especialista de Apoyo al Pasajero si no lo pidió antes.", "src": ["tsa-support"]},
+    {"text": "Antes de que empiece la revisión, dígale al oficial si puede caminar o pararse por su cuenta.", "src": ["tsa-mobility"]}
+   ],
+   "points": [
+    {"text": "Pedir un Especialista de Apoyo al Pasajero no le libra de la revisión de seguridad.", "src": ["tsa-support"]},
+    {"text": "Le pueden revisar sentado en su silla de ruedas o escúter. Si no le pueden revisar con la tecnología, le hacen una revisión con palpación (cacheo).", "src": ["tsa-mobility"]},
+    {"text": "Los oficiales también revisan la silla de ruedas o el escúter, incluidos los cojines del asiento. Se buscan rastros de explosivos, y lo que se puede quitar pasa por la máquina de rayos X.", "src": ["tsa-mobility"]},
+    {"text": "Los viajeros de 75 años o más en silla de ruedas o escúter pueden quedarse sentados. En las filas de TSA PreCheck, los viajeros que no pueden pararse ni caminar pueden quedarse sentados en su aparato de movilidad.", "src": ["tsa-mobility"]}
+   ],
+   "cards": [
+    {"id": "tsa-cares-card", "name": "TSA Cares", "org": "Administración de Seguridad en el Transporte", "text": "Contesta preguntas sobre la revisión de seguridad y puede conseguirle un Especialista de Apoyo al Pasajero para ayudarle en el punto de revisión.", "next": "Llame o envíe la solicitud en línea por lo menos 72 horas antes de su vuelo.", "record": "us-tsa-cares", "phone": "855-787-2227", "phone_on_source": "(855) 787-2227", "phone_label": "De 8 a.m. a 11 p.m., hora del Este, entre semana, y de 9 a.m. a 8 p.m., hora del Este, los fines de semana y días feriados", "phone_src": "tsa-support", "links": [{"label": "TSA Cares y apoyo al pasajero", "href": "https://www.tsa.gov/travel/passenger-support", "lang": "en"}, {"label": "Revisión con aparatos de movilidad", "href": "https://www.tsa.gov/travel/tsa-cares/disabilities-and-medical-conditions/mobility-disabilities-aids-devices", "lang": "en"}], "src": ["tsa-support", "tsa-mobility"]}
+   ]
+  },
+  {
+   "id": "amtrak",
+   "title": "Los trenes de Amtrak",
+   "icon": "navigation",
+   "lead": "Los espacios para sillas de ruedas y otros aparatos de movilidad con ruedas, y los asientos a los que usted se puede pasar, son pocos, así que reserve con anticipación.",
+   "lead_src": ["amtrak-res"],
+   "points": [
+    {"text": "Puede reservar un espacio accesible en Amtrak.com o en la aplicación de Amtrak, por teléfono, o en una estación con personal durante el horario de la taquilla. De 7 a.m. a 11 p.m., hora del Este, también puede mandar un mensaje de texto al número de reservas de Amtrak o usar el chat en la web.", "src": ["amtrak-res"]},
+    {"text": "Un grupo que necesita asientos para sillas de ruedas juntos debe llamar a ventas de grupos de Amtrak por lo menos 14 días antes.", "src": ["amtrak-res"]},
+    {"text": "Los adultos con una discapacidad reciben un 10% de descuento en la tarifa del tren. Un niño con una discapacidad recibe el descuento de 50% para niños y otro 10% de descuento, y un acompañante que pueda dar la ayuda necesaria también recibe un 10% de descuento.", "src": ["amtrak-disc"]},
+    {"text": "En el Downeaster, entre Boston y Portland, Maine, el descuento por discapacidad es de 50%. Quienes viajan en el Downeaster, el Pennsylvanian y el Keystone deben mostrar un documento de su discapacidad.", "src": ["amtrak-disc"]},
+    {"text": "Estos descuentos pueden no combinarse con otros programas de descuento.", "src": ["amtrak-disc"]}
+   ],
+   "cards": [
+    {"id": "amtrak-card", "name": "Reservas de Amtrak", "org": "Amtrak", "text": "Reserve un espacio accesible y el descuento por discapacidad por teléfono, en línea, en la aplicación o en una estación con personal.", "next": "Al reservar, diga que necesita un espacio accesible y pida el descuento por discapacidad.", "record": "us-amtrak-accessible-travel", "phone": "1-800-872-7245", "phone_on_source": "1-800-USA-RAIL (1-800-872-7245)", "phone_label": "1-800-USA-RAIL. Mande un mensaje de texto al mismo número de 7 a.m. a 11 p.m., hora del Este. Si es sordo, tiene dificultad para oír o una discapacidad del habla: marque 711 para el servicio de relevo", "phone_src": "amtrak-res", "links": [{"label": "Reservar un espacio accesible", "href": "https://www.amtrak.com/planning-booking/accessible-travel-services/making-reservations-for-passengers-with-a-disability", "lang": "en"}, {"label": "Descuentos por discapacidad", "href": "https://www.amtrak.com/passengers-with-disabilities-discounts", "lang": "en"}], "src": ["amtrak-res", "amtrak-disc"]}
+   ]
+  },
+  {
+   "id": "buses",
+   "title": "Autobuses entre ciudades",
+   "icon": "transportation",
+   "lead": "Las reglas federales de la ADA fijan lo que deben hacer por los pasajeros con discapacidades las compañías que operan autobuses de carretera (over-the-road buses), los autobuses de turismo que viajan entre ciudades.",
+   "lead_src": ["ecfr-37-h"],
+   "points": [
+    {"text": "Las compañías grandes de autobuses tenían que hacer accesibles el 100 por ciento de los autobuses que usan en servicio de ruta fija para el 29 de octubre de 2012.", "src": ["ecfr-37-h"]},
+    {"text": "Hasta que toda la flota de ruta fija de una compañía sea accesible, la compañía debe darle un autobús accesible cuando usted lo pida, pero puede exigir hasta 48 horas de aviso.", "src": ["ecfr-37-h"]},
+    {"text": "Para viajes chárter y otros viajes a pedido, una compañía puede pedir hasta 48 horas de aviso para darle un autobús accesible. Con menos aviso, igual debe darle uno si puede hacerlo con un esfuerzo razonable.", "src": ["ecfr-37-h"]},
+    {"text": "Las compañías deben ayudar a los pasajeros con discapacidades a subir y bajar cuando haga falta, incluso en las paradas de descanso y en las paradas del camino.", "src": ["ecfr-37-h"]},
+    {"text": "Una compañía no puede usar ni pedir a personas que no son sus empleados, como otros pasajeros, que den la ayuda de rutina, a menos que usted pida o acepte su ayuda.", "src": ["ecfr-37-h"]}
+   ],
+   "cards": [
+    {"id": "fmcsa-card", "name": "Línea de quejas de autobuses de la FMCSA", "org": "Administración Federal de Seguridad de Autotransportes", "text": "Recibe quejas sobre compañías de autobuses, incluida cualquier violación de la Ley de Estadounidenses con Discapacidades (ADA), como un autobús con el elevador para sillas de ruedas roto o un chofer que no ofrece la ayuda exigida.", "next": "Anote la compañía, la fecha y la ruta, y luego presente la queja en línea o llame.", "phone": "1-888-368-7238", "phone_on_source": "1-888-DOT-SAFT (1-888-368-7238)", "phone_label": "1-888-DOT-SAFT. De 8 a.m. a 8 p.m., hora del Este, de lunes a viernes", "phone_src": "fmcsa-complaints", "links": [{"label": "Centro de quejas de la FMCSA", "href": "https://complaint.fmcsa.dot.gov/", "lang": "en"}, {"label": "Cómo reportar una queja de autobús", "href": "https://www.fmcsa.dot.gov/safety/look-you-book/report-bus-complaints", "lang": "en"}], "src": ["fmcsa-complaints"]}
+   ],
+   "after": "<p>Los autobuses de la ciudad, los trenes y el paratránsito siguen otras reglas de la ADA: vea <a href=\"paratransito.html\">el paratránsito de la ADA</a>, <a href=\"know-your-rights.html\" hreflang=\"en\">Know your rights</a> (en inglés) y <a href=\"local-help.html?category=transportation\" hreflang=\"en\">la ayuda de transporte en su estado</a> (en inglés).</p>"
+  },
+  {
+   "id": "rental-cars",
+   "title": "Autos de alquiler y controles manuales",
+   "icon": "store",
+   "lead": "Las reglas federales de la ADA para los negocios dan como ejemplo de quitar una barrera instalar controles manuales en un vehículo, algo que un negocio debe hacer cuando es fácilmente alcanzable: fácil de hacer sin mucha dificultad ni gasto.",
+   "lead_src": ["ecfr-36-304"],
+   "points": [
+    {"text": "La misma lista de ejemplos incluye instalar rampas, hacer rebajes en las aceras y las entradas, e instalar barras de apoyo en los cubículos de los baños.", "src": ["ecfr-36-304"]}
+   ],
+   "after": "<p>Pida los controles manuales al reservar y confírmelo con la oficina de alquiler antes de viajar. Si necesita un vehículo propio, <a href=\"vehiculos-adaptados.html\">Ayuda para pagar un vehículo adaptado</a> explica subvenciones, reembolsos y préstamos.</p>"
+  },
+  {
+   "id": "parks",
+   "title": "Parques nacionales y tierras federales: el Access Pass",
+   "icon": "map_pin",
+   "lead": "El Access Pass es gratis para ciudadanos y residentes de EE. UU. de cualquier edad con una discapacidad permanente.",
+   "lead_src": ["nps-access"],
+   "points": [
+    {"text": "La discapacidad no tiene que ser de 100%, pero debe limitar gravemente una o más actividades importantes de la vida.", "src": ["nps-access"]},
+    {"text": "Es uno de los pases America the Beautiful, que cubren las tarifas de entrada y las tarifas estándar de uso diario en las tierras que administran el Servicio de Parques Nacionales, el Servicio de Pesca y Vida Silvestre, el Servicio Forestal, la Oficina de Administración de Tierras, la Oficina de Reclamación y el Cuerpo de Ingenieros del Ejército de EE. UU.", "src": ["nps-passes"]},
+    {"text": "Lleve una identificación con foto y un comprobante de discapacidad: una carta firmada por un médico con licencia, un documento de una agencia federal como el VA o el Seguro Social que muestre que recibe beneficios por discapacidad, o un documento de una agencia estatal como rehabilitación vocacional.", "src": ["nps-access"]},
+    {"text": "Se recomienda obtener el pase en persona, en más de 1,000 sitios federales de recreación. Un pase digital de Recreation.gov se puede usar de inmediato.", "src": ["nps-access"]},
+    {"text": "Un pase pedido por correo a la tienda en línea del USGS puede tardar hasta tres semanas en llegar, y la tienda muestra el Access Pass a $10.00.", "src": ["nps-access", "usgs-store"]}
+   ],
+   "cards": [
+    {"id": "access-pass-card", "name": "Access Pass", "org": "Servicio de Parques Nacionales y agencias asociadas", "text": "Cubre las tarifas de entrada a los parques nacionales y otras tierras federales de recreación para ciudadanos y residentes de EE. UU. con una discapacidad permanente.", "next": "Reúna su identificación con foto y su comprobante de discapacidad, y luego obtenga el pase en un sitio federal de recreación o como pase digital.", "record": "us-access-pass", "links": [{"label": "Detalles del Access Pass", "href": "https://www.nps.gov/subjects/accessibility/interagency-access-pass.htm", "lang": "en"}, {"label": "Todos los pases de entrada", "href": "https://www.nps.gov/planyourvisit/passes.htm", "lang": "en"}], "src": ["nps-access", "nps-passes"]}
+   ]
+  },
+  {
+   "id": "complaints",
+   "title": "Si algo sale mal",
+   "icon": "rights_legal",
+   "lead": "Si puede, presente el problema a la aerolínea mientras todavía está en el aeropuerto, y luego póngalo por escrito.",
+   "steps_title": "Un problema con un vuelo, en orden",
+   "steps": [
+    {"text": "En el aeropuerto, pida hablar con el funcionario de resolución de quejas (CRO) de la aerolínea. Las aerolíneas deben tener uno disponible en cada aeropuerto donde operan.", "src": ["dot-acaa", "dot-bor"]},
+    {"text": "Para un problema urgente, llame a la línea de discapacidad del DOT.", "src": ["dot-hotline"]},
+    {"text": "Envíe a la aerolínea una queja por escrito. Debe contestar por escrito sobre los asuntos de discapacidad dentro de 30 días, pero no tiene que contestar una queja enviada más de 45 días después del incidente, a menos que el DOT se la remita.", "src": ["dot-bor"]},
+    {"text": "Para que el DOT investigue, envíe su queja al DOT por escrito o por correo electrónico. El DOT remite a la aerolínea las quejas por discapacidad que recibe dentro de 6 meses del incidente.", "src": ["dot-hotline", "dot-bor"]}
+   ],
+   "points": [
+    {"text": "Los problemas con una compañía de autobuses, como un elevador para sillas de ruedas roto o un chofer que no ofrece la ayuda exigida, se pueden reportar a la FMCSA en línea o por teléfono.", "src": ["fmcsa-complaints"]}
+   ],
+   "after": "<p><a href=\"know-your-rights.html#air-travel\" hreflang=\"en\">Know your rights</a> (en inglés) dice quién se encarga de cada tipo de problema, desde los viajes en avión hasta el transporte público.</p>"
+  }
+ ],
+ "faq": [
+  {"q": "¿Cuáles son mis derechos al volar en silla de ruedas?", "a": "Las aerolíneas deben ayudarle desde la acera hasta su vuelo y entre puertas, y no pueden dejarle solo más de 30 minutos en un aparato que usted no puede mover por su cuenta. Las sillas de ruedas plegables tienen prioridad de espacio en la cabina, los aparatos de asistencia no cuentan en el límite de equipaje de mano, y una aerolínea que pierde o daña su silla de ruedas debe pagar hasta su precio original de compra.", "src": ["dot-bor", "dot-acaa"]},
+  {"q": "¿Cómo consigo ayuda para pasar la seguridad del aeropuerto?", "a": "Comuníquese con TSA Cares al (855) 787-2227 por lo menos 72 horas antes de su vuelo, o pida a un oficial o supervisor de la TSA en el punto de revisión un Especialista de Apoyo al Pasajero. Eso no le libra de la revisión.", "src": ["tsa-support"]},
+  {"q": "¿Puedo quedarme en mi silla de ruedas durante la revisión de la TSA?", "a": "Sí. Le pueden revisar sentado en su silla de ruedas o escúter, y también revisan la silla. Si no le pueden revisar con la tecnología, le hacen una revisión con palpación.", "src": ["tsa-mobility"]},
+  {"q": "¿Amtrak tiene un descuento por discapacidad?", "a": "Los adultos con una discapacidad reciben un 10% de descuento en la tarifa del tren, y un acompañante que pueda dar la ayuda necesaria también recibe un 10% de descuento. Un niño con una discapacidad recibe el descuento de 50% para niños y otro 10%. En el Downeaster el descuento es de 50%.", "src": ["amtrak-disc"]},
+  {"q": "¿Es gratis el Access Pass de los parques nacionales?", "a": "Sí, para ciudadanos y residentes de EE. UU. de cualquier edad con una discapacidad permanente. Obténgalo en persona en un sitio federal de recreación o como pase digital de Recreation.gov. Para un pase pedido por correo, la tienda en línea del USGS muestra un precio de $10.00.", "src": ["nps-access", "usgs-store"]},
+  {"q": "¿Qué puedo hacer si una aerolínea daña mi silla de ruedas?", "a": "Pida hablar con el funcionario de resolución de quejas de la aerolínea en el aeropuerto. La aerolínea debe pagar una compensación de hasta el precio original de compra de la silla, y debe contestar una queja por escrito dentro de 30 días. Para que el DOT investigue, envíe al DOT una queja por escrito o por correo electrónico.", "src": ["dot-acaa", "dot-bor", "dot-hotline"]}
+ ],
+ "related": [
+  {"icon": "service_dog", "href": "service-animals.html#air-travel", "label": "Volar con un animal de servicio", "text": "las reglas del DOT, los formularios y lo que puede preguntar el personal de la aerolínea", "lang": "en"},
+  {"icon": "rights_legal", "href": "know-your-rights.html#air-travel", "label": "Know your rights", "text": "qué ley, qué oficina y qué plazo, desde los viajes en avión hasta el transporte público", "lang": "en"},
+  {"icon": "transportation", "href": "paratransito.html", "label": "Paratránsito de la ADA", "text": "transporte desde su casa cuando no puede usar el autobús o el tren local"},
+  {"icon": "transportation", "href": "vehiculos-adaptados.html", "label": "Ayuda para pagar un vehículo adaptado", "text": "subvenciones del VA, rehabilitación vocacional, exenciones de Medicaid y reembolsos"},
+  {"icon": "map_pin", "href": "local-help.html?category=transportation", "label": "Ayuda de transporte en su estado", "text": "transporte, paratránsito, rehabilitación para conducir y permisos de estacionamiento", "lang": "en"},
+  {"icon": "transportation", "href": "estacionamiento-discapacidad.html", "label": "Permisos y placas de estacionamiento por discapacidad", "text": "manejar a otro estado con su permiso, y la página oficial de cada estado"}
+ ]
+}

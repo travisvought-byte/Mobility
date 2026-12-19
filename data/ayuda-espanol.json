@@ -283,6 +283,8 @@
    {"href": "cuentas-able.html", "icon": "funding", "label": "Cuentas ABLE: ahorrar sin perder el SSI ni Medicaid", "text": "quién puede abrir una, los límites de 2026 y cómo abrirla"},
    {"href": "paratransito.html", "icon": "transportation", "label": "Paratránsito de la ADA: sus derechos", "text": "quién califica, cómo solicitar, tarifas y quejas"},
    {"href": "votar-discapacidad.html", "icon": "rights_legal", "label": "Votar con una discapacidad", "text": "lugares de votación accesibles, ayuda para votar, voto por correo y quejas"},
+   {"href": "viajes-accesibles.html", "icon": "plane", "label": "Viajes accesibles: aviones, trenes, autobuses y parques", "text": "sus derechos al volar, la ayuda de TSA Cares, Amtrak, los autobuses y el Access Pass gratis"},
+   {"href": "cobertura-dental.html", "icon": "medical", "label": "Atención dental con Medicare o Medicaid", "text": "cuándo Medicare paga trabajo dental, qué cubre Medicaid y lo que deben hacer los hogares de ancianos"},
    {"href": "discapacidad-puerto-rico.html", "icon": "map_pin", "label": "Recursos de discapacidad y movilidad en Puerto Rico", "text": "Medicaid, intervención temprana, educación especial, rehabilitación vocacional, paratránsito y derechos, con teléfonos"}
   ]
  },
