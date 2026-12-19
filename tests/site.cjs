@@ -95,3 +95,14 @@ console.log('PASS site: '+pages.length+' pages have one h1, canonical and social
   console.log('PASS handout: all 51 jurisdictions and the five territories give 6-12 contacts with phones plus national hotlines, territories grouped with their own wording, secure links only, no stored data.');
  })().catch(e=>{console.error(e);process.exit(1);});
 }
+
+// Retired pages (owner direction, December 19, 2026: take down everything that has passed): each forwards to a live page,
+// is kept out of search and the sitemap, and no page links to it.
+{const sm=fs.readFileSync('sitemap.xml','utf8'),ret=JSON.parse(fs.readFileSync('data/retired-pages.json','utf8')).pages;
+ for(const r of ret){const t=fs.readFileSync(r.page,'utf8'),d=new JSDOM(t).window.document;
+  assert(fs.existsSync(r.to)&&!ret.some(x=>x.page===r.to),r.page+' forwards to a live page');
+  assert.equal(d.querySelector('meta[http-equiv=refresh]').getAttribute('content'),'0; url='+r.to,r.page+' forwards at once');
+  assert.equal(d.querySelector('meta[name=robots]').getAttribute('content'),'noindex',r.page+' is kept out of search');
+  assert.equal(d.querySelector('link[rel=canonical]').href,'https://mobilitytalk.org/'+r.to,r.page+' canonical on the live page');
+  assert(!sm.includes('/'+r.page+'<'),r.page+' is not in the sitemap');
+  for(const f of pages)if(f!==r.page)assert(!new RegExp('href="(\\./|/)?'+r.page.replace('.','\\.')+'[?#"]').test(fs.readFileSync(f,'utf8')),f+' links to retired '+r.page);}}

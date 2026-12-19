@@ -279,9 +279,6 @@ textarea,select,input[type=search],input[type=text]{background:var(--card);color
 .leaflet-tooltip{background:var(--card);color:var(--ink);border-color:#71848e}.leaflet-tooltip-top:before{border-top-color:#71848e}
 .places a:hover{background:var(--tint)}.has-map .placelist,.has-map .placelist h3{background:var(--card)}
 .featured-org{box-shadow:0 0 0 1px #33454f}
-/* the auction page sets its own colors after this file, so these carry the page root for priority */
-:root .bidbox{background:var(--card)}:root .lot figcaption,:root .bidform .note{color:var(--muted)}:root .facts dt{color:var(--head)}:root .high{color:#a8dcc0}:root .countdown{color:#e7cc88}:root .error{color:#f3b0a6}
-:root .bidform input{background:var(--card);color:var(--ink);border-color:#71848e}
 }
 /* Landing openings (November 23, 2026): each page speaks to the person most likely to land on it, then offers what they came for. */
 header .lede{font-size:19px;max-width:780px}

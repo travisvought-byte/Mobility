@@ -25,7 +25,7 @@ def send_link(raw,fpre,name):
     about=subject.replace('Correction: ','').replace('Corrección: ','')
     return 'href="'+fpre+'send.html?about='+quote(about)+'#'+kind+'"'+(' hreflang="en"' if name in ES_PAGES else '')
 
-PAGES=['index.html','send.html','mobility-rights.html','local-help.html','know-your-rights.html','ramps-home-access.html','disability-advocacy.html','mobility-independence.html','partner.html','handout.html','about.html','espanol.html','blind-low-vision.html','deaf-hard-of-hearing.html','service-animals.html','caregiver-respite.html','accessible-vehicles.html','free-medical-equipment.html','social-security-disability.html','accessible-travel.html','paid-family-caregiver.html','home-modifications.html','disability-housing.html','disability-jobs.html','disability-parking.html','medicaid-waivers.html','special-education.html','able-accounts.html','paratransit.html','voting-disability.html','dental-coverage.html','vehiculos-adaptados.html','equipo-medico-gratis.html','incapacidad-seguro-social.html','cuidador-familiar-pagado.html','modificaciones-hogar.html','vivienda-discapacidad.html','empleo-discapacidad.html','estacionamiento-discapacidad.html','exenciones-medicaid.html','educacion-especial.html','cuentas-able.html','paratransito.html','votar-discapacidad.html','cobertura-dental.html','viajes-accesibles.html','discapacidad-puerto-rico.html','privacy.html','auction.html','world.html']
+PAGES=['index.html','send.html','mobility-rights.html','local-help.html','know-your-rights.html','ramps-home-access.html','disability-advocacy.html','mobility-independence.html','partner.html','handout.html','about.html','espanol.html','blind-low-vision.html','deaf-hard-of-hearing.html','service-animals.html','caregiver-respite.html','accessible-vehicles.html','free-medical-equipment.html','social-security-disability.html','accessible-travel.html','paid-family-caregiver.html','home-modifications.html','disability-housing.html','disability-jobs.html','disability-parking.html','medicaid-waivers.html','special-education.html','able-accounts.html','paratransit.html','voting-disability.html','dental-coverage.html','vehiculos-adaptados.html','equipo-medico-gratis.html','incapacidad-seguro-social.html','cuidador-familiar-pagado.html','modificaciones-hogar.html','vivienda-discapacidad.html','empleo-discapacidad.html','estacionamiento-discapacidad.html','exenciones-medicaid.html','educacion-especial.html','cuentas-able.html','paratransito.html','votar-discapacidad.html','cobertura-dental.html','viajes-accesibles.html','discapacidad-puerto-rico.html','privacy.html','world.html']
 ABOUT=' · <a href="about.html">About, sources and accessibility</a>'
 MIF=(ROOT/'templates/partials/featured-mif.html').read_text().strip()
 LUUL=(ROOT/'templates/partials/featured-luul.html').read_text().strip()
@@ -77,6 +77,27 @@ def needgrid_icons(ul):
         return m.group(1)+icon(k)
     return re.sub(r'(<li><a [^>]*href="([^"]+)"[^>]*>)',one,ul)
 def clean(s):return html.unescape(re.sub(r'\s+',' ',s)).strip()
+# Retired pages (owner direction, December 19, 2026: take down everything that has passed). Each one listed in
+# data/retired-pages.json is rewritten as a short forwarding page to the live page that took its place: no index, no
+# sitemap entry, canonical on the live page. The second pass below gives it the same menu, footer and visit counter.
+RETIRED=json.loads((ROOT/'data/retired-pages.json').read_text())['pages']
+RETIRED_NAMES=[r['page'] for r in RETIRED]
+for r in RETIRED:
+    assert r['page'] not in PAGES,r['page']+' is retired but still listed as a page'
+    e=lambda s:html.escape(s,quote=True);to=r['to'];url=BASE+to
+    title='This page has moved | Mobility Talk'
+    desc=f"{r['what']} ended {r['ended']}. This page has moved."
+    assert len(desc)<=155,r['page']+' description is too long'
+    (ROOT/r['page']).write_text(
+        '<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">\n'
+        f'<title>{e(title)}</title>\n<meta name="description" content="{e(desc)}">\n<meta name="robots" content="noindex">\n'
+        f'<meta http-equiv="refresh" content="0; url={e(to)}">\n<link rel="canonical" href="{url}">'
+        f'<meta property="og:title" content="{e(title)}"><meta property="og:url" content="{url}">\n'
+        '<link rel="stylesheet" href="assets/site.css"></head><body>\n'
+        '<header><nav aria-label="Main"></nav><h1>This page has moved</h1>'
+        f'<p>{e(r["what"])} ended {e(r["ended"])}. Thank you to everyone who took part.</p>'
+        f'<div class="actions"><a class="button" href="{e(to)}">Go to {e(r["to_label"])}</a></div></header>\n'
+        '<footer><p>'+MAKER+'</p></footer>\n</body></html>\n')
 for name in PAGES:
     p=ROOT/name;t=unnav(p.read_text())
     t=re.sub(r'<!--seo-->.*?<!--/seo-->','',t,flags=re.S)
@@ -202,7 +223,7 @@ def main_nav(name,pre):
         links.append(f'<a href="{pre+href if href else (pre or "./")}"{cur}>{label}</a>')
     links.append(f'<a href="{pre}espanol.html" lang="es" hreflang="es">Español</a>')
     return '<nav aria-label="Main">'+''.join(links)+'</nav>'
-for name in ALL+['404.html']:
+for name in ALL+['404.html']+RETIRED_NAMES:
     p=ROOT/name;t=re.sub(r'<!--gc-->.*?<!--/gc-->','',p.read_text(),flags=re.S)
     t=re.sub(r'<!--icon-->.*?<!--/icon-->','',t,flags=re.S)
     # Phones: the main menu folds behind a Menu button, with Español left showing. The class is set in the head so the

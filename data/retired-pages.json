@@ -1,0 +1,13 @@
+{
+  "note": "Pages taken down because what they announced is over (owner direction, December 19, 2026: take down everything that has passed). scripts/finalize_pages.py rewrites each page here as a short forwarding page to 'to': no index, no sitemap entry, canonical on the live page. Never point a menu, card or link at a retired page.",
+  "pages": [
+    {
+      "page": "auction.html",
+      "to": "mobility-independence.html",
+      "to_label": "Wheelchair repair and the Mobility Independence Foundation",
+      "what": "The Giving Tuesday auction of a signed The Power to Move poster",
+      "ended": "December 1, 2026",
+      "retired_on": "2026-12-19"
+    }
+  ]
+}
