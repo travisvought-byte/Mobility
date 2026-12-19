@@ -42,6 +42,8 @@ and the Spanish versions of the core topics (November 30, 2026), built the same 
   cuentas-able.html                data/cuentas-able.json               (able-accounts)
   paratransito.html                data/paratransito.json               (paratransit)
   votar-discapacidad.html          data/votar-discapacidad.json         (voting-disability)
+  cobertura-dental.html            data/cobertura-dental.json           (dental-coverage)
+  viajes-accesibles.html           data/viajes-accesibles.json          (accessible-travel)
 
 A by-state directory list on a Spanish page links each state's page marked as English, except Puerto Rico, which links
 the Spanish Puerto Rico page (discapacidad-puerto-rico.html, built by build_puerto_rico_es.py before this script).
@@ -86,7 +88,7 @@ GUIDES=['accessible-vehicles','free-medical-equipment','social-security-disabili
         'medicaid-waivers','special-education','able-accounts','paratransit','voting-disability','dental-coverage']
 ES_GUIDES=['vehiculos-adaptados','equipo-medico-gratis','incapacidad-seguro-social','cuidador-familiar-pagado','modificaciones-hogar',
            'vivienda-discapacidad','empleo-discapacidad','estacionamiento-discapacidad',
-           'exenciones-medicaid','educacion-especial','cuentas-able','paratransito','votar-discapacidad']
+           'exenciones-medicaid','educacion-especial','cuentas-able','paratransito','votar-discapacidad','cobertura-dental','viajes-accesibles']
 # the Spanish Puerto Rico page (build_puerto_rico_es.py), which the Spanish guides and menu link
 PR_ES='discapacidad-puerto-rico.html'
 NAV='<nav aria-label="Main"><a href="./">Home</a><a href="mobility-rights.html">Find your next step</a><a href="local-help.html">Local help &amp; programs</a><a href="know-your-rights.html">Know your rights</a><a href="ramps-home-access.html">Ramps &amp; home access</a><a href="disability-advocacy.html">Advocacy</a><a href="mobility-independence.html">Repair &amp; adapt</a></nav>'
@@ -96,7 +98,7 @@ NAV_ES=[('./','Inicio (en inglés)','en'),('espanol.html','Ayuda en español',No
         ('cuidador-familiar-pagado.html','Pago a cuidadores',None),('modificaciones-hogar.html','Modificaciones del hogar',None),
         ('vivienda-discapacidad.html','Vivienda',None),('empleo-discapacidad.html','Empleo',None),('estacionamiento-discapacidad.html','Estacionamiento',None),
         ('exenciones-medicaid.html','Exenciones de Medicaid',None),('educacion-especial.html','Educación especial',None),('cuentas-able.html','Cuentas ABLE',None),
-        ('paratransito.html','Paratránsito',None),('votar-discapacidad.html','Votar',None),('discapacidad-puerto-rico.html','Puerto Rico',None),
+        ('paratransito.html','Paratránsito',None),('votar-discapacidad.html','Votar',None),('cobertura-dental.html','Cobertura dental',None),('viajes-accesibles.html','Viajes accesibles',None),('discapacidad-puerto-rico.html','Puerto Rico',None),
         ('local-help.html','Directorio de ayuda (en inglés)','en')]
 RELAY_ES=('<p class="relay"><strong>¿Es sordo, tiene dificultad para oír o una discapacidad del habla?</strong> <a href="tel:711">Marque 711</a> '
           'para hacer una llamada gratuita por el servicio de retransmisión a cualquier número de esta página.</p>')

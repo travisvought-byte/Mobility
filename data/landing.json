@@ -376,6 +376,24 @@
         {"label": "Reportar un problema", "href": "#problems"}
       ]
     },
+    "viajes-accesibles.html": {
+      "audience": "Una persona con discapacidad que viaja, o quien le acompaña, que prefiere leer en español y quiere saber qué deben hacer las aerolíneas, la TSA, Amtrak y las compañías de autobuses, cómo obtener el Access Pass y a quién quejarse.",
+      "intro": "¿Va a viajar con una silla de ruedas u otra discapacidad? Aquí está lo que las aerolíneas deben hacer, cómo pedir ayuda a TSA Cares, cómo reservar y conseguir descuentos en Amtrak, las reglas de los autobuses entre ciudades, el Access Pass gratis y qué hacer si algo sale mal. Cada afirmación indica la página oficial de donde proviene.",
+      "actions": [
+        {"label": "Volar", "href": "#flying"},
+        {"label": "Seguridad del aeropuerto", "href": "#tsa"},
+        {"label": "Si algo sale mal", "href": "#complaints"}
+      ]
+    },
+    "cobertura-dental.html": {
+      "audience": "Una persona con Medicare o Medicaid, una persona con discapacidad o un familiar, que prefiere leer en español y necesita trabajo dental antes de un trasplante, una cirugía de válvula del corazón, el tratamiento del cáncer o la diálisis, o que vive en un hogar de ancianos.",
+      "intro": "¿Le dijeron que Medicare no cubre la atención dental? Medicare Original sí paga trabajo dental, como sacar dientes infectados, antes o durante ciertos tratamientos. Aquí está cuándo, cómo lograr que lo pague y qué cubren Medicare Advantage, Medicaid y los hogares de ancianos. Cada afirmación indica la página de CMS, HHS o del reglamento federal de donde proviene.",
+      "actions": [
+        {"label": "Cuándo paga Medicare", "href": "#medicare"},
+        {"label": "Cómo lograr que pague", "href": "#get-it-paid"},
+        {"label": "Hogares de ancianos", "href": "#nursing-homes"}
+      ]
+    },
     "discapacidad-puerto-rico.html": {
       "audience": "Una persona con discapacidad en Puerto Rico, o su familia, que prefiere leer en español y busca a quién llamar: Medicaid, intervención temprana, educación especial, rehabilitación vocacional, paratránsito, vida independiente o sus derechos.",
       "intro": "¿Vive en Puerto Rico con una discapacidad, o ayuda a alguien que la tiene? Aquí están las agencias públicas que sirven a toda la isla, los servicios de paratránsito por municipio y las líneas nacionales, cada uno con su teléfono, además de las páginas oficiales en español del Departamento de Salud, Educación, la ARV y la Defensoría.",
