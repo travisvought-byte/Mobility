@@ -1,4 +1,4 @@
-/* Printable one-page handout. Reads the public directory file; nothing typed or chosen is saved or sent. */
+/* Printable one-page handout. Reads the public directory files (national, then the chosen state's); nothing typed or chosen is saved or sent. */
 (function(){
   'use strict';
   var $=function(i){return document.getElementById(i);};
@@ -63,7 +63,17 @@
     $('h-status').textContent=n?'Showing '+n+' '+wide+' contacts for '+name+' and '+b.children.length+' national hotlines.':'No '+wide+' phone contacts are listed for '+name+' yet. The national hotlines below still apply.';
     history.replaceState(null,'','?state='+encodeURIComponent(st));
   }
-  sel.addEventListener('change',draw);
+  // National lines come from data/local/US.json; each state's own contacts load when that state is chosen (data/local/<code>.json)
+  var got={},failed={};
+  function show(){
+    var st=sel.value;
+    if(!st||got[st]){draw();return;}
+    $('sheet').hidden=true;$('h-status').textContent='Loading the contacts for '+place(st)+'…';
+    getJSON('data/local/'+st+'.json').then(function(d){if(!got[st]){records=records.concat(d.records||[]);got[st]=true;}if(sel.value===st)draw();})
+      .catch(function(){if(sel.value===st)$('h-status').textContent='The contacts for '+place(st)+' could not load. Please reload, or use the local help finder.';});
+  }
+  function getJSON(u){return fetch(u).then(function(r){if(!r.ok)throw 0;return r.json();});}
+  sel.addEventListener('change',show);
   $('h-print').addEventListener('click',function(){window.print();});
   $('h-copy').addEventListener('click',function(){
     var link='https://mobilitytalk.org/handout.html'+(sel.value?'?state='+encodeURIComponent(sel.value):'');
@@ -74,5 +84,5 @@
   var want=(new URLSearchParams(location.search).get('state')||'').toUpperCase();
   if(Object.prototype.hasOwnProperty.call(STATES,want)||isTerr(want))sel.value=want;
   $('h-print').disabled=!sel.value;
-  fetch('data/local-programs.json').then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){records=d.records;cats=d.categories;draw();}).catch(function(){$('h-status').textContent='The directory could not load. Please reload, or use the local help finder.';});
+  getJSON('data/local/US.json').then(function(d){records=d.records;cats=d.categories;show();}).catch(function(){$('h-status').textContent='The directory could not load. Please reload, or use the local help finder.';});
 })();
