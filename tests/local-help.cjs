@@ -26,6 +26,16 @@ async function load(query=''){
  // category + search + state change
  await p.set('f-cat','independent_living');assert(!p.text().includes('Ramps & home modification'));assert(p.text().includes('Independent living centers'));
  await p.set('f-cat','');await p.set('f-q','ramp');assert(p.text().toLowerCase().includes('ramp'));await p.set('f-q','zzzz-no-match');assert(p.$('status').textContent.includes('No programs match'));
+ // nothing matches: one tap widens the search, and 2-1-1, the Eldercare Locator and the national directories are offered with their real numbers
+ {const e=p.$('empty');assert(e,'empty state shown');const b=[...e.querySelectorAll('button')].find(x=>x.textContent.includes('Clear the search word'));assert(b);
+  const by=id=>main.records.find(r=>r.id===id);for(const id of ['us-211','us-eldercare-locator']){assert(e.textContent.includes(by(id).name));assert(e.querySelector('a[href="tel:'+by(id).phone.replace(/[^0-9+]/g,'')+'"]'),'call link for '+id);}
+  assert(e.querySelector('a[href="#locators"]'));b.click();await new Promise(r=>setTimeout(r,20));assert.equal(p.$('f-q').value,'');assert(!p.$('empty'),'widened search shows programs again');assert(p.text().includes('Ohio waiver home modifications'));}
+ {const c=await load('?state=OH&county=Delaware&category=dd_board&q=zzzz');const e=c.$('empty');assert(e&&e.textContent.includes('Show all of Ohio')&&e.textContent.includes('Show every type of help'));
+  [...e.querySelectorAll('button')].find(x=>x.textContent==='Show all of Ohio').click();await new Promise(r=>setTimeout(r,20));assert.equal(c.$('f-county').value,'');assert.equal(c.$('f-q').value,'zzzz');}
+ // with a county chosen, a program that serves several counties names that county first
+ {const multi=main.records.find(r=>!['AK','DC','LA','AS','GU','MP','PR','VI'].includes(r.state)&&r.scope==='counties'&&r.counties.length>9&&!/city$/i.test(r.counties[9]));assert(multi,'a program that serves many counties');const cty=multi.counties[9];
+  const c=await load('?state='+multi.state+'&county='+encodeURIComponent(cty)+'&category='+multi.category);const card=[...c.$('results').querySelectorAll('article.card')].find(x=>x.querySelector('h4').textContent===multi.name);
+  assert(card,'card '+multi.name);assert.equal(card.querySelector('.badge').textContent,'Serves '+cty+' County and '+(multi.counties.length-1)+' more');}
  await p.set('f-q','');await p.set('f-state','KY');assert.equal(p.$('f-county').value,'');assert(p.text().includes('RampUp! KY'));assert(!p.text().includes('Ohio waiver'));assert(p.text().includes('Specially Adapted Housing'));
  assert(new URL(p.w.location.href).searchParams.get('state')==='KY');
  // a state with only the national baseline still shows federal routes

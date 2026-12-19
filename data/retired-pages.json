@@ -1,13 +1,15 @@
 {
-  "note": "Pages taken down because what they announced is over (owner direction, December 19, 2026: take down everything that has passed). scripts/finalize_pages.py rewrites each page here as a short forwarding page to 'to': no index, no sitemap entry, canonical on the live page. Never point a menu, card or link at a retired page.",
+  "note": "Pages taken down because what they announced is over (owner direction, December 19, 2026: take down everything that has passed). scripts/finalize_pages.py rewrites each page here as a short forwarding page to 'to' (at the part named by 'to_anchor', when given): no index, no sitemap entry, canonical on the live page. Never point a menu, card or link at a retired page.",
   "pages": [
     {
       "page": "auction.html",
       "to": "mobility-independence.html",
-      "to_label": "Wheelchair repair and the Mobility Independence Foundation",
+      "to_label": "the Mobility Independence Foundation: its work and how to support it",
       "what": "The Giving Tuesday auction of a signed The Power to Move poster",
       "ended": "December 1, 2026",
-      "retired_on": "2026-12-19"
+      "retired_on": "2026-12-19",
+      "to_anchor": "featured-title",
+      "why_anchor": "People who open an old auction link came to support MIF, so they land on MIF’s own section (what MIF does, Donate to MIF on themif.org) rather than the top of the repair page."
     }
   ]
 }

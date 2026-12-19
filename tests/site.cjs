@@ -101,7 +101,8 @@ console.log('PASS site: '+pages.length+' pages have one h1, canonical and social
 {const sm=fs.readFileSync('sitemap.xml','utf8'),ret=JSON.parse(fs.readFileSync('data/retired-pages.json','utf8')).pages;
  for(const r of ret){const t=fs.readFileSync(r.page,'utf8'),d=new JSDOM(t).window.document;
   assert(fs.existsSync(r.to)&&!ret.some(x=>x.page===r.to),r.page+' forwards to a live page');
-  assert.equal(d.querySelector('meta[http-equiv=refresh]').getAttribute('content'),'0; url='+r.to,r.page+' forwards at once');
+  const to=r.to+(r.to_anchor?'#'+r.to_anchor:'');assert.equal(d.querySelector('meta[http-equiv=refresh]').getAttribute('content'),'0; url='+to,r.page+' forwards at once');
+  if(r.to_anchor)assert(fs.readFileSync(r.to,'utf8').includes('id="'+r.to_anchor+'"'),r.page+' lands on a part of '+r.to+' that exists');
   assert.equal(d.querySelector('meta[name=robots]').getAttribute('content'),'noindex',r.page+' is kept out of search');
   assert.equal(d.querySelector('link[rel=canonical]').href,'https://mobilitytalk.org/'+r.to,r.page+' canonical on the live page');
   assert(!sm.includes('/'+r.page+'<'),r.page+' is not in the sitemap');

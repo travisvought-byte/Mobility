@@ -77,7 +77,10 @@ function countyNote(found,s){
 function scopeText(r,s){
   if(r.scope==='national')return 'Available in every state';
   if(r.scope==='statewide')return TERRITORIES.has(r.state)?'Serves '+(STATES[r.state]||r.state):'Statewide';
-  const c=r.counties,more=c.length>8?' +'+(c.length-8)+' more':'';
+  const c=r.counties;
+  // With a county chosen, say first that this program serves it, so a long county list never hides the visitor's own
+  if(s&&s.county){const hit=c.find(x=>nk(x)===nk(s.county));if(hit)return 'Serves '+countyName(r.state,hit)+(c.length>1?' and '+(c.length-1)+' more':'');}
+  const more=c.length>8?' +'+(c.length-8)+' more':'';
   return 'Serves '+c.slice(0,8).join(', ')+more+' '+(c.length===1?'County':'counties');
 }
 // An extension is dialed after a pause and a lettered number becomes its keypad digits, so Call reaches the right line
@@ -98,14 +101,43 @@ function card(r,s){
   if(contact.children.length)c.append(contact);
   if(r.phone&&r.phone_note)c.append(el('p',r.phone_note,'meta'));
   if(r.contact_how){const p=el('p',null,'meta');p.append(el('strong','How to reach them: '),document.createTextNode(r.contact_how));c.append(p);}
-  else if(!direct(r)){c.append(el('p','No phone, email or website is listed for this program yet. '+(r.link_kind==='gov'?'The government page linked here has the application steps.':'The link goes to a source, not to the program itself, so call 2-1-1 to confirm how to apply.'),'meta'));}
+  else if(!direct(r)){const p=el('p','No phone, email or website is listed for this program yet. ','meta');
+    if(r.link_kind==='gov')p.append(document.createTextNode('The government page linked here has the application steps.'));
+    else{const a=el('a','call 2-1-1');a.href='tel:211';p.append(document.createTextNode('The link goes to a source, not to the program itself, so '),a,document.createTextNode(' to confirm how to apply.'));}
+    c.append(p);}
   const meta=el('p',null,'meta');meta.append(document.createTextNode(r.reviewed_on?'Source page checked '+r.reviewed_on+'. ':'Source page linked. '));
   const sv=el('button','Save to my list','save');sv.type='button';sv.setAttribute('aria-pressed',String(saved.has(r.id)));
   sv.addEventListener('click',()=>{if(saved.has(r.id))saved.delete(r.id);else if(saved.size<60)saved.add(r.id);sv.setAttribute('aria-pressed',String(saved.has(r.id)));
     if(onlySaved){if(!saved.size)onlySaved=false;render();}else updateLinks(sel());});
   c.append(sv);
+  if(navigator.share){const sh=el('button','Share','save share');sh.type='button';sh.setAttribute('aria-label','Share '+r.name);
+    sh.addEventListener('click',()=>{const u=new URL(location.href);u.search='';const p=new URLSearchParams();if(r.state!=='US')p.set('state',r.state);p.set('saved',r.id);p.set('view','saved');
+      navigator.share({title:r.name,text:r.name+(r.phone?' - '+r.phone:''),url:u.href+'?'+p.toString()}).catch(()=>{});});
+    c.append(document.createTextNode(' '),sh);}
   const fix=el('a','Report a problem');fix.href='send.html?about='+encodeURIComponent(r.name+' (record '+r.id+')')+'#correction';meta.append(fix);c.append(meta);
   return c;
+}
+// Nothing matches: offer one-tap ways to widen the search, then the national lines and directories that know every area
+// (2-1-1 and the Eldercare Locator, from the national records, and the directories listed at the foot of the page)
+const LOCAL_LINES=['us-211','us-eldercare-locator'];
+function emptyState(s){
+  const box=el('div',null,'card empty');box.id='empty';const name=STATES[s.state]||s.state;
+  box.append(el('h3','Nothing matches all of these choices'));
+  const tools=el('p',null,'tools'),add=(label,fn)=>{const b=el('button',label,'secondary');b.type='button';b.addEventListener('click',()=>{onlySaved=false;fn();render();toResults();});tools.append(b,document.createTextNode(' '));};
+  if(s.q)add('Clear the search word “'+$('f-q').value.trim()+'”',()=>{$('f-q').value='';});
+  if(s.county)add('Show all of '+name,()=>{$('f-county').value='';});
+  if(s.category)add('Show every type of help',()=>{$('f-cat').value='';});
+  if(s.audience)add('Show help for any disability',()=>{$('f-aud').value='';});
+  if(tools.children.length){box.append(el('p','Try a wider search:'),tools);}
+  if(!s.state)box.append(el('p','Choose your state above to add its local programs.'));
+  box.append(el('h4','Or ask someone who knows your area'));
+  const ul=el('ul');
+  for(const id of LOCAL_LINES){const r=main.find(x=>x.id===id);if(!r)continue;const li=el('li');li.append(el('strong',r.name));
+    const row=el('span',null,'contact');const t=r.phone&&tel(r.phone);if(t){const a=el('a','Call '+r.phone);a.href=t;row.append(a);}
+    const site=r.web&&/^https:\/\//.test(r.web)?r.web:r.url;if(site&&/^https:\/\//.test(site)){const a=el('a','Website (new tab)');a.href=site;a.rel='noopener';a.target='_blank';row.append(a);}
+    li.append(document.createTextNode(' '),row);ul.append(li);}
+  const li=el('li'),a=el('a','National directories for every state');a.href='#locators';li.append(a,document.createTextNode(': Centers for Independent Living, assistive technology programs and disability rights agencies.'));ul.append(li);
+  box.append(ul);return box;
 }
 // "Before you call": what to have ready and what to ask, for each kind of help
 function prep(k){
@@ -174,6 +206,7 @@ function render(){
       const pr=prep(k);if(pr)head.append(pr);
       const list=el('div',null,'list');for(const r of g)list.append(card(r,s));out.append(head,list);}};
   draw(found,'cat-','h3');
+  if(mainOk&&!onlySaved&&!found.length&&!also.length)out.append(emptyState(s));
   if(also.length){const h=el('h3','Also for people with any disability ('+also.length+')','any-head');h.id='any-disability';
     out.append(h,el('p','These programs serve people with any disability, including '+(auds[s.audience]||'this group').toLowerCase()+'.','any-note'));
     draw(also,'any-cat-','h4');jump.push(['any-disability','Any disability',also.length]);}
@@ -184,7 +217,7 @@ function render(){
   let msg;
   if(!s.state)msg=(found.length+also.length?'Showing '+(found.length+also.length)+' national '+(found.length+also.length===1?'resource':'resources')+' that work in every state. ':'No national resources match these choices. ')+'Choose your state to add local programs.';
   else if(found.length||also.length)msg='Showing '+(found.length+also.length)+(found.length+also.length===1?' program':' programs')+' for '+name+(s.county?', '+s.county+' County':'')+'.'+(s.county?' '+countyNote(found,s):'');
-  else msg='No programs match these choices yet for '+name+'. Try All counties, a different type of help or Any disability.';
+  else msg='No programs match these choices yet for '+name+'. Try a wider search below.';
   if(who&&(found.length||also.length))msg+=' '+found.length+' made for '+who+' come first; '+also.length+' for people with any disability follow.';
   if(terr&&found.length)msg+=' This list covers the main public agencies for '+name+'; fewer community programs are listed than for the states. The DIAL database under Aging and disability navigation lists more, and national lines are shown too; ask each one whether it serves '+name+'.';
   if(s.state&&!terr&&!s.county&&!s.category&&(!s.audience||s.audience==='veterans')&&vso.some(r=>r.state===s.state))msg+=' Choose a county to also see its veterans service office.';

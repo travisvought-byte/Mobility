@@ -450,3 +450,6 @@ table.data th,table.data td{border:1px solid var(--line);padding:8px 12px;text-a
 .share{margin:14px 0 0}
 @media print{.answer .contact a[href^="http"],.share{display:none}}
 .answer-list p.meta{color:var(--muted);font-size:15px;margin:2px 0 6px}
+/* Local help: nothing matches (December 19, 2026). One-tap ways to widen the search, then 2-1-1, the Eldercare Locator and the national directories. */
+.card.empty{border-top-color:var(--green);margin:12px 0}.card.empty h3{margin:0}.card.empty h4{margin:12px 0 0}.card.empty .tools{margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.card.empty ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}.card.empty li strong{display:block}

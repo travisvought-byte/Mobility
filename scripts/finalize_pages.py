@@ -84,7 +84,10 @@ RETIRED=json.loads((ROOT/'data/retired-pages.json').read_text())['pages']
 RETIRED_NAMES=[r['page'] for r in RETIRED]
 for r in RETIRED:
     assert r['page'] not in PAGES,r['page']+' is retired but still listed as a page'
-    e=lambda s:html.escape(s,quote=True);to=r['to'];url=BASE+to
+    # 'to_anchor' lands the visitor on the part of the live page that answers what they came for; the canonical stays the page
+    e=lambda s:html.escape(s,quote=True);url=BASE+r['to'];to=r['to']+('#'+r['to_anchor'] if r.get('to_anchor') else '')
+    has=lambda a:'id="'+a+'"' in (ROOT/r['to']).read_text() or (r['to'] in MIF_BEFORE and 'id="'+a+'"' in MIF)
+    assert not r.get('to_anchor') or has(r['to_anchor']),r['page']+' forwards to a missing part of '+r['to']
     title='This page has moved | Mobility Talk'
     desc=f"{r['what']} ended {r['ended']}. This page has moved."
     assert len(desc)<=155,r['page']+' description is too long'
