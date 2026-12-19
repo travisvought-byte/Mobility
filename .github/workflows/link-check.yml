@@ -27,12 +27,28 @@ jobs:
             --exclude '^mailto:' --exclude '^tel:' './**/*.html'
           output: report.md
           fail: false
+      # A second look in a real browser at each link lychee found dead (scripts/link_recheck.cjs): many government
+      # sites answer automated checkers with 404 or a server error but open for people.
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Recheck the dead links in a browser
+        run: node scripts/link_recheck.cjs report.md recheck.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: link-check
+          path: |
+            report.md
+            recheck.json
       - name: Open, update or close the tracking issue
         if: github.ref == 'refs/heads/main'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          dead=$(python3 scripts/link_report.py report.md issue.md "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID")
+          dead=$(python3 scripts/link_report.py report.md issue.md "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" recheck.json)
           title="Dead links to fix (automated monthly check)"
           number=$(gh issue list --state open --search "$title in:title" --json number,title --jq ".[] | select(.title == \"$title\") | .number" | head -n1)
           if [ "$dead" != "0" ]; then
