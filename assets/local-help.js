@@ -33,6 +33,10 @@ const q=new URLSearchParams(location.search);
 function sel(){return {state:$('f-state').value,county:$('f-county').value,category:$('f-cat').value,audience:$('f-aud').value,q:low($('f-q').value).trim()};}
 function all(){return main.concat(vso);}
 const mapCache={};let mapTok=0,zipHit=null;
+// "My saved list": programs the visitor marks, kept only in the page address (?saved=id,id), so copying, emailing,
+// texting or printing the link keeps the list. Nothing is stored in the browser or sent anywhere.
+const saved=new Set((q.get('saved')||'').split(',').filter(x=>/^[a-z0-9][a-z0-9_-]{0,80}$/.test(x)).slice(0,60));
+let onlySaved=q.get('view')==='saved'&&saved.size>0;
 function fillCounties(state,keep){
   const seen=new Map();
   if(mapCache[state])for(const c of mapCache[state].counties)seen.set(nk(c.n),c.n);
@@ -47,6 +51,7 @@ function fillCounties(state,keep){
 // A national record that only points to "your state office" steps aside once that state's own office is listed
 function replaced(r,s){return !!(s.state&&r.hide_if_state_has&&main.some(x=>x.id===low(s.state)+r.hide_if_state_has));}
 function matches(r,s){
+  if(onlySaved)return (r.state==='US'||r.state===s.state)&&saved.has(r.id);
   if(r.state!=='US'&&r.state!==s.state)return false;
   if(replaced(r,s))return false;
   if(s.category&&r.category!==s.category)return false;
@@ -57,7 +62,7 @@ function matches(r,s){
   return true;
 }
 // With a group chosen, programs made for any disability (no group tag) are listed too, below the group's own
-function general(r,s){return !!s.audience&&!(r.audience||[]).length&&matches(r,{...s,audience:''});}
+function general(r,s){return !onlySaved&&!!s.audience&&!(r.audience||[]).length&&matches(r,{...s,audience:''});}
 const rank=r=>r.scope==='counties'?0:r.scope==='statewide'?1:2;
 const pin=r=>r.sort==null?999:r.sort;
 const LINK_LABEL={official:'Official page',gov:'Government page',directory:'Directory listing',news:'News article',rule:'Rule text',social:'Facebook page',source:'Source page'};
@@ -95,6 +100,10 @@ function card(r,s){
   if(r.contact_how){const p=el('p',null,'meta');p.append(el('strong','How to reach them: '),document.createTextNode(r.contact_how));c.append(p);}
   else if(!direct(r)){c.append(el('p','No phone, email or website is listed for this program yet. '+(r.link_kind==='gov'?'The government page linked here has the application steps.':'The link goes to a source, not to the program itself, so call 2-1-1 to confirm how to apply.'),'meta'));}
   const meta=el('p',null,'meta');meta.append(document.createTextNode(r.reviewed_on?'Source page checked '+r.reviewed_on+'. ':'Source page linked. '));
+  const sv=el('button','Save to my list','save');sv.type='button';sv.setAttribute('aria-pressed',String(saved.has(r.id)));
+  sv.addEventListener('click',()=>{if(saved.has(r.id))saved.delete(r.id);else if(saved.size<60)saved.add(r.id);sv.setAttribute('aria-pressed',String(saved.has(r.id)));
+    if(onlySaved){if(!saved.size)onlySaved=false;render();}else updateLinks(sel());});
+  c.append(sv);
   const fix=el('a','Report a problem');fix.href='send.html?about='+encodeURIComponent(r.name+' (record '+r.id+')')+'#correction';meta.append(fix);c.append(meta);
   return c;
 }
@@ -108,12 +117,16 @@ function prep(k){
   return d;
 }
 function drawNeeds(s){
+  // chip counts are for everything in the state, not just the saved list
+  const was=onlySaved;onlySaved=false;try{drawChips(s);}finally{onlySaved=was;}
+}
+function drawChips(s){
   const box=$('needs');box.textContent='';
   for(const [k,label] of NEEDS){
     const t={...s,category:k,q:s.q},n=all().filter(r=>matches(r,t)||general(r,t)).length;
     const b=el('button',label+(k?' ('+n+')':''),'need');b.type='button';if(ICONS.has(k))b.prepend(needIcon(k));b.setAttribute('aria-pressed',String(s.category===k));
     if(k&&!n&&s.category!==k)b.disabled=true;
-    b.addEventListener('click',()=>{$('f-cat').value=k;render();toResults();});box.append(b);
+    b.addEventListener('click',()=>{onlySaved=false;$('f-cat').value=k;render();toResults();});box.append(b);
   }
 }
 // After a need is chosen with a button, take the reader to the list (the chips redraw, so focus would be lost anyway)
@@ -175,13 +188,24 @@ function render(){
   if(who&&(found.length||also.length))msg+=' '+found.length+' made for '+who+' come first; '+also.length+' for people with any disability follow.';
   if(terr&&found.length)msg+=' This list covers the main public agencies for '+name+'; fewer community programs are listed than for the states. The DIAL database under Aging and disability navigation lists more, and national lines are shown too; ask each one whether it serves '+name+'.';
   if(s.state&&!terr&&!s.county&&!s.category&&(!s.audience||s.audience==='veterans')&&vso.some(r=>r.state===s.state))msg+=' Choose a county to also see its veterans service office.';
+  if(onlySaved)msg=found.length?'Showing your '+found.length+' saved '+(found.length===1?'program':'programs')+(s.state?' for '+name:'')+'. Copy, email, text or print this list to keep it.':'None of your saved programs are in '+(name||'this list')+'. Press My saved list again to see everything.';
   if(!mainOk)msg='The directory could not load. Please reload, or browse the plain list of every state.';
   $('status').textContent=msg;
   updateLinks(s);
 }
 function updateLinks(s){
   const u=new URLSearchParams();if(s.state)u.set('state',s.state);if(s.county)u.set('county',s.county);if(s.category)u.set('category',s.category);if(s.audience)u.set('audience',s.audience);if($('f-q').value.trim())u.set('q',$('f-q').value.trim());
+  if(saved.size)u.set('saved',[...saved].join(','));if(onlySaved)u.set('view','saved');
   const qs=u.toString();history.replaceState(null,'',qs?'?'+qs:location.pathname);
+  const sb=$('f-saved');if(sb){sb.hidden=!saved.size;sb.setAttribute('aria-pressed',String(onlySaved));$('f-saved-n').textContent=String(saved.size);}
+  // Email and text links carry the page link, and in the saved view the names and phone numbers too
+  const place=s.state?(STATES[s.state]||s.state)+(s.county?', '+s.county:''):'every state';
+  const subj='Disability help for '+place+' (Mobility Talk)';
+  let body='Here is a list of disability programs for '+place+' from Mobility Talk:\n'+location.href;
+  if(onlySaved){const pick=all().filter(r=>saved.has(r.id)&&(r.state==='US'||r.state===s.state)).slice(0,15);
+    if(pick.length)body='My saved disability programs from Mobility Talk:\n\n'+pick.map(r=>r.name+(r.phone?' - '+r.phone:'')).join('\n')+'\n\nFull list with links: '+location.href;}
+  const em=$('f-email');if(em)em.href='mailto:?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body);
+  const sm=$('f-sms');if(sm)sm.href='sms:?&body='+encodeURIComponent(body);
   const st=s.state&&!TERRITORIES.has(s.state)?s.state:'';
   const hl=$('handout-link');if(hl)hl.href='handout.html'+(s.state?'?state='+encodeURIComponent(s.state):'');
   $('guide-link').href='https://guide.vethomeguard.org/'+(st?'?state='+encodeURIComponent(st):'');
@@ -223,10 +247,14 @@ function wire(){
   for(const id of ['f-county','f-cat','f-aud'])$(id).addEventListener('change',render);
   $('f-q').addEventListener('input',render);
   $('f-print').addEventListener('click',()=>window.print());
+  const sb=$('f-saved');if(sb)sb.addEventListener('click',()=>{onlySaved=!onlySaved&&saved.size>0;render();});
+  // Phones and tablets get their own share sheet (messages, email, any app); elsewhere the copy, email and text buttons do it
+  const sh=$('f-share');if(sh&&navigator.share){sh.hidden=false;sh.addEventListener('click',()=>{const s=sel();
+    navigator.share({title:'Disability help'+(s.state?' for '+(STATES[s.state]||s.state):'')+' | Mobility Talk',url:location.href}).catch(()=>{});});}
   $('f-copy').addEventListener('click',()=>{const b=$('f-copy'),done=()=>{b.textContent='Link copied';setTimeout(()=>{b.textContent='Copy link to this list';},2000);};
     if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(location.href).then(done,()=>{b.textContent='Copy the address bar link';});else b.textContent='Copy the address bar link';});
   $('filters').addEventListener('submit',e=>{e.preventDefault();render();});
-  $('f-clear').addEventListener('click',()=>{$('f-county').value='';$('f-cat').value='';$('f-aud').value='';$('f-q').value='';render();});
+  $('f-clear').addEventListener('click',()=>{onlySaved=false;$('f-county').value='';$('f-cat').value='';$('f-aud').value='';$('f-q').value='';render();});
 }
 wire();
 fetch('data/local/US.json').then(r=>{if(!r.ok)throw 0;return r.json();}).then(d=>{main=d.records;cats=d.categories;auds=d.audiences||{};mainOk=true;
