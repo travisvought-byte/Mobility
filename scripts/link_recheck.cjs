@@ -21,6 +21,7 @@ const CHECK=/captcha|are you a robot|verify you are human|checking your browser|
     await p.close();out[u]=rec;};
   const queue=[...urls];await Promise.all(Array.from({length:6},async()=>{while(queue.length)await one(queue.shift());}));
   await browser.close();fs.writeFileSync(dst,JSON.stringify(out,null,1));
+  for(const [u,r] of Object.entries(out))console.log(['RECHECK',r.verdict,r.code,u,r.final&&r.final!==u?'-> '+r.final:'',r.title||r.error||''].join(' | '));
   const n=v=>Object.values(out).filter(r=>r.verdict===v).length;
   console.log(urls.length+' rechecked: '+n('dead')+' dead in a browser too, '+n('alive')+' open in a browser, '+n('blocked')+' behind a bot check, '+n('unclear')+' could not check');
 })().catch(e=>{console.error(e);process.exit(1);});
