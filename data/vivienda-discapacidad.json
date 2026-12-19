@@ -38,7 +38,7 @@
     "cfr-5-628": {"publisher": "Código de Regulaciones Federales, Oficina de Publicaciones del Gobierno de EE. UU. (govinfo)", "page_date": "edición anual revisada al 1 de abril de 2025"},
     "hud-mainstream": {"publisher": "Departamento de Vivienda y Desarrollo Urbano de EE. UU. (HUD), Oficina de Vivienda Pública e Indígena", "page_date": "emitido el 22 de enero de 2020"},
     "hud-811": {"publisher": "Departamento de Vivienda y Desarrollo Urbano de EE. UU. (HUD)", "page_date": "la página no muestra fecha"},
-    "hud-811-pra": {"publisher": "Departamento de Vivienda y Desarrollo Urbano de EE. UU. (HUD)", "page_date": "la página no muestra fecha; la fecha límite de solicitud se actualizó al 20 de febrero de 2024"},
+    "hud-811-pra": {"publisher": "Departamento de Vivienda y Desarrollo Urbano de EE. UU. (HUD)", "page_date": "parte del presupuesto del Presidente para 2027; no muestra fecha de publicación"},
     "hud-ra-faq": {"publisher": "Departamento de Vivienda y Desarrollo Urbano de EE. UU. (HUD), Oficina de Vivienda Justa e Igualdad de Oportunidades", "page_date": "la página no muestra fecha"},
     "cfr-8-22": {"publisher": "Código de Regulaciones Federales, Oficina de Publicaciones del Gobierno de EE. UU. (govinfo)", "page_date": "edición anual revisada al 1 de abril de 2025"},
     "cfr-8-27": {"publisher": "Código de Regulaciones Federales, Oficina de Publicaciones del Gobierno de EE. UU. (govinfo)", "page_date": "edición anual revisada al 1 de abril de 2025"},
@@ -136,7 +136,7 @@
       "points": [
         {"text": "La Sección 811 apoya la creación de viviendas multifamiliares para personas con discapacidades de ingresos muy bajos.", "src": ["hud-811"]},
         {"text": "Por medio de la Asistencia para el Alquiler de Proyectos de la Sección 811, HUD da fondos a las agencias estatales de vivienda para ayudar a pagar el alquiler de unidades para personas con discapacidades de ingresos extremadamente bajos.", "src": ["hud-811-pra"]},
-        {"text": "La Asistencia para el Alquiler de Proyectos ofrece vivienda permanente con servicios de apoyo disponibles, por medio de acuerdos entre las agencias estatales de vivienda y las agencias estatales de salud y servicios humanos o de Medicaid.", "src": ["hud-811-pra"]},
+        {"text": "La Asistencia para el Alquiler de Proyectos ofrece ayuda con el alquiler a largo plazo, con servicios de apoyo disponibles, por medio de acuerdos entre las agencias estatales de vivienda y las agencias estatales de salud y servicios humanos o de Medicaid.", "src": ["hud-811-pra"]},
         {"text": "Para saber más sobre viviendas de la Sección 811 cerca de usted, HUD dice que se comunique con su oficina local de Vivienda Multifamiliar de HUD.", "src": ["hud-811"]}
       ],
       "cards": [
