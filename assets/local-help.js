@@ -32,11 +32,13 @@ function chooseState(st,county){
 const q=new URLSearchParams(location.search);
 function sel(){return {state:$('f-state').value,county:$('f-county').value,category:$('f-cat').value,audience:$('f-aud').value,q:low($('f-q').value).trim()};}
 function all(){return main.concat(vso);}
-const mapCache={};let mapTok=0;
+const mapCache={};let mapTok=0,zipHit=null;
 function fillCounties(state,keep){
   const seen=new Map();
   if(mapCache[state])for(const c of mapCache[state].counties)seen.set(nk(c.n),c.n);
   for(const r of all())if(state&&r.state===state)for(const c of r.counties||[])if(!seen.has(nk(c)))seen.set(nk(c),c);
+  // a county found from a ZIP code is a real county even before its state's map outlines arrive
+  if(zipHit&&zipHit.state===state&&zipHit.county&&!seen.has(nk(zipHit.county)))seen.set(nk(zipHit.county),zipHit.county);
   const sorted=[...seen.values()].sort((a,b)=>a.localeCompare(b)),box=$('f-county');box.textContent='';
   const first=el('option',state?'All counties':'Choose a state first');first.value='';box.append(first);
   for(const c of sorted){const o=el('option',c);o.value=c;box.append(o);}
@@ -194,9 +196,30 @@ function init(){
   $('f-q').value=q.get('q')||'';
   fillCounties(st.value,q.get('county')||'');
   render();
+  // local-help.html?zip=43334 (the home page's ZIP box sends people here when it cannot look the ZIP up itself)
+  const z=q.get('zip');if(z&&!st.value&&$('f-zip')){$('f-zip').value=z;useZip(z);}
+}
+// "Morrow" reads as Morrow County, a Louisiana parish as a parish; Virginia's independent cities and Alaska's
+// boroughs and census areas already say what they are
+function countyName(st,c){if(/\bcity$/i.test(c)||st==='AK'||st==='DC'||TERRITORIES.has(st))return c;return c+(st==='LA'?' Parish':' County');}
+// A ZIP code fills in the state and county (assets/zip-lookup.js); the ZIP code itself is never sent anywhere
+function useZip(v){
+  const box=$('f-zip-status');if(!box||!window.MTZip)return;
+  const raw=String(v==null?'':v).trim(),z=window.MTZip.clean(raw);
+  if(!z){box.textContent=raw?'A ZIP code has five numbers, like 43334. You can also choose your state from the list.':'';return;}
+  box.textContent='Looking up '+z+'…';
+  window.MTZip.find(z).then(hit=>{
+    if(!hit||!Object.hasOwn(STATES,hit.state)){box.textContent='We could not find ZIP code '+z+'. Please choose your state from the list. ZIP codes in Puerto Rico and the other U.S. territories are not in this lookup yet.';return;}
+    const name=STATES[hit.state];zipHit=hit;pendingCounty=hit.county;
+    box.textContent=hit.county?z+' is in '+countyName(hit.state,hit.county)+', '+name+'. The list shows help for that county and for all of '+name+'.':z+' is in '+name+'. You can choose your county from the list.';
+    chooseState(hit.state,hit.county);
+  },()=>{box.textContent='The ZIP code list could not load. Please choose your state from the list.';});
 }
 function wire(){
-  $('f-state').addEventListener('change',()=>{pendingCounty='';chooseState($('f-state').value,'');});
+  const zip=$('f-zip');
+  if(zip){$('f-zip-go').addEventListener('click',()=>useZip(zip.value));
+    zip.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();useZip(zip.value);}});}
+  $('f-state').addEventListener('change',()=>{pendingCounty='';zipHit=null;if($('f-zip')){$('f-zip').value='';$('f-zip-status').textContent='';}chooseState($('f-state').value,'');});
   for(const id of ['f-county','f-cat','f-aud'])$(id).addEventListener('change',render);
   $('f-q').addEventListener('input',render);
   $('f-print').addEventListener('click',()=>window.print());

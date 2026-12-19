@@ -413,3 +413,8 @@ table.data th,table.data td{border:1px solid var(--line);padding:8px 12px;text-a
 @media print{.table-wrap{overflow:visible}table.data th,table.data td{border-color:#000}}
 .statelinks ul{columns:2 300px;column-gap:32px;padding-left:22px}.statelinks li{break-inside:avoid;margin:0 0 8px}
 .any-head{margin:46px 0 4px;padding-top:18px;border-top:2px solid var(--muted)}.any-note{margin:0;color:var(--muted)}.cat-head h4{font-size:1.1em;margin:0 0 4px}
+/* ZIP code box: a short field with its button beside it (home page and local help, December 19, 2026) */
+.zipbox{display:flex;gap:8px;align-items:stretch;margin-top:6px}.zipbox input[type=text]{margin:0;flex:1 1 7em;min-width:0}.zipbox button{flex:0 0 auto;min-height:48px;margin:0}
+.ziphelp{margin:10px 0 0}#f-zip-status:empty,#need-zip-status:empty{display:none}
+@media print{.zipfield,.ziphelp,#f-zip-status,.zipform,#need-zip-status{display:none}}
+.needstate .zipform{flex:0 1 300px}.needstate .zipform .zipbox{max-width:none}
