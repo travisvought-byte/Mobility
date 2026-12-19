@@ -149,6 +149,7 @@ SISTER_GUIDES = {
     'https://earthrules.org/': 'Earth Rules',
     'https://www.findbingo.org/': 'Find Bingo',
     'https://afromaps.org/': 'Afromaps',
+    'https://travisvought.com/compliance/': 'Free Compliance School',
 }
 
 
