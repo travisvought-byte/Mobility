@@ -18,7 +18,7 @@ const server = http.createServer((req, res) => {
 
 // one page of each template
 const PAGES = ['index.html', 'local-help.html?state=OH&county=Franklin&category=ramps_home', 'mobility-rights.html?state=OH', 'disability-advocacy.html',
-  'handout.html?state=OH', 'partner.html', 'send.html', 'about.html', 'privacy.html', 'auction.html', '404.html', 'know-your-rights.html',
+  'handout.html?state=OH', 'partner.html', 'send.html', 'about.html', 'privacy.html', '404.html', 'know-your-rights.html',
   'mobility-independence.html', 'ramps-home-access.html', 'service-animals.html', 'caregiver-respite.html', 'deaf-hard-of-hearing.html',
   'paratransit.html', 'paratransito.html', 'espanol.html', 'discapacidad-puerto-rico.html', 'world.html', 'states/index.html',
   'states/rhode-island.html', 'states/guam.html', 'countries/canada.html', 'lite/index.html', 'lite/kenya.html', 'lite/es/mexico.html', 'lite/ar/egypt.html'];

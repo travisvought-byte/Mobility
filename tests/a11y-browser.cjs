@@ -15,7 +15,7 @@ const PAGES=['index.html','local-help.html?state=OH','local-help.html?state=OH&c
  'states/index.html','states/ohio.html','states/puerto-rico.html','countries/canada.html','countries/japan.html','404.html',
  'lite/index.html','lite/kenya.html','lite/es/mexico.html','lite/ar/egypt.html',
  // December 10, 2026: one more of each page kind for the phone and dark mode runs, so every template is in the sample
- 'mobility-rights.html','send.html','auction.html','accessible-vehicles.html','disability-parking.html','paratransito.html',
+ 'mobility-rights.html','send.html','accessible-vehicles.html','disability-parking.html','paratransito.html',
  'vehiculos-adaptados.html','states/alaska.html','states/guam.html','countries/mexico.html','lite/es/index.html','lite/fr/france.html',
  'lite/pt/brazil.html','lite/sw/kenya.html','lite/ar/index.html'];
 // Every page on the site is also checked on the desktop (December 9, 2026: 491 pages, about three minutes), so a page
@@ -23,7 +23,9 @@ const PAGES=['index.html','local-help.html?state=OH','local-help.html?state=OH&c
 const SKIPDIRS=new Set(['node_modules','.git','research','docs','templates','pipeline','data','scripts','tests','dist']);
 const walk=d=>fs.readdirSync(path.join(__dirname,'..',d),{withFileTypes:true}).flatMap(e=>e.isDirectory()?(d===''&&SKIPDIRS.has(e.name)?[]:walk(d+e.name+'/')):
  (e.name.endsWith('.html')&&!/^google[0-9a-f]{16}\.html$/.test(e.name)?[d+e.name]:[]));
-const EVERY=[...new Set([...PAGES,...walk('')])];
+// Retired pages forward at once to a live page (data/retired-pages.json); that page is checked in its own right.
+const RETIRED=new Set(JSON.parse(fs.readFileSync(path.join(__dirname,'..','data','retired-pages.json'),'utf8')).pages.map(r=>r.page));
+const EVERY=[...new Set([...PAGES,...walk('')])].filter(f=>!RETIRED.has(f));
 (async()=>{
  const root=path.resolve(__dirname,'..'),TYPES={'.js':'text/javascript','.css':'text/css','.json':'application/json','.png':'image/png','.svg':'image/svg+xml','.jpg':'image/jpeg','.webp':'image/webp'};
  const server=http.createServer((req,res)=>{let f=decodeURIComponent(new URL(req.url,'http://localhost').pathname);if(f.endsWith('/'))f+='index.html';try{res.setHeader('Content-Type',TYPES[path.extname(f)]||'text/html');res.end(fs.readFileSync(path.join(root,f)))}catch{res.statusCode=404;res.end()}});
