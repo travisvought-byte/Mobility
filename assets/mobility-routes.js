@@ -51,10 +51,11 @@
  const LINK_LABEL={official:'Official page',gov:'Government page',directory:'Directory listing',news:'News article',rule:'Rule text',social:'Facebook page',source:'Source page'};
  const hasDirect=x=>!!(x.phone||x.email||(x.web&&/^https:\/\//.test(x.web))||x.contact_how);
  function helpURL(state,issue,county){const u=new URLSearchParams({state});const c=ISSUE_CATS[issue];if(c)u.set('category',c[0]);if(county)u.set('county',county);return 'local-help.html?'+u.toString();}
- let programs=null,programsPromise=null;
- function loadPrograms(){if(programs)return Promise.resolve(programs);if(typeof window.fetch!=='function')return Promise.reject(new Error('fetch unavailable'));
-  if(!programsPromise)programsPromise=window.fetch('data/local-programs.json').then(x=>{if(!x.ok)throw new Error('HTTP '+x.status);return x.json();}).then(j=>{programs=Array.isArray(j.records)?j.records:[];return programs;}).catch(e=>{programsPromise=null;throw e;});
-  return programsPromise;}
+ // National records (data/local/US.json) plus the chosen state's own file (data/local/<code>.json), each fetched once
+ const programFiles={};
+ function programFile(code){if(!programFiles[code])programFiles[code]=window.fetch('data/local/'+code+'.json').then(x=>{if(!x.ok)throw new Error('HTTP '+x.status);return x.json();}).then(j=>Array.isArray(j.records)?j.records:[]).catch(e=>{delete programFiles[code];throw e;});return programFiles[code];}
+ function loadPrograms(state){if(typeof window.fetch!=='function')return Promise.reject(new Error('fetch unavailable'));
+  return Promise.all([programFile('US'),programFile(state)]).then(([us,st])=>us.concat(st));}
  function programItem(x){const li=el('li');li.append(el('strong',x.name));
   const where=x.scope==='national'?'Every state':x.scope==='statewide'?'Statewide':'Serves '+x.counties.slice(0,4).join(', ')+(x.counties.length>4?' +'+(x.counties.length-4)+' more':'')+(x.counties.length===1?' County':' counties');
   li.append(el('span',' · '+where,'small'));
@@ -84,7 +85,7 @@
   box.append(el('p','START HERE','route-badge'),el('h4','Contact these in '+st+' now'));
   const status=el('p','Looking up '+st+' programs…','small route-local-note');box.append(status);
   const fallback=()=>{status.textContent='The program list could not load here. ';const a=el('a','Open the '+st+' directory');a.href=helpURL(r.state,r.issue);status.append(a);};
-  loadPrograms().then(recs=>{if(!box.isConnected)return;status.remove();
+  loadPrograms(r.state).then(recs=>{if(!box.isConnected)return;status.remove();
    const cats=ISSUE_CATS[r.issue]||[],counties=[...new Set(recs.filter(x=>cats.includes(x.category)&&x.state===r.state&&x.scope==='counties').flatMap(x=>x.counties))].sort();
    paintHelp(box,recs,r,'');
    if(counties.length){const lab=el('label','Show programs in a county that has local listings');const sel=el('select');sel.append(el('option','All counties'));sel.firstChild.value='';for(const c of counties){const o=el('option',c);o.value=c;sel.append(o);}lab.append(document.createTextNode(' '),sel);lab.className='route-local-county';box.querySelector('.route-local-note').after(lab);sel.addEventListener('change',()=>paintHelp(box,recs,r,sel.value));}

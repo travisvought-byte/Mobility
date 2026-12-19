@@ -10,12 +10,12 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - name: Check built pages match their data
+        # The whole build (December 19, 2026): every page, the text-only and translated pages, the per-state data
+        # files and the app feed must be what the data and scripts make, with nothing built left out of the commit.
         run: |
-          python3 scripts/build_mobility_routes.py
-          python3 scripts/build_disability_advocacy.py
-          (cd scripts && python3 build_local_pages.py && python3 build_world_pages.py)
-          python3 scripts/finalize_pages.py
-          git diff --exit-code -- '*.html' sitemap.xml robots.txt ads.txt
+          npm run build
+          git diff --exit-code
+          test -z "$(git status --porcelain --untracked-files=all)" || { git status --porcelain --untracked-files=all; exit 1; }
       - name: Check public mobility data and staged law research
         run: |
           python3 tests/mobility_routes.py

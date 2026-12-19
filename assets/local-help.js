@@ -14,6 +14,21 @@ const ICONS=new Set(GD.icons||[]),SVGNS='http://www.w3.org/2000/svg';
 function needIcon(k){const s=document.createElementNS(SVGNS,'svg');s.setAttribute('class','nic');s.setAttribute('viewBox','0 0 24 24');s.setAttribute('width','24');s.setAttribute('height','24');
  s.setAttribute('aria-hidden','true');s.setAttribute('focusable','false');const u=document.createElementNS(SVGNS,'use');u.setAttribute('href','assets/icons.svg#'+k);s.append(u);return s;}
 let main=[],vso=[],cats={},auds={},mainOk=false;
+// National records load first (data/local/US.json); each state's programs and county veterans offices load only when
+// that state is chosen (data/local/<code>.json), so a phone downloads one state, not the whole country.
+const got={},getting={},failed={};
+function loadState(st){
+  if(!st||got[st])return Promise.resolve();
+  if(!getting[st])getting[st]=fetch('data/local/'+st+'.json').then(r=>{if(!r.ok)throw 0;return r.json();}).then(d=>{
+    if(got[st])return;main=main.concat(d.records||[]);vso=vso.concat(d.vso||[]);got[st]=true;delete failed[st];
+  }).catch(()=>{failed[st]=true;}).then(()=>{delete getting[st];});
+  return getting[st];
+}
+// Choose a state, show what is already here, then fill in its programs once they arrive (if it is still the one chosen)
+function chooseState(st,county){
+  $('f-state').value=st;fillCounties(st,county||'');render();
+  if(st&&!got[st])loadState(st).then(()=>{if($('f-state').value!==st)return;fillCounties(st,$('f-county').value||county||pendingCounty||'');render();});
+}
 const q=new URLSearchParams(location.search);
 function sel(){return {state:$('f-state').value,county:$('f-county').value,category:$('f-cat').value,audience:$('f-aud').value,q:low($('f-q').value).trim()};}
 function all(){return main.concat(vso);}
@@ -104,7 +119,7 @@ function toResults(){const h=$('results-h');if(!h)return;h.setAttribute('tabinde
 // The map (assets/help-map.js, with Leaflet) follows the filters, and choosing on it sets them.
 // Without it (no JavaScript map support, or the file did not load) the section stays hidden and the menus do the same job.
 function pickCounty(state,c){const box=$('f-county');if(![...box.options].some(o=>o.value===c))fillCounties(state,c);box.value=(low(box.value)===low(c))?'':c;render();}
-function pickState(code){$('f-state').value=code;fillCounties(code,'');render();}
+function pickState(code){chooseState(code,'');}
 function paintMap(m,s){
   // The map is a way to pick a place, not a ranking: no county or state is shaded or labeled by how many programs
   // list it (owner direction, November 23, 2026).
@@ -115,7 +130,7 @@ function paintMap(m,s){
     $('map-summary').textContent='Help that serves all of '+name+' is listed below. Tap a county on the map, or choose it in the list beside the map, to add the local help there.';}
   const ok=window.MTMap.help({state:s.state,county:s.county,geo:m,names:STATES,
     onState:pickState,onCounty:c=>pickCounty(s.state,c),
-    onLocate:(st,county,geo)=>{if(geo&&Array.isArray(geo.counties))mapCache[st]=geo;$('f-state').value=st;fillCounties(st,county);render();}});
+    onLocate:(st,county,geo)=>{if(geo&&Array.isArray(geo.counties))mapCache[st]=geo;chooseState(st,county);}});
   if(!ok)sec.hidden=true;
 }
 let pendingCounty=q.get('county')||'';
@@ -132,6 +147,9 @@ function drawMap(s){
 }
 function render(){
   const s=sel(),out=$('results');out.textContent='';
+  if(mainOk&&s.state&&!got[s.state]){const name=STATES[s.state]||s.state;
+    $('status').textContent=failed[s.state]&&!getting[s.state]?'The programs for '+name+' could not load. Please reload, or browse the plain list of every state.':'Loading the programs for '+name+'…';
+    $('jump').hidden=true;$('needs').textContent='';drawMap(s);updateLinks(s);return;}
   const found=all().filter(r=>matches(r,s)),also=all().filter(r=>general(r,s));
   const name=STATES[s.state]||s.state,terr=TERRITORIES.has(s.state);
   const jump=[];
@@ -157,9 +175,12 @@ function render(){
   if(s.state&&!terr&&!s.county&&!s.category&&(!s.audience||s.audience==='veterans')&&vso.some(r=>r.state===s.state))msg+=' Choose a county to also see its veterans service office.';
   if(!mainOk)msg='The directory could not load. Please reload, or browse the plain list of every state.';
   $('status').textContent=msg;
+  updateLinks(s);
+}
+function updateLinks(s){
   const u=new URLSearchParams();if(s.state)u.set('state',s.state);if(s.county)u.set('county',s.county);if(s.category)u.set('category',s.category);if(s.audience)u.set('audience',s.audience);if($('f-q').value.trim())u.set('q',$('f-q').value.trim());
   const qs=u.toString();history.replaceState(null,'',qs?'?'+qs:location.pathname);
-  const st=s.state&&!terr?s.state:'';
+  const st=s.state&&!TERRITORIES.has(s.state)?s.state:'';
   const hl=$('handout-link');if(hl)hl.href='handout.html'+(s.state?'?state='+encodeURIComponent(s.state):'');
   $('guide-link').href='https://guide.vethomeguard.org/'+(st?'?state='+encodeURIComponent(st):'');
 }
@@ -175,7 +196,7 @@ function init(){
   render();
 }
 function wire(){
-  $('f-state').addEventListener('change',()=>{pendingCounty='';fillCounties($('f-state').value,'');render();});
+  $('f-state').addEventListener('change',()=>{pendingCounty='';chooseState($('f-state').value,'');});
   for(const id of ['f-county','f-cat','f-aud'])$(id).addEventListener('change',render);
   $('f-q').addEventListener('input',render);
   $('f-print').addEventListener('click',()=>window.print());
@@ -185,7 +206,7 @@ function wire(){
   $('f-clear').addEventListener('click',()=>{$('f-county').value='';$('f-cat').value='';$('f-aud').value='';$('f-q').value='';render();});
 }
 wire();
-fetch('data/local-programs.json').then(r=>{if(!r.ok)throw 0;return r.json();}).then(d=>{main=d.records;cats=d.categories;auds=d.audiences||{};mainOk=true;init();
-  return fetch('data/county-veterans-offices.json').then(r=>r.ok?r.json():null).catch(()=>null).then(v=>{if(v){vso=v.records;const keep=$('f-county').value;fillCounties($('f-state').value,keep||q.get('county')||'');render();}});
+fetch('data/local/US.json').then(r=>{if(!r.ok)throw 0;return r.json();}).then(d=>{main=d.records;cats=d.categories;auds=d.audiences||{};mainOk=true;
+  const want=(q.get('state')||'').toUpperCase();return loadState(Object.hasOwn(STATES,want)?want:'').then(init);
 }).catch(()=>{init();});
 }());

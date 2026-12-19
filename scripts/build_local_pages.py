@@ -53,7 +53,25 @@ def ramps():
 <section><p>Also on this site: <a href="home-modifications.html">Help paying for home modifications</a> (VA, USDA, Medicaid, aging agencies and taxes) · <a href="free-medical-equipment.html">Free and low-cost wheelchairs and equipment</a> (borrow, reuse or get help paying) · <a href="accessible-vehicles.html">Help paying for an accessible vehicle</a> (vans, hand controls and lifts)</p></section>
 <section class="panel rtr"><h2>Right to repair. Right to modify.</h2><p>Home and equipment changes should not wait on one vendor. <a href="mobility-independence.html#right-to-repair">See where right to repair and right to modify stand</a>.</p></section><section><p>Need a ramp or repair and cannot get coverage? <a href="disability-advocacy.html">Ask lawmakers for change</a> or <a href="mobility-rights.html">find your next step by state and problem</a>.</p></section></main>{FOOT}</body></html>
 '''
-def outputs(): return {'local-help.html':local_help(),'ramps-home-access.html':ramps()}
+# Per-state data for the browser (December 19, 2026): the finder, the printed help list and the next-step finder load
+# data/local/US.json (national records, categories and who-it-is-for groups) and then only the chosen state's file
+# (its programs and its county veterans offices), instead of the whole country (about 8 MB, 1.1 MB compressed).
+# data/local-programs.json and data/county-veterans-offices.json stay the canonical files; these are cut from them.
+# Fields no page script reads (where a record came from, its source list) are left out of the split files.
+DROP={'origin','sources'}
+def split_files():
+    main=json.loads((ROOT/'data/local-programs.json').read_text());vso=json.loads((ROOT/'data/county-veterans-offices.json').read_text())
+    slim=lambda r:{k:v for k,v in r.items() if k not in DROP}
+    J=lambda o:json.dumps(o,ensure_ascii=False,separators=(',',':'))+'\n'
+    out={'data/local/US.json':J({'schema_version':1,'categories':main['categories'],'audiences':main.get('audiences',{}),'records':[slim(r) for r in main['records'] if r['state']=='US']})}
+    for c in sorted({**STATES,**TERRITORIES}):
+        out[f'data/local/{c}.json']=J({'schema_version':1,'state':c,'records':[slim(r) for r in main['records'] if r['state']==c],'vso':[slim(r) for r in vso['records'] if r['state']==c]})
+    left={r['state'] for r in main['records']+vso['records']}-set(STATES)-set(TERRITORIES)-{'US'}
+    if left: raise SystemExit('records for places with no split file: '+', '.join(sorted(left)))
+    return out
+def outputs(): return {'local-help.html':local_help(),'ramps-home-access.html':ramps(),**split_files()}
 if __name__=='__main__':
+    (ROOT/'data/local').mkdir(exist_ok=True)
+    for f in (ROOT/'data/local').glob('*.json'):f.unlink()
     for p,t in outputs().items():(ROOT/p).write_text(t)
-    print('Built local help directory and ramps guide.')
+    print('Built local help directory, ramps guide and the per-state data files.')
