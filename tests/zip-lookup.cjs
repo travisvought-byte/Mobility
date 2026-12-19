@@ -54,5 +54,16 @@ function serve(w){w.fetch=async u=>{const f=String(u).replace(/^.*?(data\/)/,'$1
   const a=d.querySelector('#needgrid a[href^="local-help.html?category=equipment"]');assert(/state=OH/.test(a.href)&&/county=Morrow/.test(a.href),a.href);
   assert(/43334 is in Morrow County, Ohio/.test(d.getElementById('need-zip-status').textContent));
   const s=d.getElementById('need-state');s.value='TX';s.dispatchEvent(new w.Event('change'));assert(!/county=/.test(a.getAttribute('href')),'a new state drops the county');}
+ // home page: the ZIP search at the top looks the ZIP up on the page; a bad entry gets a plain message
+ {const html=fs.readFileSync('index.html','utf8');
+  const dom=new JSDOM(html,{url:'https://example.org/',runScripts:'outside-only'}),w=dom.window,d=w.document;serve(w);
+  w.eval(zipjs);w.eval(fs.readFileSync('assets/home.js','utf8'));
+  const f=d.querySelector('header form.herozip');assert(f,'ZIP search in the header');assert.equal(f.getAttribute('action'),'local-help.html');
+  assert.equal(d.querySelector('label[for="hero-zip"]').textContent,'Find help near me');assert.equal(d.getElementById('hero-zip').getAttribute('autocomplete'),'postal-code');
+  assert(f.compareDocumentPosition(d.querySelector('header nav.iam'))&4,'the search comes before the I am here as list');
+  d.getElementById('hero-zip').value='12';f.dispatchEvent(new w.Event('submit',{cancelable:true}));await tick();
+  assert(/five numbers/.test(d.getElementById('hero-zip-status').textContent));
+  d.getElementById('hero-zip').value='00000';f.dispatchEvent(new w.Event('submit',{cancelable:true}));await tick(60);
+  assert(/could not find ZIP code 00000/.test(d.getElementById('hero-zip-status').textContent));}
  console.log('PASS ZIP lookup: '+n+' ZIP codes to state and county from the Census table, local help box, ?zip= links and the home page box');
 })().catch(e=>{console.error(e);process.exit(1)});
