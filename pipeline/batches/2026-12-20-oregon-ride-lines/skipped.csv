@@ -1,0 +1,13 @@
+place,what,why
+AZ,AHCCCS member ride line,azahcccs.gov NEMT page is for providers and prints no member ride number; Modivcare's Arizona page lists plan lines but no state page names them
+CA,Medi-Cal ride line,not re-read this batch (plan members call their plan)
+FL,Florida Medicaid ride lines,the AHCA page gives no numbers; Modivcare's Florida page lists plan lines but no state page names them
+KS,KanCare plan ride lines,Modivcare's Kansas page gives only facility and TTY lines; state contact sheet outdated (previous batch)
+NE,Heritage Health ride lines,the DHHS Heritage Health contacts page lists plans with no phone numbers or ride lines
+NH,NH Medicaid ride line,the DHHS home page (stored copy) has no NEMT link; earlier PDF returned an error
+NM,Turquoise Care ride lines,no state page read; Modivcare's New Mexico page lists plan lines but no state page names them
+ND,North Dakota Medicaid ride line,HHS Medicaid and FAQ pages read to the end show no NEMT information
+PA,MATP county contact list (matp.pa.gov/CountyContact.aspx),robots.txt unreachable again; Modivcare lists a "Pennsylvania Medical Assistance" line without counties so it was not used
+SD,South Dakota Medicaid ride line,not re-read this batch (provider lists only last batch)
+VT,Vermont Medicaid ride line,the DVHA home page (stored copy) has no NEMT link
+GA,Verida booking numbers,still shown only as a picture on the state page; the reader returns no text from the image

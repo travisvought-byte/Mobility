@@ -351,6 +351,34 @@
    "url": "https://www.asmsa.gov/programsandservices/omr",
    "page_date": "see the page",
    "checked": "2026-12-13"
+  },
+  "wv": {
+   "title": "Transportation and NEMT information for members; Modivcare West Virginia member page",
+   "publisher": "West Virginia Bureau for Medical Services; Modivcare",
+   "url": "https://bms.wv.gov/members/transportation",
+   "page_date": "no date shown; state page read from a copy retrieved December 17, 2026; Modivcare page read December 20, 2026",
+   "checked": "2026-12-17"
+  },
+  "id": {
+   "title": "About Medicaid for adults: non-emergency medical transportation",
+   "publisher": "Idaho Department of Health and Welfare",
+   "url": "https://healthandwelfare.idaho.gov/services-programs/medicaid-health/about-medicaid-adults",
+   "page_date": "no date shown",
+   "checked": "2026-12-20"
+  },
+  "hi": {
+   "title": "Non-Emergency Medical Transportation (NEMT)",
+   "publisher": "Hawaii Med-QUEST Division",
+   "url": "https://medquest.hawaii.gov/en/members-applicants/quest-integration-coverage/nemt",
+   "page_date": "no date shown",
+   "checked": "2026-12-20"
+  },
+  "or": {
+   "title": "Non-Emergent Medical Transportation (NEMT) and Transportation Brokerage Map",
+   "publisher": "Oregon Health Authority",
+   "url": "https://www.oregon.gov/oha/HSD/OHP/Pages/NEMT.aspx",
+   "page_date": "no date shown; brokerage map effective July 1, 2023 (read from a copy retrieved December 2, 2026)",
+   "checked": "2026-12-20"
   }
  },
  "sections": [
@@ -1767,6 +1795,271 @@
        "as-record"
       ],
       "record": "as-nemt-off-island-medicaid-referral"
+     },
+     {
+      "code": "WV",
+      "how": "Modivcare, the state’s statewide broker, manages and schedules all non-ambulance Medicaid rides for Medicaid and CHIP members going to covered services.",
+      "lines": [
+       {
+        "label": "Modivcare, West Virginia Medicaid (book a ride)",
+        "phone": "1-844-549-8353"
+       },
+       {
+        "label": "Modivcare Ride Assist (late rides, return rides, cancel or change)",
+        "phone": "1-844-549-8354"
+       }
+      ],
+      "src": [
+       "wv"
+      ],
+      "ahead": "at least five business days before (Monday to Friday, 7 a.m. to 6 p.m.)",
+      "ready": "your name, address, phone and Medicaid ID, the pickup address, your provider’s name, phone and address, the appointment date and time, and any special needs",
+      "record": "wv-nemt-medicaid-rides"
+     },
+     {
+      "code": "ID",
+      "how": "Medical Transportation Management (MTM) arranges Medicaid rides for members with no other way to get to care. MTM picks the least expensive option and the closest Medicaid provider, and can pay mileage if you drive.",
+      "lines": [
+       {
+        "label": "MTM, Idaho Medicaid rides (24 hours a day, 7 days a week)",
+        "phone": "877-503-1261"
+       },
+       {
+        "label": "Idaho Medicaid transportation team (questions and feedback)",
+        "phone": "800-296-0509"
+       }
+      ],
+      "src": [
+       "id"
+      ],
+      "ahead": "at least two business days before",
+      "record": "id-nemt-medicaid-rides"
+     },
+     {
+      "code": "HI",
+      "how": "Your QUEST Integration health plan arranges rides to covered, medically necessary appointments when you have no other transportation; your doctor or health coordinator confirms the need. Plans also arrange inter-island and out-of-state travel.",
+      "lines": [
+       {
+        "label": "AlohaCare",
+        "phone": "1-877-973-0712"
+       },
+       {
+        "label": "HMSA",
+        "phone": "1-800-440-0640"
+       },
+       {
+        "label": "Kaiser Permanente",
+        "phone": "1-855-735-1226"
+       },
+       {
+        "label": "ʻOhana Health Plan",
+        "phone": "1-888-846-4262"
+       },
+       {
+        "label": "UnitedHealthcare Community Plan",
+        "phone": "1-888-777-3844"
+       },
+       {
+        "label": "Dental rides (Community Case Management Corp), toll-free",
+        "phone": "1-888-792-1070"
+       }
+      ],
+      "src": [
+       "hi"
+      ],
+      "ahead": "at least 48 hours before, unless the visit is urgent",
+      "record": "hi-nemt-medicaid-rides"
+     },
+     {
+      "code": "OR",
+      "how": "OHP Plus members call the local ride service for their county and coordinated care organization (CCO). Call before the day of your appointment; travel costs must be approved before you go. The lines below are from the state’s brokerage map (effective July 1, 2023).",
+      "lines": [
+       {
+        "label": "NW Rides (Columbia Pacific CCO members)",
+        "phone": "888-793-0439",
+        "counties": [
+         "Clatsop",
+         "Columbia",
+         "Tillamook"
+        ]
+       },
+       {
+        "label": "NW MedLink (all other members)",
+        "phone": "833-585-4221",
+        "counties": [
+         "Clatsop",
+         "Columbia",
+         "Tillamook"
+        ]
+       },
+       {
+        "label": "Ride to Care (Health Share of Oregon members)",
+        "phone": "855-321-4899",
+        "counties": [
+         "Clackamas",
+         "Multnomah",
+         "Washington"
+        ]
+       },
+       {
+        "label": "MTM (Trillium members)",
+        "phone": "877-583-1552",
+        "counties": [
+         "Clackamas",
+         "Multnomah",
+         "Washington"
+        ]
+       },
+       {
+        "label": "Tri-County MedLink (all other members)",
+        "phone": "866-336-2906",
+        "counties": [
+         "Clackamas",
+         "Multnomah",
+         "Washington"
+        ]
+       },
+       {
+        "label": "WellRide (Yamhill Community Care members)",
+        "phone": "844-256-5720",
+        "counties": [
+         "Clackamas",
+         "Multnomah",
+         "Washington",
+         "Marion",
+         "Polk",
+         "Yamhill"
+        ]
+       },
+       {
+        "label": "Marion-Polk MedLink (all other members)",
+        "phone": "877-236-4026",
+        "counties": [
+         "Marion",
+         "Polk",
+         "Yamhill"
+        ]
+       },
+       {
+        "label": "LogistiCare (PacificSource members), Marion, Polk and Yamhill",
+        "phone": "844-544-1397",
+        "counties": [
+         "Marion",
+         "Polk",
+         "Yamhill"
+        ]
+       },
+       {
+        "label": "LogistiCare (PacificSource members), Hood River and Wasco",
+        "phone": "855-397-3617",
+        "counties": [
+         "Hood River",
+         "Wasco"
+        ]
+       },
+       {
+        "label": "LogistiCare (PacificSource members), Central Oregon",
+        "phone": "855-397-3619",
+        "counties": [
+         "Crook",
+         "Deschutes",
+         "Jefferson"
+        ]
+       },
+       {
+        "label": "Central Oregon Intergovernmental Council (all other members)",
+        "phone": "866-385-8680",
+        "counties": [
+         "Crook",
+         "Deschutes",
+         "Jefferson"
+        ]
+       },
+       {
+        "label": "GOBHI Transportation Services",
+        "phone": "877-875-4657",
+        "counties": [
+         "Hood River",
+         "Wasco",
+         "Lake",
+         "Baker",
+         "Gilliam",
+         "Grant",
+         "Harney",
+         "Malheur",
+         "Morrow",
+         "Sherman",
+         "Umatilla",
+         "Union",
+         "Wallowa",
+         "Wheeler"
+        ]
+       },
+       {
+        "label": "RideSource (all OHP members in Lane; Trillium members in Western Linn and Western Douglas)",
+        "phone": "877-800-9899",
+        "counties": [
+         "Lane",
+         "Benton",
+         "Lincoln",
+         "Linn",
+         "Coos",
+         "Curry",
+         "Douglas"
+        ]
+       },
+       {
+        "label": "Cascades West Ride Line (all other members)",
+        "phone": "866-724-2975",
+        "counties": [
+         "Benton",
+         "Lincoln",
+         "Linn"
+        ]
+       },
+       {
+        "label": "Bay Cities Brokerage (Advanced Health and Umpqua Health Alliance members)",
+        "phone": "877-324-8109",
+        "counties": [
+         "Coos",
+         "Curry",
+         "Douglas"
+        ]
+       },
+       {
+        "label": "Ready Ride (AllCare CCO members)",
+        "phone": "800-479-7920",
+        "counties": [
+         "Coos",
+         "Curry",
+         "Douglas",
+         "Jackson",
+         "Josephine"
+        ]
+       },
+       {
+        "label": "TransLink (all other members; all OHP members in Klamath)",
+        "phone": "888-518-8160",
+        "counties": [
+         "Coos",
+         "Curry",
+         "Douglas",
+         "Jackson",
+         "Josephine",
+         "Lake",
+         "Klamath"
+        ]
+       },
+       {
+        "label": "OHP Client Services, if you still need help after calling your ride service",
+        "phone": "1-800-273-0557"
+       }
+      ],
+      "src": [
+       "or"
+      ],
+      "ahead": "before the day of your appointment",
+      "record": "or-nemt-medicaid-rides"
      }
     ],
     "fallback": "This state’s own Medicaid page did not give us a ride line we could confirm yet. Call the member services number on your Medicaid card or health plan card and ask how to book a ride. The directory below lists local ride programs and transit agencies."

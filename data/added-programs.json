@@ -39381,48 +39381,57 @@
   {
    "id": "hi-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (HI)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "Hawaii Department of Human Services, Med-QUEST Division",
    "state": "HI",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says Hawaii runs rides directly and through regional brokers that work with managed care plans (information collected Sep 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
+   "description": "Your QUEST Integration health plan arranges rides to covered, medically necessary appointments when you have no other transportation; your doctor or health coordinator confirms the need. Request a ride at least 48 hours before (sooner for a serious problem that needs care within 24 hours). Rides for ongoing care such as dialysis can be set up for the whole quarter, and the plan arranges inter-island and out-of-state travel.",
+   "next_step": "Call your health plan’s line below. For a denied request or a problem with a ride, call the member line on the back of your ID card.",
    "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
+    "HMSA: 1-800-440-0640",
+    "Kaiser Permanente: 1-855-735-1226",
+    "ʻOhana Health Plan: 1-888-846-4262",
+    "UnitedHealthcare Community Plan: 1-888-777-3844",
+    "Dental rides (Community Case Management Corp): Oahu 808-792-1070, toll-free 1-888-792-1070"
    ],
-   "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "phone": "1-877-973-0712",
+   "phone_note": "AlohaCare; members of other plans call their plan’s line (see Good to know).",
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://medquest.hawaii.gov/en/members-applicants/quest-integration-coverage/nemt",
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "sources": [
+    "https://medquest.hawaii.gov/en/members-applicants/quest-integration-coverage/nemt"
+   ]
   },
   {
    "id": "id-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (ID)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "Idaho Department of Health and Welfare",
    "state": "ID",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says Idaho uses a statewide broker, MTM (information collected Sep 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
+   "description": "Medical Transportation Management (MTM) arranges Medicaid rides for members with no other way to get to care, choosing the least expensive option and the closest Medicaid provider; care outside your community may need a doctor’s referral, and MTM can pay mileage if you drive. Book at least two business days before; MTM schedules 24 hours a day, 7 days a week.",
+   "next_step": "Call MTM or book on MTM’s Idaho member website. For questions about the program, call the state Medicaid transportation team.",
    "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
+    "MTM appeals and grievances: 866-436-0457",
+    "Idaho Medicaid transportation team (questions and feedback): 800-296-0509, MedicaidTransport@dhw.idaho.gov"
    ],
-   "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "phone": "877-503-1261",
+   "phone_note": "MTM, Idaho Medicaid ride line, 24 hours a day.",
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://healthandwelfare.idaho.gov/services-programs/medicaid-health/about-medicaid-adults",
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "sources": [
+    "https://healthandwelfare.idaho.gov/services-programs/medicaid-health/about-medicaid-adults"
+   ]
   },
   {
    "id": "il-nemt-medicaid-rides",
@@ -40023,25 +40032,44 @@
   {
    "id": "or-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (OR)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "Oregon Health Authority",
    "state": "OR",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says Oregon uses regional brokers hired by the State and by managed care organizations (information collected Dec 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
+   "description": "OHP Plus members call their local ride service (brokerage), which depends on your county and your coordinated care organization (CCO). Call before the day of your appointment or pharmacy visit; travel costs must be approved before you go. The state’s brokerage map lists each county’s ride services (map effective July 1, 2023).",
+   "next_step": "Call the ride service for your county and plan. If you still need help after calling it, call OHP at 1-800-273-0557.",
    "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
+    "NW Rides (Columbia Pacific CCO members): 888-793-0439",
+    "NW MedLink (all other members): 833-585-4221",
+    "Ride to Care (Health Share of Oregon members): 855-321-4899",
+    "MTM (Trillium members): 877-583-1552",
+    "Tri-County MedLink (all other members): 866-336-2906",
+    "WellRide (Yamhill Community Care members): 844-256-5720",
+    "Marion-Polk MedLink (all other members): 877-236-4026",
+    "LogistiCare (PacificSource members), Marion, Polk and Yamhill: 844-544-1397",
+    "LogistiCare (PacificSource members), Hood River and Wasco: 855-397-3617",
+    "LogistiCare (PacificSource members), Central Oregon: 855-397-3619",
+    "Central Oregon Intergovernmental Council (all other members): 866-385-8680",
+    "GOBHI Transportation Services: 877-875-4657",
+    "RideSource (all OHP members in Lane; Trillium members in Western Linn and Western Douglas): 877-800-9899",
+    "Cascades West Ride Line (all other members): 866-724-2975",
+    "Bay Cities Brokerage (Advanced Health and Umpqua Health Alliance members): 877-324-8109",
+    "Ready Ride (AllCare CCO members): 800-479-7920",
+    "TransLink (all other members; all OHP members in Klamath): 888-518-8160"
    ],
-   "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "phone": "1-800-273-0557",
+   "phone_note": "OHP help line, for members who still need help after calling their local ride service.",
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://www.oregon.gov/oha/HSD/OHP/Pages/NEMT.aspx",
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "sources": [
+    "https://www.oregon.gov/oha/HSD/OHP/Pages/NEMT.aspx",
+    "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf"
+   ]
   },
   {
    "id": "pa-nemt-medicaid-rides",
@@ -40314,25 +40342,29 @@
   {
    "id": "wv-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (WV)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "West Virginia Bureau for Medical Services",
    "state": "WV",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says West Virginia uses a statewide broker, Modivcare, in a fee-for-service system (information collected Sep 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
+   "description": "Modivcare is the statewide broker that manages and schedules all non-ambulance Medicaid rides for Medicaid and CHIP members going to covered services. Mileage is paid only to the nearest qualified provider, up to 125 miles from home in West Virginia or 30 miles past the border. Book at least five business days before (Monday to Friday, 7 a.m. to 6 p.m.).",
+   "next_step": "Call Modivcare and have ready your name, address, phone and Medicaid ID, the pickup address, your provider’s name, phone and address, the appointment date and time, and any special needs.",
    "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
+    "Modivcare Ride Assist (late rides, return rides, cancel or change): 1-844-549-8354"
    ],
-   "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "phone": "1-844-549-8353",
+   "phone_note": "Modivcare, West Virginia Medicaid ride line.",
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://bms.wv.gov/members/transportation",
+   "reviewed_on": "2026-12-17",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "sources": [
+    "https://bms.wv.gov/members/transportation",
+    "https://bms.wv.gov/non-emergency-medical-transportation-nemt-information-members",
+    "https://www.mymodivcare.com/members/west-virginia/"
+   ]
   },
   {
    "id": "wi-nemt-medicaid-rides",
@@ -115896,6 +115928,1733 @@
    "reviewed_on": "2026-12-20",
    "record_status": "official_source_reviewed",
    "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-morrow-county-area-transit",
+   "family": "local-transit",
+   "name": "Morrow County Area Transit",
+   "org": "Morrow County Job and Family Services",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Morrow"
+   ],
+   "category": "transportation",
+   "description": "Countywide demand-response, curb-to-curb public transportation in Morrow County, with out-of-county trips on request. One-way fares are $2, $3 or $4 by zone; riders 60 and older and riders with disabilities pay half. Weekdays 6 a.m. to 6 p.m., Saturdays 6 a.m. to noon. Wheelchair-lift vehicles. Children 11 and under ride with a parent or guardian.",
+   "next_step": "Call (419) 864-3500, 8 a.m. to 4 p.m. weekdays, by noon the business day before your trip. Say if you use a wheelchair; drivers cannot take bookings.",
+   "constraints": [],
+   "phone": "(419) 864-3500",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.morrowcountyareatransit.com/rider_guide/index.php",
+   "sources": [
+    "https://www.morrowcountyareatransit.com/rider_guide/index.php",
+    "https://www.morrowcountyareatransit.com/hours/index.php",
+    "https://www.morrowcountyareatransit.com/"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-henry-county-transportation-ne",
+   "family": "local-transit",
+   "name": "Henry County Transportation Network (HCTN)",
+   "org": "Henry County, Ohio",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Henry"
+   ],
+   "category": "transportation",
+   "description": "County transportation for all Henry County residents to medical and personal appointments and activities, including out-of-county trips. Riders must be ambulatory; wheelchairs and walkers are accepted. The fare is given when you book; an elderly and disabled fare application is available. Rides run Monday to Saturday 4 a.m. to midnight, and Sundays and holidays 6 a.m. to 4 p.m. Office: 1805 Oakwood Avenue, Napoleon.",
+   "next_step": "Call (419) 592-8726, Monday to Friday 8 a.m. to 4 p.m., at least 24 hours ahead for local trips and as early as possible for out-of-county trips. Do not leave ride requests on voicemail.",
+   "constraints": [],
+   "phone": "(419) 592-8726",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.henrycountyohio.gov/185/Transportation-Network",
+   "sources": [
+    "https://www.henrycountyohio.gov/185/Transportation-Network"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-carroll-county-transit",
+   "family": "local-transit",
+   "name": "Carroll County Transit",
+   "org": "Carroll County, Ohio",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Carroll"
+   ],
+   "category": "transportation",
+   "description": "Public, senior, ADA and medical transportation for Carroll County residents, within Carroll County and to surrounding counties; every ride must begin or end in Carroll County. All vehicles are wheelchair accessible. Have exact fare ready if paying cash. Office: 2205 Commerce Drive NW, Carrollton.",
+   "next_step": "Call (330) 627-1900 at least 24 hours before your trip.",
+   "constraints": [],
+   "phone": "(330) 627-1900",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://carrollcountyohio.us/Transit",
+   "sources": [
+    "https://carrollcountyohio.us/Transit"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-city-of-chillicothe-transit-de",
+   "family": "local-transit",
+   "name": "Chillicothe Transit System (CTS), including ADA paratransit and RossGo",
+   "org": "City of Chillicothe Transit Department",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Ross"
+   ],
+   "category": "transportation",
+   "description": "Fixed routes and on-demand rides in Chillicothe, complementary ADA paratransit, and RossGo, which takes Medicaid-eligible Ross County residents to medical care in 16 counties. All CTS services are currently fare-free. Service runs Monday to Friday 6 a.m. to 9 p.m. and Saturday 10 a.m. to 6 p.m. Office: 575 E. 7th St., Chillicothe.",
+   "next_step": "Call 740-773-1569 (Ohio Relay 1-800-750-0750) or email Transit@ChillicotheOH.gov to ask about paratransit or RossGo rides.",
+   "constraints": [],
+   "phone": "740-773-1569",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.chillicotheoh.gov/departments/transit_department/index.php",
+   "sources": [
+    "https://www.chillicotheoh.gov/departments/transit_department/index.php"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-coshocton-public-transit",
+   "family": "local-transit",
+   "name": "Coshocton Public Transit",
+   "org": "Coshocton County, Ohio",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Coshocton"
+   ],
+   "category": "transportation",
+   "description": "Shared rides open to the general public, including people with disabilities, free within Coshocton County. Out-of-county one-way fares run $8 (up to 25 miles) to $30 (101 to 130 miles); riders 60 and older or with a disability can apply for half-price fares. Vehicles are wheelchair accessible. Rides and scheduling Monday to Friday 6 a.m. to 6 p.m. Office: 401 Main Street, Coshocton.",
+   "next_step": "Call 740.622.7139 (after hours press 0 and leave a message) or email transportation@coshoctoncounty.net at least 48 business hours before your trip.",
+   "constraints": [],
+   "phone": "740.622.7139",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.coshoctoncounty.net/transportation/",
+   "sources": [
+    "https://www.coshoctoncounty.net/transportation/",
+    "https://www.coshoctoncounty.net/transportation/public-fares/",
+    "https://www.coshoctoncounty.net/transportation/contact-us/"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-hocking-athens-perry-community",
+   "family": "local-transit",
+   "name": "Athens Public Transit (APT) and Athens On Demand, with ADA paratransit",
+   "org": "Hocking Athens Perry Community Action (HAPCAP)",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Athens"
+   ],
+   "category": "transportation",
+   "description": "Bus routes in the City of Athens, Albany, Nelsonville, Chauncey and The Plains, county-wide Athens On Demand rides, and ADA paratransit for riders approved after a functional assessment (a health care professional signs the ADA application). APT fares are free through April 2027; standard fares are $1 on APT ($0.50 reduced) and $2 on Athens On Demand ($1 reduced). Paratransit trips must start and end within 3/4 mile of a route.",
+   "next_step": "Call APT at (740) 592-2727 or Athens On Demand at (740) 597-2404 at least 24 hours ahead (scheduling Monday to Friday 8 a.m. to 4 p.m.), and book your return trip too. Ohio Relay TTY: 1-800-750-0750.",
+   "constraints": [],
+   "phone": "(740) 592-2727",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://hapcap.org/transportation/athens-public-transit/paratransit-service/",
+   "sources": [
+    "https://hapcap.org/transportation/athens-public-transit/paratransit-service/",
+    "https://hapcap.org/transportation/athens-public-transit/"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-logan-public-transit-lpt",
+   "family": "local-transit",
+   "name": "Logan Public Transit (LPT)",
+   "org": "Hocking Athens Perry Community Action (HAPCAP)",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Hocking"
+   ],
+   "category": "transportation",
+   "description": "Curb-to-curb rides anywhere in Hocking County and the City of Logan for all residents, workers and visitors. Zone fares are $2, $3 or $4 one way; seniors 65 and older, children and people with disabilities pay $1, $2 or $3 with an approved application. Same-day rides, when space allows, cost double.",
+   "next_step": "Call 740-385-6999, Monday to Friday 8 a.m. to 5 p.m., at least 24 hours ahead.",
+   "constraints": [],
+   "phone": "740-385-6999",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://hapcap.org/transportation/logan-public-transit/",
+   "sources": [
+    "https://hapcap.org/transportation/logan-public-transit/"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-perry-county-transit",
+   "family": "local-transit",
+   "name": "Perry County Transit",
+   "org": "Perry County Transit",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Perry"
+   ],
+   "category": "transportation",
+   "description": "Public curb-to-curb, shared-ride demand-response service across Perry County, first come, first served, Monday to Friday 6 a.m. to 6 p.m. In-county one-way fares run $2 (up to 5 miles) to $9 (35 to 40 miles); riders 60 and older, people with disabilities, veterans, active service members and Medicare card holders who live in Perry County can apply for half fare. Out-of-county trips up to 100 miles cost $15 to $80 one way. Same-day trips add $2. Office: 499 North State Street, New Lexington.",
+   "next_step": "Call 740-342-2810 (TTY 800-750-0750) or use the Mobility by Ecolane app, and give your name, pickup, destination, time and phone number. Say if you need a wheelchair or a personal care attendant.",
+   "constraints": [],
+   "phone": "740-342-2810",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.perrycountytransit.com/",
+   "sources": [
+    "https://www.perrycountytransit.com/",
+    "https://www.perrycountytransit.com/transit-hours-fares.html",
+    "https://www.perrycountytransit.com/transit-schedule-your-ride.html"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-hancock-area-transportation-se",
+   "family": "local-transit",
+   "name": "Hancock Area Transportation Services (HATS)",
+   "org": "Hancock Hardin Wyandot Putnam Community Action Commission",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Hancock"
+   ],
+   "category": "transportation",
+   "description": "Public transportation for Hancock County residents, with coordinated out-of-county trips. Fares: $2 in Findlay and $4 to $6 by county zone; riders 65 and older or with a disability pay half with an approved application; children 8 and under ride free with an adult. Pickups Monday to Friday 7:15 a.m. to 9:30 p.m. The whole fleet is wheelchair accessible and door-to-door help is available on request. Office: 440 Scott Ave., Findlay.",
+   "next_step": "Call 419-423-7261, Monday to Friday 8 a.m. to 4:30 p.m., the same day or up to two weeks ahead, or book at requestmyrides.com. Ohio Relay: 1-800-750-0750.",
+   "constraints": [],
+   "phone": "419-423-7261",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.hhwpcac.org/programs/hats/",
+   "sources": [
+    "https://www.hhwpcac.org/programs/hats/"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-wyandot-rides",
+   "family": "local-transit",
+   "name": "Wyandot Rides",
+   "org": "Hancock Hardin Wyandot Putnam Community Action Commission",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Wyandot"
+   ],
+   "category": "transportation",
+   "description": "Public transportation for Wyandot County residents: $2 within Upper Sandusky or Carey and $3 elsewhere in the county; out-of-county trips are limited and priced by trip. Children 8 and under ride free with an adult. Buses run Monday to Friday, first pickup 7:15 a.m., last drop-off 5 p.m. Vehicles are wheelchair accessible and door-to-door help is available on request.",
+   "next_step": "Call 419-731-0019, ext. 21, Monday to Friday 8 a.m. to 4:30 p.m., the same day or up to two weeks ahead, or book at requestmyrides.com.",
+   "constraints": [],
+   "phone": "419-731-0019",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.hhwpcac.org/programs/wyandot-rides/",
+   "sources": [
+    "https://www.hhwpcac.org/programs/wyandot-rides/"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-community-action-rural-transit",
+   "family": "local-transit",
+   "name": "Community Action Rural Transit System (CARTS)",
+   "org": "Community Action Agency of Columbiana County",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Columbiana"
+   ],
+   "category": "transportation",
+   "description": "General public transportation for everyone in Columbiana County, with trips into Mahoning, Portage, Stark, Jefferson, Trumbull and other counties; every trip must start or end in Columbiana County. Monday to Saturday 5 a.m. to 8 p.m. The fleet is 100% wheelchair accessible. CARTS Connex routes run in Salem, Columbiana and East Liverpool.",
+   "next_step": "Call 330-424-4015, Monday to Friday 8 a.m. to 4 p.m., at least 24 hours ahead. You get an automated call the night before with your pickup time.",
+   "constraints": [],
+   "phone": "330-424-4015",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://caaofcc.org/carts/",
+   "sources": [
+    "https://caaofcc.org/carts/"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-picca-transit",
+   "family": "local-transit",
+   "name": "PICCA Transit",
+   "org": "Pickaway County Community Action (PICCA)",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Pickaway"
+   ],
+   "category": "transportation",
+   "description": "Demand-response rides within Pickaway County for everyone regardless of age or income (riders 13 and older may ride alone), plus the free Flex Bus in Circleville and the free Rickenbacker Shuttle. Demand-response fares in Circleville are $1 with 24 hours notice or $3 with one hour; outside the city, $1 or $3 plus $1 a mile. Demand-response buses are wheelchair accessible and run Monday to Friday 7 a.m. to 4 p.m. Paratransit needs an application. Office: 469 E. Ohio St., Circleville.",
+   "next_step": "Call 740-474-8835 (TTY 1-800-750-0750) at least one hour before pickup, up to four weeks ahead.",
+   "constraints": [],
+   "phone": "740-474-8835",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.picca.info/transportation-1",
+   "sources": [
+    "https://www.picca.info/transportation-1"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-city-of-springfield-ohio",
+   "family": "local-transit",
+   "name": "Springfield City Area Transit (SCAT): ADA paratransit and Dial-a-Ride",
+   "org": "City of Springfield, Ohio",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Clark"
+   ],
+   "category": "transportation",
+   "description": "ADA paratransit for riders who cannot use the fixed routes, and Dial-a-Ride by appointment for all citizens within 3/4 mile of the fixed-route service area in Springfield. Service runs Monday to Friday 6:40 a.m. to 6:40 p.m. Office: 100 W. Jefferson St., Springfield.",
+   "next_step": "Call SCAT at 937-328-7228 (937-328-SCAT) to ask about paratransit eligibility and to book Dial-a-Ride.",
+   "constraints": [],
+   "phone": "937-328-7228",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://springfieldohio.gov/springfield-city-area-transit-scat/",
+   "sources": [
+    "https://springfieldohio.gov/springfield-city-area-transit-scat/"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-harrison-county-ohio",
+   "family": "local-transit",
+   "name": "Harrison County Public Transit (Rural Transit)",
+   "org": "Harrison County, Ohio",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Harrison"
+   ],
+   "category": "transportation",
+   "description": "County public transit for Harrison County. Office: 536 North Main Street, Cadiz.",
+   "next_step": "Call 740-942-1369 or toll-free 1-866-576-3391 and ask how to book a ride, the fare and whether a wheelchair-accessible vehicle is available.",
+   "constraints": [],
+   "phone": "740-942-1369",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.harrisoncountyohio.gov/public-transit",
+   "sources": [
+    "https://www.harrisoncountyohio.gov/public-transit"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-access-tusc-transit",
+   "family": "local-transit",
+   "name": "Access Tusc Transit",
+   "org": "Access Tusc",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Tuscarawas"
+   ],
+   "category": "transportation",
+   "description": "Nonprofit transit for Tuscarawas County residents, Monday to Friday 6 a.m. to 6 p.m. One-way fares are $3 within Dover and New Philadelphia, $4 elsewhere in the county, and $35 to $115 for trips outside the county (up to 150 miles). Riders 60 and older, with a permanent or temporary disability, U.S. military veterans and active service members can apply for half fare.",
+   "next_step": "Call 234-801-8007 (TTY 711 or 800-750-0750) to schedule a ride. Have exact fare or a pass; drivers do not make change.",
+   "constraints": [],
+   "phone": "234-801-8007",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.accesstusc.org/access-tusc-transit",
+   "sources": [
+    "https://www.accesstusc.org/access-tusc-transit",
+    "https://www.accesstusc.org/services-1"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-preble-transit",
+   "family": "local-transit",
+   "name": "Preble Transit",
+   "org": "Preble County Council on Aging",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Preble"
+   ],
+   "category": "transportation",
+   "description": "Public transportation for the general public within Preble County. Per-trip fares from October 1, 2026: $5 in Eaton; $6 Gratis, West Alexandria, Camden and Lewisburg; $7 West Manchester, New Paris and Eldorado; $8 West Elkton, Verona and Somerville; $10 College Corner. Dispatch is open 6 a.m. to 5 p.m. Office: 800 East St. Clair Street, Eaton.",
+   "next_step": "Call 937-456-9272 or toll-free 1-800-238-5146 (Ohio Relay 1-800-750-0750) to schedule.",
+   "constraints": [],
+   "phone": "937-456-9272",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://prebleseniorcenter.org/services/transportation/",
+   "sources": [
+    "https://prebleseniorcenter.org/services/transportation/",
+    "https://prebleseniorcenter.org/"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-greenville-transit-system-gts",
+   "family": "local-transit",
+   "name": "Greenville Transit System (GTS)",
+   "org": "City of Greenville, Ohio",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Darke"
+   ],
+   "category": "transportation",
+   "description": "City-owned public transit open to all residents and visitors of Greenville, serving Greenville and Darke County, first come, first served. Monday to Friday 6 a.m. to 7 p.m., Saturday 8 a.m. to 7 p.m., Sunday 8 a.m. to 1 p.m. Wheelchair-accessible vehicles are available. Office: 1425 KitchenAid Way, Greenville.",
+   "next_step": "Call 937-547-1811 (TTY 800-750-0750) or use the GTS rider app, and tell the scheduler about any special needs.",
+   "constraints": [],
+   "phone": "937-547-1811",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.cityofgreenville.org/2172/Transit-Home",
+   "sources": [
+    "https://www.cityofgreenville.org/2172/Transit-Home"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-trips-public-transportation-sa",
+   "family": "local-transit",
+   "name": "TRIPS public transportation (Sandusky County)",
+   "org": "Great Lakes Community Action Partnership (GLCAP)",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Sandusky"
+   ],
+   "category": "transportation",
+   "description": "Low-cost demand-response rides for Sandusky County residents (pickup must be in the county); seniors 60 and older get special fares and caregivers ride free. One-way fares are $2, $3 or $4 by zone. Monday to Friday 5 a.m. to 7 p.m. and Saturday 5 a.m. to noon. Wheelchair-accessible vehicles by availability. The TRIPS Fremont Shuttle costs $1 a ride.",
+   "next_step": "Call TRIPS dispatch at 419-332-8091 (TTY 800-750-0750) at least 24 hours ahead.",
+   "constraints": [],
+   "phone": "419-332-8091",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.glcap.org/programs/transportation/public-transportation/",
+   "sources": [
+    "https://www.glcap.org/programs/transportation/public-transportation/"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-meigs-county-public-transit-mc",
+   "family": "local-transit",
+   "name": "Meigs County Public Transit (MCPT)",
+   "org": "Meigs County Job and Family Services",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Meigs"
+   ],
+   "category": "transportation",
+   "description": "Shared rides open to everyone across Meigs County, with no fares. Trips can go to Mason, West Virginia when they start in Meigs County, and to other places outside the county depending on the trip. Curb-to-curb. Office: 117 East Memorial Drive, Pomeroy.",
+   "next_step": "Call (740) 444-5555 (Ohio Relay 711), Monday to Friday from 7 a.m., as early as you can; cancel at least 24 hours ahead. You get a reminder the day before.",
+   "constraints": [],
+   "phone": "(740) 444-5555",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://meigstransit.org/",
+   "sources": [
+    "https://meigstransit.org/",
+    "https://meigsdjfs.net/meigs-transit/"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-wilmington-transit-system",
+   "family": "local-transit",
+   "name": "Wilmington Transit System",
+   "org": "City of Wilmington, Ohio",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Clinton"
+   ],
+   "category": "transportation",
+   "description": "Rides in Wilmington for $2 one way; riders who are elderly or disabled pay $1 in designated areas with a Wilmington Transit ID card. Trips outside city limits are priced by mileage and wait time. Monday to Friday 6:30 a.m. to 7:30 p.m., Saturday and Sunday 9 a.m. to 3 p.m. All vehicles are wheelchair accessible.",
+   "next_step": "Call dispatch at (937) 382-7961 (TTY 1-800-750-0750) to book; cancel at least one hour before pickup.",
+   "constraints": [],
+   "phone": "(937) 382-7961",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://wilmingtonoh.org/municipal-services/wilmington-transit-system/",
+   "sources": [
+    "https://wilmingtonoh.org/municipal-services/wilmington-transit-system/"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-frs-transportation",
+   "family": "local-transit",
+   "name": "FRS Transportation",
+   "org": "FRS Transportation",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Highland",
+    "Adams",
+    "Brown"
+   ],
+   "category": "transportation",
+   "description": "Public transportation for anyone in Highland, Adams and Brown counties, with trips to the Dayton, Columbus, Cincinnati and Portsmouth areas through grants and contracts. Wheelchair-accessible vehicles; wheelchair riders need a safe, accessible ramp at home. Dispatch Monday to Friday 6 a.m. to 6 p.m. and Saturday 8 a.m. to 6 p.m.; drivers run Monday to Saturday 5 a.m. to 11 p.m.",
+   "next_step": "Call your county line (Highland 937-393-0585, Adams 937-779-3212, Brown 937-483-1617; Ohio Relay 1-800-750-0750) or use the Request a Trip page or the TripPortal app.",
+   "constraints": [],
+   "phone": "937-393-0585",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.frstransportation.org/",
+   "sources": [
+    "https://www.frstransportation.org/",
+    "https://www.frstransportation.org/rider-policies"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-access-scioto-county",
+   "family": "local-transit",
+   "name": "Access Scioto County (ASC) Public Transit and Dial-A-Ride",
+   "org": "Access Scioto County",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Scioto"
+   ],
+   "category": "transportation",
+   "description": "Public curb-to-curb Dial-A-Ride for anyone in Scioto County and South Shore, Kentucky, with door-to-door help on request and a connector to GoBus. One-way fares start at $1 for the first grid area plus 50 cents for each added area; riders 60 and older, riders with disabilities, children 12 and under and veterans pay half. Monday to Friday 6 a.m. to 6 p.m.; Saturday 8 a.m. to 4 p.m. in Portsmouth, New Boston, Wheelersburg, Rosemount and West Portsmouth. Office: 601 Eighth Street, Portsmouth.",
+   "next_step": "Call 740-353-5626 (ext. 203 for GoBus connections); for Saturday rides call 740-353-5165.",
+   "constraints": [],
+   "phone": "740-353-5626",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.asctransit.com/",
+   "sources": [
+    "https://www.asctransit.com/",
+    "https://www.asctransit.com/how-much-does-it-cost.html"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-city-of-sandusky-ohio",
+   "family": "local-transit",
+   "name": "Sandusky Transit System (STS) Dial-A-Ride and ADA paratransit",
+   "org": "City of Sandusky, Ohio",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Erie"
+   ],
+   "category": "transportation",
+   "description": "Dial-A-Ride is open to the general public in the Sandusky urbanized area for $5 one way ($2.50 with an Elderly/Disabled card), Monday to Saturday 6 a.m. to 6 p.m. ADA paratransit serves riders whose disability prevents them from using STS fixed routes, after an application and assessment, within 3/4 mile of a route, seven days a week 6 a.m. to 10:30 p.m.",
+   "next_step": "Call 419.627.0740, Monday to Friday 8 a.m. to 4 p.m., up to two weeks ahead (advance reservations required). Tell dispatch about a wheelchair, attendant or service animal; cancel at least two hours before pickup.",
+   "constraints": [],
+   "phone": "419.627.0740",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.cityofsandusky.com/community/sandusky_transit_system/dialarideparatransit.php",
+   "sources": [
+    "https://www.cityofsandusky.com/community/sandusky_transit_system/dialarideparatransit.php",
+    "https://www.cityofsandusky.com/community/sandusky_transit_system/index.php"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-shelby-public-transit",
+   "family": "local-transit",
+   "name": "Shelby Public Transit",
+   "org": "City of Sidney",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Shelby"
+   ],
+   "category": "transportation",
+   "description": "City service in Sidney and about three miles around it (Monday to Friday 5 a.m. to 4:30 p.m.), county service for trips within Shelby County (Monday to Friday 8 a.m. to 4 p.m.), and connecting service to Miami County. Office: 413 S. VanDemark Road, Sidney.",
+   "next_step": "Call 937-492-6117 by 5 p.m. the day before your trip.",
+   "constraints": [],
+   "phone": "937-492-6117",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.sidneyoh.com/219/Shelby-Public-Transit",
+   "sources": [
+    "https://www.sidneyoh.com/219/Shelby-Public-Transit"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "ca-local-transit-access-services",
+   "family": "local-transit",
+   "name": "Access Services: ADA paratransit for Los Angeles County",
+   "org": "Access Services",
+   "state": "CA",
+   "scope": "counties",
+   "counties": [
+    "Los Angeles"
+   ],
+   "category": "transportation",
+   "description": "ADA paratransit for people whose disability keeps them from using accessible buses and trains in Los Angeles County, decided by an in-person Transit Evaluation (Access gives a free ride to it; a decision comes by mail within 21 days). Serves places within 3/4 mile of any LA County fixed bus route or Metro Rail station, including nearby parts of San Bernardino, Orange and Ventura counties, 4 a.m. to midnight daily. One-way fares depend on distance, up to $3.50.",
+   "next_step": "To apply, get an Access ID at eligibility.accessla.org or by calling 1-800-827-0829, option 3 (TDD 1-800-827-1359), then call 626-532-1616 (TDD 626-532-1620) to schedule your evaluation.",
+   "constraints": [],
+   "phone": "1-800-827-0829",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://accessla.org/riding_access/gaining_eligibility.html",
+   "sources": [
+    "https://accessla.org/riding_access/gaining_eligibility.html",
+    "https://accessla.org/riding_access/overview.html"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "il-local-transit-pace-ada-paratransit-chicago-a",
+   "family": "local-transit",
+   "name": "Pace ADA Paratransit (Chicago and suburbs)",
+   "org": "Pace Suburban Bus",
+   "state": "IL",
+   "scope": "counties",
+   "counties": [
+    "Cook",
+    "DuPage",
+    "Kane",
+    "McHenry",
+    "Lake"
+   ],
+   "category": "transportation",
+   "description": "ADA paratransit across the City of Chicago and within 3/4 mile of Pace suburban routes for riders certified by the Northern Illinois Transit Authority (NITA) as unable to use fixed-route buses or trains because of a disability or health condition. The fare is $3.25 a trip (10 tickets $32.50). Service runs the same hours as Pace and CTA routes. To get certified, call NITA at 312-663-4357, Monday to Friday 8 a.m. to 5 p.m.; NITA gives a free ride to the in-person interview and decides within 21 days.",
+   "next_step": "Reserve the day before by calling the line for your area: Chicago (866) 926-9631; DuPage (800) 713-7445; Kane (866) 727-6842; McHenry (800) 451-4599; North and Central Lake (800) 201-6446; North Suburban Cook and Southeast Lake (800) 554-7599; South Suburban Cook (866) 248-6868.",
+   "constraints": [],
+   "phone": "(866) 926-9631",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.pacebus.com/ada-paratransit-service",
+   "sources": [
+    "https://www.pacebus.com/ada-paratransit-service",
+    "https://www.pacebus.com/contact-directory?category%5B56%5D=56",
+    "https://nita.illinois.gov/riders/accessible-transit#ADA-Paratransit"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "tx-local-transit-dart-paratransit-dallas-area",
+   "family": "local-transit",
+   "name": "DART Paratransit (Dallas area)",
+   "org": "Dallas Area Rapid Transit",
+   "state": "TX",
+   "scope": "counties",
+   "counties": [
+    "Dallas",
+    "Collin"
+   ],
+   "category": "transportation",
+   "description": "ADA paratransit for people with disabilities who cannot use DART buses or trains, to and from Addison, Carrollton, Cockrell Hill, Dallas, Farmers Branch, Garland, Glenn Heights, Irving, Plano, Richardson, Rowlett, University Park and DFW Airport. The fare is $3.50 (10-trip coupons $35); personal care attendants ride free.",
+   "next_step": "For certification call 214-828-6717 (Monday to Friday 8 a.m. to 5 p.m.). Book on DART’s web portal any time, or call 214-515-7272, option 3 (live scheduling Monday to Friday 8 a.m. to 5 p.m.).",
+   "constraints": [],
+   "phone": "214-515-7272",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.dart.org/guide/transit-and-use/paratransit-services",
+   "sources": [
+    "https://www.dart.org/guide/transit-and-use/paratransit-services"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "tx-local-transit-metrolift-paratransit-houston",
+   "family": "local-transit",
+   "name": "METROLift paratransit (Houston)",
+   "org": "Metropolitan Transit Authority of Harris County (METRO)",
+   "state": "TX",
+   "scope": "counties",
+   "counties": [
+    "Harris"
+   ],
+   "category": "transportation",
+   "description": "Paratransit for people whose disability keeps them from reaching a stop, boarding or riding METRO’s other accessible services. Apply with a physician certification form and an in-person interview; METRO decides in writing within 21 days. Fares are $1.25 one way in the base area (most of Harris County, daily 3:25 a.m. to 2:30 a.m.) and $2.50 in the extended area.",
+   "next_step": "Eligibility questions: 713-225-0119, weekdays 10 a.m. to 5 p.m. Book one day ahead (on Friday for Saturday to Monday) at 713-739-4690, daily 5 a.m. to 5 p.m., or a live agent at 713-225-6716, weekdays 8 a.m. to 5 p.m. TTY 713-652-8969.",
+   "constraints": [],
+   "phone": "713-739-4690",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.ridemetro.org/riding-metro/transit-services/metrolift-paratransit",
+   "sources": [
+    "https://www.ridemetro.org/riding-metro/transit-services/metrolift-paratransit"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "ga-local-transit-marta-mobility-paratransit-atl",
+   "family": "local-transit",
+   "name": "MARTA Mobility paratransit (Atlanta)",
+   "org": "Metropolitan Atlanta Rapid Transit Authority (MARTA)",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Fulton",
+    "DeKalb",
+    "Clayton"
+   ],
+   "category": "transportation",
+   "description": "Advance-reservation paratransit for anyone unable to ride or get off regular MARTA service, within 3/4 mile of bus routes and around stations in Fulton, DeKalb and Clayton counties and the City of Atlanta, on the same days and hours as buses and trains. Apply with Part A (you) and Part B (a licensed health care provider), then an in-person interview and assessment. The fare is $4; an authorized personal care attendant rides free.",
+   "next_step": "Book at 404-848-4212 (8:30 a.m. to 5 p.m., seven days), on the web portal or in the MARTA Paratransit app. To get a paper application call 404-848-5389. TTY 404-848-5665.",
+   "constraints": [],
+   "phone": "404-848-4212",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://itsmarta.com/marta-mobility.aspx",
+   "sources": [
+    "https://itsmarta.com/marta-mobility.aspx"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "ma-local-transit-the-ride-mbta-paratransit-grea",
+   "family": "local-transit",
+   "name": "The RIDE: MBTA paratransit (Greater Boston)",
+   "org": "Massachusetts Bay Transportation Authority (MBTA)",
+   "state": "MA",
+   "scope": "counties",
+   "counties": [
+    "Suffolk",
+    "Middlesex",
+    "Norfolk",
+    "Essex",
+    "Plymouth"
+   ],
+   "category": "transportation",
+   "description": "Paratransit for people with a temporary or permanent disability that prevents them from using fixed-route transit, in 58 cities and towns around Boston (including Boston, Cambridge, Quincy, Lynn, Newton and Waltham) and parts of six more, generally 5 a.m. to 1 a.m. daily. Apply through the MBTA Mobility Center.",
+   "next_step": "Book one to five days ahead online, in The RIDE app, or by calling The RIDE Access Center at 844-427-7433 (8:30 a.m. to 5 p.m. daily). TTY 711.",
+   "constraints": [],
+   "phone": "844-427-7433",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.mbta.com/accessibility/the-ride",
+   "sources": [
+    "https://www.mbta.com/accessibility/the-ride"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "fl-local-transit-miami-dade-department-of-trans",
+   "family": "local-transit",
+   "name": "Special Transportation Services (STS) paratransit, Miami-Dade",
+   "org": "Miami-Dade Department of Transportation and Public Works",
+   "state": "FL",
+   "scope": "counties",
+   "counties": [
+    "Miami-Dade"
+   ],
+   "category": "transportation",
+   "description": "Door-to-door, shared-ride service 24 hours a day across most of Miami-Dade County for residents whose physical or mental disability prevents them from using accessible public transit, including temporary disabilities; visitors are served 21 days a year. The application must be signed by a Florida-licensed physician; decisions are mailed within 21 days. The fare is $3.50 one way; certified riders ride Metrobus and Metrorail free.",
+   "next_step": "Certification: 786-469-5000. Reservations: 305-871-1111, 6 a.m. to 6 p.m. TTY 800-955-8771 or 711.",
+   "constraints": [],
+   "phone": "305-871-1111",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.miamidade.gov/global/service.page?Mduid_service=ser1471890065439510",
+   "sources": [
+    "https://www.miamidade.gov/global/service.page?Mduid_service=ser1471890065439510"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "ca-local-transit-mts-access-paratransit-san-die",
+   "family": "local-transit",
+   "name": "MTS Access paratransit (San Diego)",
+   "org": "San Diego Metropolitan Transit System (MTS)",
+   "state": "CA",
+   "scope": "counties",
+   "counties": [
+    "San Diego"
+   ],
+   "category": "transportation",
+   "description": "ADA paratransit for riders certified as functionally unable to use MTS fixed routes. Scheduled trips are $6 one way from October 1, 2026 ($6.50 from October 1, 2027); same-day rides, when available, are $12.",
+   "next_step": "Call MTS Access at (888) 517-9627 to check that your trip is in the ADA service area, to start certification and to book. Same-day bookings are taken daily 8 a.m. to 4 p.m. TTY (619) 234-5005.",
+   "constraints": [],
+   "phone": "(888) 517-9627",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.sdmts.com/transit-services/mts-access-paratransit",
+   "sources": [
+    "https://www.sdmts.com/transit-services/mts-access-paratransit"
+   ],
+   "reviewed_on": "2026-12-19",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "fl-local-transit-access-lynx-paratransit-orland",
+   "family": "local-transit",
+   "name": "ACCESS LYNX paratransit (Orlando area)",
+   "org": "LYNX (Central Florida Regional Transportation Authority)",
+   "state": "FL",
+   "scope": "counties",
+   "counties": [
+    "Orange",
+    "Seminole",
+    "Osceola"
+   ],
+   "category": "transportation",
+   "description": "Door-to-door paratransit for eligible people who cannot use LYNX fixed-route buses, in Orange, Seminole and Osceola counties. Apply with the mail-in application.",
+   "next_step": "Call 407-423-8747 (407-423-TRIP) to schedule a trip or ask a question.",
+   "constraints": [],
+   "phone": "407-423-8747",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.golynx.com/plan-trip/riding-lynx/access-lynx/",
+   "sources": [
+    "https://www.golynx.com/plan-trip/riding-lynx/access-lynx/"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "md-local-transit-mobilitylink-paratransit-balti",
+   "family": "local-transit",
+   "name": "MobilityLink paratransit (Baltimore area)",
+   "org": "Maryland Transit Administration (MTA)",
+   "state": "MD",
+   "scope": "counties",
+   "counties": [
+    "Baltimore City",
+    "Anne Arundel",
+    "Baltimore"
+   ],
+   "category": "transportation",
+   "description": "Paratransit for people whose impairment prevents them from independently using other MTA services, within 3/4 mile of Local bus routes in Baltimore City and Anne Arundel and Baltimore counties and around Light Rail and Metro Subway stations, on the same days and hours. Your health care provider completes and signs the application, then you have an interview. The fare is $2.20 one way; personal care attendants ride free.",
+   "next_step": "Call 410-764-8181 (option 6 for an application; certification Monday to Friday 8:30 a.m. to 4 p.m.). Reservations are taken by phone at the same number seven days a week, or online with your Mobility ID. TTY 410-539-3497 or 711.",
+   "constraints": [],
+   "phone": "410-764-8181",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.mta.maryland.gov/mobility",
+   "sources": [
+    "https://www.mta.maryland.gov/mobility"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "mo-local-transit-metro-call-a-ride-st-louis",
+   "family": "local-transit",
+   "name": "Metro Call-A-Ride (St. Louis)",
+   "org": "Bi-State Development (Metro Transit St. Louis)",
+   "state": "MO",
+   "scope": "counties",
+   "counties": [
+    "St. Louis City",
+    "St. Louis"
+   ],
+   "category": "transportation",
+   "description": "ADA paratransit for riders whose disabilities prevent them from using accessible MetroLink and MetroBus, plus non-ADA trips, with more than 120 wheelchair-lift vans. Any trip can be booked on the day of travel if space allows.",
+   "next_step": "Call 314-982-1505 (every day, 7:30 a.m. to 5 p.m.) to check ADA eligibility or to book, or use MetroGo!. Non-ADA trips can be reserved up to one day ahead. Relay Missouri: 711.",
+   "constraints": [],
+   "phone": "314-982-1505",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.metrostlouis.org/metro-call-a-ride/",
+   "sources": [
+    "https://www.metrostlouis.org/metro-call-a-ride/"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "tx-local-transit-viatrans-paratransit-san-anton",
+   "family": "local-transit",
+   "name": "VIAtrans paratransit (San Antonio)",
+   "org": "VIA Metropolitan Transit",
+   "state": "TX",
+   "scope": "counties",
+   "counties": [
+    "Bexar"
+   ],
+   "category": "transportation",
+   "description": "ADA paratransit for people age 6 and older who cannot functionally use VIA buses, in the same areas and at the same times as VIA buses (4 a.m. to midnight). Apply with pages 1 to 5 of the application and pages 6 to 8 from a medical professional; VIA replies by mail within 30 days. Fares are $2.00 one way for adults and $0.90 for children 5 to 13.",
+   "next_step": "Book one to four days ahead at 210-362-5050, online or in the VIAtrans app. Application status: 210-362-2140, weekdays 8 a.m. to 4 p.m.",
+   "constraints": [],
+   "phone": "210-362-5050",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.viainfo.net/viatrans-paratransit/",
+   "sources": [
+    "https://www.viainfo.net/viatrans-paratransit/"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "tx-local-transit-capmetro-access-paratransit-au",
+   "family": "local-transit",
+   "name": "CapMetro Access paratransit (Austin)",
+   "org": "Capital Metropolitan Transportation Authority (CapMetro)",
+   "state": "TX",
+   "scope": "counties",
+   "counties": [
+    "Travis"
+   ],
+   "category": "transportation",
+   "description": "Door-to-door, shared-ride service for people whose disabilities keep them from riding CapMetro buses and rail, certified in person, within 3/4 mile of fixed routes. A single ride is $1.75 ($2.25 from January 10, 2027); a 10-ride booklet is $17.50 and a monthly pass $46.50.",
+   "next_step": "Eligibility: 512-389-7501 or eligibility@capmetro.org. Book in advance at 512-852-7272 (weekdays 7 a.m. to 6 p.m., weekends 8 a.m. to 5 p.m.), in the app or on the web. TDD 512-385-5872.",
+   "constraints": [],
+   "phone": "512-852-7272",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.capmetro.org/access",
+   "sources": [
+    "https://www.capmetro.org/access"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "ca-local-transit-sacrt-go-paratransit-sacrament",
+   "family": "local-transit",
+   "name": "SacRT GO paratransit (Sacramento)",
+   "org": "Sacramento Regional Transit District (SacRT)",
+   "state": "CA",
+   "scope": "counties",
+   "counties": [
+    "Sacramento"
+   ],
+   "category": "transportation",
+   "description": "ADA paratransit for riders who meet ADA requirements and complete SacRT’s eligibility process, on hours that match buses and light rail. Fares are $5 one way; a 60-ride ADA monthly pass is $137.50; personal care attendants and children under 5 ride free. No same-day service.",
+   "next_step": "Call 916-321-2877, option 2 then option 2 (7 a.m. to 5 p.m.), up to two days ahead and by 5 p.m. the day before. Applications: sacrt.com/accessible. 711 for the hearing impaired.",
+   "constraints": [],
+   "phone": "916-321-2877",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.sacrt.com/sacrt-go-paratransit-service/",
+   "sources": [
+    "https://www.sacrt.com/sacrt-go-paratransit-service/"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-metro-access-paratransit-cinci",
+   "family": "local-transit",
+   "name": "Metro Access paratransit (Cincinnati)",
+   "org": "Southwest Ohio Regional Transit Authority (Metro)",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Hamilton"
+   ],
+   "category": "transportation",
+   "description": "ADA paratransit within 3/4 mile of regular Metro routes during Metro’s hours, for riders who cannot independently board, ride or reach Metro buses because of a disability (temporary disabilities get limited service). Apply online, then have an in-person functional skills assessment (free ride available); a written decision comes within 21 days. The fare is $4.40 a ride (from July 16, 2025), exact cash or Access tickets.",
+   "next_step": "Schedule your assessment at 513-632-7586. Book at 513-531-8888 or in the MyAccess app. Ohio Relay: 800-750-0750. In December 2026 the page reported intermittent service interruptions and a temporary closure of the Silverton office; call 513-632-7586 or 513-632-7575 for help.",
+   "constraints": [],
+   "phone": "513-531-8888",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.go-metro.com/accessibility/access-paratransit/",
+   "sources": [
+    "https://www.go-metro.com/accessibility/access-paratransit/"
+   ],
+   "reviewed_on": "2026-12-19",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "mi-local-transit-smart-ada-paratransit-detroit",
+   "family": "local-transit",
+   "name": "SMART ADA Paratransit (Detroit suburbs)",
+   "org": "Suburban Mobility Authority for Regional Transportation (SMART)",
+   "state": "MI",
+   "scope": "counties",
+   "counties": [
+    "Wayne",
+    "Oakland",
+    "Macomb",
+    "Monroe"
+   ],
+   "category": "transportation",
+   "description": "Advance-reservation, curb-to-curb paratransit in Wayne, Oakland, Macomb and Monroe counties for riders whose disability keeps them from getting to, boarding or riding SMART buses; pickups and drop-offs must be within 3/4 mile of a SMART stop, on the same days and hours as the route. The fare is $3.00 each way including transfers; certified personal care attendants ride free.",
+   "next_step": "Download the application and professional verification form from SMART, or call the ADA department at 313-223-2193 for help.",
+   "constraints": [],
+   "phone": "313-223-2193",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.smartbus.org/Services/ADA-Service",
+   "sources": [
+    "https://www.smartbus.org/Services/ADA-Service"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-gcrta-paratransit-cleveland",
+   "family": "local-transit",
+   "name": "GCRTA Paratransit (Cleveland)",
+   "org": "Greater Cleveland Regional Transit Authority (GCRTA)",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Cuyahoga"
+   ],
+   "category": "transportation",
+   "description": "ADA paratransit throughout Cuyahoga County within 3/4 mile of active bus lines, for people functionally unable to use accessible fixed-route buses for some or all trips. You complete pages 2 to 5 of the application and your health care provider pages 6 to 7; RTA decides within 21 days. The fare is $2.75 one way.",
+   "next_step": "For an application call 216-566-5124. Book at 216-621-9500, at paratransit.gcrta.org or in the GCRTA Paratransit app.",
+   "constraints": [],
+   "phone": "216-621-9500",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.riderta.com/paratransit",
+   "sources": [
+    "https://www.riderta.com/paratransit"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-cota-mainstream-paratransit-co",
+   "family": "local-transit",
+   "name": "COTA Mainstream paratransit (Columbus)",
+   "org": "Central Ohio Transit Authority (COTA)",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Franklin"
+   ],
+   "category": "transportation",
+   "description": "ADA paratransit within 3/4 mile of COTA fixed routes for riders age 8 and older who qualify by functional limits (not income). Apply with Parts 1 and 2 (a licensed professional completes Part 2) and an in-person assessment at 1330 Fields Ave.; COTA mails a decision within 21 days. The fare is $3.50 a trip. Mainstream On-Demand covers trips farther than 3/4 mile for $5 plus $1 a mile.",
+   "next_step": "Schedule your assessment at 614-275-5833. Book 1 to 7 days ahead at 614-272-3033 (weekdays 7 a.m. to 6 p.m., weekends 8 a.m. to 6 p.m.), in the app or at cota.com/book-mainstream. On-Demand: 614-344-4488.",
+   "constraints": [],
+   "phone": "614-272-3033",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.cota.com/services/cota-mainstream/",
+   "sources": [
+    "https://www.cota.com/services/cota-mainstream/"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "in-local-transit-indygo-access-paratransit-indi",
+   "family": "local-transit",
+   "name": "IndyGo Access paratransit (Indianapolis)",
+   "org": "Indianapolis Public Transportation Corporation (IndyGo)",
+   "state": "IN",
+   "scope": "counties",
+   "counties": [
+    "Marion"
+   ],
+   "category": "transportation",
+   "description": "ADA paratransit throughout Marion County, seven days a week on IndyGo’s hours, for riders who meet the federal ADA criteria. Fares from July 1, 2026: $5.50 within 3/4 mile of a route, $11 in the Premium Service area and $15 for same-day Premium trips; children 5 and under and approved personal care attendants ride free.",
+   "next_step": "Book 1 to 3 days ahead at 317-917-8747 (weekdays 6 a.m. to 6 p.m., weekends 7 a.m. to 4 p.m.). Questions: 317-635-3344.",
+   "constraints": [],
+   "phone": "317-917-8747",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.indygo.net/access/",
+   "sources": [
+    "https://www.indygo.net/access/"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "ca-local-transit-sf-paratransit-and-sf-access-s",
+   "family": "local-transit",
+   "name": "SF Paratransit and SF Access (San Francisco)",
+   "org": "San Francisco Municipal Transportation Agency (SFMTA)",
+   "state": "CA",
+   "scope": "counties",
+   "counties": [
+    "San Francisco"
+   ],
+   "category": "transportation",
+   "description": "Pre-scheduled, door-to-door van service for ADA-certified people unable to independently use or reach public transit because of a disability or health condition, across San Francisco including Treasure Island, the northern edge of Daly City and, on weekends, the Marin Headlands; it does not serve airports.",
+   "next_step": "Book SF Access at 415-285-6945, option 2 (7 a.m. to 6 p.m. daily) or at sfaccess.sfmta.com; option 3 is Where’s My Ride. Questions: 415-351-7000; Mobility Management Center 415-351-7053, TTY 415-351-3942.",
+   "constraints": [],
+   "phone": "415-285-6945",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.sfmta.com/getting-around/accessibility/paratransit",
+   "sources": [
+    "https://www.sfmta.com/getting-around/accessibility/paratransit"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "ny-local-transit-access-a-ride-paratransit-new",
+   "family": "local-transit",
+   "name": "Access-A-Ride paratransit (New York City)",
+   "org": "MTA New York City Transit",
+   "state": "NY",
+   "scope": "counties",
+   "counties": [
+    "New York",
+    "Kings",
+    "Queens",
+    "Bronx",
+    "Richmond"
+   ],
+   "category": "transportation",
+   "description": "Paratransit for eligible customers whose disabilities prevent them from using public buses and subways, in all five boroughs and a 3/4-mile corridor into nearby Nassau and Westchester, 24 hours a day, seven days a week.",
+   "next_step": "Apply through the MTA’s online application, and book or manage trips at aar.mta.info.",
+   "constraints": [],
+   "phone": null,
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.mta.info/accessibility/access-a-ride",
+   "sources": [
+    "https://www.mta.info/accessibility/access-a-ride"
+   ],
+   "reviewed_on": "2026-12-19",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-ohio-transit-paratransit/candidates.csv"
+  },
+  {
+   "id": "or-nemt-nw-rides",
+   "family": "nemt",
+   "name": "NW Rides (Columbia Pacific CCO members): Medicaid rides",
+   "org": "NW Rides",
+   "state": "OR",
+   "scope": "counties",
+   "counties": [
+    "Clatsop",
+    "Columbia",
+    "Tillamook"
+   ],
+   "category": "transportation",
+   "description": "Books Oregon Health Plan (OHP Plus) rides to covered care for Columbia Pacific CCO members in Clatsop, Columbia, Tillamook counties, per the state’s transportation brokerage map.",
+   "next_step": "Call 888-793-0439 before the day of your appointment; travel costs must be approved before you go.",
+   "constraints": [],
+   "phone": "888-793-0439",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+   "sources": [
+    "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+    "https://www.oregon.gov/oha/HSD/OHP/Pages/NEMT.aspx"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-oregon-ride-lines/candidates.csv"
+  },
+  {
+   "id": "or-nemt-nw-medlink",
+   "family": "nemt",
+   "name": "NW MedLink (all other members): Medicaid rides",
+   "org": "NW MedLink",
+   "state": "OR",
+   "scope": "counties",
+   "counties": [
+    "Clatsop",
+    "Columbia",
+    "Tillamook"
+   ],
+   "category": "transportation",
+   "description": "Books Oregon Health Plan (OHP Plus) rides to covered care for all other members in Clatsop, Columbia, Tillamook counties, per the state’s transportation brokerage map.",
+   "next_step": "Call 833-585-4221 before the day of your appointment; travel costs must be approved before you go.",
+   "constraints": [],
+   "phone": "833-585-4221",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+   "sources": [
+    "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+    "https://www.oregon.gov/oha/HSD/OHP/Pages/NEMT.aspx"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-oregon-ride-lines/candidates.csv"
+  },
+  {
+   "id": "or-nemt-ride-to-care",
+   "family": "nemt",
+   "name": "Ride to Care (Health Share of Oregon members): Medicaid rides",
+   "org": "Ride to Care",
+   "state": "OR",
+   "scope": "counties",
+   "counties": [
+    "Clackamas",
+    "Multnomah",
+    "Washington"
+   ],
+   "category": "transportation",
+   "description": "Books Oregon Health Plan (OHP Plus) rides to covered care for Health Share of Oregon members in Clackamas, Multnomah, Washington counties, per the state’s transportation brokerage map.",
+   "next_step": "Call 855-321-4899 before the day of your appointment; travel costs must be approved before you go.",
+   "constraints": [],
+   "phone": "855-321-4899",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+   "sources": [
+    "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+    "https://www.oregon.gov/oha/HSD/OHP/Pages/NEMT.aspx"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-oregon-ride-lines/candidates.csv"
+  },
+  {
+   "id": "or-nemt-mtm-trillium-members-medicaid",
+   "family": "nemt",
+   "name": "MTM (Trillium members): Medicaid rides",
+   "org": "MTM",
+   "state": "OR",
+   "scope": "counties",
+   "counties": [
+    "Clackamas",
+    "Multnomah",
+    "Washington"
+   ],
+   "category": "transportation",
+   "description": "Books Oregon Health Plan (OHP Plus) rides to covered care for Trillium members in Clackamas, Multnomah, Washington counties, per the state’s transportation brokerage map.",
+   "next_step": "Call 877-583-1552 before the day of your appointment; travel costs must be approved before you go.",
+   "constraints": [],
+   "phone": "877-583-1552",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+   "sources": [
+    "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+    "https://www.oregon.gov/oha/HSD/OHP/Pages/NEMT.aspx"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-oregon-ride-lines/candidates.csv"
+  },
+  {
+   "id": "or-nemt-tri-county-medlink",
+   "family": "nemt",
+   "name": "Tri-County MedLink (all other members): Medicaid rides",
+   "org": "Tri-County MedLink",
+   "state": "OR",
+   "scope": "counties",
+   "counties": [
+    "Clackamas",
+    "Multnomah",
+    "Washington"
+   ],
+   "category": "transportation",
+   "description": "Books Oregon Health Plan (OHP Plus) rides to covered care for all other members in Clackamas, Multnomah, Washington counties, per the state’s transportation brokerage map.",
+   "next_step": "Call 866-336-2906 before the day of your appointment; travel costs must be approved before you go.",
+   "constraints": [],
+   "phone": "866-336-2906",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+   "sources": [
+    "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+    "https://www.oregon.gov/oha/HSD/OHP/Pages/NEMT.aspx"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-oregon-ride-lines/candidates.csv"
+  },
+  {
+   "id": "or-nemt-wellride",
+   "family": "nemt",
+   "name": "WellRide (Yamhill Community Care members): Medicaid rides",
+   "org": "WellRide",
+   "state": "OR",
+   "scope": "counties",
+   "counties": [
+    "Clackamas",
+    "Multnomah",
+    "Washington",
+    "Marion",
+    "Polk",
+    "Yamhill"
+   ],
+   "category": "transportation",
+   "description": "Books Oregon Health Plan (OHP Plus) rides to covered care for Yamhill Community Care members in Clackamas, Multnomah, Washington, Marion, Polk, Yamhill counties, per the state’s transportation brokerage map.",
+   "next_step": "Call 844-256-5720 before the day of your appointment; travel costs must be approved before you go.",
+   "constraints": [],
+   "phone": "844-256-5720",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+   "sources": [
+    "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+    "https://www.oregon.gov/oha/HSD/OHP/Pages/NEMT.aspx"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-oregon-ride-lines/candidates.csv"
+  },
+  {
+   "id": "or-nemt-marion-polk-medlink",
+   "family": "nemt",
+   "name": "Marion-Polk MedLink (all other members): Medicaid rides",
+   "org": "Marion-Polk MedLink",
+   "state": "OR",
+   "scope": "counties",
+   "counties": [
+    "Marion",
+    "Polk",
+    "Yamhill"
+   ],
+   "category": "transportation",
+   "description": "Books Oregon Health Plan (OHP Plus) rides to covered care for all other members in Marion, Polk, Yamhill counties, per the state’s transportation brokerage map.",
+   "next_step": "Call 877-236-4026 before the day of your appointment; travel costs must be approved before you go.",
+   "constraints": [],
+   "phone": "877-236-4026",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+   "sources": [
+    "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+    "https://www.oregon.gov/oha/HSD/OHP/Pages/NEMT.aspx"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-oregon-ride-lines/candidates.csv"
+  },
+  {
+   "id": "or-nemt-logisticare",
+   "family": "nemt",
+   "name": "LogistiCare (PacificSource members), Marion, Polk and Yamhill: Medicaid rides",
+   "org": "LogistiCare",
+   "state": "OR",
+   "scope": "counties",
+   "counties": [
+    "Marion",
+    "Polk",
+    "Yamhill"
+   ],
+   "category": "transportation",
+   "description": "Books Oregon Health Plan (OHP Plus) rides to covered care for PacificSource members) in Marion, Polk, Yamhill counties, per the state’s transportation brokerage map.",
+   "next_step": "Call 844-544-1397 before the day of your appointment; travel costs must be approved before you go.",
+   "constraints": [],
+   "phone": "844-544-1397",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+   "sources": [
+    "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+    "https://www.oregon.gov/oha/HSD/OHP/Pages/NEMT.aspx"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-oregon-ride-lines/candidates.csv"
+  },
+  {
+   "id": "or-nemt-logisticare-2",
+   "family": "nemt",
+   "name": "LogistiCare (PacificSource members), Hood River and Wasco: Medicaid rides",
+   "org": "LogistiCare",
+   "state": "OR",
+   "scope": "counties",
+   "counties": [
+    "Hood River",
+    "Wasco"
+   ],
+   "category": "transportation",
+   "description": "Books Oregon Health Plan (OHP Plus) rides to covered care for PacificSource members) in Hood River, Wasco counties, per the state’s transportation brokerage map.",
+   "next_step": "Call 855-397-3617 before the day of your appointment; travel costs must be approved before you go.",
+   "constraints": [],
+   "phone": "855-397-3617",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+   "sources": [
+    "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+    "https://www.oregon.gov/oha/HSD/OHP/Pages/NEMT.aspx"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-oregon-ride-lines/candidates.csv"
+  },
+  {
+   "id": "or-nemt-logisticare-3",
+   "family": "nemt",
+   "name": "LogistiCare (PacificSource members), Central Oregon: Medicaid rides",
+   "org": "LogistiCare",
+   "state": "OR",
+   "scope": "counties",
+   "counties": [
+    "Crook",
+    "Deschutes",
+    "Jefferson"
+   ],
+   "category": "transportation",
+   "description": "Books Oregon Health Plan (OHP Plus) rides to covered care for PacificSource members) in Crook, Deschutes, Jefferson counties, per the state’s transportation brokerage map.",
+   "next_step": "Call 855-397-3619 before the day of your appointment; travel costs must be approved before you go.",
+   "constraints": [],
+   "phone": "855-397-3619",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+   "sources": [
+    "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+    "https://www.oregon.gov/oha/HSD/OHP/Pages/NEMT.aspx"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-oregon-ride-lines/candidates.csv"
+  },
+  {
+   "id": "or-nemt-central-oregon-intergovernment",
+   "family": "nemt",
+   "name": "Central Oregon Intergovernmental Council (all other members): Medicaid rides",
+   "org": "Central Oregon Intergovernmental Council",
+   "state": "OR",
+   "scope": "counties",
+   "counties": [
+    "Crook",
+    "Deschutes",
+    "Jefferson"
+   ],
+   "category": "transportation",
+   "description": "Books Oregon Health Plan (OHP Plus) rides to covered care for all other members in Crook, Deschutes, Jefferson counties, per the state’s transportation brokerage map.",
+   "next_step": "Call 866-385-8680 before the day of your appointment; travel costs must be approved before you go.",
+   "constraints": [],
+   "phone": "866-385-8680",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+   "sources": [
+    "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+    "https://www.oregon.gov/oha/HSD/OHP/Pages/NEMT.aspx"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-oregon-ride-lines/candidates.csv"
+  },
+  {
+   "id": "or-nemt-gobhi-transportation-services",
+   "family": "nemt",
+   "name": "GOBHI Transportation Services: Medicaid rides",
+   "org": "GOBHI Transportation Services",
+   "state": "OR",
+   "scope": "counties",
+   "counties": [
+    "Hood River",
+    "Wasco",
+    "Lake",
+    "Baker",
+    "Gilliam",
+    "Grant",
+    "Harney",
+    "Malheur",
+    "Morrow",
+    "Sherman",
+    "Umatilla",
+    "Union",
+    "Wallowa",
+    "Wheeler"
+   ],
+   "category": "transportation",
+   "description": "Books Oregon Health Plan (OHP Plus) rides to covered care for members in Hood River, Wasco, Lake, Baker, Gilliam, Grant, Harney, Malheur, Morrow, Sherman, Umatilla, Union, Wallowa, Wheeler counties, per the state’s transportation brokerage map.",
+   "next_step": "Call 877-875-4657 before the day of your appointment; travel costs must be approved before you go.",
+   "constraints": [],
+   "phone": "877-875-4657",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+   "sources": [
+    "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+    "https://www.oregon.gov/oha/HSD/OHP/Pages/NEMT.aspx"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-oregon-ride-lines/candidates.csv"
+  },
+  {
+   "id": "or-nemt-ridesource",
+   "family": "nemt",
+   "name": "RideSource (all OHP members in Lane; Trillium members in Western Linn and Western Douglas): Medicaid rides",
+   "org": "RideSource",
+   "state": "OR",
+   "scope": "counties",
+   "counties": [
+    "Lane",
+    "Benton",
+    "Lincoln",
+    "Linn",
+    "Coos",
+    "Curry",
+    "Douglas"
+   ],
+   "category": "transportation",
+   "description": "Books Oregon Health Plan (OHP Plus) rides to covered care for all OHP members in Lane; Trillium members in Western Linn and Western Douglas in Lane, Benton, Lincoln, Linn, Coos, Curry, Douglas counties, per the state’s transportation brokerage map.",
+   "next_step": "Call 877-800-9899 before the day of your appointment; travel costs must be approved before you go.",
+   "constraints": [],
+   "phone": "877-800-9899",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+   "sources": [
+    "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+    "https://www.oregon.gov/oha/HSD/OHP/Pages/NEMT.aspx"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-oregon-ride-lines/candidates.csv"
+  },
+  {
+   "id": "or-nemt-cascades-west-ride-line",
+   "family": "nemt",
+   "name": "Cascades West Ride Line (all other members): Medicaid rides",
+   "org": "Cascades West Ride Line",
+   "state": "OR",
+   "scope": "counties",
+   "counties": [
+    "Benton",
+    "Lincoln",
+    "Linn"
+   ],
+   "category": "transportation",
+   "description": "Books Oregon Health Plan (OHP Plus) rides to covered care for all other members in Benton, Lincoln, Linn counties, per the state’s transportation brokerage map.",
+   "next_step": "Call 866-724-2975 before the day of your appointment; travel costs must be approved before you go.",
+   "constraints": [],
+   "phone": "866-724-2975",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+   "sources": [
+    "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+    "https://www.oregon.gov/oha/HSD/OHP/Pages/NEMT.aspx"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-oregon-ride-lines/candidates.csv"
+  },
+  {
+   "id": "or-nemt-bay-cities-brokerage",
+   "family": "nemt",
+   "name": "Bay Cities Brokerage (Advanced Health and Umpqua Health Alliance members): Medicaid rides",
+   "org": "Bay Cities Brokerage",
+   "state": "OR",
+   "scope": "counties",
+   "counties": [
+    "Coos",
+    "Curry",
+    "Douglas"
+   ],
+   "category": "transportation",
+   "description": "Books Oregon Health Plan (OHP Plus) rides to covered care for Advanced Health and Umpqua Health Alliance members in Coos, Curry, Douglas counties, per the state’s transportation brokerage map.",
+   "next_step": "Call 877-324-8109 before the day of your appointment; travel costs must be approved before you go.",
+   "constraints": [],
+   "phone": "877-324-8109",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+   "sources": [
+    "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+    "https://www.oregon.gov/oha/HSD/OHP/Pages/NEMT.aspx"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-oregon-ride-lines/candidates.csv"
+  },
+  {
+   "id": "or-nemt-ready-ride",
+   "family": "nemt",
+   "name": "Ready Ride (AllCare CCO members): Medicaid rides",
+   "org": "Ready Ride",
+   "state": "OR",
+   "scope": "counties",
+   "counties": [
+    "Coos",
+    "Curry",
+    "Douglas",
+    "Jackson",
+    "Josephine"
+   ],
+   "category": "transportation",
+   "description": "Books Oregon Health Plan (OHP Plus) rides to covered care for AllCare CCO members in Coos, Curry, Douglas, Jackson, Josephine counties, per the state’s transportation brokerage map.",
+   "next_step": "Call 800-479-7920 before the day of your appointment; travel costs must be approved before you go.",
+   "constraints": [],
+   "phone": "800-479-7920",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+   "sources": [
+    "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+    "https://www.oregon.gov/oha/HSD/OHP/Pages/NEMT.aspx"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-oregon-ride-lines/candidates.csv"
+  },
+  {
+   "id": "or-nemt-translink",
+   "family": "nemt",
+   "name": "TransLink (all other members; all OHP members in Klamath): Medicaid rides",
+   "org": "TransLink",
+   "state": "OR",
+   "scope": "counties",
+   "counties": [
+    "Coos",
+    "Curry",
+    "Douglas",
+    "Jackson",
+    "Josephine",
+    "Lake",
+    "Klamath"
+   ],
+   "category": "transportation",
+   "description": "Books Oregon Health Plan (OHP Plus) rides to covered care for all other members; all OHP members in Klamath in Coos, Curry, Douglas, Jackson, Josephine, Lake, Klamath counties, per the state’s transportation brokerage map.",
+   "next_step": "Call 888-518-8160 before the day of your appointment; travel costs must be approved before you go.",
+   "constraints": [],
+   "phone": "888-518-8160",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+   "sources": [
+    "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+    "https://www.oregon.gov/oha/HSD/OHP/Pages/NEMT.aspx"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-oregon-ride-lines/candidates.csv"
   }
  ]
 }

@@ -2,12 +2,12 @@
  "registry_updated_on": "2026-11-23",
  "us_summary": {
   "places": 56,
-  "listings": 5320,
+  "listings": 5382,
   "evidence": {
    "directory_listed": 2015,
    "news_reported": 13,
-   "official_search_extract_only": 1475,
-   "official_source_reviewed": 1817
+   "official_search_extract_only": 1471,
+   "official_source_reviewed": 1883
   },
   "family_gaps": {
    "local-transit": 9,
@@ -209,8 +209,8 @@
   },
   "CA": {
    "name": "California",
-   "listings": 284,
-   "county_listings": 236,
+   "listings": 288,
+   "county_listings": 240,
    "by_category": {
     "benefits": 1,
     "children": 12,
@@ -226,7 +226,7 @@
     "ramps_home": 7,
     "rights_legal": 32,
     "sensory": 9,
-    "transportation": 130,
+    "transportation": 134,
     "work_school": 1
    },
    "families": {
@@ -246,7 +246,7 @@
     "older-blind": 2,
     "section-5310": 1,
     "nemt": 1,
-    "local-transit": 126,
+    "local-transit": 130,
     "parking-placard": 1
    },
    "missing": [],
@@ -435,8 +435,8 @@
   },
   "FL": {
    "name": "Florida",
-   "listings": 132,
-   "county_listings": 96,
+   "listings": 134,
+   "county_listings": 98,
    "by_category": {
     "benefits": 1,
     "children": 4,
@@ -452,7 +452,7 @@
     "ramps_home": 1,
     "rights_legal": 25,
     "sensory": 15,
-    "transportation": 33,
+    "transportation": 35,
     "work_school": 1
    },
    "families": {
@@ -472,7 +472,7 @@
     "older-blind": 2,
     "section-5310": 1,
     "nemt": 1,
-    "local-transit": 29,
+    "local-transit": 31,
     "parking-placard": 1
    },
    "missing": [],
@@ -480,8 +480,8 @@
   },
   "GA": {
    "name": "Georgia",
-   "listings": 123,
-   "county_listings": 87,
+   "listings": 124,
+   "county_listings": 88,
    "by_category": {
     "benefits": 1,
     "children": 3,
@@ -497,7 +497,7 @@
     "ramps_home": 3,
     "rights_legal": 5,
     "sensory": 5,
-    "transportation": 68,
+    "transportation": 69,
     "work_school": 1
    },
    "families": {
@@ -517,7 +517,7 @@
     "older-blind": 1,
     "section-5310": 1,
     "nemt": 1,
-    "local-transit": 64,
+    "local-transit": 65,
     "parking-placard": 1
    },
    "missing": [],
@@ -613,8 +613,8 @@
   },
   "IL": {
    "name": "Illinois",
-   "listings": 95,
-   "county_listings": 58,
+   "listings": 96,
+   "county_listings": 59,
    "by_category": {
     "benefits": 1,
     "children": 3,
@@ -629,7 +629,7 @@
     "ramps_home": 4,
     "rights_legal": 5,
     "sensory": 6,
-    "transportation": 33,
+    "transportation": 34,
     "work_school": 1
    },
    "families": {
@@ -649,7 +649,7 @@
     "older-blind": 1,
     "section-5310": 1,
     "nemt": 1,
-    "local-transit": 29,
+    "local-transit": 30,
     "parking-placard": 1
    },
    "missing": [],
@@ -657,8 +657,8 @@
   },
   "IN": {
    "name": "Indiana",
-   "listings": 122,
-   "county_listings": 81,
+   "listings": 123,
+   "county_listings": 82,
    "by_category": {
     "benefits": 1,
     "children": 3,
@@ -674,7 +674,7 @@
     "ramps_home": 5,
     "rights_legal": 4,
     "sensory": 7,
-    "transportation": 59,
+    "transportation": 60,
     "work_school": 1
    },
    "families": {
@@ -694,7 +694,7 @@
     "older-blind": 2,
     "section-5310": 1,
     "nemt": 1,
-    "local-transit": 55,
+    "local-transit": 56,
     "parking-placard": 1
    },
    "missing": [],
@@ -925,8 +925,8 @@
   },
   "MD": {
    "name": "Maryland",
-   "listings": 102,
-   "county_listings": 65,
+   "listings": 103,
+   "county_listings": 66,
    "by_category": {
     "benefits": 1,
     "children": 3,
@@ -942,7 +942,7 @@
     "ramps_home": 5,
     "rights_legal": 4,
     "sensory": 5,
-    "transportation": 47,
+    "transportation": 48,
     "work_school": 1
    },
    "families": {
@@ -962,7 +962,7 @@
     "older-blind": 1,
     "section-5310": 1,
     "nemt": 25,
-    "local-transit": 1,
+    "local-transit": 2,
     "parking-placard": 1
    },
    "missing": [
@@ -972,8 +972,8 @@
   },
   "MA": {
    "name": "Massachusetts",
-   "listings": 97,
-   "county_listings": 57,
+   "listings": 98,
+   "county_listings": 58,
    "by_category": {
     "benefits": 1,
     "children": 3,
@@ -989,7 +989,7 @@
     "ramps_home": 4,
     "rights_legal": 3,
     "sensory": 7,
-    "transportation": 14,
+    "transportation": 15,
     "work_school": 1
    },
    "families": {
@@ -1009,7 +1009,7 @@
     "older-blind": 2,
     "section-5310": 1,
     "nemt": 1,
-    "local-transit": 11,
+    "local-transit": 12,
     "parking-placard": 1
    },
    "missing": [],
@@ -1017,8 +1017,8 @@
   },
   "MI": {
    "name": "Michigan",
-   "listings": 247,
-   "county_listings": 211,
+   "listings": 248,
+   "county_listings": 212,
    "by_category": {
     "benefits": 1,
     "children": 3,
@@ -1033,7 +1033,7 @@
     "ramps_home": 4,
     "rights_legal": 3,
     "sensory": 17,
-    "transportation": 99,
+    "transportation": 100,
     "work_school": 1
    },
    "families": {
@@ -1053,7 +1053,7 @@
     "older-blind": 2,
     "section-5310": 1,
     "nemt": 2,
-    "local-transit": 94,
+    "local-transit": 95,
     "parking-placard": 1
    },
    "missing": [],
@@ -1150,8 +1150,8 @@
   },
   "MO": {
    "name": "Missouri",
-   "listings": 98,
-   "county_listings": 62,
+   "listings": 99,
+   "county_listings": 63,
    "by_category": {
     "benefits": 1,
     "children": 3,
@@ -1167,7 +1167,7 @@
     "ramps_home": 2,
     "rights_legal": 13,
     "sensory": 6,
-    "transportation": 20,
+    "transportation": 21,
     "work_school": 1
    },
    "families": {
@@ -1187,7 +1187,7 @@
     "older-blind": 2,
     "section-5310": 1,
     "nemt": 1,
-    "local-transit": 16,
+    "local-transit": 17,
     "parking-placard": 1
    },
    "missing": [],
@@ -1459,8 +1459,8 @@
   },
   "NY": {
    "name": "New York",
-   "listings": 161,
-   "county_listings": 122,
+   "listings": 162,
+   "county_listings": 123,
    "by_category": {
     "benefits": 1,
     "children": 4,
@@ -1476,7 +1476,7 @@
     "ramps_home": 16,
     "rights_legal": 9,
     "sensory": 7,
-    "transportation": 44,
+    "transportation": 45,
     "work_school": 1
    },
    "families": {
@@ -1496,7 +1496,7 @@
     "older-blind": 2,
     "section-5310": 1,
     "nemt": 2,
-    "local-transit": 39,
+    "local-transit": 40,
     "parking-placard": 1
    },
    "missing": [],
@@ -1593,8 +1593,8 @@
   },
   "OH": {
    "name": "Ohio",
-   "listings": 225,
-   "county_listings": 186,
+   "listings": 252,
+   "county_listings": 213,
    "by_category": {
     "benefits": 1,
     "children": 3,
@@ -1610,7 +1610,7 @@
     "ramps_home": 12,
     "rights_legal": 3,
     "sensory": 4,
-    "transportation": 46,
+    "transportation": 73,
     "work_school": 1
    },
    "families": {
@@ -1630,7 +1630,7 @@
     "older-blind": 1,
     "section-5310": 1,
     "nemt": 1,
-    "local-transit": 42,
+    "local-transit": 69,
     "parking-placard": 1
    },
    "missing": [],
@@ -1682,8 +1682,8 @@
   },
   "OR": {
    "name": "Oregon",
-   "listings": 86,
-   "county_listings": 52,
+   "listings": 103,
+   "county_listings": 69,
    "by_category": {
     "benefits": 1,
     "children": 3,
@@ -1697,7 +1697,7 @@
     "navigation": 4,
     "rights_legal": 7,
     "sensory": 6,
-    "transportation": 34,
+    "transportation": 51,
     "work_school": 1
    },
    "families": {
@@ -1716,7 +1716,7 @@
     "phone-equipment": 2,
     "older-blind": 2,
     "section-5310": 1,
-    "nemt": 1,
+    "nemt": 18,
     "local-transit": 30,
     "parking-placard": 1
    },
@@ -1949,8 +1949,8 @@
   },
   "TX": {
    "name": "Texas",
-   "listings": 184,
-   "county_listings": 145,
+   "listings": 188,
+   "county_listings": 149,
    "by_category": {
     "benefits": 1,
     "children": 6,
@@ -1966,7 +1966,7 @@
     "ramps_home": 3,
     "rights_legal": 6,
     "sensory": 6,
-    "transportation": 70,
+    "transportation": 74,
     "work_school": 1
    },
    "families": {
@@ -1986,7 +1986,7 @@
     "older-blind": 1,
     "section-5310": 1,
     "nemt": 2,
-    "local-transit": 65,
+    "local-transit": 69,
     "parking-placard": 1
    },
    "missing": [],

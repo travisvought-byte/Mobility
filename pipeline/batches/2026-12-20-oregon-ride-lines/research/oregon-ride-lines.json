@@ -1,0 +1,416 @@
+[
+ {
+  "place": "OR",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "NW Rides (Columbia Pacific CCO members): Medicaid rides",
+  "org": "NW Rides",
+  "what": "Books Oregon Health Plan (OHP Plus) rides to covered care for Columbia Pacific CCO members in Clatsop, Columbia, Tillamook counties, per the state’s transportation brokerage map.",
+  "next_step": "Call 888-793-0439 before the day of your appointment; travel costs must be approved before you go.",
+  "counties": [
+   "Clatsop",
+   "Columbia",
+   "Tillamook"
+  ],
+  "phone": "888-793-0439",
+  "url": "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+  "sources": [
+   "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+   "https://www.oregon.gov/oha/HSD/OHP/Pages/NEMT.aspx"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Oregon Health Authority NEMT page and Transportation Brokerage Map (effective July 1, 2023; map read from a copy retrieved December 2, 2026) list 888-793-0439 for Clatsop, Columbia, Tillamook."
+ },
+ {
+  "place": "OR",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "NW MedLink (all other members): Medicaid rides",
+  "org": "NW MedLink",
+  "what": "Books Oregon Health Plan (OHP Plus) rides to covered care for all other members in Clatsop, Columbia, Tillamook counties, per the state’s transportation brokerage map.",
+  "next_step": "Call 833-585-4221 before the day of your appointment; travel costs must be approved before you go.",
+  "counties": [
+   "Clatsop",
+   "Columbia",
+   "Tillamook"
+  ],
+  "phone": "833-585-4221",
+  "url": "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+  "sources": [
+   "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+   "https://www.oregon.gov/oha/HSD/OHP/Pages/NEMT.aspx"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Oregon Health Authority NEMT page and Transportation Brokerage Map (effective July 1, 2023; map read from a copy retrieved December 2, 2026) list 833-585-4221 for Clatsop, Columbia, Tillamook."
+ },
+ {
+  "place": "OR",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Ride to Care (Health Share of Oregon members): Medicaid rides",
+  "org": "Ride to Care",
+  "what": "Books Oregon Health Plan (OHP Plus) rides to covered care for Health Share of Oregon members in Clackamas, Multnomah, Washington counties, per the state’s transportation brokerage map.",
+  "next_step": "Call 855-321-4899 before the day of your appointment; travel costs must be approved before you go.",
+  "counties": [
+   "Clackamas",
+   "Multnomah",
+   "Washington"
+  ],
+  "phone": "855-321-4899",
+  "url": "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+  "sources": [
+   "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+   "https://www.oregon.gov/oha/HSD/OHP/Pages/NEMT.aspx"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Oregon Health Authority NEMT page and Transportation Brokerage Map (effective July 1, 2023; map read from a copy retrieved December 2, 2026) list 855-321-4899 for Clackamas, Multnomah, Washington."
+ },
+ {
+  "place": "OR",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "MTM (Trillium members): Medicaid rides",
+  "org": "MTM",
+  "what": "Books Oregon Health Plan (OHP Plus) rides to covered care for Trillium members in Clackamas, Multnomah, Washington counties, per the state’s transportation brokerage map.",
+  "next_step": "Call 877-583-1552 before the day of your appointment; travel costs must be approved before you go.",
+  "counties": [
+   "Clackamas",
+   "Multnomah",
+   "Washington"
+  ],
+  "phone": "877-583-1552",
+  "url": "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+  "sources": [
+   "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+   "https://www.oregon.gov/oha/HSD/OHP/Pages/NEMT.aspx"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Oregon Health Authority NEMT page and Transportation Brokerage Map (effective July 1, 2023; map read from a copy retrieved December 2, 2026) list 877-583-1552 for Clackamas, Multnomah, Washington."
+ },
+ {
+  "place": "OR",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Tri-County MedLink (all other members): Medicaid rides",
+  "org": "Tri-County MedLink",
+  "what": "Books Oregon Health Plan (OHP Plus) rides to covered care for all other members in Clackamas, Multnomah, Washington counties, per the state’s transportation brokerage map.",
+  "next_step": "Call 866-336-2906 before the day of your appointment; travel costs must be approved before you go.",
+  "counties": [
+   "Clackamas",
+   "Multnomah",
+   "Washington"
+  ],
+  "phone": "866-336-2906",
+  "url": "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+  "sources": [
+   "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+   "https://www.oregon.gov/oha/HSD/OHP/Pages/NEMT.aspx"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Oregon Health Authority NEMT page and Transportation Brokerage Map (effective July 1, 2023; map read from a copy retrieved December 2, 2026) list 866-336-2906 for Clackamas, Multnomah, Washington."
+ },
+ {
+  "place": "OR",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "WellRide (Yamhill Community Care members): Medicaid rides",
+  "org": "WellRide",
+  "what": "Books Oregon Health Plan (OHP Plus) rides to covered care for Yamhill Community Care members in Clackamas, Multnomah, Washington, Marion, Polk, Yamhill counties, per the state’s transportation brokerage map.",
+  "next_step": "Call 844-256-5720 before the day of your appointment; travel costs must be approved before you go.",
+  "counties": [
+   "Clackamas",
+   "Multnomah",
+   "Washington",
+   "Marion",
+   "Polk",
+   "Yamhill"
+  ],
+  "phone": "844-256-5720",
+  "url": "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+  "sources": [
+   "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+   "https://www.oregon.gov/oha/HSD/OHP/Pages/NEMT.aspx"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Oregon Health Authority NEMT page and Transportation Brokerage Map (effective July 1, 2023; map read from a copy retrieved December 2, 2026) list 844-256-5720 for Clackamas, Multnomah, Washington, Marion, Polk, Yamhill."
+ },
+ {
+  "place": "OR",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Marion-Polk MedLink (all other members): Medicaid rides",
+  "org": "Marion-Polk MedLink",
+  "what": "Books Oregon Health Plan (OHP Plus) rides to covered care for all other members in Marion, Polk, Yamhill counties, per the state’s transportation brokerage map.",
+  "next_step": "Call 877-236-4026 before the day of your appointment; travel costs must be approved before you go.",
+  "counties": [
+   "Marion",
+   "Polk",
+   "Yamhill"
+  ],
+  "phone": "877-236-4026",
+  "url": "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+  "sources": [
+   "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+   "https://www.oregon.gov/oha/HSD/OHP/Pages/NEMT.aspx"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Oregon Health Authority NEMT page and Transportation Brokerage Map (effective July 1, 2023; map read from a copy retrieved December 2, 2026) list 877-236-4026 for Marion, Polk, Yamhill."
+ },
+ {
+  "place": "OR",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "LogistiCare (PacificSource members), Marion, Polk and Yamhill: Medicaid rides",
+  "org": "LogistiCare",
+  "what": "Books Oregon Health Plan (OHP Plus) rides to covered care for PacificSource members) in Marion, Polk, Yamhill counties, per the state’s transportation brokerage map.",
+  "next_step": "Call 844-544-1397 before the day of your appointment; travel costs must be approved before you go.",
+  "counties": [
+   "Marion",
+   "Polk",
+   "Yamhill"
+  ],
+  "phone": "844-544-1397",
+  "url": "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+  "sources": [
+   "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+   "https://www.oregon.gov/oha/HSD/OHP/Pages/NEMT.aspx"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Oregon Health Authority NEMT page and Transportation Brokerage Map (effective July 1, 2023; map read from a copy retrieved December 2, 2026) list 844-544-1397 for Marion, Polk, Yamhill."
+ },
+ {
+  "place": "OR",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "LogistiCare (PacificSource members), Hood River and Wasco: Medicaid rides",
+  "org": "LogistiCare",
+  "what": "Books Oregon Health Plan (OHP Plus) rides to covered care for PacificSource members) in Hood River, Wasco counties, per the state’s transportation brokerage map.",
+  "next_step": "Call 855-397-3617 before the day of your appointment; travel costs must be approved before you go.",
+  "counties": [
+   "Hood River",
+   "Wasco"
+  ],
+  "phone": "855-397-3617",
+  "url": "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+  "sources": [
+   "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+   "https://www.oregon.gov/oha/HSD/OHP/Pages/NEMT.aspx"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Oregon Health Authority NEMT page and Transportation Brokerage Map (effective July 1, 2023; map read from a copy retrieved December 2, 2026) list 855-397-3617 for Hood River, Wasco."
+ },
+ {
+  "place": "OR",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "LogistiCare (PacificSource members), Central Oregon: Medicaid rides",
+  "org": "LogistiCare",
+  "what": "Books Oregon Health Plan (OHP Plus) rides to covered care for PacificSource members) in Crook, Deschutes, Jefferson counties, per the state’s transportation brokerage map.",
+  "next_step": "Call 855-397-3619 before the day of your appointment; travel costs must be approved before you go.",
+  "counties": [
+   "Crook",
+   "Deschutes",
+   "Jefferson"
+  ],
+  "phone": "855-397-3619",
+  "url": "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+  "sources": [
+   "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+   "https://www.oregon.gov/oha/HSD/OHP/Pages/NEMT.aspx"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Oregon Health Authority NEMT page and Transportation Brokerage Map (effective July 1, 2023; map read from a copy retrieved December 2, 2026) list 855-397-3619 for Crook, Deschutes, Jefferson."
+ },
+ {
+  "place": "OR",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Central Oregon Intergovernmental Council (all other members): Medicaid rides",
+  "org": "Central Oregon Intergovernmental Council",
+  "what": "Books Oregon Health Plan (OHP Plus) rides to covered care for all other members in Crook, Deschutes, Jefferson counties, per the state’s transportation brokerage map.",
+  "next_step": "Call 866-385-8680 before the day of your appointment; travel costs must be approved before you go.",
+  "counties": [
+   "Crook",
+   "Deschutes",
+   "Jefferson"
+  ],
+  "phone": "866-385-8680",
+  "url": "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+  "sources": [
+   "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+   "https://www.oregon.gov/oha/HSD/OHP/Pages/NEMT.aspx"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Oregon Health Authority NEMT page and Transportation Brokerage Map (effective July 1, 2023; map read from a copy retrieved December 2, 2026) list 866-385-8680 for Crook, Deschutes, Jefferson."
+ },
+ {
+  "place": "OR",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "GOBHI Transportation Services: Medicaid rides",
+  "org": "GOBHI Transportation Services",
+  "what": "Books Oregon Health Plan (OHP Plus) rides to covered care for members in Hood River, Wasco, Lake, Baker, Gilliam, Grant, Harney, Malheur, Morrow, Sherman, Umatilla, Union, Wallowa, Wheeler counties, per the state’s transportation brokerage map.",
+  "next_step": "Call 877-875-4657 before the day of your appointment; travel costs must be approved before you go.",
+  "counties": [
+   "Hood River",
+   "Wasco",
+   "Lake",
+   "Baker",
+   "Gilliam",
+   "Grant",
+   "Harney",
+   "Malheur",
+   "Morrow",
+   "Sherman",
+   "Umatilla",
+   "Union",
+   "Wallowa",
+   "Wheeler"
+  ],
+  "phone": "877-875-4657",
+  "url": "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+  "sources": [
+   "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+   "https://www.oregon.gov/oha/HSD/OHP/Pages/NEMT.aspx"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Oregon Health Authority NEMT page and Transportation Brokerage Map (effective July 1, 2023; map read from a copy retrieved December 2, 2026) list 877-875-4657 for Hood River, Wasco, Lake, Baker, Gilliam, Grant, Harney, Malheur, Morrow, Sherman, Umatilla, Union, Wallowa, Wheeler."
+ },
+ {
+  "place": "OR",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "RideSource (all OHP members in Lane; Trillium members in Western Linn and Western Douglas): Medicaid rides",
+  "org": "RideSource",
+  "what": "Books Oregon Health Plan (OHP Plus) rides to covered care for all OHP members in Lane; Trillium members in Western Linn and Western Douglas in Lane, Benton, Lincoln, Linn, Coos, Curry, Douglas counties, per the state’s transportation brokerage map.",
+  "next_step": "Call 877-800-9899 before the day of your appointment; travel costs must be approved before you go.",
+  "counties": [
+   "Lane",
+   "Benton",
+   "Lincoln",
+   "Linn",
+   "Coos",
+   "Curry",
+   "Douglas"
+  ],
+  "phone": "877-800-9899",
+  "url": "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+  "sources": [
+   "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+   "https://www.oregon.gov/oha/HSD/OHP/Pages/NEMT.aspx"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Oregon Health Authority NEMT page and Transportation Brokerage Map (effective July 1, 2023; map read from a copy retrieved December 2, 2026) list 877-800-9899 for Lane, Benton, Lincoln, Linn, Coos, Curry, Douglas."
+ },
+ {
+  "place": "OR",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Cascades West Ride Line (all other members): Medicaid rides",
+  "org": "Cascades West Ride Line",
+  "what": "Books Oregon Health Plan (OHP Plus) rides to covered care for all other members in Benton, Lincoln, Linn counties, per the state’s transportation brokerage map.",
+  "next_step": "Call 866-724-2975 before the day of your appointment; travel costs must be approved before you go.",
+  "counties": [
+   "Benton",
+   "Lincoln",
+   "Linn"
+  ],
+  "phone": "866-724-2975",
+  "url": "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+  "sources": [
+   "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+   "https://www.oregon.gov/oha/HSD/OHP/Pages/NEMT.aspx"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Oregon Health Authority NEMT page and Transportation Brokerage Map (effective July 1, 2023; map read from a copy retrieved December 2, 2026) list 866-724-2975 for Benton, Lincoln, Linn."
+ },
+ {
+  "place": "OR",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Bay Cities Brokerage (Advanced Health and Umpqua Health Alliance members): Medicaid rides",
+  "org": "Bay Cities Brokerage",
+  "what": "Books Oregon Health Plan (OHP Plus) rides to covered care for Advanced Health and Umpqua Health Alliance members in Coos, Curry, Douglas counties, per the state’s transportation brokerage map.",
+  "next_step": "Call 877-324-8109 before the day of your appointment; travel costs must be approved before you go.",
+  "counties": [
+   "Coos",
+   "Curry",
+   "Douglas"
+  ],
+  "phone": "877-324-8109",
+  "url": "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+  "sources": [
+   "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+   "https://www.oregon.gov/oha/HSD/OHP/Pages/NEMT.aspx"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Oregon Health Authority NEMT page and Transportation Brokerage Map (effective July 1, 2023; map read from a copy retrieved December 2, 2026) list 877-324-8109 for Coos, Curry, Douglas."
+ },
+ {
+  "place": "OR",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Ready Ride (AllCare CCO members): Medicaid rides",
+  "org": "Ready Ride",
+  "what": "Books Oregon Health Plan (OHP Plus) rides to covered care for AllCare CCO members in Coos, Curry, Douglas, Jackson, Josephine counties, per the state’s transportation brokerage map.",
+  "next_step": "Call 800-479-7920 before the day of your appointment; travel costs must be approved before you go.",
+  "counties": [
+   "Coos",
+   "Curry",
+   "Douglas",
+   "Jackson",
+   "Josephine"
+  ],
+  "phone": "800-479-7920",
+  "url": "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+  "sources": [
+   "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+   "https://www.oregon.gov/oha/HSD/OHP/Pages/NEMT.aspx"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Oregon Health Authority NEMT page and Transportation Brokerage Map (effective July 1, 2023; map read from a copy retrieved December 2, 2026) list 800-479-7920 for Coos, Curry, Douglas, Jackson, Josephine."
+ },
+ {
+  "place": "OR",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "TransLink (all other members; all OHP members in Klamath): Medicaid rides",
+  "org": "TransLink",
+  "what": "Books Oregon Health Plan (OHP Plus) rides to covered care for all other members; all OHP members in Klamath in Coos, Curry, Douglas, Jackson, Josephine, Lake, Klamath counties, per the state’s transportation brokerage map.",
+  "next_step": "Call 888-518-8160 before the day of your appointment; travel costs must be approved before you go.",
+  "counties": [
+   "Coos",
+   "Curry",
+   "Douglas",
+   "Jackson",
+   "Josephine",
+   "Lake",
+   "Klamath"
+  ],
+  "phone": "888-518-8160",
+  "url": "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+  "sources": [
+   "https://www.oregon.gov/oha/HSD/OHP/Tools/Transportation%20Brokerage%20Map.pdf",
+   "https://www.oregon.gov/oha/HSD/OHP/Pages/NEMT.aspx"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Oregon Health Authority NEMT page and Transportation Brokerage Map (effective July 1, 2023; map read from a copy retrieved December 2, 2026) list 888-518-8160 for Coos, Curry, Douglas, Jackson, Josephine, Lake, Klamath."
+ }
+]

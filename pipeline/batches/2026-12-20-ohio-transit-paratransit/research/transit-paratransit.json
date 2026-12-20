@@ -1,0 +1,972 @@
+[
+ {
+  "place": "OH",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "Morrow County Area Transit",
+  "org": "Morrow County Job and Family Services",
+  "what": "Countywide demand-response, curb-to-curb public transportation in Morrow County, with out-of-county trips on request. One-way fares are $2, $3 or $4 by zone; riders 60 and older and riders with disabilities pay half. Weekdays 6 a.m. to 6 p.m., Saturdays 6 a.m. to noon. Wheelchair-lift vehicles. Children 11 and under ride with a parent or guardian.",
+  "next_step": "Call (419) 864-3500, 8 a.m. to 4 p.m. weekdays, by noon the business day before your trip. Say if you use a wheelchair; drivers cannot take bookings.",
+  "counties": [
+   "Morrow"
+  ],
+  "phone": "(419) 864-3500",
+  "url": "https://www.morrowcountyareatransit.com/rider_guide/index.php",
+  "sources": [
+   "https://www.morrowcountyareatransit.com/rider_guide/index.php",
+   "https://www.morrowcountyareatransit.com/hours/index.php",
+   "https://www.morrowcountyareatransit.com/"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Morrow County Area Transit rider guide and hours pages: countywide demand response, booking by noon the business day before, fares and half fare for 60+ and disabled riders; complaints go to the Morrow County JFS Director, 619 W. Marion Rd., Mt. Gilead."
+ },
+ {
+  "place": "OH",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "Henry County Transportation Network (HCTN)",
+  "org": "Henry County, Ohio",
+  "what": "County transportation for all Henry County residents to medical and personal appointments and activities, including out-of-county trips. Riders must be ambulatory; wheelchairs and walkers are accepted. The fare is given when you book; an elderly and disabled fare application is available. Rides run Monday to Saturday 4 a.m. to midnight, and Sundays and holidays 6 a.m. to 4 p.m. Office: 1805 Oakwood Avenue, Napoleon.",
+  "next_step": "Call (419) 592-8726, Monday to Friday 8 a.m. to 4 p.m., at least 24 hours ahead for local trips and as early as possible for out-of-county trips. Do not leave ride requests on voicemail.",
+  "counties": [
+   "Henry"
+  ],
+  "phone": "(419) 592-8726",
+  "url": "https://www.henrycountyohio.gov/185/Transportation-Network",
+  "sources": [
+   "https://www.henrycountyohio.gov/185/Transportation-Network"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Henry County Transportation Network page: county department, all citizens of Henry County, 24 hours notice, phone, hours and address."
+ },
+ {
+  "place": "OH",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "Carroll County Transit",
+  "org": "Carroll County, Ohio",
+  "what": "Public, senior, ADA and medical transportation for Carroll County residents, within Carroll County and to surrounding counties; every ride must begin or end in Carroll County. All vehicles are wheelchair accessible. Have exact fare ready if paying cash. Office: 2205 Commerce Drive NW, Carrollton.",
+  "next_step": "Call (330) 627-1900 at least 24 hours before your trip.",
+  "counties": [
+   "Carroll"
+  ],
+  "phone": "(330) 627-1900",
+  "url": "https://carrollcountyohio.us/Transit",
+  "sources": [
+   "https://carrollcountyohio.us/Transit"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Carroll County, Ohio Transit page: service area, 24 hours notice, phone, wheelchair-accessible fleet and address; the page lists two different office hours (8 to 4 and 6 to 6 weekdays), so hours are left out."
+ },
+ {
+  "place": "OH",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "Chillicothe Transit System (CTS), including ADA paratransit and RossGo",
+  "org": "City of Chillicothe Transit Department",
+  "what": "Fixed routes and on-demand rides in Chillicothe, complementary ADA paratransit, and RossGo, which takes Medicaid-eligible Ross County residents to medical care in 16 counties. All CTS services are currently fare-free. Service runs Monday to Friday 6 a.m. to 9 p.m. and Saturday 10 a.m. to 6 p.m. Office: 575 E. 7th St., Chillicothe.",
+  "next_step": "Call 740-773-1569 (Ohio Relay 1-800-750-0750) or email Transit@ChillicotheOH.gov to ask about paratransit or RossGo rides.",
+  "counties": [
+   "Ross"
+  ],
+  "phone": "740-773-1569",
+  "url": "https://www.chillicotheoh.gov/departments/transit_department/index.php",
+  "sources": [
+   "https://www.chillicotheoh.gov/departments/transit_department/index.php"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "City of Chillicothe Transit Department page: fixed route, on-demand, ADA paratransit and RossGo (Medicaid NEMT for Ross County residents), fare-free, hours, phone, email and address."
+ },
+ {
+  "place": "OH",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "Coshocton Public Transit",
+  "org": "Coshocton County, Ohio",
+  "what": "Shared rides open to the general public, including people with disabilities, free within Coshocton County. Out-of-county one-way fares run $8 (up to 25 miles) to $30 (101 to 130 miles); riders 60 and older or with a disability can apply for half-price fares. Vehicles are wheelchair accessible. Rides and scheduling Monday to Friday 6 a.m. to 6 p.m. Office: 401 Main Street, Coshocton.",
+  "next_step": "Call 740.622.7139 (after hours press 0 and leave a message) or email transportation@coshoctoncounty.net at least 48 business hours before your trip.",
+  "counties": [
+   "Coshocton"
+  ],
+  "phone": "740.622.7139",
+  "url": "https://www.coshoctoncounty.net/transportation/",
+  "sources": [
+   "https://www.coshoctoncounty.net/transportation/",
+   "https://www.coshoctoncounty.net/transportation/public-fares/",
+   "https://www.coshoctoncounty.net/transportation/contact-us/"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Coshocton Public Transit pages: open to the general public including persons with disabilities, 48 business hours notice, free in county, out-of-county fare table, half-price E&D rates, contact and hours."
+ },
+ {
+  "place": "OH",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "Athens Public Transit (APT) and Athens On Demand, with ADA paratransit",
+  "org": "Hocking Athens Perry Community Action (HAPCAP)",
+  "what": "Bus routes in the City of Athens, Albany, Nelsonville, Chauncey and The Plains, county-wide Athens On Demand rides, and ADA paratransit for riders approved after a functional assessment (a health care professional signs the ADA application). APT fares are free through April 2027; standard fares are $1 on APT ($0.50 reduced) and $2 on Athens On Demand ($1 reduced). Paratransit trips must start and end within 3/4 mile of a route.",
+  "next_step": "Call APT at (740) 592-2727 or Athens On Demand at (740) 597-2404 at least 24 hours ahead (scheduling Monday to Friday 8 a.m. to 4 p.m.), and book your return trip too. Ohio Relay TTY: 1-800-750-0750.",
+  "counties": [
+   "Athens"
+  ],
+  "phone": "(740) 592-2727",
+  "url": "https://hapcap.org/transportation/athens-public-transit/paratransit-service/",
+  "sources": [
+   "https://hapcap.org/transportation/athens-public-transit/paratransit-service/",
+   "https://hapcap.org/transportation/athens-public-transit/"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "HAPCAP Athens Public Transit and paratransit pages: service area, functional assessment, 24 hours notice, phones and fares."
+ },
+ {
+  "place": "OH",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "Logan Public Transit (LPT)",
+  "org": "Hocking Athens Perry Community Action (HAPCAP)",
+  "what": "Curb-to-curb rides anywhere in Hocking County and the City of Logan for all residents, workers and visitors. Zone fares are $2, $3 or $4 one way; seniors 65 and older, children and people with disabilities pay $1, $2 or $3 with an approved application. Same-day rides, when space allows, cost double.",
+  "next_step": "Call 740-385-6999, Monday to Friday 8 a.m. to 5 p.m., at least 24 hours ahead.",
+  "counties": [
+   "Hocking"
+  ],
+  "phone": "740-385-6999",
+  "url": "https://hapcap.org/transportation/logan-public-transit/",
+  "sources": [
+   "https://hapcap.org/transportation/logan-public-transit/"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "HAPCAP Logan Public Transit page: Hocking County and City of Logan, 24 hours notice, zone fares and discounts, phone."
+ },
+ {
+  "place": "OH",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "Perry County Transit",
+  "org": "Perry County Transit",
+  "what": "Public curb-to-curb, shared-ride demand-response service across Perry County, first come, first served, Monday to Friday 6 a.m. to 6 p.m. In-county one-way fares run $2 (up to 5 miles) to $9 (35 to 40 miles); riders 60 and older, people with disabilities, veterans, active service members and Medicare card holders who live in Perry County can apply for half fare. Out-of-county trips up to 100 miles cost $15 to $80 one way. Same-day trips add $2. Office: 499 North State Street, New Lexington.",
+  "next_step": "Call 740-342-2810 (TTY 800-750-0750) or use the Mobility by Ecolane app, and give your name, pickup, destination, time and phone number. Say if you need a wheelchair or a personal care attendant.",
+  "counties": [
+   "Perry"
+  ],
+  "phone": "740-342-2810",
+  "url": "https://www.perrycountytransit.com/",
+  "sources": [
+   "https://www.perrycountytransit.com/",
+   "https://www.perrycountytransit.com/transit-hours-fares.html",
+   "https://www.perrycountytransit.com/transit-schedule-your-ride.html"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Perry County Transit home, hours and fares, and schedule-your-ride pages: county-wide demand response, fares, Honored Citizen half fare, out-of-county fares effective July 1, 2025, booking details."
+ },
+ {
+  "place": "OH",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "Hancock Area Transportation Services (HATS)",
+  "org": "Hancock Hardin Wyandot Putnam Community Action Commission",
+  "what": "Public transportation for Hancock County residents, with coordinated out-of-county trips. Fares: $2 in Findlay and $4 to $6 by county zone; riders 65 and older or with a disability pay half with an approved application; children 8 and under ride free with an adult. Pickups Monday to Friday 7:15 a.m. to 9:30 p.m. The whole fleet is wheelchair accessible and door-to-door help is available on request. Office: 440 Scott Ave., Findlay.",
+  "next_step": "Call 419-423-7261, Monday to Friday 8 a.m. to 4:30 p.m., the same day or up to two weeks ahead, or book at requestmyrides.com. Ohio Relay: 1-800-750-0750.",
+  "counties": [
+   "Hancock"
+  ],
+  "phone": "419-423-7261",
+  "url": "https://www.hhwpcac.org/programs/hats/",
+  "sources": [
+   "https://www.hhwpcac.org/programs/hats/"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "HHWP Community Action Commission HATS page: Hancock County service, booking window, fares and discounts, hours, wheelchair-accessible fleet, office address."
+ },
+ {
+  "place": "OH",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "Wyandot Rides",
+  "org": "Hancock Hardin Wyandot Putnam Community Action Commission",
+  "what": "Public transportation for Wyandot County residents: $2 within Upper Sandusky or Carey and $3 elsewhere in the county; out-of-county trips are limited and priced by trip. Children 8 and under ride free with an adult. Buses run Monday to Friday, first pickup 7:15 a.m., last drop-off 5 p.m. Vehicles are wheelchair accessible and door-to-door help is available on request.",
+  "next_step": "Call 419-731-0019, ext. 21, Monday to Friday 8 a.m. to 4:30 p.m., the same day or up to two weeks ahead, or book at requestmyrides.com.",
+  "counties": [
+   "Wyandot"
+  ],
+  "phone": "419-731-0019",
+  "url": "https://www.hhwpcac.org/programs/wyandot-rides/",
+  "sources": [
+   "https://www.hhwpcac.org/programs/wyandot-rides/"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "HHWP Community Action Commission Wyandot Rides page: county service, booking, fares, hours and accessible vehicles."
+ },
+ {
+  "place": "OH",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "Community Action Rural Transit System (CARTS)",
+  "org": "Community Action Agency of Columbiana County",
+  "what": "General public transportation for everyone in Columbiana County, with trips into Mahoning, Portage, Stark, Jefferson, Trumbull and other counties; every trip must start or end in Columbiana County. Monday to Saturday 5 a.m. to 8 p.m. The fleet is 100% wheelchair accessible. CARTS Connex routes run in Salem, Columbiana and East Liverpool.",
+  "next_step": "Call 330-424-4015, Monday to Friday 8 a.m. to 4 p.m., at least 24 hours ahead. You get an automated call the night before with your pickup time.",
+  "counties": [
+   "Columbiana"
+  ],
+  "phone": "330-424-4015",
+  "url": "https://caaofcc.org/carts/",
+  "sources": [
+   "https://caaofcc.org/carts/"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Community Action Agency of Columbiana County CARTS page: general public, service area, 24 hours notice, phone, hours, accessible fleet; the page says only \"a small fare\"."
+ },
+ {
+  "place": "OH",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "PICCA Transit",
+  "org": "Pickaway County Community Action (PICCA)",
+  "what": "Demand-response rides within Pickaway County for everyone regardless of age or income (riders 13 and older may ride alone), plus the free Flex Bus in Circleville and the free Rickenbacker Shuttle. Demand-response fares in Circleville are $1 with 24 hours notice or $3 with one hour; outside the city, $1 or $3 plus $1 a mile. Demand-response buses are wheelchair accessible and run Monday to Friday 7 a.m. to 4 p.m. Paratransit needs an application. Office: 469 E. Ohio St., Circleville.",
+  "next_step": "Call 740-474-8835 (TTY 1-800-750-0750) at least one hour before pickup, up to four weeks ahead.",
+  "counties": [
+   "Pickaway"
+  ],
+  "phone": "740-474-8835",
+  "url": "https://www.picca.info/transportation-1",
+  "sources": [
+   "https://www.picca.info/transportation-1"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "PICCA transportation page: who can ride, booking window, fares, hours, wheelchair-accessible demand response, paratransit application."
+ },
+ {
+  "place": "OH",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "Springfield City Area Transit (SCAT): ADA paratransit and Dial-a-Ride",
+  "org": "City of Springfield, Ohio",
+  "what": "ADA paratransit for riders who cannot use the fixed routes, and Dial-a-Ride by appointment for all citizens within 3/4 mile of the fixed-route service area in Springfield. Service runs Monday to Friday 6:40 a.m. to 6:40 p.m. Office: 100 W. Jefferson St., Springfield.",
+  "next_step": "Call SCAT at 937-328-7228 (937-328-SCAT) to ask about paratransit eligibility and to book Dial-a-Ride.",
+  "counties": [
+   "Clark"
+  ],
+  "phone": "937-328-7228",
+  "url": "https://springfieldohio.gov/springfield-city-area-transit-scat/",
+  "sources": [
+   "https://springfieldohio.gov/springfield-city-area-transit-scat/"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "City of Springfield SCAT page (read from a stored copy with no retrieval date): ADA paratransit, Dial-a-Ride, hours, phone and address; county placed by the city."
+ },
+ {
+  "place": "OH",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "Harrison County Public Transit (Rural Transit)",
+  "org": "Harrison County, Ohio",
+  "what": "County public transit for Harrison County. Office: 536 North Main Street, Cadiz.",
+  "next_step": "Call 740-942-1369 or toll-free 1-866-576-3391 and ask how to book a ride, the fare and whether a wheelchair-accessible vehicle is available.",
+  "counties": [
+   "Harrison"
+  ],
+  "phone": "740-942-1369",
+  "url": "https://www.harrisoncountyohio.gov/public-transit",
+  "sources": [
+   "https://www.harrisoncountyohio.gov/public-transit"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Harrison County public transit page: name, phones and address only; its brochure PDF is an image with no readable text."
+ },
+ {
+  "place": "OH",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "Access Tusc Transit",
+  "org": "Access Tusc",
+  "what": "Nonprofit transit for Tuscarawas County residents, Monday to Friday 6 a.m. to 6 p.m. One-way fares are $3 within Dover and New Philadelphia, $4 elsewhere in the county, and $35 to $115 for trips outside the county (up to 150 miles). Riders 60 and older, with a permanent or temporary disability, U.S. military veterans and active service members can apply for half fare.",
+  "next_step": "Call 234-801-8007 (TTY 711 or 800-750-0750) to schedule a ride. Have exact fare or a pass; drivers do not make change.",
+  "counties": [
+   "Tuscarawas"
+  ],
+  "phone": "234-801-8007",
+  "url": "https://www.accesstusc.org/access-tusc-transit",
+  "sources": [
+   "https://www.accesstusc.org/access-tusc-transit",
+   "https://www.accesstusc.org/services-1"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Access Tusc Transit and fares pages: county service, hours, phone, fares and half-fare eligibility."
+ },
+ {
+  "place": "OH",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "Preble Transit",
+  "org": "Preble County Council on Aging",
+  "what": "Public transportation for the general public within Preble County. Per-trip fares from October 1, 2026: $5 in Eaton; $6 Gratis, West Alexandria, Camden and Lewisburg; $7 West Manchester, New Paris and Eldorado; $8 West Elkton, Verona and Somerville; $10 College Corner. Dispatch is open 6 a.m. to 5 p.m. Office: 800 East St. Clair Street, Eaton.",
+  "next_step": "Call 937-456-9272 or toll-free 1-800-238-5146 (Ohio Relay 1-800-750-0750) to schedule.",
+  "counties": [
+   "Preble"
+  ],
+  "phone": "937-456-9272",
+  "url": "https://prebleseniorcenter.org/services/transportation/",
+  "sources": [
+   "https://prebleseniorcenter.org/services/transportation/",
+   "https://prebleseniorcenter.org/"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Preble County Council on Aging transportation page: general public in Preble County, fares effective October 1, 2026, dispatch hours from November 9, 2026, phones."
+ },
+ {
+  "place": "OH",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "Greenville Transit System (GTS)",
+  "org": "City of Greenville, Ohio",
+  "what": "City-owned public transit open to all residents and visitors of Greenville, serving Greenville and Darke County, first come, first served. Monday to Friday 6 a.m. to 7 p.m., Saturday 8 a.m. to 7 p.m., Sunday 8 a.m. to 1 p.m. Wheelchair-accessible vehicles are available. Office: 1425 KitchenAid Way, Greenville.",
+  "next_step": "Call 937-547-1811 (TTY 800-750-0750) or use the GTS rider app, and tell the scheduler about any special needs.",
+  "counties": [
+   "Darke"
+  ],
+  "phone": "937-547-1811",
+  "url": "https://www.cityofgreenville.org/2172/Transit-Home",
+  "sources": [
+   "https://www.cityofgreenville.org/2172/Transit-Home"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "City of Greenville Transit page: who can ride, Greenville and Darke County, hours, accessible vehicles, phone and address."
+ },
+ {
+  "place": "OH",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "TRIPS public transportation (Sandusky County)",
+  "org": "Great Lakes Community Action Partnership (GLCAP)",
+  "what": "Low-cost demand-response rides for Sandusky County residents (pickup must be in the county); seniors 60 and older get special fares and caregivers ride free. One-way fares are $2, $3 or $4 by zone. Monday to Friday 5 a.m. to 7 p.m. and Saturday 5 a.m. to noon. Wheelchair-accessible vehicles by availability. The TRIPS Fremont Shuttle costs $1 a ride.",
+  "next_step": "Call TRIPS dispatch at 419-332-8091 (TTY 800-750-0750) at least 24 hours ahead.",
+  "counties": [
+   "Sandusky"
+  ],
+  "phone": "419-332-8091",
+  "url": "https://www.glcap.org/programs/transportation/public-transportation/",
+  "sources": [
+   "https://www.glcap.org/programs/transportation/public-transportation/"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "GLCAP public transportation page: TRIPS demand response for Sandusky County, 24 hours notice, fares, hours, accessible vehicles, Fremont Shuttle."
+ },
+ {
+  "place": "OH",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "Meigs County Public Transit (MCPT)",
+  "org": "Meigs County Job and Family Services",
+  "what": "Shared rides open to everyone across Meigs County, with no fares. Trips can go to Mason, West Virginia when they start in Meigs County, and to other places outside the county depending on the trip. Curb-to-curb. Office: 117 East Memorial Drive, Pomeroy.",
+  "next_step": "Call (740) 444-5555 (Ohio Relay 711), Monday to Friday from 7 a.m., as early as you can; cancel at least 24 hours ahead. You get a reminder the day before.",
+  "counties": [
+   "Meigs"
+  ],
+  "phone": "(740) 444-5555",
+  "url": "https://meigstransit.org/",
+  "sources": [
+   "https://meigstransit.org/",
+   "https://meigsdjfs.net/meigs-transit/"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Meigs County Public Transit site (linked from Meigs County JFS): open to everyone, no fares, service area, booking and address; the page gives 3:30 and 4 p.m. as different closing times."
+ },
+ {
+  "place": "OH",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "Wilmington Transit System",
+  "org": "City of Wilmington, Ohio",
+  "what": "Rides in Wilmington for $2 one way; riders who are elderly or disabled pay $1 in designated areas with a Wilmington Transit ID card. Trips outside city limits are priced by mileage and wait time. Monday to Friday 6:30 a.m. to 7:30 p.m., Saturday and Sunday 9 a.m. to 3 p.m. All vehicles are wheelchair accessible.",
+  "next_step": "Call dispatch at (937) 382-7961 (TTY 1-800-750-0750) to book; cancel at least one hour before pickup.",
+  "counties": [
+   "Clinton"
+  ],
+  "phone": "(937) 382-7961",
+  "url": "https://wilmingtonoh.org/municipal-services/wilmington-transit-system/",
+  "sources": [
+   "https://wilmingtonoh.org/municipal-services/wilmington-transit-system/"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "City of Wilmington Transit System page (read from a stored copy with no retrieval date): fares, hours, accessible vehicles, dispatch phone; county placed by the city."
+ },
+ {
+  "place": "OH",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "FRS Transportation",
+  "org": "FRS Transportation",
+  "what": "Public transportation for anyone in Highland, Adams and Brown counties, with trips to the Dayton, Columbus, Cincinnati and Portsmouth areas through grants and contracts. Wheelchair-accessible vehicles; wheelchair riders need a safe, accessible ramp at home. Dispatch Monday to Friday 6 a.m. to 6 p.m. and Saturday 8 a.m. to 6 p.m.; drivers run Monday to Saturday 5 a.m. to 11 p.m.",
+  "next_step": "Call your county line (Highland 937-393-0585, Adams 937-779-3212, Brown 937-483-1617; Ohio Relay 1-800-750-0750) or use the Request a Trip page or the TripPortal app.",
+  "counties": [
+   "Highland",
+   "Adams",
+   "Brown"
+  ],
+  "phone": "937-393-0585",
+  "url": "https://www.frstransportation.org/",
+  "sources": [
+   "https://www.frstransportation.org/",
+   "https://www.frstransportation.org/rider-policies"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "FRS Transportation home and rider policies pages: three-county service, county phones, dispatch and driver hours, wheelchair rules."
+ },
+ {
+  "place": "OH",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "Access Scioto County (ASC) Public Transit and Dial-A-Ride",
+  "org": "Access Scioto County",
+  "what": "Public curb-to-curb Dial-A-Ride for anyone in Scioto County and South Shore, Kentucky, with door-to-door help on request and a connector to GoBus. One-way fares start at $1 for the first grid area plus 50 cents for each added area; riders 60 and older, riders with disabilities, children 12 and under and veterans pay half. Monday to Friday 6 a.m. to 6 p.m.; Saturday 8 a.m. to 4 p.m. in Portsmouth, New Boston, Wheelersburg, Rosemount and West Portsmouth. Office: 601 Eighth Street, Portsmouth.",
+  "next_step": "Call 740-353-5626 (ext. 203 for GoBus connections); for Saturday rides call 740-353-5165.",
+  "counties": [
+   "Scioto"
+  ],
+  "phone": "740-353-5626",
+  "url": "https://www.asctransit.com/",
+  "sources": [
+   "https://www.asctransit.com/",
+   "https://www.asctransit.com/how-much-does-it-cost.html"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Access Scioto County site and fares page: open to the public, service area, fares and reduced fare, hours, phones."
+ },
+ {
+  "place": "OH",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "Sandusky Transit System (STS) Dial-A-Ride and ADA paratransit",
+  "org": "City of Sandusky, Ohio",
+  "what": "Dial-A-Ride is open to the general public in the Sandusky urbanized area for $5 one way ($2.50 with an Elderly/Disabled card), Monday to Saturday 6 a.m. to 6 p.m. ADA paratransit serves riders whose disability prevents them from using STS fixed routes, after an application and assessment, within 3/4 mile of a route, seven days a week 6 a.m. to 10:30 p.m.",
+  "next_step": "Call 419.627.0740, Monday to Friday 8 a.m. to 4 p.m., up to two weeks ahead (advance reservations required). Tell dispatch about a wheelchair, attendant or service animal; cancel at least two hours before pickup.",
+  "counties": [
+   "Erie"
+  ],
+  "phone": "419.627.0740",
+  "url": "https://www.cityofsandusky.com/community/sandusky_transit_system/dialarideparatransit.php",
+  "sources": [
+   "https://www.cityofsandusky.com/community/sandusky_transit_system/dialarideparatransit.php",
+   "https://www.cityofsandusky.com/community/sandusky_transit_system/index.php"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "City of Sandusky STS pages: Dial-A-Ride and paratransit eligibility, area, fares, hours, booking window; county placed by the city."
+ },
+ {
+  "place": "OH",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "Shelby Public Transit",
+  "org": "City of Sidney",
+  "what": "City service in Sidney and about three miles around it (Monday to Friday 5 a.m. to 4:30 p.m.), county service for trips within Shelby County (Monday to Friday 8 a.m. to 4 p.m.), and connecting service to Miami County. Office: 413 S. VanDemark Road, Sidney.",
+  "next_step": "Call 937-492-6117 by 5 p.m. the day before your trip.",
+  "counties": [
+   "Shelby"
+  ],
+  "phone": "937-492-6117",
+  "url": "https://www.sidneyoh.com/219/Shelby-Public-Transit",
+  "sources": [
+   "https://www.sidneyoh.com/219/Shelby-Public-Transit"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "City of Sidney Shelby Public Transit page: city and county service areas, hours, booking deadline, phone and address."
+ },
+ {
+  "place": "CA",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "Access Services: ADA paratransit for Los Angeles County",
+  "org": "Access Services",
+  "what": "ADA paratransit for people whose disability keeps them from using accessible buses and trains in Los Angeles County, decided by an in-person Transit Evaluation (Access gives a free ride to it; a decision comes by mail within 21 days). Serves places within 3/4 mile of any LA County fixed bus route or Metro Rail station, including nearby parts of San Bernardino, Orange and Ventura counties, 4 a.m. to midnight daily. One-way fares depend on distance, up to $3.50.",
+  "next_step": "To apply, get an Access ID at eligibility.accessla.org or by calling 1-800-827-0829, option 3 (TDD 1-800-827-1359), then call 626-532-1616 (TDD 626-532-1620) to schedule your evaluation.",
+  "counties": [
+   "Los Angeles"
+  ],
+  "phone": "1-800-827-0829",
+  "url": "https://accessla.org/riding_access/gaining_eligibility.html",
+  "sources": [
+   "https://accessla.org/riding_access/gaining_eligibility.html",
+   "https://accessla.org/riding_access/overview.html"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Access Services eligibility and overview pages: eligibility, evaluation, phones, service area, hours, fares; the reservation line is not on the pages read."
+ },
+ {
+  "place": "IL",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "Pace ADA Paratransit (Chicago and suburbs)",
+  "org": "Pace Suburban Bus",
+  "what": "ADA paratransit across the City of Chicago and within 3/4 mile of Pace suburban routes for riders certified by the Northern Illinois Transit Authority (NITA) as unable to use fixed-route buses or trains because of a disability or health condition. The fare is $3.25 a trip (10 tickets $32.50). Service runs the same hours as Pace and CTA routes. To get certified, call NITA at 312-663-4357, Monday to Friday 8 a.m. to 5 p.m.; NITA gives a free ride to the in-person interview and decides within 21 days.",
+  "next_step": "Reserve the day before by calling the line for your area: Chicago (866) 926-9631; DuPage (800) 713-7445; Kane (866) 727-6842; McHenry (800) 451-4599; North and Central Lake (800) 201-6446; North Suburban Cook and Southeast Lake (800) 554-7599; South Suburban Cook (866) 248-6868.",
+  "counties": [
+   "Cook",
+   "DuPage",
+   "Kane",
+   "McHenry",
+   "Lake"
+  ],
+  "phone": "(866) 926-9631",
+  "url": "https://www.pacebus.com/ada-paratransit-service",
+  "sources": [
+   "https://www.pacebus.com/ada-paratransit-service",
+   "https://www.pacebus.com/contact-directory?category%5B56%5D=56",
+   "https://nita.illinois.gov/riders/accessible-transit#ADA-Paratransit"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Pace ADA paratransit page and contact directory (reservation lines by area) and NITA certification page."
+ },
+ {
+  "place": "TX",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "DART Paratransit (Dallas area)",
+  "org": "Dallas Area Rapid Transit",
+  "what": "ADA paratransit for people with disabilities who cannot use DART buses or trains, to and from Addison, Carrollton, Cockrell Hill, Dallas, Farmers Branch, Garland, Glenn Heights, Irving, Plano, Richardson, Rowlett, University Park and DFW Airport. The fare is $3.50 (10-trip coupons $35); personal care attendants ride free.",
+  "next_step": "For certification call 214-828-6717 (Monday to Friday 8 a.m. to 5 p.m.). Book on DART’s web portal any time, or call 214-515-7272, option 3 (live scheduling Monday to Friday 8 a.m. to 5 p.m.).",
+  "counties": [
+   "Dallas",
+   "Collin"
+  ],
+  "phone": "214-515-7272",
+  "url": "https://www.dart.org/guide/transit-and-use/paratransit-services",
+  "sources": [
+   "https://www.dart.org/guide/transit-and-use/paratransit-services"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "DART paratransit page: eligibility, certification and reservation phones, fares and the cities served; counties placed by the cities named."
+ },
+ {
+  "place": "TX",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "METROLift paratransit (Houston)",
+  "org": "Metropolitan Transit Authority of Harris County (METRO)",
+  "what": "Paratransit for people whose disability keeps them from reaching a stop, boarding or riding METRO’s other accessible services. Apply with a physician certification form and an in-person interview; METRO decides in writing within 21 days. Fares are $1.25 one way in the base area (most of Harris County, daily 3:25 a.m. to 2:30 a.m.) and $2.50 in the extended area.",
+  "next_step": "Eligibility questions: 713-225-0119, weekdays 10 a.m. to 5 p.m. Book one day ahead (on Friday for Saturday to Monday) at 713-739-4690, daily 5 a.m. to 5 p.m., or a live agent at 713-225-6716, weekdays 8 a.m. to 5 p.m. TTY 713-652-8969.",
+  "counties": [
+   "Harris"
+  ],
+  "phone": "713-739-4690",
+  "url": "https://www.ridemetro.org/riding-metro/transit-services/metrolift-paratransit",
+  "sources": [
+   "https://www.ridemetro.org/riding-metro/transit-services/metrolift-paratransit"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "METRO METROLift page: eligibility, application, booking lines and window, dispatch, fares, service area and hours, TTY."
+ },
+ {
+  "place": "GA",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "MARTA Mobility paratransit (Atlanta)",
+  "org": "Metropolitan Atlanta Rapid Transit Authority (MARTA)",
+  "what": "Advance-reservation paratransit for anyone unable to ride or get off regular MARTA service, within 3/4 mile of bus routes and around stations in Fulton, DeKalb and Clayton counties and the City of Atlanta, on the same days and hours as buses and trains. Apply with Part A (you) and Part B (a licensed health care provider), then an in-person interview and assessment. The fare is $4; an authorized personal care attendant rides free.",
+  "next_step": "Book at 404-848-4212 (8:30 a.m. to 5 p.m., seven days), on the web portal or in the MARTA Paratransit app. To get a paper application call 404-848-5389. TTY 404-848-5665.",
+  "counties": [
+   "Fulton",
+   "DeKalb",
+   "Clayton"
+  ],
+  "phone": "404-848-4212",
+  "url": "https://itsmarta.com/marta-mobility.aspx",
+  "sources": [
+   "https://itsmarta.com/marta-mobility.aspx"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "MARTA Mobility page: eligibility, two-part application, reservations, fare, service area and hours, TTY."
+ },
+ {
+  "place": "MA",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "The RIDE: MBTA paratransit (Greater Boston)",
+  "org": "Massachusetts Bay Transportation Authority (MBTA)",
+  "what": "Paratransit for people with a temporary or permanent disability that prevents them from using fixed-route transit, in 58 cities and towns around Boston (including Boston, Cambridge, Quincy, Lynn, Newton and Waltham) and parts of six more, generally 5 a.m. to 1 a.m. daily. Apply through the MBTA Mobility Center.",
+  "next_step": "Book one to five days ahead online, in The RIDE app, or by calling The RIDE Access Center at 844-427-7433 (8:30 a.m. to 5 p.m. daily). TTY 711.",
+  "counties": [
+   "Suffolk",
+   "Middlesex",
+   "Norfolk",
+   "Essex",
+   "Plymouth"
+  ],
+  "phone": "844-427-7433",
+  "url": "https://www.mbta.com/accessibility/the-ride",
+  "sources": [
+   "https://www.mbta.com/accessibility/the-ride"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "MBTA The RIDE page: eligibility, booking window and line, the 58 cities and towns served, hours; counties placed by the towns named; fares are on a separate page not read."
+ },
+ {
+  "place": "FL",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "Special Transportation Services (STS) paratransit, Miami-Dade",
+  "org": "Miami-Dade Department of Transportation and Public Works",
+  "what": "Door-to-door, shared-ride service 24 hours a day across most of Miami-Dade County for residents whose physical or mental disability prevents them from using accessible public transit, including temporary disabilities; visitors are served 21 days a year. The application must be signed by a Florida-licensed physician; decisions are mailed within 21 days. The fare is $3.50 one way; certified riders ride Metrobus and Metrorail free.",
+  "next_step": "Certification: 786-469-5000. Reservations: 305-871-1111, 6 a.m. to 6 p.m. TTY 800-955-8771 or 711.",
+  "counties": [
+   "Miami-Dade"
+  ],
+  "phone": "305-871-1111",
+  "url": "https://www.miamidade.gov/global/service.page?Mduid_service=ser1471890065439510",
+  "sources": [
+   "https://www.miamidade.gov/global/service.page?Mduid_service=ser1471890065439510"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Miami-Dade STS service page: eligibility, application, phones, fare, area and hours."
+ },
+ {
+  "place": "CA",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "MTS Access paratransit (San Diego)",
+  "org": "San Diego Metropolitan Transit System (MTS)",
+  "what": "ADA paratransit for riders certified as functionally unable to use MTS fixed routes. Scheduled trips are $6 one way from October 1, 2026 ($6.50 from October 1, 2027); same-day rides, when available, are $12.",
+  "next_step": "Call MTS Access at (888) 517-9627 to check that your trip is in the ADA service area, to start certification and to book. Same-day bookings are taken daily 8 a.m. to 4 p.m. TTY (619) 234-5005.",
+  "counties": [
+   "San Diego"
+  ],
+  "phone": "(888) 517-9627",
+  "url": "https://www.sdmts.com/transit-services/mts-access-paratransit",
+  "sources": [
+   "https://www.sdmts.com/transit-services/mts-access-paratransit"
+  ],
+  "reviewed_on": "2026-12-19",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "MTS Access page (stored copy retrieved December 19, 2026): eligibility, phone, fares; county placed by the agency."
+ },
+ {
+  "place": "FL",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "ACCESS LYNX paratransit (Orlando area)",
+  "org": "LYNX (Central Florida Regional Transportation Authority)",
+  "what": "Door-to-door paratransit for eligible people who cannot use LYNX fixed-route buses, in Orange, Seminole and Osceola counties. Apply with the mail-in application.",
+  "next_step": "Call 407-423-8747 (407-423-TRIP) to schedule a trip or ask a question.",
+  "counties": [
+   "Orange",
+   "Seminole",
+   "Osceola"
+  ],
+  "phone": "407-423-8747",
+  "url": "https://www.golynx.com/plan-trip/riding-lynx/access-lynx/",
+  "sources": [
+   "https://www.golynx.com/plan-trip/riding-lynx/access-lynx/"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "ACCESS LYNX page (stored copy retrieved December 20, 2026): eligibility, application, booking line, counties."
+ },
+ {
+  "place": "MD",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "MobilityLink paratransit (Baltimore area)",
+  "org": "Maryland Transit Administration (MTA)",
+  "what": "Paratransit for people whose impairment prevents them from independently using other MTA services, within 3/4 mile of Local bus routes in Baltimore City and Anne Arundel and Baltimore counties and around Light Rail and Metro Subway stations, on the same days and hours. Your health care provider completes and signs the application, then you have an interview. The fare is $2.20 one way; personal care attendants ride free.",
+  "next_step": "Call 410-764-8181 (option 6 for an application; certification Monday to Friday 8:30 a.m. to 4 p.m.). Reservations are taken by phone at the same number seven days a week, or online with your Mobility ID. TTY 410-539-3497 or 711.",
+  "counties": [
+   "Baltimore City",
+   "Anne Arundel",
+   "Baltimore"
+  ],
+  "phone": "410-764-8181",
+  "url": "https://www.mta.maryland.gov/mobility",
+  "sources": [
+   "https://www.mta.maryland.gov/mobility"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "MTA Maryland MobilityLink page: eligibility, application, reservations, fare, service area, TTY."
+ },
+ {
+  "place": "MO",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "Metro Call-A-Ride (St. Louis)",
+  "org": "Bi-State Development (Metro Transit St. Louis)",
+  "what": "ADA paratransit for riders whose disabilities prevent them from using accessible MetroLink and MetroBus, plus non-ADA trips, with more than 120 wheelchair-lift vans. Any trip can be booked on the day of travel if space allows.",
+  "next_step": "Call 314-982-1505 (every day, 7:30 a.m. to 5 p.m.) to check ADA eligibility or to book, or use MetroGo!. Non-ADA trips can be reserved up to one day ahead. Relay Missouri: 711.",
+  "counties": [
+   "St. Louis City",
+   "St. Louis"
+  ],
+  "phone": "314-982-1505",
+  "url": "https://www.metrostlouis.org/metro-call-a-ride/",
+  "sources": [
+   "https://www.metrostlouis.org/metro-call-a-ride/"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Metro Call-A-Ride page: eligibility, booking line and hours, booking rules; counties placed by the agency; fares not on the page."
+ },
+ {
+  "place": "TX",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "VIAtrans paratransit (San Antonio)",
+  "org": "VIA Metropolitan Transit",
+  "what": "ADA paratransit for people age 6 and older who cannot functionally use VIA buses, in the same areas and at the same times as VIA buses (4 a.m. to midnight). Apply with pages 1 to 5 of the application and pages 6 to 8 from a medical professional; VIA replies by mail within 30 days. Fares are $2.00 one way for adults and $0.90 for children 5 to 13.",
+  "next_step": "Book one to four days ahead at 210-362-5050, online or in the VIAtrans app. Application status: 210-362-2140, weekdays 8 a.m. to 4 p.m.",
+  "counties": [
+   "Bexar"
+  ],
+  "phone": "210-362-5050",
+  "url": "https://www.viainfo.net/viatrans-paratransit/",
+  "sources": [
+   "https://www.viainfo.net/viatrans-paratransit/"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "VIA VIAtrans page: eligibility, application, booking, fares, area and hours; county placed by the agency."
+ },
+ {
+  "place": "TX",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "CapMetro Access paratransit (Austin)",
+  "org": "Capital Metropolitan Transportation Authority (CapMetro)",
+  "what": "Door-to-door, shared-ride service for people whose disabilities keep them from riding CapMetro buses and rail, certified in person, within 3/4 mile of fixed routes. A single ride is $1.75 ($2.25 from January 10, 2027); a 10-ride booklet is $17.50 and a monthly pass $46.50.",
+  "next_step": "Eligibility: 512-389-7501 or eligibility@capmetro.org. Book in advance at 512-852-7272 (weekdays 7 a.m. to 6 p.m., weekends 8 a.m. to 5 p.m.), in the app or on the web. TDD 512-385-5872.",
+  "counties": [
+   "Travis"
+  ],
+  "phone": "512-852-7272",
+  "url": "https://www.capmetro.org/access",
+  "sources": [
+   "https://www.capmetro.org/access"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "CapMetro Access page: eligibility, application, phones, fares and fare change, service area, call center hours; county placed by the agency."
+ },
+ {
+  "place": "CA",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "SacRT GO paratransit (Sacramento)",
+  "org": "Sacramento Regional Transit District (SacRT)",
+  "what": "ADA paratransit for riders who meet ADA requirements and complete SacRT’s eligibility process, on hours that match buses and light rail. Fares are $5 one way; a 60-ride ADA monthly pass is $137.50; personal care attendants and children under 5 ride free. No same-day service.",
+  "next_step": "Call 916-321-2877, option 2 then option 2 (7 a.m. to 5 p.m.), up to two days ahead and by 5 p.m. the day before. Applications: sacrt.com/accessible. 711 for the hearing impaired.",
+  "counties": [
+   "Sacramento"
+  ],
+  "phone": "916-321-2877",
+  "url": "https://www.sacrt.com/sacrt-go-paratransit-service/",
+  "sources": [
+   "https://www.sacrt.com/sacrt-go-paratransit-service/"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "SacRT GO page (stored copy retrieved December 20, 2026): eligibility, booking line and window, fares; county placed by the agency."
+ },
+ {
+  "place": "OH",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "Metro Access paratransit (Cincinnati)",
+  "org": "Southwest Ohio Regional Transit Authority (Metro)",
+  "what": "ADA paratransit within 3/4 mile of regular Metro routes during Metro’s hours, for riders who cannot independently board, ride or reach Metro buses because of a disability (temporary disabilities get limited service). Apply online, then have an in-person functional skills assessment (free ride available); a written decision comes within 21 days. The fare is $4.40 a ride (from July 16, 2025), exact cash or Access tickets.",
+  "next_step": "Schedule your assessment at 513-632-7586. Book at 513-531-8888 or in the MyAccess app. Ohio Relay: 800-750-0750. In December 2026 the page reported intermittent service interruptions and a temporary closure of the Silverton office; call 513-632-7586 or 513-632-7575 for help.",
+  "counties": [
+   "Hamilton"
+  ],
+  "phone": "513-531-8888",
+  "url": "https://www.go-metro.com/accessibility/access-paratransit/",
+  "sources": [
+   "https://www.go-metro.com/accessibility/access-paratransit/"
+  ],
+  "reviewed_on": "2026-12-19",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Cincinnati Metro Access page (stored copy retrieved December 19, 2026): eligibility, application and assessment, reservations, fare, area, alert."
+ },
+ {
+  "place": "MI",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "SMART ADA Paratransit (Detroit suburbs)",
+  "org": "Suburban Mobility Authority for Regional Transportation (SMART)",
+  "what": "Advance-reservation, curb-to-curb paratransit in Wayne, Oakland, Macomb and Monroe counties for riders whose disability keeps them from getting to, boarding or riding SMART buses; pickups and drop-offs must be within 3/4 mile of a SMART stop, on the same days and hours as the route. The fare is $3.00 each way including transfers; certified personal care attendants ride free.",
+  "next_step": "Download the application and professional verification form from SMART, or call the ADA department at 313-223-2193 for help.",
+  "counties": [
+   "Wayne",
+   "Oakland",
+   "Macomb",
+   "Monroe"
+  ],
+  "phone": "313-223-2193",
+  "url": "https://www.smartbus.org/Services/ADA-Service",
+  "sources": [
+   "https://www.smartbus.org/Services/ADA-Service"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "SMART ADA Service page (stored copy retrieved December 20, 2026): eligibility, counties, application, phone, fare."
+ },
+ {
+  "place": "OH",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "GCRTA Paratransit (Cleveland)",
+  "org": "Greater Cleveland Regional Transit Authority (GCRTA)",
+  "what": "ADA paratransit throughout Cuyahoga County within 3/4 mile of active bus lines, for people functionally unable to use accessible fixed-route buses for some or all trips. You complete pages 2 to 5 of the application and your health care provider pages 6 to 7; RTA decides within 21 days. The fare is $2.75 one way.",
+  "next_step": "For an application call 216-566-5124. Book at 216-621-9500, at paratransit.gcrta.org or in the GCRTA Paratransit app.",
+  "counties": [
+   "Cuyahoga"
+  ],
+  "phone": "216-621-9500",
+  "url": "https://www.riderta.com/paratransit",
+  "sources": [
+   "https://www.riderta.com/paratransit"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "GCRTA paratransit page: eligibility, application, booking, fares, service area."
+ },
+ {
+  "place": "OH",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "COTA Mainstream paratransit (Columbus)",
+  "org": "Central Ohio Transit Authority (COTA)",
+  "what": "ADA paratransit within 3/4 mile of COTA fixed routes for riders age 8 and older who qualify by functional limits (not income). Apply with Parts 1 and 2 (a licensed professional completes Part 2) and an in-person assessment at 1330 Fields Ave.; COTA mails a decision within 21 days. The fare is $3.50 a trip. Mainstream On-Demand covers trips farther than 3/4 mile for $5 plus $1 a mile.",
+  "next_step": "Schedule your assessment at 614-275-5833. Book 1 to 7 days ahead at 614-272-3033 (weekdays 7 a.m. to 6 p.m., weekends 8 a.m. to 6 p.m.), in the app or at cota.com/book-mainstream. On-Demand: 614-344-4488.",
+  "counties": [
+   "Franklin"
+  ],
+  "phone": "614-272-3033",
+  "url": "https://www.cota.com/services/cota-mainstream/",
+  "sources": [
+   "https://www.cota.com/services/cota-mainstream/"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "COTA Mainstream page: eligibility, application, booking window and lines, fares, area; county placed by the agency."
+ },
+ {
+  "place": "IN",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "IndyGo Access paratransit (Indianapolis)",
+  "org": "Indianapolis Public Transportation Corporation (IndyGo)",
+  "what": "ADA paratransit throughout Marion County, seven days a week on IndyGo’s hours, for riders who meet the federal ADA criteria. Fares from July 1, 2026: $5.50 within 3/4 mile of a route, $11 in the Premium Service area and $15 for same-day Premium trips; children 5 and under and approved personal care attendants ride free.",
+  "next_step": "Book 1 to 3 days ahead at 317-917-8747 (weekdays 6 a.m. to 6 p.m., weekends 7 a.m. to 4 p.m.). Questions: 317-635-3344.",
+  "counties": [
+   "Marion"
+  ],
+  "phone": "317-917-8747",
+  "url": "https://www.indygo.net/access/",
+  "sources": [
+   "https://www.indygo.net/access/"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "IndyGo Access page: eligibility, booking line and window, fares, service area and hours."
+ },
+ {
+  "place": "CA",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "SF Paratransit and SF Access (San Francisco)",
+  "org": "San Francisco Municipal Transportation Agency (SFMTA)",
+  "what": "Pre-scheduled, door-to-door van service for ADA-certified people unable to independently use or reach public transit because of a disability or health condition, across San Francisco including Treasure Island, the northern edge of Daly City and, on weekends, the Marin Headlands; it does not serve airports.",
+  "next_step": "Book SF Access at 415-285-6945, option 2 (7 a.m. to 6 p.m. daily) or at sfaccess.sfmta.com; option 3 is Where’s My Ride. Questions: 415-351-7000; Mobility Management Center 415-351-7053, TTY 415-351-3942.",
+  "counties": [
+   "San Francisco"
+  ],
+  "phone": "415-285-6945",
+  "url": "https://www.sfmta.com/getting-around/accessibility/paratransit",
+  "sources": [
+   "https://www.sfmta.com/getting-around/accessibility/paratransit"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "SFMTA paratransit page: eligibility, reservations, area, hours, TTY; fares on a separate page not read."
+ },
+ {
+  "place": "NY",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "Access-A-Ride paratransit (New York City)",
+  "org": "MTA New York City Transit",
+  "what": "Paratransit for eligible customers whose disabilities prevent them from using public buses and subways, in all five boroughs and a 3/4-mile corridor into nearby Nassau and Westchester, 24 hours a day, seven days a week.",
+  "next_step": "Apply through the MTA’s online application, and book or manage trips at aar.mta.info.",
+  "counties": [
+   "New York",
+   "Kings",
+   "Queens",
+   "Bronx",
+   "Richmond"
+  ],
+  "phone": "",
+  "url": "https://www.mta.info/accessibility/access-a-ride",
+  "sources": [
+   "https://www.mta.info/accessibility/access-a-ride"
+  ],
+  "reviewed_on": "2026-12-19",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "MTA Access-A-Ride page (stored copy retrieved December 19, 2026): eligibility, area and hours; no phone, fare or booking window on the page."
+ },
+ {
+  "skipped": [
+   {
+    "place": "OH",
+    "what": "county transit for 26 counties still with no ride listing: Ashtabula, Auglaize, Belmont, Crawford, Defiance, Fulton, Gallia, Geauga, Guernsey, Hardin, Holmes, Huron, Jackson, Knox, Logan, Madison, Medina, Mercer, Noble, Paulding, Putnam, Union, Van Wert, Vinton, Wayne, Williams",
+    "why": "no provider page found to read this batch (web search unavailable; ODOT transit pages refused the reader). Leads: NTD list in pipeline/batches/2026-12-01-open-data (Knox Area Transit co.knox.oh.us failed; Logan rtcservices.org failed; Medina County Transit robots unreachable; Ashtabula ACDJFS page has no transit details)"
+   },
+   {
+    "place": "OH",
+    "what": "ODOT Office of Transit lists and county coordinated plans",
+    "why": "transportation.ohio.gov pages refused the reader (client error); the rural transit page has no list of systems"
+   },
+   {
+    "place": "US",
+    "what": "ADA paratransit not read: Seattle (King County Metro Access), Phoenix (Valley Metro), Denver (RTD Access-a-Ride), Philadelphia (SEPTA CCT), Detroit (DDOT MetroLift), Portland (TriMet LIFT), Las Vegas (RTC), Riverside (RTA Dial-A-Ride), Tampa (HART), Pittsburgh, Charlotte, Kansas City",
+    "why": "home page refused or empty, or the paratransit page address was not on it; Riverside's Dial-A-Ride pages came back empty"
+   },
+   {
+    "place": "MN",
+    "what": "Metro Mobility (Twin Cities) ADA paratransit",
+    "why": "page gives only a questions line and no booking or service area; left for a fuller page"
+   },
+   {
+    "place": "US",
+    "what": "Access Services (LA) reservation lines; Access-A-Ride (NYC) phone and fare",
+    "why": "not on the pages read"
+   }
+  ]
+ }
+]
