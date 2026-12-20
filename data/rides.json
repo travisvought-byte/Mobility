@@ -89,8 +89,8 @@
   "ga": {
    "title": "Non-Emergency Medical Transportation",
    "publisher": "Georgia Department of Community Health",
-   "url": "https://medicaid.georgia.gov/node/1386",
-   "page_date": "no date shown; Verida serves all five regions from April 1, 2026",
+   "url": "https://medicaid.georgia.gov/programs/all-programs/non-emergency-medical-transportation",
+   "page_date": "no date shown; Verida serves all five regions from April 1, 2026; regional numbers read from the page’s Verida contact image in a browser",
    "checked": "2026-12-20"
   },
   "in": {
@@ -379,6 +379,97 @@
    "url": "https://www.oregon.gov/oha/HSD/OHP/Pages/NEMT.aspx",
    "page_date": "no date shown; brokerage map effective July 1, 2023 (read from a copy retrieved December 2, 2026)",
    "checked": "2026-12-20"
+  },
+  "az": {
+   "title": "Non Emergency Medical Transportation (NEMT) is a covered service for Medicaid",
+   "publisher": "Arizona Health Care Cost Containment System (AHCCCS), Office of Individual and Family Affairs",
+   "url": "https://www.azahcccs.gov/AHCCCS/Downloads/NEMT.pdf",
+   "page_date": "December 20, 2024",
+   "checked": "2026-12-20"
+  },
+  "az-plans": {
+   "title": "AHCCCS Complete Care (ACC) health plans and other AHCCCS health plans",
+   "publisher": "Arizona Health Care Cost Containment System (AHCCCS)",
+   "url": "https://www.azahcccs.gov/Members/Downloads/Resources/ENGLISH_HealthPlanList.pdf",
+   "page_date": "revised June 30, 2026; read from a copy retrieved December 20, 2026",
+   "checked": "2026-12-20"
+  },
+  "fl": {
+   "title": "Non-Emergency Transportation (NEMT) Vendors for SMMC Plans",
+   "publisher": "Florida Agency for Health Care Administration",
+   "url": "https://ahca.myflorida.com/content/download/26239/file/SMMC%20Plans%20NEMT%20Contacts.pdf",
+   "page_date": "updated March 2025",
+   "checked": "2026-12-20"
+  },
+  "ne": {
+   "title": "Heritage Health member FAQs",
+   "publisher": "Nebraska Department of Health and Human Services",
+   "url": "https://dhhs.ne.gov/Documents/Heritage%20Health%20Member%20FAQ.pdf",
+   "page_date": "May 22, 2026",
+   "checked": "2026-12-20"
+  },
+  "nh": {
+   "title": "Medicaid Transportation",
+   "publisher": "New Hampshire Department of Health and Human Services",
+   "url": "https://www.dhhs.nh.gov/programs-services/medicaid/medicaid-transportation",
+   "page_date": "no date shown; read from a stored copy with no retrieval date",
+   "checked": "2026-12-20"
+  },
+  "nm": {
+   "title": "Turquoise Care: NM Medicaid Managed Care Program",
+   "publisher": "New Mexico Health Care Authority",
+   "url": "https://www.hca.nm.gov/turquoise-care/",
+   "page_date": "no date shown",
+   "checked": "2026-12-20"
+  },
+  "nm-phs": {
+   "title": "Turquoise Care transportation",
+   "publisher": "Presbyterian Health Plan",
+   "url": "https://www.phs.org/health-plans/turquoise-care-medicaid/transportation",
+   "page_date": "no date shown",
+   "checked": "2026-12-20"
+  },
+  "nm-uhc": {
+   "title": "Turquoise Care FAQ",
+   "publisher": "UnitedHealthcare Community Plan of New Mexico",
+   "url": "https://www.uhc.com/communityplan/new-mexico/plans/medicaid/turquoise-care/faq",
+   "page_date": "no date shown; read from a stored copy with no retrieval date",
+   "checked": "2026-12-20"
+  },
+  "nm-bcbs": {
+   "title": "Turquoise Care contact list",
+   "publisher": "Blue Cross and Blue Shield of New Mexico",
+   "url": "https://www.bcbsnm.com/turquoise-care/pdf/tc-toc-contact-list-nm.pdf",
+   "page_date": "no date shown",
+   "checked": "2026-12-20"
+  },
+  "nm-molina": {
+   "title": "Member Handbook, New Mexico Turquoise Care (2026-2027)",
+   "publisher": "Molina Healthcare of New Mexico",
+   "url": "https://www.molinahealthcare.com/-/media/Project/PWS/Healthcare/PDF/PDF/Medicaid/NM/Materials/English/MHC-06_NM_Member-Handbook-2026_v1.pdf",
+   "page_date": "2026-2027 handbook",
+   "checked": "2026-12-20"
+  },
+  "sd": {
+   "title": "Medicaid Non-Emergency Medical Travel (NEMT)",
+   "publisher": "South Dakota Department of Social Services",
+   "url": "https://dss.sd.gov/medicaid/recipients/title19transportation.aspx",
+   "page_date": "no date shown; read from a copy retrieved December 4, 2026",
+   "checked": "2026-12-04"
+  },
+  "sd-community": {
+   "title": "Medicaid Recipient Community Transportation",
+   "publisher": "South Dakota Department of Social Services",
+   "url": "https://dss.sd.gov/medicaid/recipients/communitytransportation.aspx",
+   "page_date": "no date shown; read from a copy retrieved December 19, 2026",
+   "checked": "2026-12-19"
+  },
+  "vt": {
+   "title": "Non-Emergency Medical Transportation",
+   "publisher": "Department of Vermont Health Access",
+   "url": "https://dvha.vermont.gov/providers/non-emergency-medical-transportation",
+   "page_date": "no date shown (NEMT manual last updated June 18, 2024); read from a stored copy with no retrieval date",
+   "checked": "2026-12-20"
   }
  },
  "sections": [
@@ -534,8 +625,197 @@
      },
      {
       "code": "GA",
-      "how": "Verida is the ride broker for all five Georgia regions. Book online at member.verida.com or by phone (the state’s page shows Verida’s numbers as a picture), Monday to Friday, 7 a.m. to 6 p.m.",
+      "how": "Verida is the ride broker for all five Georgia regions. Call the line for your county or book online at member.verida.com, Monday to Friday, 7 a.m. to 6 p.m. Eastern. The state’s page shows these numbers as a picture.",
       "lines": [
+       {
+        "label": "Verida, North region",
+        "phone": "1-866-388-9844",
+        "counties": [
+         "Banks",
+         "Barrow",
+         "Bartow",
+         "Catoosa",
+         "Chattooga",
+         "Cherokee",
+         "Cobb",
+         "Dade",
+         "Dawson",
+         "Douglas",
+         "Fannin",
+         "Floyd",
+         "Forsyth",
+         "Franklin",
+         "Gilmer",
+         "Gordon",
+         "Habersham",
+         "Hall",
+         "Haralson",
+         "Jackson",
+         "Lumpkin",
+         "Morgan",
+         "Murray",
+         "Paulding",
+         "Pickens",
+         "Polk",
+         "Rabun",
+         "Stephens",
+         "Towns",
+         "Union",
+         "Walker",
+         "Walton",
+         "White",
+         "Whitfield"
+        ]
+       },
+       {
+        "label": "Verida, Atlanta region",
+        "phone": "404-209-4000",
+        "counties": [
+         "Fulton",
+         "DeKalb",
+         "Gwinnett"
+        ]
+       },
+       {
+        "label": "Verida, Central region",
+        "phone": "1-888-224-7981",
+        "counties": [
+         "Baldwin",
+         "Bibb",
+         "Bleckley",
+         "Butts",
+         "Carroll",
+         "Clayton",
+         "Coweta",
+         "Dodge",
+         "Fayette",
+         "Heard",
+         "Henry",
+         "Jasper",
+         "Jones",
+         "Lamar",
+         "Laurens",
+         "Meriwether",
+         "Monroe",
+         "Newton",
+         "Pike",
+         "Putnam",
+         "Rockdale",
+         "Spalding",
+         "Telfair",
+         "Troup",
+         "Twiggs",
+         "Wilkinson"
+        ]
+       },
+       {
+        "label": "Verida, East region",
+        "phone": "1-888-224-7988",
+        "counties": [
+         "Appling",
+         "Bacon",
+         "Brantley",
+         "Bryan",
+         "Bulloch",
+         "Burke",
+         "Camden",
+         "Candler",
+         "Charlton",
+         "Chatham",
+         "Clarke",
+         "Columbia",
+         "Effingham",
+         "Elbert",
+         "Emanuel",
+         "Evans",
+         "Glascock",
+         "Glynn",
+         "Greene",
+         "Hancock",
+         "Hart",
+         "Jeff Davis",
+         "Jefferson",
+         "Jenkins",
+         "Johnson",
+         "Liberty",
+         "Lincoln",
+         "Long",
+         "Madison",
+         "McDuffie",
+         "McIntosh",
+         "Montgomery",
+         "Oconee",
+         "Oglethorpe",
+         "Pierce",
+         "Richmond",
+         "Screven",
+         "Taliaferro",
+         "Tattnall",
+         "Toombs",
+         "Treutlen",
+         "Ware",
+         "Warren",
+         "Washington",
+         "Wayne",
+         "Wheeler",
+         "Wilkes"
+        ]
+       },
+       {
+        "label": "Verida, Southwest region",
+        "phone": "1-888-224-7985",
+        "counties": [
+         "Atkinson",
+         "Baker",
+         "Ben Hill",
+         "Berrien",
+         "Brooks",
+         "Calhoun",
+         "Chattahoochee",
+         "Clay",
+         "Clinch",
+         "Coffee",
+         "Colquitt",
+         "Cook",
+         "Crawford",
+         "Crisp",
+         "Decatur",
+         "Dooly",
+         "Dougherty",
+         "Early",
+         "Echols",
+         "Grady",
+         "Harris",
+         "Houston",
+         "Irwin",
+         "Lanier",
+         "Lee",
+         "Lowndes",
+         "Macon",
+         "Marion",
+         "Miller",
+         "Mitchell",
+         "Muscogee",
+         "Peach",
+         "Pulaski",
+         "Quitman",
+         "Randolph",
+         "Schley",
+         "Seminole",
+         "Stewart",
+         "Sumter",
+         "Talbot",
+         "Taylor",
+         "Terrell",
+         "Thomas",
+         "Tift",
+         "Turner",
+         "Upson",
+         "Webster",
+         "Wilcox",
+         "Worth"
+        ]
+       },
        {
         "label": "Georgia Medicaid member contact center (questions and complaints, not booking)",
         "phone": "1-866-211-0950"
@@ -2060,6 +2340,247 @@
       ],
       "ahead": "before the day of your appointment",
       "record": "or-nemt-medicaid-rides"
+     },
+     {
+      "code": "AZ",
+      "how": "AHCCCS members with no transportation of their own call the Member Services number of their health plan (it is on the insurance card) to arrange a ride. Have the provider’s address and phone, the appointment date and time, the pickup place and any mobility device or car-seat needs ready. If your plan does not fix a ride problem, call the AHCCCS Clinical Resolution Unit.",
+      "lines": [
+       {
+        "label": "Arizona Complete Health - Complete Care Plan",
+        "phone": "1-888-788-4408"
+       },
+       {
+        "label": "Banner-University Family Care (ACC)",
+        "phone": "1-800-582-8686"
+       },
+       {
+        "label": "Mercy Care",
+        "phone": "1-800-624-3879"
+       },
+       {
+        "label": "Molina Healthcare",
+        "phone": "1-800-424-5891"
+       },
+       {
+        "label": "Blue Cross Blue Shield of Arizona Health Choice",
+        "phone": "1-800-322-8670"
+       },
+       {
+        "label": "UnitedHealthcare Community Plan (ACC)",
+        "phone": "1-800-348-4058"
+       },
+       {
+        "label": "UnitedHealthcare (ALTCS long-term care)",
+        "phone": "1-800-293-3740"
+       },
+       {
+        "label": "Banner-University Family Care (ALTCS long-term care)",
+        "phone": "1-833-318-4146"
+       },
+       {
+        "label": "DES Division of Developmental Disabilities",
+        "phone": "1-844-770-9500"
+       },
+       {
+        "label": "American Indian Health Program (AIHP), Maricopa County",
+        "phone": "602-417-7100"
+       },
+       {
+        "label": "American Indian Health Program (AIHP), all other counties",
+        "phone": "1-800-334-5283"
+       },
+       {
+        "label": "AHCCCS Clinical Resolution Unit (ride problems your plan did not fix)",
+        "phone": "1-800-867-5308"
+       }
+      ],
+      "src": [
+       "az",
+       "az-plans"
+      ],
+      "record": "az-nemt-medicaid-rides"
+     },
+     {
+      "code": "FL",
+      "how": "Florida Medicaid managed care members book rides with their health plan’s transportation vendor. The state’s list (updated March 2025) gives each plan’s line; Simply and Sunshine have separate lines by program or county.",
+      "lines": [
+       {
+        "label": "Aetna (ModivCare)",
+        "phone": "1-866-799-4463"
+       },
+       {
+        "label": "Children’s Medical Services (MTM)",
+        "phone": "1-844-399-9469"
+       },
+       {
+        "label": "Community Care Plan (ModivCare)",
+        "phone": "1-866-306-9358"
+       },
+       {
+        "label": "Florida Community Care (Ride2MD), option 1",
+        "phone": "1-833-322-7526"
+       },
+       {
+        "label": "Humana (ModivCare)",
+        "phone": "1-866-779-0565"
+       },
+       {
+        "label": "Molina (Access2Care)",
+        "phone": "1-888-298-4781"
+       },
+       {
+        "label": "Simply or Clear Health Alliance (Ride2MD), MMA: Broward, Miami-Dade or Monroe County",
+        "phone": "1-844-628-0388"
+       },
+       {
+        "label": "Simply or Clear Health Alliance (Ride2MD), MMA: any other county",
+        "phone": "1-866-372-9794"
+       },
+       {
+        "label": "Simply or Clear Health Alliance (Ride2MD), LTC: Broward, Miami-Dade or Monroe County",
+        "phone": "1-844-671-6662"
+       },
+       {
+        "label": "Simply or Clear Health Alliance (Ride2MD), LTC: any other county",
+        "phone": "1-877-931-4753"
+       },
+       {
+        "label": "Sunshine (Alivi), Comprehensive or LTC",
+        "phone": "1-888-863-0248"
+       },
+       {
+        "label": "Sunshine (Alivi), MMA",
+        "phone": "1-844-352-0134"
+       },
+       {
+        "label": "Sunshine (Alivi), CWSP (child welfare)",
+        "phone": "1-844-352-0414"
+       },
+       {
+        "label": "Sunshine (Alivi), SMI",
+        "phone": "1-844-352-1485"
+       },
+       {
+        "label": "Sunshine (Alivi), HIV",
+        "phone": "1-888-588-9413"
+       },
+       {
+        "label": "UnitedHealthcare (ModivCare)",
+        "phone": "1-866-372-9891"
+       }
+      ],
+      "src": [
+       "fl"
+      ],
+      "record": "fl-nemt-medicaid-rides"
+     },
+     {
+      "code": "NE",
+      "how": "Heritage Health members may be able to get non-emergency rides to Medicaid-covered appointments. Call your health plan’s transportation vendor (TTY 711 unless shown), or book online through the vendor’s member portal.",
+      "lines": [
+       {
+        "label": "Molina (MTM)",
+        "phone": "1-888-889-0421"
+       },
+       {
+        "label": "Nebraska Total Care (MTM)",
+        "phone": "1-844-385-2192"
+       },
+       {
+        "label": "UnitedHealthcare Community Plan (Modivcare)",
+        "phone": "1-833-583-5683"
+       }
+      ],
+      "src": [
+       "ne"
+      ],
+      "record": "ne-nemt-medicaid-rides"
+     },
+     {
+      "code": "NH",
+      "how": "Members not in a health plan (fee-for-service) book rides with CTS. Members of the three managed care plans call their plan’s transportation broker, whose number is on the back of the Medicaid ID card. Book in advance; family and friends mileage reimbursement is also available.",
+      "lines": [
+       {
+        "label": "CTS, fee-for-service rides (weekdays 8 a.m. to 5 p.m.)",
+        "phone": "1-844-259-4780"
+       },
+       {
+        "label": "CTS, adult dental rides",
+        "phone": "1-844-304-6630"
+       }
+      ],
+      "src": [
+       "nh"
+      ],
+      "ahead": "in advance (urgent appointments are not held to the usual notice)",
+      "record": "nh-nemt-medicaid-rides"
+     },
+     {
+      "code": "NM",
+      "how": "Turquoise Care health plans arrange rides to covered care as a member service. Call your plan’s ride line: Presbyterian asks for at least 48 hours’ notice; UnitedHealthcare and Molina ask for three business days.",
+      "lines": [
+       {
+        "label": "Presbyterian (Modivcare, 24 hours)",
+        "phone": "1-855-774-7737"
+       },
+       {
+        "label": "Presbyterian (Modivcare, Albuquerque area)",
+        "phone": "505-923-6300"
+       },
+       {
+        "label": "Blue Cross Blue Shield of New Mexico (ModivCare)",
+        "phone": "1-866-418-9829"
+       },
+       {
+        "label": "Molina (Superior Medical Transportation, weekdays 6 a.m. to 8 p.m.)",
+        "phone": "833-707-7100"
+       },
+       {
+        "label": "UnitedHealthcare Community Plan",
+        "phone": "1-877-236-0826"
+       }
+      ],
+      "src": [
+       "nm",
+       "nm-phs",
+       "nm-bcbs",
+       "nm-molina",
+       "nm-uhc"
+      ],
+      "record": "nm-nemt-medicaid-rides"
+     },
+     {
+      "code": "SD",
+      "how": "South Dakota Medicaid covers rides with Medicaid Community Transportation providers (find one on the state’s map; ask whether the trip is covered and give your Medicaid ID), and pays back mileage, and sometimes lodging and meals, for medical travel once you enroll in the NEMT Portal and have the provider sign the appointment form. Claims are due within six months.",
+      "lines": [
+       {
+        "label": "NEMT mileage reimbursement program (toll free)",
+        "phone": "866-403-1433"
+       },
+       {
+        "label": "NEMT mileage reimbursement program (Pierre)",
+        "phone": "605-773-6527"
+       }
+      ],
+      "src": [
+       "sd",
+       "sd-community"
+      ],
+      "record": "sd-nemt-medicaid-rides"
+     },
+     {
+      "code": "VT",
+      "how": "Vermont Medicaid non-emergency rides go through the Vermont Public Transportation Association (VPTA); the state’s page directs all calls to its toll-free line.",
+      "lines": [
+       {
+        "label": "Vermont Public Transportation Association (VPTA)",
+        "phone": "1-833-387-7200"
+       }
+      ],
+      "src": [
+       "vt"
+      ],
+      "record": "vt-nemt-medicaid-rides"
      }
     ],
     "fallback": "This state’s own Medicaid page did not give us a ride line we could confirm yet. Call the member services number on your Medicaid card or health plan card and ask how to book a ride. The directory below lists local ride programs and transit agencies."

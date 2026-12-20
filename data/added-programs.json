@@ -39162,25 +39162,37 @@
   {
    "id": "az-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (AZ)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "Arizona Health Care Cost Containment System (AHCCCS) and its health plans",
    "state": "AZ",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says Arizona runs rides directly and through regional brokers that work with managed care plans (information collected Sep 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
+   "description": "AHCCCS covers non-emergency rides to covered care for members with no transportation of their own. Call your health plan’s Member Services number (on your insurance card) to arrange a ride.",
+   "next_step": "Call your plan’s Member Services line and have the provider’s address and phone, the appointment date and time and your pickup place ready. If your plan does not fix a ride problem, call the AHCCCS Clinical Resolution Unit at 602-364-4558 or 1-800-867-5308.",
    "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
+    "Banner-University Family Care (ACC): 1-800-582-8686",
+    "Mercy Care: 1-800-624-3879",
+    "Molina Healthcare: 1-800-424-5891",
+    "Blue Cross Blue Shield of Arizona Health Choice: 1-800-322-8670",
+    "UnitedHealthcare Community Plan (ACC): 1-800-348-4058",
+    "UnitedHealthcare (ALTCS long-term care): 1-800-293-3740",
+    "Banner-University Family Care (ALTCS long-term care): 1-833-318-4146",
+    "DES Division of Developmental Disabilities: 1-844-770-9500",
+    "American Indian Health Program (AIHP), Maricopa County: 602-417-7100",
+    "American Indian Health Program (AIHP), all other counties: 1-800-334-5283"
    ],
-   "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "phone": "1-888-788-4408",
+   "phone_note": "Arizona Complete Health; members of other plans call their plan (see Good to know).",
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://www.azahcccs.gov/AHCCCS/Downloads/NEMT.pdf",
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "sources": [
+    "https://www.azahcccs.gov/AHCCCS/Downloads/NEMT.pdf",
+    "https://www.azahcccs.gov/Members/Downloads/Resources/ENGLISH_HealthPlanList.pdf"
+   ]
   },
   {
    "id": "ar-nemt-medicaid-rides",
@@ -39218,25 +39230,25 @@
   {
    "id": "ca-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (CA)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "California Department of Health Care Services (Medi-Cal)",
    "state": "CA",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says California runs rides directly and through regional brokers that work with managed care plans (information collected Sep 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
-   "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
-   ],
+   "description": "Medi-Cal covers non-medical rides (car, bus, rideshare) and medical rides (wheelchair van, litter van, ambulance, with a provider’s prescription) to covered care. Managed care plan members request rides through their plan’s member services; fee-for-service members use the DHCS NMT/NEMT scheduling form on the state’s page.",
+   "next_step": "Call the member services number on your Medi-Cal plan card and ask for a ride; for a medical ride, tell your doctor first. Fee-for-service members: use the scheduling form on the DHCS Transportation Services page.",
+   "constraints": [],
    "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "phone_note": "The state page lists no ride line; plan numbers are in the Medi-Cal Managed Care Health Plan Directory.",
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/",
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "sources": [
+    "https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/"
+   ]
   },
   {
    "id": "co-nemt-medicaid-rides",
@@ -39335,25 +39347,41 @@
   {
    "id": "fl-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (FL)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "Florida Agency for Health Care Administration and its managed care plans",
    "state": "FL",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says Florida runs rides directly and through regional brokers that work with managed care plans (information collected Sep 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
+   "description": "Florida Medicaid managed care members book rides through their plan’s transportation vendor. The state’s vendor list (updated March 2025) gives each plan’s line.",
+   "next_step": "Call your plan’s ride line (see Good to know).",
    "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
+    "Children’s Medical Services (MTM): 1-844-399-9469",
+    "Community Care Plan (ModivCare): 1-866-306-9358",
+    "Florida Community Care (Ride2MD), option 1: 1-833-322-7526",
+    "Humana (ModivCare): 1-866-779-0565",
+    "Molina (Access2Care): 1-888-298-4781",
+    "Simply or Clear Health Alliance (Ride2MD), MMA: Broward, Miami-Dade or Monroe County: 1-844-628-0388",
+    "Simply or Clear Health Alliance (Ride2MD), MMA: any other county: 1-866-372-9794",
+    "Simply or Clear Health Alliance (Ride2MD), LTC: Broward, Miami-Dade or Monroe County: 1-844-671-6662",
+    "Simply or Clear Health Alliance (Ride2MD), LTC: any other county: 1-877-931-4753",
+    "Sunshine (Alivi), Comprehensive or LTC: 1-888-863-0248",
+    "Sunshine (Alivi), MMA: 1-844-352-0134",
+    "Sunshine (Alivi), CWSP (child welfare): 1-844-352-0414",
+    "Sunshine (Alivi), SMI: 1-844-352-1485",
+    "Sunshine (Alivi), HIV: 1-888-588-9413",
+    "UnitedHealthcare (ModivCare): 1-866-372-9891"
    ],
-   "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "phone": "1-866-799-4463",
+   "phone_note": "Aetna (ModivCare); members of other plans call their plan’s line (see Good to know).",
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://ahca.myflorida.com/content/download/26239/file/SMMC%20Plans%20NEMT%20Contacts.pdf",
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "sources": [
+    "https://ahca.myflorida.com/content/download/26239/file/SMMC%20Plans%20NEMT%20Contacts.pdf"
+   ]
   },
   {
    "id": "ga-nemt-medicaid-rides",
@@ -39363,19 +39391,25 @@
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Verida is the ride broker for all five Georgia regions. Book online at member.verida.com or by phone (the state’s page shows Verida’s numbers as a picture), Monday to Friday, 7 a.m. to 6 p.m. Book at least three business days before.",
+   "description": "Verida is the ride broker for all five Georgia regions. Book online at member.verida.com or call your region’s line, Monday to Friday, 7 a.m. to 6 p.m. Eastern, at least three business days before (not counting the appointment day).",
    "next_step": "Call and have ready your Medicaid ID, the appointment date, time and place, and the kind of ride and help you need.",
-   "constraints": [],
+   "constraints": [
+    "Verida, North region: 1-866-388-9844",
+    "Verida, Atlanta region: 404-209-4000",
+    "Verida, Central region: 1-888-224-7981",
+    "Verida, East region: 1-888-224-7988",
+    "Verida, Southwest region: 1-888-224-7985"
+   ],
    "phone": "1-866-211-0950",
-   "phone_note": "Member contact center for questions and complaints; book rides with Verida online at member.verida.com or by phone.",
+   "phone_note": "Member contact center for questions and complaints; book rides with Verida by region (see Good to know) or online.",
    "email": null,
    "web": null,
-   "url": "https://medicaid.georgia.gov/node/1386",
+   "url": "https://medicaid.georgia.gov/programs/all-programs/non-emergency-medical-transportation",
    "reviewed_on": "2026-12-20",
    "record_status": "official_source_reviewed",
    "origin": "data/added-programs.json",
    "sources": [
-    "https://medicaid.georgia.gov/node/1386"
+    "https://medicaid.georgia.gov/programs/all-programs/non-emergency-medical-transportation"
    ]
   },
   {
@@ -39777,25 +39811,28 @@
   {
    "id": "ne-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (NE)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "Nebraska Department of Health and Human Services and the Heritage Health plans",
    "state": "NE",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says Nebraska runs rides directly and through regional brokers hired by managed care organizations (MTM and Modivcare are named) (information collected Sep 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
+   "description": "Heritage Health members may be able to get non-emergency rides to Medicaid-covered appointments through their health plan’s transportation vendor.",
+   "next_step": "Call your plan’s transportation vendor (see Good to know), or book through the vendor’s member portal.",
    "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
+    "Nebraska Total Care (MTM): 1-844-385-2192, TTY 711",
+    "UnitedHealthcare Community Plan (Modivcare): 1-833-583-5683, TTY 1-833-587-6527"
    ],
-   "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "phone": "1-888-889-0421",
+   "phone_note": "Molina (MTM); TTY 711.",
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://dhhs.ne.gov/Documents/Heritage%20Health%20Member%20FAQ.pdf",
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "sources": [
+    "https://dhhs.ne.gov/Documents/Heritage%20Health%20Member%20FAQ.pdf"
+   ]
   },
   {
    "id": "nv-nemt-medicaid-rides",
@@ -39823,25 +39860,25 @@
   {
    "id": "nh-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (NH)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "New Hampshire Department of Health and Human Services",
    "state": "NH",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says New Hampshire uses a statewide broker, CTS, plus brokers hired by managed care organizations (MTM and CTS) (information collected Sep 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
-   "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
-   ],
-   "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "description": "Members not in a health plan book scheduled rides through CTS; members of the three managed care plans call their plan’s transportation broker (on the back of the Medicaid ID card). Family and friends mileage reimbursement is also available; adults under 65 who live within half a mile of a bus route are expected to use the bus unless an exception applies.",
+   "next_step": "Call CTS at 1-844-259-4780 (TDD 711 or 1-800-735-2964), weekdays 8 a.m. to 5 p.m., in advance of your appointment. Adult dental rides: 1-844-304-6630.",
+   "constraints": [],
+   "phone": "1-844-259-4780",
+   "phone_note": "CTS, fee-for-service members; health plan members call the broker on their ID card.",
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://www.dhhs.nh.gov/programs-services/medicaid/medicaid-transportation",
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "sources": [
+    "https://www.dhhs.nh.gov/programs-services/medicaid/medicaid-transportation"
+   ]
   },
   {
    "id": "nj-nemt-medicaid-rides",
@@ -39871,25 +39908,34 @@
   {
    "id": "nm-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (NM)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "New Mexico Health Care Authority and the Turquoise Care plans",
    "state": "NM",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says New Mexico runs rides directly, including a fee-for-service option for Native American members, and through regional brokers that work with managed care organizations (information collected Sep 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
+   "description": "Turquoise Care health plans arrange rides to covered care as a member service. Presbyterian asks for at least 48 hours’ notice; UnitedHealthcare and Molina ask for three business days.",
+   "next_step": "Call your plan’s ride line (see Good to know).",
    "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
+    "Presbyterian (Modivcare), Albuquerque area: 505-923-6300",
+    "Blue Cross Blue Shield of New Mexico (ModivCare): 1-866-418-9829",
+    "Molina (Superior Medical Transportation): 833-707-7100, weekdays 6 a.m. to 8 p.m.",
+    "UnitedHealthcare Community Plan: 1-877-236-0826"
    ],
-   "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "phone": "1-855-774-7737",
+   "phone_note": "Presbyterian (Modivcare, 24 hours); members of other plans call their plan’s line (see Good to know).",
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://www.hca.nm.gov/turquoise-care/",
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "sources": [
+    "https://www.hca.nm.gov/turquoise-care/",
+    "https://www.phs.org/health-plans/turquoise-care-medicaid/transportation",
+    "https://www.bcbsnm.com/turquoise-care/pdf/tc-toc-contact-list-nm.pdf",
+    "https://www.molinahealthcare.com/-/media/Project/PWS/Healthcare/PDF/PDF/Medicaid/NM/Materials/English/MHC-06_NM_Member-Handbook-2026_v1.pdf",
+    "https://www.uhc.com/communityplan/new-mexico/plans/medicaid/turquoise-care/faq"
+   ]
   },
   {
    "id": "ny-nemt-medicaid-rides",
@@ -40074,25 +40120,25 @@
   {
    "id": "pa-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (PA)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "Pennsylvania Department of Human Services, Medical Assistance Transportation Program (MATP)",
    "state": "PA",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says Pennsylvania runs rides directly through county Medical Assistance Transportation Programs (MATP), with Modivcare as the broker in Philadelphia (information collected Sep 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
-   "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
-   ],
+   "description": "MATP gives Medical Assistance members rides to covered medical care, usually shared vans, taxis or accessible vehicles, or bus passes, or mileage, parking and tolls if you drive. Door-to-door service is available when a medically verified limitation keeps you from reaching the curb. Contact your county MATP office; it needs a signed application within 30 days of verifying eligibility, and rides can start while it is processed.",
+   "next_step": "Call your county MATP office with your ACCESS card number and what you need. The state’s county contact directory is at matp.pa.gov.",
+   "constraints": [],
    "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "phone_note": "The state page lists no phone; it links the county MATP directory.",
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://www.pa.gov/services/dhs/medical-assistance-transportation-program",
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "sources": [
+    "https://www.pa.gov/services/dhs/medical-assistance-transportation-program"
+   ]
   },
   {
    "id": "ri-nemt-medicaid-rides",
@@ -40146,25 +40192,26 @@
   {
    "id": "sd-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (SD)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "South Dakota Department of Social Services",
    "state": "SD",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says South Dakota runs rides directly (information collected Sep 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
-   "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
-   ],
-   "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "description": "South Dakota Medicaid covers rides with Medicaid Community Transportation providers (on the state’s map) and pays back mileage, and sometimes lodging and meals, for medical travel once you enroll in the NEMT Portal. The medical provider signs an appointment verification form; claims are due within six months.",
+   "next_step": "For a ride, call a Community Transportation provider from the state’s map, ask whether the trip is covered and give your Medicaid ID. For mileage pay-back, call the NEMT program at 866-403-1433.",
+   "constraints": [],
+   "phone": "866-403-1433",
+   "phone_note": "NEMT mileage reimbursement program; local 605-773-6527.",
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://dss.sd.gov/medicaid/recipients/title19transportation.aspx",
+   "reviewed_on": "2026-12-19",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "sources": [
+    "https://dss.sd.gov/medicaid/recipients/title19transportation.aspx",
+    "https://dss.sd.gov/medicaid/recipients/communitytransportation.aspx"
+   ]
   },
   {
    "id": "tn-nemt-medicaid-rides",
@@ -40264,25 +40311,25 @@
   {
    "id": "vt-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (VT)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "Department of Vermont Health Access",
    "state": "VT",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says Vermont uses regional brokerage through the State, with the Vermont Public Transit Association as the broker (information collected Dec 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
-   "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
-   ],
-   "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "description": "Vermont Medicaid non-emergency rides are handled through the Vermont Public Transportation Association (VPTA).",
+   "next_step": "Call VPTA toll free at 1-833-387-7200.",
+   "constraints": [],
+   "phone": "1-833-387-7200",
+   "phone_note": null,
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://dvha.vermont.gov/providers/non-emergency-medical-transportation",
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "sources": [
+    "https://dvha.vermont.gov/providers/non-emergency-medical-transportation"
+   ]
   },
   {
    "id": "va-nemt-medicaid-rides",
@@ -75826,7 +75873,7 @@
    ],
    "category": "transportation",
    "description": "Shared-ride paratransit for people who cannot independently use fixed-route buses, decided by an in-person functional assessment. Runs 24 hours a day in the urbanized area of Clark County, 3/4 mile beyond fixed routes; curbside with door-to-door help on request, and ID holders ride fixed routes free.",
-   "next_step": "Call RTC Customer Care and ask how to schedule a paratransit eligibility assessment.",
+   "next_step": "Request an application at 702-676-1815 (call again 7 days after mailing it to hear whether you need an in-person evaluation). Book one to three days ahead at (702) 228-4800 (TDD (702) 676-1834), 7 a.m. to 6 p.m. every day; the cash fare is $3 one way.",
    "constraints": [],
    "phone": "(702) 228-4800",
    "phone_note": null,
@@ -75834,9 +75881,11 @@
    "web": null,
    "url": "https://www.rtcsnv.com/ways-to-travel/paratransit-accessibility/",
    "sources": [
-    "https://www.rtcsnv.com/ways-to-travel/paratransit-accessibility/"
+    "https://www.rtcsnv.com/ways-to-travel/paratransit-accessibility/",
+    "https://www.rtcsnv.com/ways-to-travel/paratransit-accessibility/get-certified/",
+    "https://assets.rtcsnv.com/wp-content/uploads/sites/2/2022/09/21094912/PrtrnsGuide-Aug2022_Final-1.pdf"
    ],
-   "reviewed_on": "2026-11-30",
+   "reviewed_on": "2026-12-20",
    "record_status": "official_source_reviewed",
    "origin": "pipeline/batches/2026-11-30-transit-equipment/candidates.csv"
   },
@@ -117655,6 +117704,775 @@
    "reviewed_on": "2026-12-20",
    "record_status": "official_source_reviewed",
    "origin": "pipeline/batches/2026-12-20-oregon-ride-lines/candidates.csv"
+  },
+  {
+   "id": "ga-nemt-verida-north-region-medicaid-r",
+   "family": "nemt",
+   "name": "Verida, North region: Medicaid rides",
+   "org": "Verida (Georgia Medicaid transportation broker)",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Banks",
+    "Barrow",
+    "Bartow",
+    "Catoosa",
+    "Chattooga",
+    "Cherokee",
+    "Cobb",
+    "Dade",
+    "Dawson",
+    "Douglas",
+    "Fannin",
+    "Floyd",
+    "Forsyth",
+    "Franklin",
+    "Gilmer",
+    "Gordon",
+    "Habersham",
+    "Hall",
+    "Haralson",
+    "Jackson",
+    "Lumpkin",
+    "Morgan",
+    "Murray",
+    "Paulding",
+    "Pickens",
+    "Polk",
+    "Rabun",
+    "Stephens",
+    "Towns",
+    "Union",
+    "Walker",
+    "Walton",
+    "White",
+    "Whitfield"
+   ],
+   "category": "transportation",
+   "description": "Books Georgia Medicaid rides to covered medical services for members in the North region (34 counties), for members with no other way to get there. Rides are free.",
+   "next_step": "Call 1-866-388-9844, Monday to Friday 7 a.m. to 6 p.m. Eastern, at least three business days before (not counting the appointment day), or book at member.verida.com. Have your Medicaid ID, the appointment date, time and place, the kind of ride and any special accommodations ready.",
+   "constraints": [],
+   "phone": "1-866-388-9844",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://medicaid.georgia.gov/programs/all-programs/non-emergency-medical-transportation",
+   "sources": [
+    "https://medicaid.georgia.gov/programs/all-programs/non-emergency-medical-transportation"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps/candidates.csv"
+  },
+  {
+   "id": "wa-local-transit-king-county-metro",
+   "family": "local-transit",
+   "name": "Access Transportation: King County Metro ADA paratransit (Seattle area)",
+   "org": "King County Metro",
+   "state": "WA",
+   "scope": "counties",
+   "counties": [
+    "King"
+   ],
+   "category": "transportation",
+   "description": "ADA paratransit for riders age 6 and older whose disability keeps them from doing what it takes to ride regular buses some or all of the time, for trips within the King County Metro service area. Start with the online self-assessment to get an application; a health care professional co-signs it, and there is an in-person evaluation at Harborview Medical Center in Seattle. Adults 19 and older pay $1.75 one way or $63 a month; riders 18 and under, personal care attendants and service animals ride free.",
+   "next_step": "Book 1 to 7 days ahead, by 5 p.m. the day before (4:30 p.m. for trips between counties), at the Access Rideline 206-205-5000, 8 a.m. to 5 p.m. daily (outside the Seattle area 1-866-205-5001; WA Relay 711).",
+   "constraints": [],
+   "phone": "206-205-5000",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://kingcounty.gov/applyforaccess",
+   "sources": [
+    "https://kingcounty.gov/applyforaccess"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps/candidates.csv"
+  },
+  {
+   "id": "az-local-transit-city-of-phoenix-public-transit",
+   "family": "local-transit",
+   "name": "Phoenix Dial-a-Ride: ADA paratransit (Phoenix)",
+   "org": "City of Phoenix Public Transit Department",
+   "state": "AZ",
+   "scope": "counties",
+   "counties": [
+    "Maricopa"
+   ],
+   "category": "transportation",
+   "description": "Shared-ride ADA paratransit for residents certified under the Americans with Disabilities Act, in the Phoenix Dial-a-Ride service area. Valley Metro handles ADA certification. Rides run Monday to Saturday 4:40 a.m. to 11 p.m., Sundays and holidays 5 a.m. to 11 p.m. The fare is $4 one way (exact change); an ADA monthly pass is $65.",
+   "next_step": "Get certified through Valley Metro at (602) 716-2100. Book at (602) 253-4000, 6 a.m. to 7 p.m. seven days a week (toll-free in Arizona 1-800-775-7295; TTY (602) 258-9980), or online at dar.phoenix.gov. Cancel at least two hours ahead.",
+   "constraints": [],
+   "phone": "(602) 253-4000",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.phoenix.gov/administration/departments/publictransit/transit-programs/rider-information/dial-a-ride.html",
+   "sources": [
+    "https://www.phoenix.gov/administration/departments/publictransit/transit-programs/rider-information/dial-a-ride.html"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps/candidates.csv"
+  },
+  {
+   "id": "co-local-transit-rtd-access-a-ride-paratransit",
+   "family": "local-transit",
+   "name": "RTD Access-a-Ride paratransit (Denver area)",
+   "org": "Regional Transportation District (RTD)",
+   "state": "CO",
+   "scope": "counties",
+   "counties": [
+    "Denver"
+   ],
+   "category": "transportation",
+   "description": "ADA paratransit for people whose disability prevents them from using RTD buses and light rail some or all of the time (inconvenience alone does not qualify), within 3/4 mile of RTD's non-commuter bus routes and light rail stations, on the days and hours those run. The fare is $4.50 one way ($19 to Denver International Airport); the income-based LiVE fare is $2.25. Access-a-Ride ID holders ride fixed routes free. Visitors may ride up to 21 days a year.",
+   "next_step": "Book at Access-a-Ride Reservations, 303-292-6560, 8 a.m. to 5 p.m. every day, or in the Customer Portal; you get a 30-minute pickup window. Questions and visitor eligibility: 303-299-2960.",
+   "constraints": [],
+   "phone": "303-292-6560",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.rtd-denver.com/other-services/access-a-ride/schedule-a-trip",
+   "sources": [
+    "https://www.rtd-denver.com/other-services/access-a-ride/schedule-a-trip",
+    "https://www.rtd-denver.com/other-services/access-a-ride/eligibility-for-paratransit-service",
+    "https://www.rtd-denver.com/routes-services/other-services/access-a-ride/fares",
+    "https://www.rtd-denver.com/services/access-a-ride/customer-guide"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps/candidates.csv"
+  },
+  {
+   "id": "pa-local-transit-southeastern-pennsylvania-tran-2",
+   "family": "local-transit",
+   "name": "SEPTA Access (formerly CCT Connect): ADA paratransit (Philadelphia area)",
+   "org": "Southeastern Pennsylvania Transportation Authority (SEPTA)",
+   "state": "PA",
+   "scope": "counties",
+   "counties": [
+    "Philadelphia"
+   ],
+   "category": "transportation",
+   "description": "ADA paratransit for people with disabilities who are functionally unable to use SEPTA's accessible buses for some or all trips, with no limit on trip purpose. Philadelphia residents have service 24 hours a day; in the suburban counties, trips start and end within 3/4 mile of a fixed route during its hours. The fare is $5.75 one way. Apply by calling Customer Service for a pre-screen and application, then a functional assessment (free ride there); decisions come within 21 days of SEPTA receiving the application.",
+   "next_step": "Book one to three days ahead at 215-580-7700 (representatives 7 a.m. to 4 p.m. weekdays, 7:30 a.m. to 4 p.m. weekends), in the app or at book.septaaccess.org. Apply at Customer Service 215-580-7145 (TDD/TTY 215-580-7712), 8 a.m. to 5 p.m. weekdays.",
+   "constraints": [],
+   "phone": "215-580-7700",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://wwww.septa.org/access/",
+   "sources": [
+    "https://wwww.septa.org/access/",
+    "https://wwww.septa.org/cct/ada-paratransit-service/",
+    "https://wwww.septa.org/access/how-to/"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps/candidates.csv"
+  },
+  {
+   "id": "mi-local-transit-ddot-paratransit-detroit",
+   "family": "local-transit",
+   "name": "DDOT Paratransit (Detroit)",
+   "org": "Detroit Department of Transportation (DDOT)",
+   "state": "MI",
+   "scope": "counties",
+   "counties": [
+    "Wayne"
+   ],
+   "category": "transportation",
+   "description": "Paratransit for people who, because of a disability, cannot board, ride or get off a ramp-equipped DDOT bus on their own, as verified by a professional who knows their limits. Service runs 24 hours a day, every day, up to 3/4 mile on either side of a DDOT bus route. The fare is $2.50, cash only, exact change. Applications (English, Spanish and Arabic) are on the city's page.",
+   "next_step": "Book two weeks to one day ahead at 313-774-5555. Between 4 p.m. and 8 a.m. and on weekends, press 4 to leave a message for customer service.",
+   "constraints": [],
+   "phone": "313-774-5555",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://detroitmi.gov/departments/detroit-department-transportation/detroit-metrolift",
+   "sources": [
+    "https://detroitmi.gov/departments/detroit-department-transportation/detroit-metrolift"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps/candidates.csv"
+  },
+  {
+   "id": "or-local-transit-trimet-lift-paratransit-portla",
+   "family": "local-transit",
+   "name": "TriMet LIFT paratransit (Portland area)",
+   "org": "TriMet",
+   "state": "OR",
+   "scope": "counties",
+   "counties": [
+    "Multnomah"
+   ],
+   "category": "transportation",
+   "description": "Shared-ride ADA paratransit for people whose disability or health condition prevents them from using TriMet buses and MAX for some or all trips (a condition, age or income alone does not qualify), within 3/4 mile of TriMet bus lines and on the days and hours buses and trains run. Apply online or by packet, then an in-person interview and a physical assessment at the TriMet Mobility Center, 710 NE Holladay Street, with a free ride to the appointment.",
+   "next_step": "Book by 5 p.m. the day before at 503-962-8000, option 1 (9 a.m. to 5 p.m. weekdays, 10 a.m. to 5 p.m. weekends). Application packets: 503-962-8000, option 2. Visitors: 503-962-8200.",
+   "constraints": [],
+   "phone": "503-962-8000",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://trimet.org/lift/eligibility.htm",
+   "sources": [
+    "https://trimet.org/lift/eligibility.htm",
+    "https://www.trimet.org/lift/about.htm",
+    "https://www.trimet.org/lift/contact.htm"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps/candidates.csv"
+  },
+  {
+   "id": "ca-local-transit-riverside-transit-agency-rta",
+   "family": "local-transit",
+   "name": "RTA Dial-A-Ride: ADA paratransit and senior rides (western Riverside County)",
+   "org": "Riverside Transit Agency (RTA)",
+   "state": "CA",
+   "scope": "counties",
+   "counties": [
+    "Riverside"
+   ],
+   "category": "transportation",
+   "description": "Advance-reservation rides within 3/4 mile of RTA local bus lines for ADA-certified riders (priority), and for seniors 65 and older and people with disabilities on trips within one city. Dial-A-Ride Plus Lifeline reaches two miles farther for life-sustaining trips. The base fare is $3.50 per boarding, up to $10.50 one way by city zones traveled (exact fare; 10-ticket books $35); ADA riders' personal care attendants ride free.",
+   "next_step": "Book 1 to 3 days ahead at (800) 795-7887 (TTY (800) 369-3610), weekdays 7 a.m. to 6 p.m., weekends and holidays 8 a.m. to 5 p.m. Lifeline questions: (951) 565-5002.",
+   "constraints": [],
+   "phone": "(800) 795-7887",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.riversidetransit.com/index.php/dial-a-ride/what-is-dial-a-ride",
+   "sources": [
+    "https://www.riversidetransit.com/index.php/dial-a-ride/what-is-dial-a-ride",
+    "https://www.riversidetransit.com/index.php/dial-a-ride/how-to-use-dial-a-ride"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps/candidates.csv"
+  },
+  {
+   "id": "fl-local-transit-hillsborough-area-regional-tra-2",
+   "family": "local-transit",
+   "name": "HARTPlus paratransit (Tampa, Hillsborough County)",
+   "org": "Hillsborough Area Regional Transit Authority (HART)",
+   "state": "FL",
+   "scope": "counties",
+   "counties": [
+    "Hillsborough"
+   ],
+   "category": "transportation",
+   "description": "Paratransit for people whose physical, cognitive, emotional, visual or other disability keeps them from using HART buses, permanently or under some conditions; it runs only where and when HART routes run. Apply with an application, an in-person interview and a functional evaluation if needed; bring or mail the application (no copies or faxes) to Marion Transit Center, ATTN: HARTPlus Application, 1211 N Marion Street, Tampa, FL 33602. The fare is $4 one way; a 10-ride book is $40.",
+   "next_step": "Reserve the day before at the HARTinfo Line, 813-254-HART (813-254-4278; TDD 813-626-9158), weekdays 5 a.m. to 9 p.m., weekends 6 a.m. to 8 p.m. Holiday trips can be booked up to three days before the holiday.",
+   "constraints": [],
+   "phone": "813-254-4278",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://gohart.org/Pages/services-van.aspx",
+   "sources": [
+    "https://gohart.org/Pages/services-van.aspx"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps/candidates.csv"
+  },
+  {
+   "id": "pa-local-transit-pittsburgh-regional-transit-ac",
+   "family": "local-transit",
+   "name": "ACCESS paratransit, ADA and 65 Plus (Pittsburgh, Allegheny County)",
+   "org": "Pittsburgh Regional Transit (ACCESS Transportation Systems)",
+   "state": "PA",
+   "scope": "counties",
+   "counties": [
+    "Allegheny"
+   ],
+   "category": "transportation",
+   "description": "Coordinated door-to-door, advance-reservation shared rides across Allegheny County, seven days a week from at least 6 a.m. to midnight. ADA paratransit is for people of any age who are functionally unable to use Pittsburgh Regional Transit buses on their own; ACCESS 65 Plus is for anyone 65 or older (proof of age; Medicare cards are not accepted) and gives an 85% discount on ACCESS fares. Rides are paid through the cashless ePurse.",
+   "next_step": "Call the ACCESS program office at (412) 562-5353 (TTY 711), 8 a.m. to 4:30 p.m. weekdays, for an application and evaluation appointment. Book trips with the ACCESS provider for your neighborhood.",
+   "constraints": [],
+   "phone": "(412) 562-5353",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://myaccessride.com/is-access-for-me/",
+   "sources": [
+    "https://myaccessride.com/is-access-for-me/",
+    "https://www.myaccessride.com/",
+    "https://rideprt.org/Services/accessibility-services/access/"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps/candidates.csv"
+  },
+  {
+   "id": "nc-local-transit-charlotte-area-transit-system",
+   "family": "local-transit",
+   "name": "CATS Special Transportation Service (STS) paratransit (Charlotte)",
+   "org": "Charlotte Area Transit System (CATS)",
+   "state": "NC",
+   "scope": "counties",
+   "counties": [
+    "Mecklenburg"
+   ],
+   "category": "transportation",
+   "description": "ADA paratransit up to 3/4 mile on either side of a CATS local bus route, on the days and times those routes run. Riders who need help beyond the lift operator to use a bus, or whose condition keeps them from getting to or from a stop, may qualify; a health professional signs the application, followed by an in-person interview and possibly a functional assessment at the Charlotte Transportation Center, 310 East Trade. The fare is $3.50 one way with a CATS Paratransit ticket.",
+   "next_step": "Request an application at 1-833-656-7699. Once certified, book the next day up to five days ahead at 833-656-7699 (press 1, then 2), 8 a.m. to 5 p.m. every day. Certification coordinator: 704-336-5055.",
+   "constraints": [],
+   "phone": "1-833-656-7699",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.charlottenc.gov/CATS/Ride/STS/CertificationEligibility",
+   "sources": [
+    "https://www.charlottenc.gov/CATS/Ride/STS/CertificationEligibility",
+    "https://www.charlottenc.gov/CATS/STS",
+    "https://www.charlottenc.gov/files/sharedassets/cats/v/2/cats-docs/paratransit/sts-paratransit-riders-guide-v2-english-10_2024.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps/candidates.csv"
+  },
+  {
+   "id": "mo-local-transit-kansas-city-area-transportatio-2",
+   "family": "local-transit",
+   "name": "RideKC Freedom ADA paratransit (Kansas City area)",
+   "org": "Kansas City Area Transportation Authority (KCATA)",
+   "state": "MO",
+   "scope": "counties",
+   "counties": [
+    "Jackson"
+   ],
+   "category": "transportation",
+   "description": "Paratransit for riders whose disability prevents them from using fixed-route buses on their own (eligibility is by functional ability; some get temporary or conditional eligibility), within 3/4 mile of regular bus routes on the same days and hours. A trip costs no more than twice the full adult bus fare. Freedom On-Demand takes same-day requests.",
+   "next_step": "Call (816) 842-9070: option 1 Kansas City, Mo., and Independence; 2 Johnson County, Kan.; 3 Wyandotte County, Kan.; 4 Freedom On-Demand; 5 Eligibility (applications in alternate formats or Spanish). Cancel at least two hours before pickup.",
+   "constraints": [],
+   "phone": "(816) 842-9070",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://ridekc.org/mobility-services/kcata-ridekc-freedom",
+   "sources": [
+    "https://ridekc.org/mobility-services/kcata-ridekc-freedom"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps/candidates.csv"
+  },
+  {
+   "id": "mn-local-transit-metro-mobility-ada-paratransit",
+   "family": "local-transit",
+   "name": "Metro Mobility ADA paratransit (Twin Cities)",
+   "org": "Metropolitan Council",
+   "state": "MN",
+   "scope": "counties",
+   "counties": [
+    "Hennepin",
+    "Ramsey"
+   ],
+   "category": "transportation",
+   "description": "Shared-ride public transportation for certified riders who are unable to use regular buses because of a disability or health condition at least some of the time (ADA rules; temporary conditions up to nine months). Apply with the Certification Questionnaire and a Professional Verification Form from a licensed provider; staff reply within 21 days. Fares: $4 peak (weekdays 6:30 to 9:30 a.m. and 2 to 5:30 p.m.), $3.50 off-peak and holidays, $1 in the downtown zones; exact cash or a stored-value Go-To card.",
+   "next_step": "Book one to four days ahead at 651-602-1111 (TTY 651-221-9886); reservations are taken 6 a.m. to 5 p.m. every day. Certification questions: same line, weekdays 7:30 a.m. to 4 p.m.",
+   "constraints": [],
+   "phone": "651-602-1111",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://metrocouncil.org/transportation/services/Metro-Mobility-Home/Scheduling-Trips.aspx",
+   "sources": [
+    "https://metrocouncil.org/transportation/services/Metro-Mobility-Home/Scheduling-Trips.aspx",
+    "https://metrocouncil.org/Transportation/Services/Metro-Mobility-Home/Eligibility-Certifications.aspx",
+    "https://metrocouncil.org/Transportation/Services/Metro-Mobility-Home/Paying-for-Trips.aspx"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-union-county-ohio",
+   "family": "local-transit",
+   "name": "UCATS (Union County Agency Transportation Services)",
+   "org": "Union County, Ohio",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Union"
+   ],
+   "category": "transportation",
+   "description": "Rides for Union County residents 60 and older living independently, Medicaid members on medical trips approved by Union County JFS, people with disabilities (UCATS decides eligibility from documents such as a Record of Disability form), and riders referred by county partners. In-county and out-of-county trips, weekdays 8 a.m. to 4:30 p.m.; all ten vehicles are wheelchair accessible. Office: 940 London Avenue, Suite 1800, Marysville.",
+   "next_step": "Call dispatch at 937.642.5100 (toll free 877.488.2287; Ohio Relay 800.750.0750) at least 24 hours ahead for in-county trips and three working days ahead for out-of-county trips. Say if you need a wheelchair vehicle, an attendant, a service animal or oxygen.",
+   "constraints": [],
+   "phone": "937.642.5100",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.unioncountyohio.gov/UCATS",
+   "sources": [
+    "https://www.unioncountyohio.gov/UCATS"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-waygo-wayne-county-public-tran",
+   "family": "local-transit",
+   "name": "WayGo (Wayne County public transit)",
+   "org": "City of Wooster",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Wayne"
+   ],
+   "category": "transportation",
+   "description": "Public transit for Wayne County: an hourly fixed loop in Wooster and curb-to-curb shared demand-response rides up to one mile beyond city limits plus the Wayne County Career Center. Demand response runs weekdays 6 a.m. to 7 p.m. and Saturday 10 a.m. to 6 p.m.; $5 one way, $3 for seniors 62 and older, veterans and people with disabilities (proof on the first trip). Fixed route is $1 and free for those riders. All vehicles are ADA-compliant.",
+   "next_step": "Book up to 30 days ahead at 330-800-5210 or in the WayGo app; be ready five minutes early.",
+   "constraints": [],
+   "phone": "330-800-5210",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.woosteroh.com/waygo",
+   "sources": [
+    "https://www.woosteroh.com/waygo"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-geauga-transit",
+   "family": "local-transit",
+   "name": "Geauga Transit",
+   "org": "Geauga Transit (managed with Laketran)",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Geauga"
+   ],
+   "category": "transportation",
+   "description": "Wheelchair-accessible shared rides; all vehicles are wheelchair accessible and drivers are trained to help. Fares within Geauga County: $6 adult, $3 youth or reduced, personal care attendants free; up to 2 miles outside the county $12 adult, $6 reduced. Rides are prepaid. Office: 12555 Merritt Rd., Chardon.",
+   "next_step": "Call dispatch at 440-754-5555, weekdays 6 a.m. to 9 p.m., up to two weeks ahead or the same day if space allows; requests cannot be left on voicemail.",
+   "constraints": [],
+   "phone": "440-754-5555",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://geaugatransit.com/how-to-ride/",
+   "sources": [
+    "https://geaugatransit.com/how-to-ride/",
+    "https://geaugatransit.com/fares/"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-rtc-transportation-logan-count",
+   "family": "local-transit",
+   "name": "RTC Transportation (Logan County)",
+   "org": "RTC Industries, Inc.",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Logan"
+   ],
+   "category": "transportation",
+   "description": "Public transportation for all residents and visitors of Logan County regardless of age or income, weekdays 5:30 a.m. to 10 p.m.; out-of-county trips within 100 miles on a limited basis ($1 a mile). $4 one way in the county (drivers cannot make change), $1 more for same-day service; reduced fares for riders 65 and older and riders with disabilities through the Ohio Elderly and Disabled Transit Fare Program. Wheelchair riders board by ramp. Transportation office: 315 W. Auburn Ave., Bellefontaine.",
+   "next_step": "Call 937-593-0039 (TTY Ohio Relay 800-750-0750), weekdays 5:30 a.m. to 10 p.m., 48 hours ahead (up to 14 days ahead; limited same-day service).",
+   "constraints": [],
+   "phone": "937-593-0039",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://rtcservices.squarespace.com/s/RTC-Transportation-Brochure-revised-9-23.pdf",
+   "sources": [
+    "https://rtcservices.squarespace.com/s/RTC-Transportation-Brochure-revised-9-23.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps/candidates.csv"
+  },
+  {
+   "id": "ga-nemt-verida-atlanta-region-medicaid",
+   "family": "nemt",
+   "name": "Verida, Atlanta region: Medicaid rides",
+   "org": "Verida (Georgia Medicaid transportation broker)",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Fulton",
+    "DeKalb",
+    "Gwinnett"
+   ],
+   "category": "transportation",
+   "description": "Books Georgia Medicaid rides to covered medical services for members in the Atlanta region (3 counties), for members with no other way to get there. Rides are free.",
+   "next_step": "Call 404-209-4000, Monday to Friday 7 a.m. to 6 p.m. Eastern, at least three business days before (not counting the appointment day), or book at member.verida.com. Have your Medicaid ID, the appointment date, time and place, the kind of ride and any special accommodations ready.",
+   "constraints": [],
+   "phone": "404-209-4000",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://medicaid.georgia.gov/programs/all-programs/non-emergency-medical-transportation",
+   "sources": [
+    "https://medicaid.georgia.gov/programs/all-programs/non-emergency-medical-transportation"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps/candidates.csv"
+  },
+  {
+   "id": "ga-nemt-verida-central-region-medicaid",
+   "family": "nemt",
+   "name": "Verida, Central region: Medicaid rides",
+   "org": "Verida (Georgia Medicaid transportation broker)",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Baldwin",
+    "Bibb",
+    "Bleckley",
+    "Butts",
+    "Carroll",
+    "Clayton",
+    "Coweta",
+    "Dodge",
+    "Fayette",
+    "Heard",
+    "Henry",
+    "Jasper",
+    "Jones",
+    "Lamar",
+    "Laurens",
+    "Meriwether",
+    "Monroe",
+    "Newton",
+    "Pike",
+    "Putnam",
+    "Rockdale",
+    "Spalding",
+    "Telfair",
+    "Troup",
+    "Twiggs",
+    "Wilkinson"
+   ],
+   "category": "transportation",
+   "description": "Books Georgia Medicaid rides to covered medical services for members in the Central region (26 counties), for members with no other way to get there. Rides are free.",
+   "next_step": "Call 1-888-224-7981, Monday to Friday 7 a.m. to 6 p.m. Eastern, at least three business days before (not counting the appointment day), or book at member.verida.com. Have your Medicaid ID, the appointment date, time and place, the kind of ride and any special accommodations ready.",
+   "constraints": [],
+   "phone": "1-888-224-7981",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://medicaid.georgia.gov/programs/all-programs/non-emergency-medical-transportation",
+   "sources": [
+    "https://medicaid.georgia.gov/programs/all-programs/non-emergency-medical-transportation"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps/candidates.csv"
+  },
+  {
+   "id": "ga-nemt-verida-east-region-medicaid-ri",
+   "family": "nemt",
+   "name": "Verida, East region: Medicaid rides",
+   "org": "Verida (Georgia Medicaid transportation broker)",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Appling",
+    "Bacon",
+    "Brantley",
+    "Bryan",
+    "Bulloch",
+    "Burke",
+    "Camden",
+    "Candler",
+    "Charlton",
+    "Chatham",
+    "Clarke",
+    "Columbia",
+    "Effingham",
+    "Elbert",
+    "Emanuel",
+    "Evans",
+    "Glascock",
+    "Glynn",
+    "Greene",
+    "Hancock",
+    "Hart",
+    "Jeff Davis",
+    "Jefferson",
+    "Jenkins",
+    "Johnson",
+    "Liberty",
+    "Lincoln",
+    "Long",
+    "Madison",
+    "McDuffie",
+    "McIntosh",
+    "Montgomery",
+    "Oconee",
+    "Oglethorpe",
+    "Pierce",
+    "Richmond",
+    "Screven",
+    "Taliaferro",
+    "Tattnall",
+    "Toombs",
+    "Treutlen",
+    "Ware",
+    "Warren",
+    "Washington",
+    "Wayne",
+    "Wheeler",
+    "Wilkes"
+   ],
+   "category": "transportation",
+   "description": "Books Georgia Medicaid rides to covered medical services for members in the East region (47 counties), for members with no other way to get there. Rides are free.",
+   "next_step": "Call 1-888-224-7988, Monday to Friday 7 a.m. to 6 p.m. Eastern, at least three business days before (not counting the appointment day), or book at member.verida.com. Have your Medicaid ID, the appointment date, time and place, the kind of ride and any special accommodations ready.",
+   "constraints": [],
+   "phone": "1-888-224-7988",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://medicaid.georgia.gov/programs/all-programs/non-emergency-medical-transportation",
+   "sources": [
+    "https://medicaid.georgia.gov/programs/all-programs/non-emergency-medical-transportation"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps/candidates.csv"
+  },
+  {
+   "id": "ga-nemt-verida-southwest-region-medica",
+   "family": "nemt",
+   "name": "Verida, Southwest region: Medicaid rides",
+   "org": "Verida (Georgia Medicaid transportation broker)",
+   "state": "GA",
+   "scope": "counties",
+   "counties": [
+    "Atkinson",
+    "Baker",
+    "Ben Hill",
+    "Berrien",
+    "Brooks",
+    "Calhoun",
+    "Chattahoochee",
+    "Clay",
+    "Clinch",
+    "Coffee",
+    "Colquitt",
+    "Cook",
+    "Crawford",
+    "Crisp",
+    "Decatur",
+    "Dooly",
+    "Dougherty",
+    "Early",
+    "Echols",
+    "Grady",
+    "Harris",
+    "Houston",
+    "Irwin",
+    "Lanier",
+    "Lee",
+    "Lowndes",
+    "Macon",
+    "Marion",
+    "Miller",
+    "Mitchell",
+    "Muscogee",
+    "Peach",
+    "Pulaski",
+    "Quitman",
+    "Randolph",
+    "Schley",
+    "Seminole",
+    "Stewart",
+    "Sumter",
+    "Talbot",
+    "Taylor",
+    "Terrell",
+    "Thomas",
+    "Tift",
+    "Turner",
+    "Upson",
+    "Webster",
+    "Wilcox",
+    "Worth"
+   ],
+   "category": "transportation",
+   "description": "Books Georgia Medicaid rides to covered medical services for members in the Southwest region (49 counties), for members with no other way to get there. Rides are free.",
+   "next_step": "Call 1-888-224-7985, Monday to Friday 7 a.m. to 6 p.m. Eastern, at least three business days before (not counting the appointment day), or book at member.verida.com. Have your Medicaid ID, the appointment date, time and place, the kind of ride and any special accommodations ready.",
+   "constraints": [],
+   "phone": "1-888-224-7985",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://medicaid.georgia.gov/programs/all-programs/non-emergency-medical-transportation",
+   "sources": [
+    "https://medicaid.georgia.gov/programs/all-programs/non-emergency-medical-transportation"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-knox-county-transit-knox-area",
+   "family": "local-transit",
+   "name": "Knox County Transit (Knox Area Transit)",
+   "org": "Knox County Transit",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Knox"
+   ],
+   "category": "transportation",
+   "description": "Public transportation open to everyone in Knox County and beyond. Demand-response bus Monday to Friday 5 a.m. to 7 p.m. and Saturday 5 a.m. to 5 p.m.; Mount Vernon flex routes weekdays; a Night Bus weekdays 7 p.m. to 1 a.m. for the industrial parks and Coshocton Avenue. The state's coordinated plan lists fares of $.50 to $10.00 in Knox County, with discounts for riders 60 and older and riders with disabilities, same-day trips in the county and three days' notice for trips outside it. Office: 25 Columbus Road, Mount Vernon.",
+   "next_step": "Call (740) 392-7433 (TTY 800-750-0750) or book online; ask for the senior or disability discount.",
+   "constraints": [],
+   "phone": "(740) 392-7433",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://knoxcountytransit.com/",
+   "sources": [
+    "https://knoxcountytransit.com/",
+    "https://dam.assets.ohio.gov/image/upload/transportation.ohio.gov/transit/coordinated-plans/Knox2026Coordinated.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-medina-county-public-transit-m",
+   "family": "local-transit",
+   "name": "Medina County Public Transit (MCPT)",
+   "org": "Medina County Public Transit",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Medina"
+   ],
+   "category": "transportation",
+   "description": "Fixed routes in Medina, Brunswick and Wadsworth, and On Demand rides anywhere in Medina County, 6 a.m. to 6 p.m. On Demand is $4 one way ($2 reduced for riders over 65 or with a disability); fixed route $1.50 ($0.75 reduced).",
+   "next_step": "Call 330-723-9670 or toll free 844-722-3800; reservations are taken 7 a.m. to 2 p.m. Ask for the reduced fare.",
+   "constraints": [],
+   "phone": "330-723-9670",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://medinaoh.org/residents/transportation/",
+   "sources": [
+    "https://medinaoh.org/residents/transportation/"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps/candidates.csv"
   }
  ]
 }

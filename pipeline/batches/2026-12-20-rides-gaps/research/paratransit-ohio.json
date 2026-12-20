@@ -1,0 +1,379 @@
+[
+ {
+  "place": "WA",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "Access Transportation: King County Metro ADA paratransit (Seattle area)",
+  "org": "King County Metro",
+  "what": "ADA paratransit for riders age 6 and older whose disability keeps them from doing what it takes to ride regular buses some or all of the time, for trips within the King County Metro service area. Start with the online self-assessment to get an application; a health care professional co-signs it, and there is an in-person evaluation at Harborview Medical Center in Seattle. Adults 19 and older pay $1.75 one way or $63 a month; riders 18 and under, personal care attendants and service animals ride free.",
+  "next_step": "Book 1 to 7 days ahead, by 5 p.m. the day before (4:30 p.m. for trips between counties), at the Access Rideline 206-205-5000, 8 a.m. to 5 p.m. daily (outside the Seattle area 1-866-205-5001; WA Relay 711).",
+  "counties": [
+   "King"
+  ],
+  "phone": "206-205-5000",
+  "url": "https://kingcounty.gov/applyforaccess",
+  "sources": [
+   "https://kingcounty.gov/applyforaccess"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "King County Metro Access Transportation page (stored copy, no retrieval date; dated 2026-12-20): age, eligibility, self-assessment, Harborview evaluation, Rideline numbers, booking window and fares."
+ },
+ {
+  "place": "AZ",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "Phoenix Dial-a-Ride: ADA paratransit (Phoenix)",
+  "org": "City of Phoenix Public Transit Department",
+  "what": "Shared-ride ADA paratransit for residents certified under the Americans with Disabilities Act, in the Phoenix Dial-a-Ride service area. Valley Metro handles ADA certification. Rides run Monday to Saturday 4:40 a.m. to 11 p.m., Sundays and holidays 5 a.m. to 11 p.m. The fare is $4 one way (exact change); an ADA monthly pass is $65.",
+  "next_step": "Get certified through Valley Metro at (602) 716-2100. Book at (602) 253-4000, 6 a.m. to 7 p.m. seven days a week (toll-free in Arizona 1-800-775-7295; TTY (602) 258-9980), or online at dar.phoenix.gov. Cancel at least two hours ahead.",
+  "counties": [
+   "Maricopa"
+  ],
+  "phone": "(602) 253-4000",
+  "url": "https://www.phoenix.gov/administration/departments/publictransit/transit-programs/rider-information/dial-a-ride.html",
+  "sources": [
+   "https://www.phoenix.gov/administration/departments/publictransit/transit-programs/rider-information/dial-a-ride.html"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "City of Phoenix Dial-a-Ride page: ADA certification through Valley Metro, booking lines and hours, service hours and fares; county placed by the city. Valley Metro's own paratransit pages gave the reader no text."
+ },
+ {
+  "place": "CO",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "RTD Access-a-Ride paratransit (Denver area)",
+  "org": "Regional Transportation District (RTD)",
+  "what": "ADA paratransit for people whose disability prevents them from using RTD buses and light rail some or all of the time (inconvenience alone does not qualify), within 3/4 mile of RTD's non-commuter bus routes and light rail stations, on the days and hours those run. The fare is $4.50 one way ($19 to Denver International Airport); the income-based LiVE fare is $2.25. Access-a-Ride ID holders ride fixed routes free. Visitors may ride up to 21 days a year.",
+  "next_step": "Book at Access-a-Ride Reservations, 303-292-6560, 8 a.m. to 5 p.m. every day, or in the Customer Portal; you get a 30-minute pickup window. Questions and visitor eligibility: 303-299-2960.",
+  "counties": [
+   "Denver"
+  ],
+  "phone": "303-292-6560",
+  "url": "https://www.rtd-denver.com/other-services/access-a-ride/schedule-a-trip",
+  "sources": [
+   "https://www.rtd-denver.com/other-services/access-a-ride/schedule-a-trip",
+   "https://www.rtd-denver.com/other-services/access-a-ride/eligibility-for-paratransit-service",
+   "https://www.rtd-denver.com/routes-services/other-services/access-a-ride/fares",
+   "https://www.rtd-denver.com/services/access-a-ride/customer-guide"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "RTD Access-a-Ride schedule, eligibility, fares and customer guide pages; county placed by the city (the pages do not name counties)."
+ },
+ {
+  "place": "PA",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "SEPTA Access (formerly CCT Connect): ADA paratransit (Philadelphia area)",
+  "org": "Southeastern Pennsylvania Transportation Authority (SEPTA)",
+  "what": "ADA paratransit for people with disabilities who are functionally unable to use SEPTA's accessible buses for some or all trips, with no limit on trip purpose. Philadelphia residents have service 24 hours a day; in the suburban counties, trips start and end within 3/4 mile of a fixed route during its hours. The fare is $5.75 one way. Apply by calling Customer Service for a pre-screen and application, then a functional assessment (free ride there); decisions come within 21 days of SEPTA receiving the application.",
+  "next_step": "Book one to three days ahead at 215-580-7700 (representatives 7 a.m. to 4 p.m. weekdays, 7:30 a.m. to 4 p.m. weekends), in the app or at book.septaaccess.org. Apply at Customer Service 215-580-7145 (TDD/TTY 215-580-7712), 8 a.m. to 5 p.m. weekdays.",
+  "counties": [
+   "Philadelphia"
+  ],
+  "phone": "215-580-7700",
+  "url": "https://wwww.septa.org/access/",
+  "sources": [
+   "https://wwww.septa.org/access/",
+   "https://wwww.septa.org/cct/ada-paratransit-service/",
+   "https://wwww.septa.org/access/how-to/"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "SEPTA Access and ADA Paratransit Service pages: eligibility, application, reservation line and window, fare, service area; suburban counties are not named so the record is placed in Philadelphia."
+ },
+ {
+  "place": "MI",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "DDOT Paratransit (Detroit)",
+  "org": "Detroit Department of Transportation (DDOT)",
+  "what": "Paratransit for people who, because of a disability, cannot board, ride or get off a ramp-equipped DDOT bus on their own, as verified by a professional who knows their limits. Service runs 24 hours a day, every day, up to 3/4 mile on either side of a DDOT bus route. The fare is $2.50, cash only, exact change. Applications (English, Spanish and Arabic) are on the city's page.",
+  "next_step": "Book two weeks to one day ahead at 313-774-5555. Between 4 p.m. and 8 a.m. and on weekends, press 4 to leave a message for customer service.",
+  "counties": [
+   "Wayne"
+  ],
+  "phone": "313-774-5555",
+  "url": "https://detroitmi.gov/departments/detroit-department-transportation/detroit-metrolift",
+  "sources": [
+   "https://detroitmi.gov/departments/detroit-department-transportation/detroit-metrolift"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "City of Detroit DDOT Paratransit page (stored copy, no retrieval date; dated 2026-12-20): eligibility, booking line and window, fare, area; county placed by the city."
+ },
+ {
+  "place": "OR",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "TriMet LIFT paratransit (Portland area)",
+  "org": "TriMet",
+  "what": "Shared-ride ADA paratransit for people whose disability or health condition prevents them from using TriMet buses and MAX for some or all trips (a condition, age or income alone does not qualify), within 3/4 mile of TriMet bus lines and on the days and hours buses and trains run. Apply online or by packet, then an in-person interview and a physical assessment at the TriMet Mobility Center, 710 NE Holladay Street, with a free ride to the appointment.",
+  "next_step": "Book by 5 p.m. the day before at 503-962-8000, option 1 (9 a.m. to 5 p.m. weekdays, 10 a.m. to 5 p.m. weekends). Application packets: 503-962-8000, option 2. Visitors: 503-962-8200.",
+  "counties": [
+   "Multnomah"
+  ],
+  "phone": "503-962-8000",
+  "url": "https://trimet.org/lift/eligibility.htm",
+  "sources": [
+   "https://trimet.org/lift/eligibility.htm",
+   "https://www.trimet.org/lift/about.htm",
+   "https://www.trimet.org/lift/contact.htm"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "TriMet LIFT eligibility, about and contact pages: eligibility, application steps, service area and hours, reservation line and hours; fare not on the pages read; county placed by the city."
+ },
+ {
+  "place": "CA",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "RTA Dial-A-Ride: ADA paratransit and senior rides (western Riverside County)",
+  "org": "Riverside Transit Agency (RTA)",
+  "what": "Advance-reservation rides within 3/4 mile of RTA local bus lines for ADA-certified riders (priority), and for seniors 65 and older and people with disabilities on trips within one city. Dial-A-Ride Plus Lifeline reaches two miles farther for life-sustaining trips. The base fare is $3.50 per boarding, up to $10.50 one way by city zones traveled (exact fare; 10-ticket books $35); ADA riders' personal care attendants ride free.",
+  "next_step": "Book 1 to 3 days ahead at (800) 795-7887 (TTY (800) 369-3610), weekdays 7 a.m. to 6 p.m., weekends and holidays 8 a.m. to 5 p.m. Lifeline questions: (951) 565-5002.",
+  "counties": [
+   "Riverside"
+  ],
+  "phone": "(800) 795-7887",
+  "url": "https://www.riversidetransit.com/index.php/dial-a-ride/what-is-dial-a-ride",
+  "sources": [
+   "https://www.riversidetransit.com/index.php/dial-a-ride/what-is-dial-a-ride",
+   "https://www.riversidetransit.com/index.php/dial-a-ride/how-to-use-dial-a-ride"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "RTA What is Dial-A-Ride and How to Use Dial-A-Ride pages: eligibility groups, service area, booking line, hours and window, fares."
+ },
+ {
+  "place": "FL",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "HARTPlus paratransit (Tampa, Hillsborough County)",
+  "org": "Hillsborough Area Regional Transit Authority (HART)",
+  "what": "Paratransit for people whose physical, cognitive, emotional, visual or other disability keeps them from using HART buses, permanently or under some conditions; it runs only where and when HART routes run. Apply with an application, an in-person interview and a functional evaluation if needed; bring or mail the application (no copies or faxes) to Marion Transit Center, ATTN: HARTPlus Application, 1211 N Marion Street, Tampa, FL 33602. The fare is $4 one way; a 10-ride book is $40.",
+  "next_step": "Reserve the day before at the HARTinfo Line, 813-254-HART (813-254-4278; TDD 813-626-9158), weekdays 5 a.m. to 9 p.m., weekends 6 a.m. to 8 p.m. Holiday trips can be booked up to three days before the holiday.",
+  "counties": [
+   "Hillsborough"
+  ],
+  "phone": "813-254-4278",
+  "url": "https://gohart.org/Pages/services-van.aspx",
+  "sources": [
+   "https://gohart.org/Pages/services-van.aspx"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "HART HARTPlus page (stored copy, no retrieval date; dated 2026-12-20): eligibility, application, booking lines and hours, fares, area. The page prints the HARTinfo Line as 813-254-HART and the holiday line as 813-254-4278."
+ },
+ {
+  "place": "PA",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "ACCESS paratransit, ADA and 65 Plus (Pittsburgh, Allegheny County)",
+  "org": "Pittsburgh Regional Transit (ACCESS Transportation Systems)",
+  "what": "Coordinated door-to-door, advance-reservation shared rides across Allegheny County, seven days a week from at least 6 a.m. to midnight. ADA paratransit is for people of any age who are functionally unable to use Pittsburgh Regional Transit buses on their own; ACCESS 65 Plus is for anyone 65 or older (proof of age; Medicare cards are not accepted) and gives an 85% discount on ACCESS fares. Rides are paid through the cashless ePurse.",
+  "next_step": "Call the ACCESS program office at (412) 562-5353 (TTY 711), 8 a.m. to 4:30 p.m. weekdays, for an application and evaluation appointment. Book trips with the ACCESS provider for your neighborhood.",
+  "counties": [
+   "Allegheny"
+  ],
+  "phone": "(412) 562-5353",
+  "url": "https://myaccessride.com/is-access-for-me/",
+  "sources": [
+   "https://myaccessride.com/is-access-for-me/",
+   "https://www.myaccessride.com/",
+   "https://rideprt.org/Services/accessibility-services/access/"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "ACCESS program pages linked from Pittsburgh Regional Transit's ACCESS page: eligibility, 65 Plus proof of age and discount, application line, hours, area; ADA fare and provider booking numbers not on the pages read."
+ },
+ {
+  "place": "NC",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "CATS Special Transportation Service (STS) paratransit (Charlotte)",
+  "org": "Charlotte Area Transit System (CATS)",
+  "what": "ADA paratransit up to 3/4 mile on either side of a CATS local bus route, on the days and times those routes run. Riders who need help beyond the lift operator to use a bus, or whose condition keeps them from getting to or from a stop, may qualify; a health professional signs the application, followed by an in-person interview and possibly a functional assessment at the Charlotte Transportation Center, 310 East Trade. The fare is $3.50 one way with a CATS Paratransit ticket.",
+  "next_step": "Request an application at 1-833-656-7699. Once certified, book the next day up to five days ahead at 833-656-7699 (press 1, then 2), 8 a.m. to 5 p.m. every day. Certification coordinator: 704-336-5055.",
+  "counties": [
+   "Mecklenburg"
+  ],
+  "phone": "1-833-656-7699",
+  "url": "https://www.charlottenc.gov/CATS/Ride/STS/CertificationEligibility",
+  "sources": [
+   "https://www.charlottenc.gov/CATS/Ride/STS/CertificationEligibility",
+   "https://www.charlottenc.gov/CATS/STS",
+   "https://www.charlottenc.gov/files/sharedassets/cats/v/2/cats-docs/paratransit/sts-paratransit-riders-guide-v2-english-10_2024.pdf"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "CATS STS certification, STS pages and STS Rider's Guide (October 2024): eligibility, application, service area, booking window, line and hours, fare; county placed by the city."
+ },
+ {
+  "place": "MO",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "RideKC Freedom ADA paratransit (Kansas City area)",
+  "org": "Kansas City Area Transportation Authority (KCATA)",
+  "what": "Paratransit for riders whose disability prevents them from using fixed-route buses on their own (eligibility is by functional ability; some get temporary or conditional eligibility), within 3/4 mile of regular bus routes on the same days and hours. A trip costs no more than twice the full adult bus fare. Freedom On-Demand takes same-day requests.",
+  "next_step": "Call (816) 842-9070: option 1 Kansas City, Mo., and Independence; 2 Johnson County, Kan.; 3 Wyandotte County, Kan.; 4 Freedom On-Demand; 5 Eligibility (applications in alternate formats or Spanish). Cancel at least two hours before pickup.",
+  "counties": [
+   "Jackson"
+  ],
+  "phone": "(816) 842-9070",
+  "url": "https://ridekc.org/mobility-services/kcata-ridekc-freedom",
+  "sources": [
+   "https://ridekc.org/mobility-services/kcata-ridekc-freedom"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "RideKC Freedom page: eligibility, application line, booking options, fare rule, area; county placed by the cities named (Kansas City and Independence); Johnson and Wyandotte County, Kan. use the same line."
+ },
+ {
+  "place": "MN",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "Metro Mobility ADA paratransit (Twin Cities)",
+  "org": "Metropolitan Council",
+  "what": "Shared-ride public transportation for certified riders who are unable to use regular buses because of a disability or health condition at least some of the time (ADA rules; temporary conditions up to nine months). Apply with the Certification Questionnaire and a Professional Verification Form from a licensed provider; staff reply within 21 days. Fares: $4 peak (weekdays 6:30 to 9:30 a.m. and 2 to 5:30 p.m.), $3.50 off-peak and holidays, $1 in the downtown zones; exact cash or a stored-value Go-To card.",
+  "next_step": "Book one to four days ahead at 651-602-1111 (TTY 651-221-9886); reservations are taken 6 a.m. to 5 p.m. every day. Certification questions: same line, weekdays 7:30 a.m. to 4 p.m.",
+  "counties": [
+   "Hennepin",
+   "Ramsey"
+  ],
+  "phone": "651-602-1111",
+  "url": "https://metrocouncil.org/transportation/services/Metro-Mobility-Home/Scheduling-Trips.aspx",
+  "sources": [
+   "https://metrocouncil.org/transportation/services/Metro-Mobility-Home/Scheduling-Trips.aspx",
+   "https://metrocouncil.org/Transportation/Services/Metro-Mobility-Home/Eligibility-Certifications.aspx",
+   "https://metrocouncil.org/Transportation/Services/Metro-Mobility-Home/Paying-for-Trips.aspx"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Metro Mobility scheduling, eligibility and paying-for-trips pages; the service area is a lookup form, so the record is placed by the cities named in the fare zones (Minneapolis and St. Paul)."
+ },
+ {
+  "place": "OH",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "Knox County Transit (Knox Area Transit)",
+  "org": "Knox County Transit",
+  "what": "Public transportation open to everyone in Knox County and beyond. Demand-response bus Monday to Friday 5 a.m. to 7 p.m. and Saturday 5 a.m. to 5 p.m.; Mount Vernon flex routes weekdays; a Night Bus weekdays 7 p.m. to 1 a.m. for the industrial parks and Coshocton Avenue. The state's coordinated plan lists fares of $.50 to $10.00 in Knox County, with discounts for riders 60 and older and riders with disabilities, same-day trips in the county and three days' notice for trips outside it. Office: 25 Columbus Road, Mount Vernon.",
+  "next_step": "Call (740) 392-7433 (TTY 800-750-0750) or book online; ask for the senior or disability discount.",
+  "counties": [
+   "Knox"
+  ],
+  "phone": "(740) 392-7433",
+  "url": "https://knoxcountytransit.com/",
+  "sources": [
+   "https://knoxcountytransit.com/",
+   "https://dam.assets.ohio.gov/image/upload/transportation.ohio.gov/transit/coordinated-plans/Knox2026Coordinated.pdf"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Knox County Transit home page (riders, hours, phone, address) and ODOT's Knox County coordinated plan (2021-2026, amended July 2025; stored copy retrieved October 17, 2026) for fares, discounts and notice rules."
+ },
+ {
+  "place": "OH",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "UCATS (Union County Agency Transportation Services)",
+  "org": "Union County, Ohio",
+  "what": "Rides for Union County residents 60 and older living independently, Medicaid members on medical trips approved by Union County JFS, people with disabilities (UCATS decides eligibility from documents such as a Record of Disability form), and riders referred by county partners. In-county and out-of-county trips, weekdays 8 a.m. to 4:30 p.m.; all ten vehicles are wheelchair accessible. Office: 940 London Avenue, Suite 1800, Marysville.",
+  "next_step": "Call dispatch at 937.642.5100 (toll free 877.488.2287; Ohio Relay 800.750.0750) at least 24 hours ahead for in-county trips and three working days ahead for out-of-county trips. Say if you need a wheelchair vehicle, an attendant, a service animal or oxygen.",
+  "counties": [
+   "Union"
+  ],
+  "phone": "937.642.5100",
+  "url": "https://www.unioncountyohio.gov/UCATS",
+  "sources": [
+   "https://www.unioncountyohio.gov/UCATS"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Union County UCATS page: who can ride, hours, notice, phones, fleet, address; fares not listed."
+ },
+ {
+  "place": "OH",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "Medina County Public Transit (MCPT)",
+  "org": "Medina County Public Transit",
+  "what": "Fixed routes in Medina, Brunswick and Wadsworth, and On Demand rides anywhere in Medina County, 6 a.m. to 6 p.m. On Demand is $4 one way ($2 reduced for riders over 65 or with a disability); fixed route $1.50 ($0.75 reduced).",
+  "next_step": "Call 330-723-9670 or toll free 844-722-3800; reservations are taken 7 a.m. to 2 p.m. Ask for the reduced fare.",
+  "counties": [
+   "Medina"
+  ],
+  "phone": "330-723-9670",
+  "url": "https://medinaoh.org/residents/transportation/",
+  "sources": [
+   "https://medinaoh.org/residents/transportation/"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "City of Medina transportation page: MCPT phones, hours, service area and fares; MCPT's own site was not reachable by the reader in an earlier batch."
+ },
+ {
+  "place": "OH",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "WayGo (Wayne County public transit)",
+  "org": "City of Wooster",
+  "what": "Public transit for Wayne County: an hourly fixed loop in Wooster and curb-to-curb shared demand-response rides up to one mile beyond city limits plus the Wayne County Career Center. Demand response runs weekdays 6 a.m. to 7 p.m. and Saturday 10 a.m. to 6 p.m.; $5 one way, $3 for seniors 62 and older, veterans and people with disabilities (proof on the first trip). Fixed route is $1 and free for those riders. All vehicles are ADA-compliant.",
+  "next_step": "Book up to 30 days ahead at 330-800-5210 or in the WayGo app; be ready five minutes early.",
+  "counties": [
+   "Wayne"
+  ],
+  "phone": "330-800-5210",
+  "url": "https://www.woosteroh.com/waygo",
+  "sources": [
+   "https://www.woosteroh.com/waygo"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "City of Wooster WayGo page: operator, area, hours, fares, booking line and window."
+ },
+ {
+  "place": "OH",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "Geauga Transit",
+  "org": "Geauga Transit (managed with Laketran)",
+  "what": "Wheelchair-accessible shared rides; all vehicles are wheelchair accessible and drivers are trained to help. Fares within Geauga County: $6 adult, $3 youth or reduced, personal care attendants free; up to 2 miles outside the county $12 adult, $6 reduced. Rides are prepaid. Office: 12555 Merritt Rd., Chardon.",
+  "next_step": "Call dispatch at 440-754-5555, weekdays 6 a.m. to 9 p.m., up to two weeks ahead or the same day if space allows; requests cannot be left on voicemail.",
+  "counties": [
+   "Geauga"
+  ],
+  "phone": "440-754-5555",
+  "url": "https://geaugatransit.com/how-to-ride/",
+  "sources": [
+   "https://geaugatransit.com/how-to-ride/",
+   "https://geaugatransit.com/fares/"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Geauga Transit How to Ride and Fares pages: booking, accessibility, fares, address."
+ },
+ {
+  "place": "OH",
+  "family": "local-transit",
+  "category": "transportation",
+  "name": "RTC Transportation (Logan County)",
+  "org": "RTC Industries, Inc.",
+  "what": "Public transportation for all residents and visitors of Logan County regardless of age or income, weekdays 5:30 a.m. to 10 p.m.; out-of-county trips within 100 miles on a limited basis ($1 a mile). $4 one way in the county (drivers cannot make change), $1 more for same-day service; reduced fares for riders 65 and older and riders with disabilities through the Ohio Elderly and Disabled Transit Fare Program. Wheelchair riders board by ramp. Transportation office: 315 W. Auburn Ave., Bellefontaine.",
+  "next_step": "Call 937-593-0039 (TTY Ohio Relay 800-750-0750), weekdays 5:30 a.m. to 10 p.m., 48 hours ahead (up to 14 days ahead; limited same-day service).",
+  "counties": [
+   "Logan"
+  ],
+  "phone": "937-593-0039",
+  "url": "https://rtcservices.squarespace.com/s/RTC-Transportation-Brochure-revised-9-23.pdf",
+  "sources": [
+   "https://rtcservices.squarespace.com/s/RTC-Transportation-Brochure-revised-9-23.pdf"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "RTC Transportation brochure (revised September 2023; stored copy, no retrieval date; dated 2026-12-20): riders, hours, fares, booking, address."
+ }
+]

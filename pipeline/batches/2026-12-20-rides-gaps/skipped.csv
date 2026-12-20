@@ -1,0 +1,11 @@
+place,what,why
+KS,KanCare member ride lines (kancare.ks.gov benefits and FAQ pages),the site refused both the reader (client error) and the browser (Access Denied); not reviewed
+PA,MATP county contact list (matp.pa.gov/CountyContact.aspx),"the site timed out in the browser (upstream connect error); pa.gov's MATP page read and cited, but it prints no numbers"
+ND,North Dakota Medicaid ride line,"the member handbook page gave the reader only menus; the Medicaid covered services policy (October 2025) says NEMT is run by human service zones and prints no member line"
+CA,Medi-Cal plan ride lines,"the DHCS Transportation Services page (modified September 28, 2026) tells plan members to call plan member services and links a plan directory whose county results did not load for the reader; statewide record updated to the DHCS page without a phone"
+NH,NH Medicaid NEMT quick summary guide (MCO broker lines),the PDF returned a client error to the reader and Access Denied to the browser; CTS fee-for-service lines used from the DHHS page
+AZ,Valley Metro ADA paratransit pages (valleymetro.org),the pages gave the reader no text; Phoenix Dial-a-Ride's own city page used instead (it names Valley Metro's certification line)
+OR,TriMet LIFT fare,not on the LIFT eligibility/about/contact pages read; lead: trimet.org/fares/allfares.htm
+PA,Pittsburgh ACCESS ADA fare and neighborhood provider booking lines,not on the ACCESS pages read
+MO,RideKC Freedom reservation hours and dollar fare,not on the page read (fare given only as no more than twice the bus fare)
+OH,"county transit for 20 counties still with no ride listing: Ashtabula, Auglaize, Belmont, Crawford, Defiance, Fulton, Gallia, Guernsey, Hardin, Holmes, Huron, Jackson, Madison, Mercer, Noble, Paulding, Putnam, Van Wert, Vinton, Williams","not read this batch (time). Leads: ODOT county coordinated plans on dam.assets.ohio.gov (the Knox plan read cleanly), OMEGA district plan page for Holmes, Madison County TRAM (cirta.us), Ashtabula County Transportation System"
