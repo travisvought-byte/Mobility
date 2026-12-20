@@ -453,3 +453,12 @@ table.data th,table.data td{border:1px solid var(--line);padding:8px 12px;text-a
 /* Local help: nothing matches (December 19, 2026). One-tap ways to widen the search, then 2-1-1, the Eldercare Locator and the national directories. */
 .card.empty{border-top-color:var(--green);margin:12px 0}.card.empty h3{margin:0}.card.empty h4{margin:12px 0 0}.card.empty .tools{margin:0;display:flex;flex-wrap:wrap;gap:8px}
 .card.empty ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}.card.empty li strong{display:block}
+/* Rides page (December 20, 2026): state and ZIP picker, one card per state, one row per ride line with its Call button */
+.ridefind .filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;align-items:end}.ridefind select{width:100%;min-height:48px;font:inherit;padding:8px 10px;border:1px solid #6f8078;border-radius:6px}
+.ride-states{display:grid;gap:18px}.ride-state[hidden],.ride-none[hidden],.ridelines>li[hidden],.ridefind[hidden],.ride-jump[hidden]{display:none!important}
+.ridelines{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:10px}.ridelines>li{margin:0;padding:12px 14px;border:1px solid var(--line);border-radius:8px;background:var(--tint,#e8eeea)}
+.ridelines>li.yours{border:2px solid var(--green)}.ridelines .rl-label{margin:0}.ridelines .rl-where{margin:2px 0 0}.ridelines .contact{margin-top:8px}
+.yours-badge{display:inline-block;margin-bottom:6px;background:var(--green);color:#fff;border-radius:999px;padding:2px 10px;font-size:14px;font-weight:700}
+.ride-jump{line-height:2}.ride-more{margin:10px 0 0}
+@media(max-width:600px){.ridelines .contact a{width:100%;justify-content:center}}
+@media print{.ridefind{display:none!important}.ride-state{break-inside:avoid}}

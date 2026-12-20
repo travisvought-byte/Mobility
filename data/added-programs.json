@@ -39112,48 +39112,52 @@
   {
    "id": "al-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (AL)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "Alabama Medicaid Agency",
    "state": "AL",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says Alabama runs rides directly through 10 regional NEMT districts (information collected Sep 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
-   "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
-   ],
-   "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "description": "The NET program helps pay for rides to doctors, dentists, hospitals and other medical facilities when Medicaid covers the visit. Local NET coordinators arrange rides; the NET program line helps with rides to dialysis, radiation and other treatments.",
+   "next_step": "Call the line for your plan or area and ask how far ahead to book and whether a wheelchair van is available.",
+   "constraints": [],
+   "phone": "1-800-362-1504",
+   "phone_note": "Alabama Medicaid NET program (rides to dialysis, radiation and other treatments)",
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://medicaid.alabama.gov/content/4.0_Programs/4.5_Transportation.aspx",
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "sources": [
+    "https://medicaid.alabama.gov/content/4.0_Programs/4.5_Transportation.aspx"
+   ]
   },
   {
    "id": "ak-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (AK)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "Alaska Department of Health",
    "state": "AK",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says Alaska runs rides directly, with a statewide call center run by an administrative contractor (information collected Sep 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
+   "description": "Your health care provider asks Conduent or the Alaska Native Tribal health organization to authorize local rides or travel outside your community. Medicaid covers the least expensive option that fits your health, and one escort if needed.",
+   "next_step": "Call the line for your plan or area and ask how far ahead to book and whether a wheelchair van is available.",
    "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
+    "Early Screening (EPSDT) travel help for children, Anchorage: 907-269-4575",
+    "Early Screening (EPSDT) travel help, outside Anchorage: 888-276-0606"
    ],
    "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "phone_note": null,
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://health.alaska.gov/en/services/medicaid-transportation/",
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "contact_how": "Your health care provider asks Conduent or your Alaska Native Tribal health organization to authorize the ride. For children, call Early Screening travel help (see Good to know).",
+   "sources": [
+    "https://health.alaska.gov/en/services/medicaid-transportation/"
+   ]
   },
   {
    "id": "az-nemt-medicaid-rides",
@@ -39181,25 +39185,35 @@
   {
    "id": "ar-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (AR)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "Arkansas Department of Human Services",
    "state": "AR",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says Arkansas uses regional brokers hired by the State: Southeastrans (Verida), Central Arkansas Development Council and Area Agency on Aging of Southeast Arkansas (information collected Dec 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
+   "description": "Arkansas has seven NET regions, each with its own ride line. The state’s NET map shows which region your county is in; Pulaski County is in Region G.",
+   "next_step": "Call the line for your plan or area and ask how far ahead to book and whether a wheelchair van is available.",
    "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
+    "Region A (Verida): 1-888-833-4136",
+    "Region B (Verida): 1-888-833-4128",
+    "Region C (Verida): 1-888-833-4130",
+    "Region D (Verida): 1-888-822-6155",
+    "Region E (Central Arkansas Development Council): 1-800-385-9992",
+    "Region F (Area Agency on Aging of Southeast Arkansas): 1-844-683-2300",
+    "Region G: Pulaski, Faulkner and Lonoke counties (Verida from January 2, 2027): 1-888-833-4135"
    ],
    "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "phone_note": null,
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://humanservices.arkansas.gov/divisions-shared-services/medical-services/healthcare-programs/net-non-emergency-transportation/",
+   "reviewed_on": "2026-12-19",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "contact_how": "Call the ride line for your NET region (see Good to know); the state’s NET map shows which region your county is in.",
+   "sources": [
+    "https://humanservices.arkansas.gov/divisions-shared-services/medical-services/healthcare-programs/net-non-emergency-transportation/",
+    "https://humanservices.arkansas.gov/wp-content/uploads/Non-emergency-transportation-NET-map-flyer-English-Spanish_0126.pdf"
+   ]
   },
   {
    "id": "ca-nemt-medicaid-rides",
@@ -39227,94 +39241,96 @@
   {
    "id": "co-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (CO)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "Colorado Department of Health Care Policy and Financing",
    "state": "CO",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says Colorado runs rides directly and uses a regional broker, Health Solutions by Transdev, in the Denver metro area (information collected Sep 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
+   "description": "In the nine-county Denver metro area, Health Solutions by Transdev schedules rides; elsewhere you call a local provider from the state’s NEMT provider list. Trips over 25 miles one way need a form from your medical provider. Book at least 48 hours before (Denver metro); two business days (other areas).",
+   "next_step": "Call and have ready your state ID, name and address, where you are going and the Medicaid service.",
    "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
+    "Health Solutions by Transdev, toll-free: 855-489-4999"
    ],
-   "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "phone": "303-398-2155",
+   "phone_note": "Denver metro area; elsewhere call a local provider from the state’s NEMT provider list.",
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://hcpf.colorado.gov/non-emergent-medical-transportation",
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "sources": [
+    "https://hcpf.colorado.gov/non-emergent-medical-transportation"
+   ]
   },
   {
    "id": "ct-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (CT)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "Connecticut Department of Social Services",
    "state": "CT",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says Connecticut uses a statewide broker, MTM (information collected Sep 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
-   "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
-   ],
-   "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "description": "Medical Transportation Management (MTM) arranges rides for Medicaid members and Covered CT enrollees.",
+   "next_step": "Call the line for your plan or area and ask how far ahead to book and whether a wheelchair van is available.",
+   "constraints": [],
+   "phone": "1-855-478-7350",
+   "phone_note": "MTM ride line",
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://portal.ct.gov/dss/health-and-home-care/non-emergency-medical-transportation",
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "sources": [
+    "https://portal.ct.gov/dss/health-and-home-care/non-emergency-medical-transportation"
+   ]
   },
   {
    "id": "de-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (DE)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "Delaware Health and Social Services, Division of Medicaid and Medical Assistance",
    "state": "DE",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says Delaware uses a statewide broker, Modivcare (information collected Sep 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
-   "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
-   ],
-   "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "description": "Modivcare, the state’s ride broker, serves all fully eligible Medicaid and Delaware Healthy Children Program clients and checks that the trip is to a covered service. Book at least three days before.",
+   "next_step": "Call the line for your plan or area and ask how far ahead to book and whether a wheelchair van is available.",
+   "constraints": [],
+   "phone": "1-866-412-3778",
+   "phone_note": "Modivcare reservations",
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://dhss.delaware.gov/dmma/home/medical-transportation/",
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "sources": [
+    "https://dhss.delaware.gov/dmma/home/medical-transportation/"
+   ]
   },
   {
    "id": "dc-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (DC)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "DC Department of Health Care Finance",
    "state": "DC",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says the District of Columbia uses a statewide broker, MTM, plus brokers hired by managed care organizations (information collected Sep 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
-   "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
-   ],
-   "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "description": "Fee-for-service Medicaid members call the transportation broker, open 24 hours, 7 days a week. For an urgent visit you can call the day before. Book at least 3 weekdays before.",
+   "next_step": "Call and have ready your Medicaid ID number, phone number, pickup address, and the name, address and phone of the doctor or clinic.",
+   "constraints": [],
+   "phone": "(866) 796-0601",
+   "phone_note": "Fee-for-service Medicaid, 24 hours a day, 7 days a week.",
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://dhcf.dc.gov/sites/default/files/dc/sites/dhcf/page_content/attachments/FFS%20Handbook%20vs%202025%20%282%29.pdf",
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "sources": [
+    "https://dhcf.dc.gov/sites/default/files/dc/sites/dhcf/page_content/attachments/FFS%20Handbook%20vs%202025%20%282%29.pdf"
+   ]
   },
   {
    "id": "fl-nemt-medicaid-rides",
@@ -39342,25 +39358,25 @@
   {
    "id": "ga-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (GA)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "Georgia Department of Community Health",
    "state": "GA",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says Georgia uses regional brokers hired by the State: Modivcare Solutions and Verida (information collected Sep 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
-   "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
-   ],
-   "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "description": "Verida is the ride broker for all five Georgia regions. Book online at member.verida.com or by phone (the state’s page shows Verida’s numbers as a picture), Monday to Friday, 7 a.m. to 6 p.m. Book at least three business days before.",
+   "next_step": "Call and have ready your Medicaid ID, the appointment date, time and place, and the kind of ride and help you need.",
+   "constraints": [],
+   "phone": "1-866-211-0950",
+   "phone_note": "Member contact center for questions and complaints; book rides with Verida online at member.verida.com or by phone.",
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://medicaid.georgia.gov/node/1386",
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "sources": [
+    "https://medicaid.georgia.gov/node/1386"
+   ]
   },
   {
    "id": "hi-nemt-medicaid-rides",
@@ -39411,71 +39427,75 @@
   {
    "id": "il-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (IL)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "Illinois Department of Healthcare and Family Services",
    "state": "IL",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says Illinois runs rides directly and through regional brokers that work with managed care plans; a program called NETSPAP handles prior authorization but does not arrange rides (information collected Dec 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
+   "description": "Most Illinois Medicaid members are in a health plan (MCO) and book rides by calling the number on the back of their plan card. Fee-for-service members can get a list of ride providers to call from Transdev or at netspap.com; Transdev does not schedule rides itself.",
+   "next_step": "Not sure whether you are in a plan? Call 1-855-828-4995 and enter your Medicaid Recipient Identification Number (RIN), or ask for a live agent.",
    "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
+    "Questions: HFS.Transportation@illinois.gov"
    ],
-   "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "phone": "877-725-0569",
+   "phone_note": "Transdev, fee-for-service customers: a list of ride providers to contact.",
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://hfs.illinois.gov/medicalclients/medicaltransportationnonemergency.html",
+   "reviewed_on": "2026-10-26",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "sources": [
+    "https://hfs.illinois.gov/medicalclients/medicaltransportationnonemergency.html"
+   ]
   },
   {
    "id": "in-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (IN)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "Indiana Medicaid (FSSA)",
    "state": "IN",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says Indiana uses a statewide broker, Verida, plus brokers hired by managed care organizations (information collected Sep 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
-   "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
-   ],
-   "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "description": "Verida books rides for Traditional Medicaid. Hoosier Healthwise, Hoosier Care Connect and Healthy Indiana Plan members call their health plan. Medicaid covers 20 one-way trips a year unless more are approved. Book at least two business days before; Monday to Friday, 8 a.m. to 6 p.m..",
+   "next_step": "Call and have ready your member ID, name, date of birth and phone, pickup address with ZIP code, the doctor’s name, address and phone, the appointment time, special needs and an emergency contact.",
+   "constraints": [],
+   "phone": "855-325-7586",
+   "phone_note": "Traditional Medicaid (Verida); press 2 for Where’s my ride. Health plan members call their plan.",
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://www.in.gov/medicaid/members/member-programs/traditional-medicaid/changes-to-non-emergency-transportation/",
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "sources": [
+    "https://www.in.gov/medicaid/members/member-programs/traditional-medicaid/changes-to-non-emergency-transportation/"
+   ]
   },
   {
    "id": "ia-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (IA)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "Iowa Department of Health and Human Services",
    "state": "IA",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says Iowa uses a statewide broker, MTM, plus brokers hired by managed care organizations (Access2Care is named) (information collected Sep 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
+   "description": "Iowa Medicaid members with full benefits and Iowa Health and Wellness Plan members may get free rides to routine medical appointments or be paid back for travel. Ask Member Services who books your ride.",
+   "next_step": "Call the line for your plan or area and ask how far ahead to book and whether a wheelchair van is available.",
    "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
+    "Iowa Medicaid Member Services, Des Moines: 515-256-4606"
    ],
-   "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "phone": "1-800-338-8366",
+   "phone_note": "Iowa Medicaid Member Services; ask who books your ride.",
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://hhs.iowa.gov/programs/welcome-iowa-medicaid/iowa-medicaid-programs/non-emergency-medical-transportation",
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "sources": [
+    "https://hhs.iowa.gov/programs/welcome-iowa-medicaid/iowa-medicaid-programs/non-emergency-medical-transportation"
+   ]
   },
   {
    "id": "ks-nemt-medicaid-rides",
@@ -39503,232 +39523,247 @@
   {
    "id": "ky-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (KY)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "Kentucky Transportation Cabinet, Office of Transportation Delivery",
    "state": "KY",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says Kentucky uses regional brokers hired by the State under its Human Service Transportation Delivery model (information collected Sep 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
-   "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
-   ],
-   "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "description": "Kentucky arranges Medicaid rides through regional brokers. Call the broker for your county. Rides go to Medicaid-covered services when no free ride that suits your medical needs is available. Book 72 hours before (weekends and holidays count); scheduling Monday to Friday 8 a.m. to 4:30 p.m. and Saturday 8 a.m. to 1 p.m.; urgent care any time.",
+   "next_step": "Call the line for your plan or area and ask how far ahead to book and whether a wheelchair van is available.",
+   "constraints": [],
+   "phone": "1-888-941-7433",
+   "phone_note": "Statewide complaints and denials line; book with the regional broker for your county (listed separately).",
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://transportation.ky.gov/TransportationDelivery/Pages/Human-Services-Transportation.aspx",
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "sources": [
+    "https://transportation.ky.gov/TransportationDelivery/Pages/Human-Services-Transportation.aspx",
+    "https://transportation.ky.gov/TransportationDelivery/Pages/How-to-Schedule-Non-Emergency-Medical-Transportation-(NEMT).aspx"
+   ]
   },
   {
    "id": "la-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (LA)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "Louisiana Department of Health",
    "state": "LA",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says Louisiana uses a statewide broker, Verida, plus brokers hired by managed care plans: MTM, Verida, Meditrans and ModivCare (information collected Sep 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
+   "description": "If you have a Medicaid health plan, call your plan’s ride line. If you do not get Medicaid through a health plan, call the fee-for-service line. Book at least 48 hours before (weekends do not count).",
+   "next_step": "Call the line for your plan or area and ask how far ahead to book and whether a wheelchair van is available.",
    "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
+    "Aetna Better Health (MediTrans): 1(877) 917-4150",
+    "AmeriHealth Caritas (Verida): 1(888) 913-0364",
+    "Healthy Blue (MediTrans): 1(866) 430-1101",
+    "Humana Healthy Horizons (MediTrans): 1(844) 613-1638",
+    "Louisiana Healthcare Connections (MTM): 1(855) 369-3723",
+    "UnitedHealthcare Community Plan (ModivCare): 1(866) 726-1472"
    ],
-   "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "phone": "1(855) 325-7626",
+   "phone_note": "Fee-for-service line. Health plan members call their plan’s ride line (see Good to know).",
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://ldh.la.gov/medicaid/medical-transportation",
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "sources": [
+    "https://ldh.la.gov/medicaid/medical-transportation"
+   ]
   },
   {
    "id": "me-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (ME)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "Maine Department of Health and Human Services, Office of MaineCare Services",
    "state": "ME",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says Maine uses regional brokers hired by the State: Modivcare, Penquis Community Action Program and Waldo Community Action Partners (information collected Dec 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
-   "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
-   ],
-   "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "description": "Regional brokers book MaineCare rides; the state’s Transportation Broker List shows which broker serves your town. MaineCare Member Services can tell you which broker to call. Book at least two business days before.",
+   "next_step": "Call the line for your plan or area and ask how far ahead to book and whether a wheelchair van is available.",
+   "constraints": [],
+   "phone": "1-800-977-6740",
+   "phone_note": "MaineCare Member Services can tell you which regional broker serves your town.",
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://www.maine.gov/dhhs/oms/member-resources/transportation",
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "sources": [
+    "https://www.maine.gov/dhhs/oms/member-resources/transportation"
+   ]
   },
   {
    "id": "md-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (MD)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "Maryland Department of Health",
    "state": "MD",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says Maryland runs rides directly through county health departments (information collected Sep 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
-   "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
-   ],
+   "description": "Each county’s transportation office (most are run by the local health department) books Medicaid rides. The state’s list, revised in 2022, gives these business-hours numbers.",
+   "next_step": "Call the line for your plan or area and ask how far ahead to book and whether a wheelchair van is available.",
+   "constraints": [],
    "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "phone_note": null,
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "contact_how": "Call the ride line for your county; each county’s line is listed in this directory and on the rides page.",
+   "sources": [
+    "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+   ]
   },
   {
    "id": "ma-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (MA)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "Massachusetts Executive Office of Health and Human Services",
    "state": "MA",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says Massachusetts uses regional brokers hired by the State: Montachusett Regional Transit Authority and Greater Attleboro and Taunton Regional Transit Authority (information collected Dec 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
-   "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
-   ],
-   "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "description": "Your MassHealth medical provider fills out a PT-1 form online. Once it is approved, your broker (MART or GATRA, by city or town) books your rides; only your broker can arrange them. A PT-1 usually takes one business day. Book at least three days before when you can.",
+   "next_step": "Call the line for your plan or area and ask how far ahead to book and whether a wheelchair van is available.",
+   "constraints": [],
+   "phone": "(800) 841-2900",
+   "phone_note": "MassHealth Customer Service (TTY 800-497-4648). Rides are booked by your broker, MART (866) 834-9991 or GATRA (800) 431-1713, after your provider files a PT-1.",
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://www.mass.gov/info-details/learn-about-non-emergency-medical-transportation-for-masshealth-members",
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "sources": [
+    "https://www.mass.gov/info-details/learn-about-non-emergency-medical-transportation-for-masshealth-members"
+   ]
   },
   {
    "id": "mi-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (MI)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "Michigan Department of Health and Human Services",
    "state": "MI",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says Michigan runs rides directly and uses a regional broker in Wayne, Oakland and Macomb counties (information collected Sep 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
-   "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
-   ],
+   "description": "If you are in a health plan, call your plan. If you are not, and you live in Wayne, Oakland or Macomb County, call ModivCare; elsewhere, call your local MDHHS office. Rides must be approved before the visit.",
+   "next_step": "Call the line for your plan or area and ask how far ahead to book and whether a wheelchair van is available.",
+   "constraints": [],
    "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "phone_note": null,
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://www.michigan.gov/documents/mdch/Healthy_Michigan_Handbook_Final_447363_7.pdf",
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "contact_how": "Health plan members call their plan. Without a plan, Wayne, Oakland and Macomb counties call ModivCare (listed separately); elsewhere call your local MDHHS office.",
+   "sources": [
+    "https://www.michigan.gov/documents/mdch/Healthy_Michigan_Handbook_Final_447363_7.pdf"
+   ]
   },
   {
    "id": "mn-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (MN)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "Minnesota Department of Human Services",
    "state": "MN",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says Minnesota runs rides directly and through regional brokers that work with managed care organizations (information collected Sep 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
-   "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
-   ],
+   "description": "Health plan members get rides through their plan. Fee-for-service members in these counties call the line below; in any other county, call your county or tribal agency.",
+   "next_step": "Call the line for your plan or area and ask how far ahead to book and whether a wheelchair van is available.",
+   "constraints": [],
    "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "phone_note": null,
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://www.dhs.state.mn.us/dhs16_141019",
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "contact_how": "Health plan members call their plan. Fee-for-service members in the metro, St. Louis area, Carver and Scott counties have their own lines (listed separately); elsewhere call your county or tribal agency.",
+   "sources": [
+    "https://www.dhs.state.mn.us/dhs16_141019"
+   ]
   },
   {
    "id": "ms-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (MS)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "Mississippi Division of Medicaid",
    "state": "MS",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says Mississippi uses a statewide broker, ModivCare, plus regional brokers hired by managed care organizations (information collected Sep 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
+   "description": "Modivcare handles all fee-for-service (traditional) Medicaid rides. The member reservation and ride assist numbers stayed the same when Modivcare took over.",
+   "next_step": "Call the line for your plan or area and ask how far ahead to book and whether a wheelchair van is available.",
    "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
+    "Modivcare member reservations and ride assist (second line): 866-334-3794"
    ],
-   "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "phone": "866-331-6004",
+   "phone_note": "Modivcare member reservations and ride assist; the second line is 866-334-3794.",
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://medicaid.ms.gov/modivcare-to-replace-mtm-as-the-new-non-emergency-transportation-net-broker/",
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "sources": [
+    "https://medicaid.ms.gov/modivcare-to-replace-mtm-as-the-new-non-emergency-transportation-net-broker/"
+   ]
   },
   {
    "id": "mo-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (MO)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "Missouri Department of Social Services, MO HealthNet Division",
    "state": "MO",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says Missouri uses a statewide broker, MTM (information collected Sep 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
+   "description": "Fee-for-service MO HealthNet members call the broker; managed care members call the number on their health plan card. Urgent appointments can be booked any time. Book at least three calendar days before; Monday to Friday, 8 a.m. to 6 p.m..",
+   "next_step": "Call and have ready your name, date of birth, address, phone and ID number, the provider’s name, address and phone, the appointment date and time, the medical reason, and any walker, cane or wheelchair.",
    "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
+    "Ride more than 15 minutes late: (866) 269-5944"
    ],
-   "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "phone": "(866) 269-5927",
+   "phone_note": "Fee-for-service broker line, also for changes and cancellations. Managed care members call the number on their plan card.",
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://dss.mo.gov/mhd/nemt-faqs",
+   "reviewed_on": "2026-12-18",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "sources": [
+    "https://dss.mo.gov/mhd/nemt-faqs"
+   ]
   },
   {
    "id": "mt-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (MT)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "Montana Department of Public Health and Human Services",
    "state": "MT",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says Montana runs rides directly, with Mountain-Pacific Quality Health as a contractor (information collected Sep 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
-   "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
-   ],
-   "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "description": "Modivcare books rides for members with HMK Plus or Standard Medicaid, by phone, online or in its app. Wheelchair riders bring their own wheelchair. Book at least three business days before for rides that are not urgent.",
+   "next_step": "Call the line for your plan or area and ask how far ahead to book and whether a wheelchair van is available.",
+   "constraints": [],
+   "phone": "(800) 292-7114",
+   "phone_note": "Member Reservation Line (24/7)",
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://dphhs.mt.gov/MontanaHealthcarePrograms/Medicaid/montanahealthcaretransportation",
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "sources": [
+    "https://dphhs.mt.gov/MontanaHealthcarePrograms/Medicaid/montanahealthcaretransportation"
+   ]
   },
   {
    "id": "ne-nemt-medicaid-rides",
@@ -39756,25 +39791,25 @@
   {
    "id": "nv-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (NV)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "Nevada Division of Health Care Financing and Policy",
    "state": "NV",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says Nevada uses a statewide broker, MTM (information collected Sep 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
-   "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
-   ],
-   "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "description": "Medicaid Transportation Management (MTM) schedules and approves all non-emergency rides for Nevada Medicaid. Nevada Check Up does not include these rides. Urgent and same-day trips can be arranged. Book up to 3 business days for routine visits; 14 days for trips of 101 miles or more.",
+   "next_step": "Call the line for your plan or area and ask how far ahead to book and whether a wheelchair van is available.",
+   "constraints": [],
+   "phone": "1-844-879-7341",
+   "phone_note": "MTM Customer Care Center",
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://dhcfp.nv.gov/uploadedFiles/dhcfpnvgov/content/Resources/NEMTFactSheet.pdf",
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "sources": [
+    "https://dhcfp.nv.gov/uploadedFiles/dhcfpnvgov/content/Resources/NEMTFactSheet.pdf"
+   ]
   },
   {
    "id": "nh-nemt-medicaid-rides",
@@ -39802,25 +39837,27 @@
   {
    "id": "nj-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (NJ)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "New Jersey Department of Human Services, Division of Medical Assistance and Health Services",
    "state": "NJ",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says New Jersey uses a statewide broker, Modivcare (information collected Sep 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
+   "description": "Modivcare books rides statewide for NJ FamilyCare members. Book two days before; by phone up to a month ahead.",
+   "next_step": "Call and have ready your NJ FamilyCare ID number, pickup address and ZIP code, the provider’s name, phone and address, the appointment date and time, and any special needs.",
    "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
+    "Where’s my ride (return trips and late rides): 1-866-527-9934"
    ],
-   "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "phone": "1-866-527-9933",
+   "phone_note": "Make an appointment for a ride",
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://nj.gov/humanservices/dmahs/individuals-families/transportation",
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "sources": [
+    "https://nj.gov/humanservices/dmahs/individuals-families/transportation"
+   ]
   },
   {
    "id": "nm-nemt-medicaid-rides",
@@ -39848,48 +39885,55 @@
   {
    "id": "ny-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (NY)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "New York State Department of Health",
    "state": "NY",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says New York uses a statewide broker, Medical Answering Services (MAS) (information collected Sep 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
-   "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
-   ],
-   "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "description": "Medical Answering Services (MAS) approves and books Medicaid rides. Call the downstate line in New York City, Nassau, Suffolk, Westchester and Putnam counties, and the upstate line everywhere else. You can also book at medanswering.com. Book at least 72 hours before.",
+   "next_step": "Call the line for your plan or area and ask how far ahead to book and whether a wheelchair van is available.",
+   "constraints": [],
+   "phone": "866-932-7740",
+   "phone_note": "Upstate line. New York City, Nassau, Suffolk, Westchester and Putnam counties use the downstate line, 844-666-6270.",
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://healthweb-back.health.ny.gov/health_care/medicaid/members/medtrans_overview.htm",
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "sources": [
+    "https://healthweb-back.health.ny.gov/health_care/medicaid/members/medtrans_overview.htm"
+   ]
   },
   {
    "id": "nc-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (NC)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "North Carolina Medicaid",
    "state": "NC",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says North Carolina runs rides directly through county departments of social services and through brokers hired by managed care plans (ModivCare and MTM are named) (information collected Sep 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
+   "description": "Health plan members call their plan’s ride line. NC Medicaid Direct and EBCI Tribal Option members contact their county department of social services.",
+   "next_step": "Call the line for your plan or area and ask how far ahead to book and whether a wheelchair van is available.",
    "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
+    "AmeriHealth Caritas: 833-498-2262",
+    "Carolina Complete Health: 855-397-3601",
+    "Healthy Blue: 855-397-3602",
+    "UnitedHealthcare Community Plan: 800-349-1855",
+    "WellCare: 877-598-7602"
    ],
    "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "phone_note": null,
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://medicaid.ncdhhs.gov/nemt-contact-numberspdf/open",
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "contact_how": "Health plan members call their plan’s ride line (see Good to know). NC Medicaid Direct and EBCI Tribal Option members contact their county department of social services.",
+   "sources": [
+    "https://medicaid.ncdhhs.gov/nemt-contact-numberspdf/open"
+   ]
   },
   {
    "id": "nd-nemt-medicaid-rides",
@@ -39917,48 +39961,64 @@
   {
    "id": "oh-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (OH)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "Ohio Department of Medicaid",
    "state": "OH",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says Ohio runs rides directly through county job and family services offices and through regional brokers that work with managed care plans (information collected Dec 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
+   "description": "Managed care and MyCare Ohio members call their plan or the Ohio Medicaid Hotline. Members not in a plan, or who want another option, call the Medicaid transportation coordinator at their county Job and Family Services office. Where a plan lists two numbers, one is for managed care and one for MyCare Ohio.",
+   "next_step": "Call the line for your plan or area and ask how far ahead to book and whether a wheelchair van is available.",
    "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
+    "Aetna Better Health: 1-833-711-0773",
+    "AmeriHealth Caritas: 1-833-764-7700",
+    "Anthem Blue Cross and Blue Shield: 1-844-912-0938",
+    "Buckeye Health Plan: 1-866-246-4358",
+    "Buckeye Health Plan (second line): 1-866-549-8289",
+    "CareSource: 1-800-488-0134",
+    "CareSource (second line): 1-855-475-3163",
+    "Humana Healthy Horizons: 1-877-856-5702",
+    "Molina HealthCare: 1-800-642-4168",
+    "Molina HealthCare (second line): 1-855-665-4623",
+    "UnitedHealthcare Community Plan: 1-800-895-2017",
+    "UnitedHealthcare Community Plan (second line): 1-877-542-9236",
+    "OhioRISE: 1-855-364-0974"
    ],
-   "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "phone": "1-800-324-8680",
+   "phone_note": "Ohio Medicaid Hotline. Health plan members can also call their plan’s ride line (see Good to know).",
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://dam.assets.ohio.gov/image/upload/medicaid.ohio.gov/Families,%20Individuals/Programs/Transportation-Card.pdf",
+   "reviewed_on": "2026-11-30",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "sources": [
+    "https://dam.assets.ohio.gov/image/upload/medicaid.ohio.gov/Families,%20Individuals/Programs/Transportation-Card.pdf"
+   ]
   },
   {
    "id": "ok-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (OK)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "Oklahoma Health Care Authority",
    "state": "OK",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says Oklahoma uses a statewide broker, Modivcare, under the name SoonerRide (information collected Dec 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
+   "description": "SoonerRide serves SoonerCare Traditional and SoonerCare Choice members. Write down your confirmation number. Gas or mileage payback needs a trip number you get ahead of time. Book at least three business days before; 7 a.m. to 6 p.m., Monday to Saturday.",
+   "next_step": "Call and have ready your SoonerCare ID number, the appointment day and time, the facility’s address and phone, and the reason for the visit.",
    "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
+    "Where’s My Ride (15 minutes late): 800-435-1034"
    ],
-   "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "phone": "877-404-4500",
+   "phone_note": "SoonerRide reservations (TDD 800-722-0353)",
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://oklahoma.gov/ohca/individuals/soonerride.html",
+   "reviewed_on": "2026-12-19",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "sources": [
+    "https://oklahoma.gov/ohca/individuals/soonerride.html"
+   ]
   },
   {
    "id": "or-nemt-medicaid-rides",
@@ -40009,48 +40069,51 @@
   {
    "id": "ri-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (RI)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "Rhode Island Executive Office of Health and Human Services",
    "state": "RI",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says Rhode Island uses a statewide broker, MTM (information collected Sep 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
+   "description": "MTM arranges rides for Medicaid members who have no other way to a covered service, and for residents 60 and older who lack a ride to medical appointments. Urgent same-day rides can be booked any time. Book at least 48 hours (two business days) before; Monday to Friday, 8 a.m. to 5 p.m..",
+   "next_step": "Call the line for your plan or area and ask how far ahead to book and whether a wheelchair van is available.",
    "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
+    "MTM complaints: 1-866-436-0457"
    ],
-   "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "phone": "1-855-330-9131",
+   "phone_note": "MTM (TTY 711)",
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://eohhs.ri.gov/Consumer/TransportationServices.aspx",
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "sources": [
+    "https://eohhs.ri.gov/Consumer/TransportationServices.aspx"
+   ]
   },
   {
    "id": "sc-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (SC)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "South Carolina Department of Health and Human Services",
    "state": "SC",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says South Carolina uses regional brokers hired by the State; Modivcare serves all three regions (information collected Sep 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
-   "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
-   ],
+   "description": "Call the ride line for your region to schedule, change or cancel a ride, Monday to Friday, 8 a.m. to 5 p.m. Book at least three business days and no more than 30 days before; change or cancel at least 24 hours ahead.",
+   "next_step": "Call and have ready your Medicaid ID number, the provider’s name, ZIP code and phone, the appointment date and time, the reason for the visit and any special needs.",
+   "constraints": [],
    "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "phone_note": null,
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://scdhhs.gov/sites/dhhs/files/Medicaid%20Handbook%209.3.24%20Final.pdf",
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "contact_how": "Call the ride line for your county; each county’s line is listed in this directory and on the rides page.",
+   "sources": [
+    "https://scdhhs.gov/sites/dhhs/files/Medicaid%20Handbook%209.3.24%20Final.pdf"
+   ]
   },
   {
    "id": "sd-nemt-medicaid-rides",
@@ -40078,71 +40141,97 @@
   {
    "id": "tn-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (TN)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "TennCare",
    "state": "TN",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says Tennessee uses regional brokers hired by managed care organizations: Verida and Tennessee Carriers (information collected Sep 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
+   "description": "Call the ride line for your TennCare health plan. Tell the call center about mobility needs, extra riders or escorts, children coming along and pharmacy stops. Book at least two business days before.",
+   "next_step": "Call the line for your plan or area and ask how far ahead to book and whether a wheelchair van is available.",
    "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
+    "BlueCare (Verida): 1-855-735-4660",
+    "TennCare Select (Verida): 1-866-473-7565",
+    "UnitedHealthcare (Tennessee Carriers): 1-866-405-0238",
+    "Wellpoint (Tennessee Carriers): 1-866-680-0633"
    ],
    "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "phone_note": null,
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://www.tn.gov/content/dam/tn/tenncare/documents/NEMTHowToScheduleARide.pdf",
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "contact_how": "Call your health plan’s ride line (see Good to know).",
+   "sources": [
+    "https://www.tn.gov/content/dam/tn/tenncare/documents/NEMTHowToScheduleARide.pdf"
+   ]
   },
   {
    "id": "tx-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (TX)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "Texas Health and Human Services",
    "state": "TX",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says Texas uses an interim statewide broker plus regional brokers hired by managed care organizations (information collected Sep 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
+   "description": "Texas Medicaid health plans arrange rides through their transportation companies. Call the line for your plan.",
+   "next_step": "Call the line for your plan or area and ask how far ahead to book and whether a wheelchair van is available.",
    "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
+    "Aetna (MTM): 1-866-411-8920",
+    "Blue Cross Blue Shield of Texas (MTM): 1-866-824-1565",
+    "Community First Health Plans (SafeRide): 1-855-932-2335",
+    "Community Health Choice (MTM): 1-844-572-8194",
+    "Cook Children’s Health Plan (MTM): 1-844-572-8195",
+    "Dell Children’s Health Plan (MTM): 1-844-867-2742",
+    "Driscoll Health Plan (SafeRide): 1-833-694-5881",
+    "El Paso Health and Parkland Community Health Plan (MTM): 1-833-931-3844",
+    "Molina Healthcare of Texas (Safe Ride): 1-866-462-4857",
+    "Superior (SafeRide) to schedule: 1-855-932-2318",
+    "Superior (SafeRide) return rides and status: 1-855-932-2319",
+    "Texas Children’s Health Plan (SafeRide): 1-888-583-0110",
+    "UnitedHealthcare STAR, STAR+PLUS and STAR Kids (SafeRide): 1-888-462-6050",
+    "Wellpoint STAR (MTM): 1-833-721-8184",
+    "Wellpoint STAR+PLUS (MTM): 1-844-867-2837",
+    "Wellpoint STAR Kids (MTM): 1-844-864-2443"
    ],
    "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "phone_note": null,
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://www.hhs.texas.gov/node/284096",
+   "reviewed_on": "2026-12-12",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "contact_how": "Call your health plan’s ride line (see Good to know).",
+   "sources": [
+    "https://www.hhs.texas.gov/node/284096"
+   ]
   },
   {
    "id": "ut-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (UT)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "Utah Department of Health and Human Services, Medicaid",
    "state": "UT",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says Utah uses a statewide broker, Modivcare (information collected Dec 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
+   "description": "ModivCare books rides for Traditional Medicaid members who have no other way to care. CHIP, QMB, SLMB, QI and Emergency Medicaid do not include these rides. Saturday and holiday slots go first to dialysis and recurring care. Book at least 3 business days before.",
+   "next_step": "Call the line for your plan or area and ask how far ahead to book and whether a wheelchair van is available.",
    "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
+    "Eligibility questions (DWS): 1-866-435-7414"
    ],
-   "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "phone": "1-855-563-4403",
+   "phone_note": "ModivCare; book weekdays 8:30 a.m. to 5:30 p.m.",
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://medicaid.utah.gov/non-emergency-transportation",
+   "reviewed_on": "2026-12-09",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "sources": [
+    "https://medicaid.utah.gov/non-emergency-transportation"
+   ]
   },
   {
    "id": "vt-nemt-medicaid-rides",
@@ -40170,48 +40259,57 @@
   {
    "id": "va-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (VA)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "Virginia Department of Medical Assistance Services",
    "state": "VA",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says Virginia uses a statewide broker, Modivcare, plus brokers hired by managed care plans (Modivcare, Access2Care, MTM and Verida) (information collected Sep 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
+   "description": "Call the reservation line for your plan; Ride Assist helps when a ride is late or you need help on the day.",
+   "next_step": "Call the line for your plan or area and ask how far ahead to book and whether a wheelchair van is available.",
    "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
+    "Fee-for-service Ride Assist: (866) 246-9979",
+    "Aetna Better Health of Virginia: (800) 734-0430",
+    "Anthem HealthKeepers Plus: (877) 892-3988",
+    "Humana Healthy Horizons of Virginia: (877) 718-4215",
+    "Sentara Health Plans: (877) 892-3986",
+    "UnitedHealthcare of the Mid-Atlantic reservations: (833) 215-3884",
+    "UnitedHealthcare of the Mid-Atlantic Ride Assist: (833) 215-3885"
    ],
-   "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "phone": "(866) 386-8331",
+   "phone_note": "Fee-for-service reservations; Ride Assist (866) 246-9979. Health plan members call their plan (see Good to know).",
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://dmas.virginia.gov/media/k3gh142n/transporatation-contacts-for-reservation-and-ride-assist-english.pdf",
+   "reviewed_on": "2026-12-19",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "sources": [
+    "https://dmas.virginia.gov/media/k3gh142n/transporatation-contacts-for-reservation-and-ride-assist-english.pdf"
+   ]
   },
   {
    "id": "wa-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (WA)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "Washington State Health Care Authority",
    "state": "WA",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says Washington uses regional brokers hired by the State; the report points to a broker directory on the Health Care Authority website.",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
-   "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
-   ],
+   "description": "Apple Health rides are booked through regional brokers. Call the broker for your county.",
+   "next_step": "Call the line for your plan or area and ask how far ahead to book and whether a wheelchair van is available.",
+   "constraints": [],
    "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "phone_note": null,
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://hca.wa.gov/assets/billers-and-providers/non_emergency_medical_transportation_regional_broker_phone_list.pdf",
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "contact_how": "Call the ride line for your county; each county’s line is listed in this directory and on the rides page.",
+   "sources": [
+    "https://hca.wa.gov/assets/billers-and-providers/non_emergency_medical_transportation_regional_broker_phone_list.pdf"
+   ]
   },
   {
    "id": "wv-nemt-medicaid-rides",
@@ -40239,48 +40337,48 @@
   {
    "id": "wi-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (WI)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "Wisconsin Department of Health Services",
    "state": "WI",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says Wisconsin uses a statewide broker, MTM (information collected Sep 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
-   "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
-   ],
-   "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "description": "MTM, the state’s ride manager, books free rides for BadgerCare Plus and Wisconsin Medicaid members who have no other way to an appointment. Book online at least two business days ahead; first rides and new addresses must be booked by phone.",
+   "next_step": "Call and have ready your name, date of birth, address and phone, your ForwardHealth member ID, the pickup address, the provider’s name, phone and address, the appointment time and any special needs.",
+   "constraints": [],
+   "phone": "866-907-1493",
+   "phone_note": "MTM: book, change or cancel trips (TTY 711)",
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://www.dhs.wisconsin.gov/nemt/index.htm",
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "sources": [
+    "https://www.dhs.wisconsin.gov/nemt/index.htm"
+   ]
   },
   {
    "id": "wy-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (WY)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "Wyoming Department of Health",
    "state": "WY",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says Wyoming runs rides directly through an in-house fee-for-service system (information collected Sep 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
-   "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
-   ],
-   "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "description": "Wyoming Medicaid pays members back for mileage to out-of-town and out-of-state appointments, and can buy bus tickets or pay for lodging for a child and one parent. Ask within 30 days of the appointment, with the provider’s signed proof you attended.",
+   "next_step": "Call the line for your plan or area and ask how far ahead to book and whether a wheelchair van is available.",
+   "constraints": [],
+   "phone": "1-855-294-2127",
+   "phone_note": "Customer Service Center (Monday to Friday, 7 a.m. to 6 p.m.)",
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
-   "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "url": "https://health.wyo.gov/wp-content/uploads/2022/03/WY_Medicaid_Member_Travel_Assistance_Guide-1.pdf",
+   "reviewed_on": "2026-12-19",
+   "record_status": "official_source_reviewed",
+   "origin": "data/added-programs.json",
+   "sources": [
+    "https://health.wyo.gov/wp-content/uploads/2022/03/WY_Medicaid_Member_Travel_Assistance_Guide-1.pdf"
+   ]
   },
   {
    "id": "me-5310-transportation-funding",
@@ -90436,10 +90534,11 @@
     "Floyd",
     "Johnson",
     "Magoffin",
-    "Martin"
+    "Martin",
+    "Pike"
    ],
    "category": "transportation",
-   "description": "Public transit provider in Prestonsburg listed in the Federal Transit Administration’s National Transit Database.",
+   "description": "Public transit provider in Prestonsburg listed in the Federal Transit Administration’s National Transit Database. It is also the Kentucky Medicaid ride broker for Floyd, Johnson, Magoffin, Martin, Pike counties: Medicaid members there book rides at this number at least 72 hours ahead.",
    "next_step": "Call and ask whether it runs door-to-door or ADA paratransit rides in your area, who qualifies and how to apply.",
    "constraints": [],
    "phone": "800-444-7433",
@@ -90449,7 +90548,9 @@
    "url": "http://svtransport.org/",
    "sources": [
     "https://data.transportation.gov/d/ccvf-fykn",
-    "https://transportation.ky.gov/TransportationDelivery/Pages/Public-Transportation-Providers.aspx"
+    "https://transportation.ky.gov/TransportationDelivery/Pages/Public-Transportation-Providers.aspx",
+    "https://transportation.ky.gov/TransportationDelivery/Pages/Human-Services-Transportation.aspx",
+    "https://transportation.ky.gov/TransportationDelivery/Pages/How-to-Schedule-Non-Emergency-Medical-Transportation-(NEMT).aspx"
    ],
    "reviewed_on": "2026-12-01",
    "record_status": "directory_listed",
@@ -109884,10 +109985,17 @@
     "Cumberland",
     "Green",
     "Knox",
-    "Laurel"
+    "Laurel",
+    "McCreary",
+    "Monroe",
+    "Pulaski",
+    "Rockcastle",
+    "Russell",
+    "Wayne",
+    "Whitley"
    ],
    "category": "transportation",
-   "description": "Public or dial-a-ride transportation serving 7 counties, listed by the state transportation department.",
+   "description": "Public or dial-a-ride transportation serving 7 counties, listed by the state transportation department. It is also the Kentucky Medicaid ride broker for Bell, Clinton, Cumberland, Knox, Laurel, McCreary, Monroe, Pulaski, Rockcastle, Russell, Wayne, Whitley counties: Medicaid members there book rides at this number at least 72 hours ahead.",
    "next_step": "Call and ask whether it runs door-to-door rides in your county, who qualifies, how far ahead to book and what a ride costs.",
    "constraints": [],
    "phone": "800-321-7832",
@@ -109896,7 +110004,9 @@
    "web": null,
    "url": "https://www.ridertec.org/",
    "sources": [
-    "https://transportation.ky.gov/TransportationDelivery/Pages/Public-Transportation-Providers.aspx"
+    "https://transportation.ky.gov/TransportationDelivery/Pages/Public-Transportation-Providers.aspx",
+    "https://transportation.ky.gov/TransportationDelivery/Pages/Human-Services-Transportation.aspx",
+    "https://transportation.ky.gov/TransportationDelivery/Pages/How-to-Schedule-Non-Emergency-Medical-Transportation-(NEMT).aspx"
    ],
    "reviewed_on": "2026-12-06",
    "record_status": "directory_listed",
@@ -114280,6 +114390,1512 @@
    "phone": null,
    "phone_note": null,
    "url": "https://www.commerce.wa.gov/liheap"
+  },
+  {
+   "id": "ar-nemt-region-g-pulaski",
+   "family": "nemt",
+   "name": "Region G: Pulaski, Faulkner and Lonoke counties (Verida from January 2, 2027): Medicaid rides",
+   "org": "Region G: Pulaski",
+   "state": "AR",
+   "scope": "counties",
+   "counties": [
+    "Pulaski",
+    "Faulkner",
+    "Lonoke"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Pulaski, Faulkner, Lonoke counties.",
+   "next_step": "Call 1-888-833-4135 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "1-888-833-4135",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://humanservices.arkansas.gov/divisions-shared-services/medical-services/healthcare-programs/net-non-emergency-transportation/",
+   "sources": [
+    "https://humanservices.arkansas.gov/divisions-shared-services/medical-services/healthcare-programs/net-non-emergency-transportation/",
+    "https://humanservices.arkansas.gov/wp-content/uploads/Non-emergency-transportation-NET-map-flyer-English-Spanish_0126.pdf"
+   ],
+   "reviewed_on": "2026-12-19",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "ky-nemt-audubon-area-community-service",
+   "family": "nemt",
+   "name": "Audubon Area Community Services (GRITS): Medicaid rides for Ballard and nearby counties",
+   "org": "Audubon Area Community Services",
+   "state": "KY",
+   "scope": "counties",
+   "counties": [
+    "Ballard",
+    "Calloway",
+    "Carlisle",
+    "Fulton",
+    "Graves",
+    "Hickman",
+    "Marshall",
+    "McCracken"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Ballard, Calloway, Carlisle, Fulton, Graves, Hickman, Marshall, McCracken counties.",
+   "next_step": "Call 1-844-575-9676 72 hours before (weekends and holidays count); scheduling Monday to Friday 8 a.m. to 4:30 p.m. and Saturday 8 a.m. to 1 p.m.; urgent care any time and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "1-844-575-9676",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://transportation.ky.gov/TransportationDelivery/Pages/Human-Services-Transportation.aspx",
+   "sources": [
+    "https://transportation.ky.gov/TransportationDelivery/Pages/Human-Services-Transportation.aspx",
+    "https://transportation.ky.gov/TransportationDelivery/Pages/How-to-Schedule-Non-Emergency-Medical-Transportation-(NEMT).aspx"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "ky-nemt-pennyrile-allied-community-ser",
+   "family": "nemt",
+   "name": "Pennyrile Allied Community Services (PACS): Medicaid rides",
+   "org": "Pennyrile Allied Community Services",
+   "state": "KY",
+   "scope": "counties",
+   "counties": [
+    "Caldwell",
+    "Christian",
+    "Crittenden",
+    "Hopkins",
+    "Livingston",
+    "Lyon",
+    "Muhlenberg",
+    "Todd",
+    "Trigg"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Caldwell, Christian, Crittenden, Hopkins, Livingston, Lyon, Muhlenberg, Todd, Trigg counties.",
+   "next_step": "Call 1-800-467-4601 72 hours before (weekends and holidays count); scheduling Monday to Friday 8 a.m. to 4:30 p.m. and Saturday 8 a.m. to 1 p.m.; urgent care any time and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "1-800-467-4601",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://transportation.ky.gov/TransportationDelivery/Pages/Human-Services-Transportation.aspx",
+   "sources": [
+    "https://transportation.ky.gov/TransportationDelivery/Pages/Human-Services-Transportation.aspx",
+    "https://transportation.ky.gov/TransportationDelivery/Pages/How-to-Schedule-Non-Emergency-Medical-Transportation-(NEMT).aspx"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "ky-nemt-audubon-area-community-service-2",
+   "family": "nemt",
+   "name": "Audubon Area Community Services (GRITS): Medicaid rides for Daviess and nearby counties",
+   "org": "Audubon Area Community Services",
+   "state": "KY",
+   "scope": "counties",
+   "counties": [
+    "Daviess",
+    "Hancock",
+    "Henderson",
+    "McLean",
+    "Ohio",
+    "Union",
+    "Webster"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Daviess, Hancock, Henderson, McLean, Ohio, Union, Webster counties.",
+   "next_step": "Call 1-800-816-3511 72 hours before (weekends and holidays count); scheduling Monday to Friday 8 a.m. to 4:30 p.m. and Saturday 8 a.m. to 1 p.m.; urgent care any time and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "1-800-816-3511",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://transportation.ky.gov/TransportationDelivery/Pages/Human-Services-Transportation.aspx",
+   "sources": [
+    "https://transportation.ky.gov/TransportationDelivery/Pages/Human-Services-Transportation.aspx",
+    "https://transportation.ky.gov/TransportationDelivery/Pages/How-to-Schedule-Non-Emergency-Medical-Transportation-(NEMT).aspx"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "ky-nemt-audubon-area-community-service-3",
+   "family": "nemt",
+   "name": "Audubon Area Community Services (GRITS): Medicaid rides for Breckinridge and nearby counties",
+   "org": "Audubon Area Community Services",
+   "state": "KY",
+   "scope": "counties",
+   "counties": [
+    "Breckinridge",
+    "Grayson",
+    "Hardin",
+    "Larue",
+    "Marion",
+    "Meade",
+    "Nelson"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Breckinridge, Grayson, Hardin, Larue, Marion, Meade, Nelson counties.",
+   "next_step": "Call 1-844-870-4646 72 hours before (weekends and holidays count); scheduling Monday to Friday 8 a.m. to 4:30 p.m. and Saturday 8 a.m. to 1 p.m.; urgent care any time and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "1-844-870-4646",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://transportation.ky.gov/TransportationDelivery/Pages/Human-Services-Transportation.aspx",
+   "sources": [
+    "https://transportation.ky.gov/TransportationDelivery/Pages/Human-Services-Transportation.aspx",
+    "https://transportation.ky.gov/TransportationDelivery/Pages/How-to-Schedule-Non-Emergency-Medical-Transportation-(NEMT).aspx"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "ky-nemt-lklp-community-action-council",
+   "family": "nemt",
+   "name": "LKLP Community Action Council: Medicaid rides",
+   "org": "LKLP Community Action Council",
+   "state": "KY",
+   "scope": "counties",
+   "counties": [
+    "Adair",
+    "Allen",
+    "Barren",
+    "Butler",
+    "Edmonson",
+    "Green",
+    "Hart",
+    "Logan",
+    "Metcalfe",
+    "Simpson",
+    "Taylor",
+    "Warren",
+    "Breathitt",
+    "Clay",
+    "Harlan",
+    "Jackson",
+    "Knott",
+    "Lee",
+    "Leslie",
+    "Letcher",
+    "Owsley",
+    "Perry",
+    "Wolfe",
+    "Bath",
+    "Boyd",
+    "Carter",
+    "Elliott",
+    "Greenup",
+    "Lawrence",
+    "Menifee",
+    "Morgan",
+    "Rowan"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Adair, Allen, Barren, Butler, Edmonson, Green, Hart, Logan, Metcalfe, Simpson, Taylor, Warren, Breathitt, Clay, Harlan, Jackson, Knott, Lee, Leslie, Letcher, Owsley, Perry, Wolfe, Bath, Boyd, Carter, Elliott, Greenup, Lawrence, Menifee, Morgan, Rowan counties.",
+   "next_step": "Call 1-800-245-2826 72 hours before (weekends and holidays count); scheduling Monday to Friday 8 a.m. to 4:30 p.m. and Saturday 8 a.m. to 1 p.m.; urgent care any time and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "1-800-245-2826",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://transportation.ky.gov/TransportationDelivery/Pages/Human-Services-Transportation.aspx",
+   "sources": [
+    "https://transportation.ky.gov/TransportationDelivery/Pages/Human-Services-Transportation.aspx",
+    "https://transportation.ky.gov/TransportationDelivery/Pages/How-to-Schedule-Non-Emergency-Medical-Transportation-(NEMT).aspx"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "ky-nemt-federated-transportation-servi",
+   "family": "nemt",
+   "name": "Federated Transportation Services of the Bluegrass (FTSB): Medicaid rides",
+   "org": "Federated Transportation Services of the Bluegrass",
+   "state": "KY",
+   "scope": "counties",
+   "counties": [
+    "Bullitt",
+    "Henry",
+    "Jefferson",
+    "Oldham",
+    "Shelby",
+    "Spencer",
+    "Trimble",
+    "Boone",
+    "Campbell",
+    "Carroll",
+    "Gallatin",
+    "Grant",
+    "Kenton",
+    "Owen",
+    "Pendleton",
+    "Fayette",
+    "Bourbon",
+    "Clark",
+    "Estill",
+    "Harrison",
+    "Madison",
+    "Montgomery",
+    "Nicholas",
+    "Powell"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Bullitt, Henry, Jefferson, Oldham, Shelby, Spencer, Trimble, Boone, Campbell, Carroll, Gallatin, Grant, Kenton, Owen, Pendleton, Fayette, Bourbon, Clark, Estill, Harrison, Madison, Montgomery, Nicholas, Powell counties.",
+   "next_step": "Call 1-888-848-0989 72 hours before (weekends and holidays count); scheduling Monday to Friday 8 a.m. to 4:30 p.m. and Saturday 8 a.m. to 1 p.m.; urgent care any time and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "1-888-848-0989",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://transportation.ky.gov/TransportationDelivery/Pages/Human-Services-Transportation.aspx",
+   "sources": [
+    "https://transportation.ky.gov/TransportationDelivery/Pages/Human-Services-Transportation.aspx",
+    "https://transportation.ky.gov/TransportationDelivery/Pages/How-to-Schedule-Non-Emergency-Medical-Transportation-(NEMT).aspx"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "ky-nemt-bluegrass-community-action-par",
+   "family": "nemt",
+   "name": "Bluegrass Community Action Partnership: Medicaid rides",
+   "org": "Bluegrass Community Action Partnership",
+   "state": "KY",
+   "scope": "counties",
+   "counties": [
+    "Anderson",
+    "Boyle",
+    "Casey",
+    "Franklin",
+    "Garrard",
+    "Jessamine",
+    "Lincoln",
+    "Mercer",
+    "Scott",
+    "Washington",
+    "Woodford"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Anderson, Boyle, Casey, Franklin, Garrard, Jessamine, Lincoln, Mercer, Scott, Washington, Woodford counties.",
+   "next_step": "Call 1-800-456-6588 72 hours before (weekends and holidays count); scheduling Monday to Friday 8 a.m. to 4:30 p.m. and Saturday 8 a.m. to 1 p.m.; urgent care any time and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "1-800-456-6588",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://transportation.ky.gov/TransportationDelivery/Pages/Human-Services-Transportation.aspx",
+   "sources": [
+    "https://transportation.ky.gov/TransportationDelivery/Pages/Human-Services-Transportation.aspx",
+    "https://transportation.ky.gov/TransportationDelivery/Pages/How-to-Schedule-Non-Emergency-Medical-Transportation-(NEMT).aspx"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "ky-nemt-licking-valley-community-actio",
+   "family": "nemt",
+   "name": "Licking Valley Community Action Program: Medicaid rides",
+   "org": "Licking Valley Community Action Program",
+   "state": "KY",
+   "scope": "counties",
+   "counties": [
+    "Bracken",
+    "Robertson",
+    "Mason",
+    "Fleming",
+    "Lewis"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Bracken, Robertson, Mason, Fleming, Lewis counties.",
+   "next_step": "Call 1-800-327-5196 72 hours before (weekends and holidays count); scheduling Monday to Friday 8 a.m. to 4:30 p.m. and Saturday 8 a.m. to 1 p.m.; urgent care any time and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "1-800-327-5196",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://transportation.ky.gov/TransportationDelivery/Pages/Human-Services-Transportation.aspx",
+   "sources": [
+    "https://transportation.ky.gov/TransportationDelivery/Pages/Human-Services-Transportation.aspx",
+    "https://transportation.ky.gov/TransportationDelivery/Pages/How-to-Schedule-Non-Emergency-Medical-Transportation-(NEMT).aspx"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "md-nemt-maryland-department-of-health",
+   "family": "nemt",
+   "name": "Allegany County transportation office: Medicaid rides",
+   "org": "Maryland Department of Health, local transportation office",
+   "state": "MD",
+   "scope": "counties",
+   "counties": [
+    "Allegany"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Allegany County.",
+   "next_step": "Call 301-759-5123 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "301-759-5123",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+   "sources": [
+    "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "md-nemt-maryland-department-of-health-2",
+   "family": "nemt",
+   "name": "Anne Arundel County transportation office: Medicaid rides",
+   "org": "Maryland Department of Health, local transportation office",
+   "state": "MD",
+   "scope": "counties",
+   "counties": [
+    "Anne Arundel"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Anne Arundel County.",
+   "next_step": "Call 410-222-7152 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "410-222-7152",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+   "sources": [
+    "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "md-nemt-maryland-department-of-health-3",
+   "family": "nemt",
+   "name": "Baltimore City transportation office: Medicaid rides",
+   "org": "Maryland Department of Health, local transportation office",
+   "state": "MD",
+   "scope": "counties",
+   "counties": [
+    "Baltimore City"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Baltimore City County.",
+   "next_step": "Call 410-396-7433 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "410-396-7433",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+   "sources": [
+    "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "md-nemt-maryland-department-of-health-4",
+   "family": "nemt",
+   "name": "Baltimore County transportation office: Medicaid rides",
+   "org": "Maryland Department of Health, local transportation office",
+   "state": "MD",
+   "scope": "counties",
+   "counties": [
+    "Baltimore"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Baltimore County.",
+   "next_step": "Call 410-887-2828 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "410-887-2828",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+   "sources": [
+    "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "md-nemt-maryland-department-of-health-5",
+   "family": "nemt",
+   "name": "Calvert County transportation office: Medicaid rides",
+   "org": "Maryland Department of Health, local transportation office",
+   "state": "MD",
+   "scope": "counties",
+   "counties": [
+    "Calvert"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Calvert County.",
+   "next_step": "Call 410-414-2489 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "410-414-2489",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+   "sources": [
+    "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "md-nemt-maryland-department-of-health-6",
+   "family": "nemt",
+   "name": "Caroline County transportation office: Medicaid rides",
+   "org": "Maryland Department of Health, local transportation office",
+   "state": "MD",
+   "scope": "counties",
+   "counties": [
+    "Caroline"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Caroline County.",
+   "next_step": "Call 410-479-8014 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "410-479-8014",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+   "sources": [
+    "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "md-nemt-maryland-department-of-health-7",
+   "family": "nemt",
+   "name": "Carroll County transportation office: Medicaid rides",
+   "org": "Maryland Department of Health, local transportation office",
+   "state": "MD",
+   "scope": "counties",
+   "counties": [
+    "Carroll"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Carroll County.",
+   "next_step": "Call 410-876-4813 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "410-876-4813",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+   "sources": [
+    "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "md-nemt-maryland-department-of-health-8",
+   "family": "nemt",
+   "name": "Cecil County transportation office: Medicaid rides",
+   "org": "Maryland Department of Health, local transportation office",
+   "state": "MD",
+   "scope": "counties",
+   "counties": [
+    "Cecil"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Cecil County.",
+   "next_step": "Call 410-996-5171 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "410-996-5171",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+   "sources": [
+    "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "md-nemt-maryland-department-of-health-9",
+   "family": "nemt",
+   "name": "Charles County transportation office: Medicaid rides",
+   "org": "Maryland Department of Health, local transportation office",
+   "state": "MD",
+   "scope": "counties",
+   "counties": [
+    "Charles"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Charles County.",
+   "next_step": "Call 301-609-6923 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "301-609-6923",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+   "sources": [
+    "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "md-nemt-maryland-department-of-health-10",
+   "family": "nemt",
+   "name": "Dorchester County transportation office: Medicaid rides",
+   "org": "Maryland Department of Health, local transportation office",
+   "state": "MD",
+   "scope": "counties",
+   "counties": [
+    "Dorchester"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Dorchester County.",
+   "next_step": "Call 410-901-2426 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "410-901-2426",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+   "sources": [
+    "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "md-nemt-maryland-department-of-health-11",
+   "family": "nemt",
+   "name": "Frederick County transportation office: Medicaid rides",
+   "org": "Maryland Department of Health, local transportation office",
+   "state": "MD",
+   "scope": "counties",
+   "counties": [
+    "Frederick"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Frederick County.",
+   "next_step": "Call 301-600-3124 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "301-600-3124",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+   "sources": [
+    "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "md-nemt-maryland-department-of-health-12",
+   "family": "nemt",
+   "name": "Garrett County transportation office: Medicaid rides",
+   "org": "Maryland Department of Health, local transportation office",
+   "state": "MD",
+   "scope": "counties",
+   "counties": [
+    "Garrett"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Garrett County.",
+   "next_step": "Call 301-334-7727 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "301-334-7727",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+   "sources": [
+    "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "md-nemt-maryland-department-of-health-13",
+   "family": "nemt",
+   "name": "Harford County transportation office: Medicaid rides",
+   "org": "Maryland Department of Health, local transportation office",
+   "state": "MD",
+   "scope": "counties",
+   "counties": [
+    "Harford"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Harford County.",
+   "next_step": "Call 410-638-1671 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "410-638-1671",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+   "sources": [
+    "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "md-nemt-maryland-department-of-health-14",
+   "family": "nemt",
+   "name": "Howard County transportation office: Medicaid rides",
+   "org": "Maryland Department of Health, local transportation office",
+   "state": "MD",
+   "scope": "counties",
+   "counties": [
+    "Howard"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Howard County.",
+   "next_step": "Call 1-877-312-6571 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "1-877-312-6571",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+   "sources": [
+    "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "md-nemt-maryland-department-of-health-15",
+   "family": "nemt",
+   "name": "Kent County transportation office: Medicaid rides",
+   "org": "Maryland Department of Health, local transportation office",
+   "state": "MD",
+   "scope": "counties",
+   "counties": [
+    "Kent"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Kent County.",
+   "next_step": "Call 410-778-7025 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "410-778-7025",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+   "sources": [
+    "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "md-nemt-maryland-department-of-health-16",
+   "family": "nemt",
+   "name": "Montgomery County transportation office: Medicaid rides",
+   "org": "Maryland Department of Health, local transportation office",
+   "state": "MD",
+   "scope": "counties",
+   "counties": [
+    "Montgomery"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Montgomery County.",
+   "next_step": "Call 240-777-5890 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "240-777-5890",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+   "sources": [
+    "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "md-nemt-maryland-department-of-health-17",
+   "family": "nemt",
+   "name": "Prince George's County transportation office: Medicaid rides",
+   "org": "Maryland Department of Health, local transportation office",
+   "state": "MD",
+   "scope": "counties",
+   "counties": [
+    "Prince George's"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Prince George's County.",
+   "next_step": "Call 301-856-9555 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "301-856-9555",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+   "sources": [
+    "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "md-nemt-maryland-department-of-health-18",
+   "family": "nemt",
+   "name": "Queen Anne's County transportation office: Medicaid rides",
+   "org": "Maryland Department of Health, local transportation office",
+   "state": "MD",
+   "scope": "counties",
+   "counties": [
+    "Queen Anne's"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Queen Anne's County.",
+   "next_step": "Call 443-226-4462 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "443-226-4462",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+   "sources": [
+    "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "md-nemt-maryland-department-of-health-19",
+   "family": "nemt",
+   "name": "St. Mary's County transportation office: Medicaid rides",
+   "org": "Maryland Department of Health, local transportation office",
+   "state": "MD",
+   "scope": "counties",
+   "counties": [
+    "St. Mary's"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in St. Mary's County.",
+   "next_step": "Call 301-475-4296 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "301-475-4296",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+   "sources": [
+    "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "md-nemt-maryland-department-of-health-20",
+   "family": "nemt",
+   "name": "Somerset County transportation office: Medicaid rides",
+   "org": "Maryland Department of Health, local transportation office",
+   "state": "MD",
+   "scope": "counties",
+   "counties": [
+    "Somerset"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Somerset County.",
+   "next_step": "Call 443-523-1722 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "443-523-1722",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+   "sources": [
+    "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "md-nemt-maryland-department-of-health-21",
+   "family": "nemt",
+   "name": "Talbot County transportation office: Medicaid rides",
+   "org": "Maryland Department of Health, local transportation office",
+   "state": "MD",
+   "scope": "counties",
+   "counties": [
+    "Talbot"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Talbot County.",
+   "next_step": "Call 410-819-5648 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "410-819-5648",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+   "sources": [
+    "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "md-nemt-maryland-department-of-health-22",
+   "family": "nemt",
+   "name": "Washington County transportation office: Medicaid rides",
+   "org": "Maryland Department of Health, local transportation office",
+   "state": "MD",
+   "scope": "counties",
+   "counties": [
+    "Washington"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Washington County.",
+   "next_step": "Call 240-313-3264 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "240-313-3264",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+   "sources": [
+    "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "md-nemt-maryland-department-of-health-23",
+   "family": "nemt",
+   "name": "Wicomico County transportation office: Medicaid rides",
+   "org": "Maryland Department of Health, local transportation office",
+   "state": "MD",
+   "scope": "counties",
+   "counties": [
+    "Wicomico"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Wicomico County.",
+   "next_step": "Call 410-548-5142 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "410-548-5142",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+   "sources": [
+    "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "md-nemt-maryland-department-of-health-24",
+   "family": "nemt",
+   "name": "Worcester County transportation office: Medicaid rides",
+   "org": "Maryland Department of Health, local transportation office",
+   "state": "MD",
+   "scope": "counties",
+   "counties": [
+    "Worcester"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Worcester County.",
+   "next_step": "Call 410-632-0092 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "410-632-0092",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+   "sources": [
+    "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "mi-nemt-modivcare",
+   "family": "nemt",
+   "name": "ModivCare: Medicaid rides without a health plan in Wayne, Oakland and Macomb counties",
+   "org": "ModivCare",
+   "state": "MI",
+   "scope": "counties",
+   "counties": [
+    "Wayne",
+    "Oakland",
+    "Macomb"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Wayne, Oakland, Macomb counties. If you are in a health plan, call your plan. If you are not, and you live in Wayne, Oakland or Macomb County, call ModivCare; elsewhere, call your local MDHHS office. Rides must be approved before the visit.",
+   "next_step": "Call (866) 569-1902 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "(866) 569-1902",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.michigan.gov/documents/mdch/Healthy_Michigan_Handbook_Final_447363_7.pdf",
+   "sources": [
+    "https://www.michigan.gov/documents/mdch/Healthy_Michigan_Handbook_Final_447363_7.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "mn-nemt-mtm-mnet-fee-for-service-medic",
+   "family": "nemt",
+   "name": "MTM-MNET (fee-for-service): Medicaid rides, Hennepin host county area",
+   "org": "MTM-MNET",
+   "state": "MN",
+   "scope": "counties",
+   "counties": [
+    "Anoka",
+    "Benton",
+    "Chisago",
+    "Dakota",
+    "Hennepin",
+    "Isanti",
+    "Mille Lacs",
+    "Pine",
+    "Ramsey",
+    "Sherburne",
+    "Stearns",
+    "Washington",
+    "Wright"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Anoka, Benton, Chisago, Dakota, Hennepin, Isanti, Mille Lacs, Pine, Ramsey, Sherburne, Stearns, Washington, Wright counties. Health plan members get rides through their plan. Fee-for-service members in these counties call the line below; in any other county, call your county or tribal agency.",
+   "next_step": "Call 866-467-1724 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "866-467-1724",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.dhs.state.mn.us/dhs16_141019",
+   "sources": [
+    "https://www.dhs.state.mn.us/dhs16_141019"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "mn-nemt-mtm-mnet-fee-for-service-medic-2",
+   "family": "nemt",
+   "name": "MTM-MNET (fee-for-service): Medicaid rides, St. Louis host county area",
+   "org": "MTM-MNET",
+   "state": "MN",
+   "scope": "counties",
+   "counties": [
+    "Aitkin",
+    "Carlton",
+    "Lake",
+    "St. Louis"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Aitkin, Carlton, Lake, St. Louis counties. Health plan members get rides through their plan. Fee-for-service members in these counties call the line below; in any other county, call your county or tribal agency.",
+   "next_step": "Call 844-399-9466 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "844-399-9466",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.dhs.state.mn.us/dhs16_141019",
+   "sources": [
+    "https://www.dhs.state.mn.us/dhs16_141019"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "mn-nemt-smartlink-medicaid-rides",
+   "family": "nemt",
+   "name": "SmartLink: Medicaid rides",
+   "org": "SmartLink",
+   "state": "MN",
+   "scope": "counties",
+   "counties": [
+    "Carver",
+    "Scott"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Carver, Scott counties. Health plan members get rides through their plan. Fee-for-service members in these counties call the line below; in any other county, call your county or tribal agency.",
+   "next_step": "Call 952-496-8341 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "952-496-8341",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.dhs.state.mn.us/dhs16_141019",
+   "sources": [
+    "https://www.dhs.state.mn.us/dhs16_141019"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "ny-nemt-downstate-the-five-new-york-ci",
+   "family": "nemt",
+   "name": "Medical Answering Services, downstate line: Medicaid rides in New York City, Nassau, Suffolk, Westchester and Putnam",
+   "org": "Medical Answering Services (MAS)",
+   "state": "NY",
+   "scope": "counties",
+   "counties": [
+    "Bronx",
+    "Kings",
+    "New York",
+    "Queens",
+    "Richmond",
+    "Nassau",
+    "Suffolk",
+    "Westchester",
+    "Putnam"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Bronx, Kings, New York, Queens, Richmond, Nassau, Suffolk, Westchester, Putnam counties.",
+   "next_step": "Call 844-666-6270 at least 72 hours before and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "844-666-6270",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://healthweb-back.health.ny.gov/health_care/medicaid/members/medtrans_overview.htm",
+   "sources": [
+    "https://healthweb-back.health.ny.gov/health_care/medicaid/members/medtrans_overview.htm"
+   ],
+   "reviewed_on": "2026-12-10",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "sc-nemt-region-1-medicaid-rides",
+   "family": "nemt",
+   "name": "South Carolina Medicaid ride line, Region 1",
+   "org": "South Carolina Department of Health and Human Services",
+   "state": "SC",
+   "scope": "counties",
+   "counties": [
+    "Abbeville",
+    "Anderson",
+    "Cherokee",
+    "Edgefield",
+    "Greenville",
+    "Greenwood",
+    "Laurens",
+    "McCormick",
+    "Oconee",
+    "Pickens",
+    "Saluda",
+    "Spartanburg"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Abbeville, Anderson, Cherokee, Edgefield, Greenville, Greenwood, Laurens, McCormick, Oconee, Pickens, Saluda, Spartanburg counties.",
+   "next_step": "Call (866) 910-7688 at least three business days and no more than 30 days before; change or cancel at least 24 hours ahead and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "(866) 910-7688",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://scdhhs.gov/sites/dhhs/files/Medicaid%20Handbook%209.3.24%20Final.pdf",
+   "sources": [
+    "https://scdhhs.gov/sites/dhhs/files/Medicaid%20Handbook%209.3.24%20Final.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "sc-nemt-region-2-medicaid-rides",
+   "family": "nemt",
+   "name": "South Carolina Medicaid ride line, Region 2",
+   "org": "South Carolina Department of Health and Human Services",
+   "state": "SC",
+   "scope": "counties",
+   "counties": [
+    "Aiken",
+    "Allendale",
+    "Bamberg",
+    "Barnwell",
+    "Calhoun",
+    "Chester",
+    "Clarendon",
+    "Fairfield",
+    "Kershaw",
+    "Lancaster",
+    "Lee",
+    "Lexington",
+    "Newberry",
+    "Orangeburg",
+    "Richland",
+    "Sumter",
+    "Union",
+    "York"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Aiken, Allendale, Bamberg, Barnwell, Calhoun, Chester, Clarendon, Fairfield, Kershaw, Lancaster, Lee, Lexington, Newberry, Orangeburg, Richland, Sumter, Union, York counties.",
+   "next_step": "Call (866) 445-6860 at least three business days and no more than 30 days before; change or cancel at least 24 hours ahead and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "(866) 445-6860",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://scdhhs.gov/sites/dhhs/files/Medicaid%20Handbook%209.3.24%20Final.pdf",
+   "sources": [
+    "https://scdhhs.gov/sites/dhhs/files/Medicaid%20Handbook%209.3.24%20Final.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "sc-nemt-region-3-medicaid-rides",
+   "family": "nemt",
+   "name": "South Carolina Medicaid ride line, Region 3",
+   "org": "South Carolina Department of Health and Human Services",
+   "state": "SC",
+   "scope": "counties",
+   "counties": [
+    "Beaufort",
+    "Berkeley",
+    "Charleston",
+    "Chesterfield",
+    "Colleton",
+    "Darlington",
+    "Dillon",
+    "Dorchester",
+    "Florence",
+    "Georgetown",
+    "Hampton",
+    "Horry",
+    "Jasper",
+    "Marion",
+    "Marlboro",
+    "Williamsburg"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Beaufort, Berkeley, Charleston, Chesterfield, Colleton, Darlington, Dillon, Dorchester, Florence, Georgetown, Hampton, Horry, Jasper, Marion, Marlboro, Williamsburg counties.",
+   "next_step": "Call (866) 445-9954 at least three business days and no more than 30 days before; change or cancel at least 24 hours ahead and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "(866) 445-9954",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://scdhhs.gov/sites/dhhs/files/Medicaid%20Handbook%209.3.24%20Final.pdf",
+   "sources": [
+    "https://scdhhs.gov/sites/dhhs/files/Medicaid%20Handbook%209.3.24%20Final.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "wa-nemt-special-mobility-services-medi",
+   "family": "nemt",
+   "name": "Special Mobility Services: Medicaid rides",
+   "org": "Special Mobility Services",
+   "state": "WA",
+   "scope": "counties",
+   "counties": [
+    "Adams",
+    "Asotin",
+    "Ferry",
+    "Garfield",
+    "Grant",
+    "Lincoln",
+    "Pend Oreille",
+    "Spokane",
+    "Stevens",
+    "Whitman"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Adams, Asotin, Ferry, Garfield, Grant, Lincoln, Pend Oreille, Spokane, Stevens, Whitman counties.",
+   "next_step": "Call 1-800-892-4817 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "1-800-892-4817",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://hca.wa.gov/assets/billers-and-providers/non_emergency_medical_transportation_regional_broker_phone_list.pdf",
+   "sources": [
+    "https://hca.wa.gov/assets/billers-and-providers/non_emergency_medical_transportation_regional_broker_phone_list.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "wa-nemt-people-for-people-medicaid-rid",
+   "family": "nemt",
+   "name": "People for People: Medicaid rides",
+   "org": "People for People",
+   "state": "WA",
+   "scope": "counties",
+   "counties": [
+    "Benton",
+    "Chelan",
+    "Columbia",
+    "Douglas",
+    "Franklin",
+    "Kittitas",
+    "Okanogan",
+    "Walla Walla",
+    "Yakima"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Benton, Chelan, Columbia, Douglas, Franklin, Kittitas, Okanogan, Walla Walla, Yakima counties.",
+   "next_step": "Call 1-800-233-1624 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "1-800-233-1624",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://hca.wa.gov/assets/billers-and-providers/non_emergency_medical_transportation_regional_broker_phone_list.pdf",
+   "sources": [
+    "https://hca.wa.gov/assets/billers-and-providers/non_emergency_medical_transportation_regional_broker_phone_list.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "wa-nemt-paratransit-services",
+   "family": "nemt",
+   "name": "Paratransit Services: Medicaid rides for Clallam, Jefferson, Kitsap and north Mason counties",
+   "org": "Paratransit Services",
+   "state": "WA",
+   "scope": "counties",
+   "counties": [
+    "Clallam",
+    "Jefferson",
+    "Kitsap",
+    "Mason"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Clallam, Jefferson, Kitsap, Mason counties.",
+   "next_step": "Call 1-800-756-5438 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "1-800-756-5438",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://hca.wa.gov/assets/billers-and-providers/non_emergency_medical_transportation_regional_broker_phone_list.pdf",
+   "sources": [
+    "https://hca.wa.gov/assets/billers-and-providers/non_emergency_medical_transportation_regional_broker_phone_list.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "wa-nemt-paratransit-services-2",
+   "family": "nemt",
+   "name": "Paratransit Services: Medicaid rides for Grays Harbor, Lewis, south Mason, Pacific and Thurston counties",
+   "org": "Paratransit Services",
+   "state": "WA",
+   "scope": "counties",
+   "counties": [
+    "Grays Harbor",
+    "Lewis",
+    "Mason",
+    "Pacific",
+    "Thurston"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Grays Harbor, Lewis, Mason, Pacific, Thurston counties.",
+   "next_step": "Call 1-800-846-5438 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "1-800-846-5438",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://hca.wa.gov/assets/billers-and-providers/non_emergency_medical_transportation_regional_broker_phone_list.pdf",
+   "sources": [
+    "https://hca.wa.gov/assets/billers-and-providers/non_emergency_medical_transportation_regional_broker_phone_list.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "wa-nemt-paratransit-services-medicaid",
+   "family": "nemt",
+   "name": "Paratransit Services: Medicaid rides for Pierce County",
+   "org": "Paratransit Services",
+   "state": "WA",
+   "scope": "counties",
+   "counties": [
+    "Pierce"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Pierce County.",
+   "next_step": "Call 1-800-925-5438 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "1-800-925-5438",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://hca.wa.gov/assets/billers-and-providers/non_emergency_medical_transportation_regional_broker_phone_list.pdf",
+   "sources": [
+    "https://hca.wa.gov/assets/billers-and-providers/non_emergency_medical_transportation_regional_broker_phone_list.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "wa-nemt-human-services-council",
+   "family": "nemt",
+   "name": "Human Services Council: Medicaid rides",
+   "org": "Human Services Council",
+   "state": "WA",
+   "scope": "counties",
+   "counties": [
+    "Clark",
+    "Cowlitz",
+    "Klickitat",
+    "Skamania",
+    "Wahkiakum"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Clark, Cowlitz, Klickitat, Skamania, Wahkiakum counties.",
+   "next_step": "Call 1-800-752-9422 (option 2) a few business days before your appointment and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "1-800-752-9422",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://hca.wa.gov/assets/billers-and-providers/non_emergency_medical_transportation_regional_broker_phone_list.pdf",
+   "sources": [
+    "https://hca.wa.gov/assets/billers-and-providers/non_emergency_medical_transportation_regional_broker_phone_list.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "wa-nemt-northwest-regional-council-med",
+   "family": "nemt",
+   "name": "Northwest Regional Council: Medicaid rides",
+   "org": "Northwest Regional Council",
+   "state": "WA",
+   "scope": "counties",
+   "counties": [
+    "Island",
+    "San Juan",
+    "Skagit",
+    "Whatcom"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Island, San Juan, Skagit, Whatcom counties.",
+   "next_step": "Call 1-800-860-6812 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "1-800-860-6812",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://hca.wa.gov/assets/billers-and-providers/non_emergency_medical_transportation_regional_broker_phone_list.pdf",
+   "sources": [
+    "https://hca.wa.gov/assets/billers-and-providers/non_emergency_medical_transportation_regional_broker_phone_list.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "wa-nemt-hopelink-king-county-medicaid",
+   "family": "nemt",
+   "name": "Hopelink, King County: Medicaid rides",
+   "org": "Hopelink",
+   "state": "WA",
+   "scope": "counties",
+   "counties": [
+    "King"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in King County.",
+   "next_step": "Call 1-800-923-7433 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "1-800-923-7433",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://hca.wa.gov/assets/billers-and-providers/non_emergency_medical_transportation_regional_broker_phone_list.pdf",
+   "sources": [
+    "https://hca.wa.gov/assets/billers-and-providers/non_emergency_medical_transportation_regional_broker_phone_list.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
+  },
+  {
+   "id": "wa-nemt-hopelink-snohomish-county-medi",
+   "family": "nemt",
+   "name": "Hopelink, Snohomish County: Medicaid rides",
+   "org": "Hopelink",
+   "state": "WA",
+   "scope": "counties",
+   "counties": [
+    "Snohomish"
+   ],
+   "category": "transportation",
+   "description": "Books Medicaid rides to covered medical care for members in Snohomish County.",
+   "next_step": "Call 1-855-766-7433 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+   "constraints": [],
+   "phone": "1-855-766-7433",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://hca.wa.gov/assets/billers-and-providers/non_emergency_medical_transportation_regional_broker_phone_list.pdf",
+   "sources": [
+    "https://hca.wa.gov/assets/billers-and-providers/non_emergency_medical_transportation_regional_broker_phone_list.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-medicaid-ride-lines/candidates.csv"
   }
  ]
 }

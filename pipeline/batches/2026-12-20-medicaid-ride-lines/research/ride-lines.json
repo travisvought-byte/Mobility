@@ -1,0 +1,1334 @@
+[
+ {
+  "place": "AR",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Region G: Pulaski, Faulkner and Lonoke counties (Verida from January 2, 2027): Medicaid rides",
+  "org": "Region G: Pulaski",
+  "what": "Books Medicaid rides to covered medical care for members in Pulaski, Faulkner, Lonoke counties.",
+  "next_step": "Call 1-888-833-4135 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Pulaski",
+   "Faulkner",
+   "Lonoke"
+  ],
+  "phone": "1-888-833-4135",
+  "url": "https://humanservices.arkansas.gov/divisions-shared-services/medical-services/healthcare-programs/net-non-emergency-transportation/",
+  "sources": [
+   "https://humanservices.arkansas.gov/divisions-shared-services/medical-services/healthcare-programs/net-non-emergency-transportation/",
+   "https://humanservices.arkansas.gov/wp-content/uploads/Non-emergency-transportation-NET-map-flyer-English-Spanish_0126.pdf"
+  ],
+  "reviewed_on": "2026-12-19",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Arkansas Department of Human Services, NET (Non-Emergency Transportation) and NET regions map flyer (page modified December 18, 2026; map flyer revised December 2025) lists 1-888-833-4135 for Pulaski, Faulkner, Lonoke."
+ },
+ {
+  "place": "KY",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Audubon Area Community Services (GRITS): Medicaid rides",
+  "org": "Audubon Area Community Services",
+  "what": "Books Medicaid rides to covered medical care for members in Ballard, Calloway, Carlisle, Fulton, Graves, Hickman, Marshall, McCracken counties.",
+  "next_step": "Call 1-844-575-9676 72 hours before (weekends and holidays count); scheduling Monday to Friday 8 a.m. to 4:30 p.m. and Saturday 8 a.m. to 1 p.m.; urgent care any time and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Ballard",
+   "Calloway",
+   "Carlisle",
+   "Fulton",
+   "Graves",
+   "Hickman",
+   "Marshall",
+   "McCracken"
+  ],
+  "phone": "1-844-575-9676",
+  "url": "https://transportation.ky.gov/TransportationDelivery/Pages/Human-Services-Transportation.aspx",
+  "sources": [
+   "https://transportation.ky.gov/TransportationDelivery/Pages/Human-Services-Transportation.aspx",
+   "https://transportation.ky.gov/TransportationDelivery/Pages/How-to-Schedule-Non-Emergency-Medical-Transportation-(NEMT).aspx"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Kentucky Transportation Cabinet, Office of Transportation Delivery, How to Schedule Non-Emergency Medical Transportation, and the Human Service Transportation Delivery broker list (no date shown) lists 1-844-575-9676 for Ballard, Calloway, Carlisle, Fulton, Graves, Hickman, Marshall, McCracken."
+ },
+ {
+  "place": "KY",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Pennyrile Allied Community Services (PACS): Medicaid rides",
+  "org": "Pennyrile Allied Community Services",
+  "what": "Books Medicaid rides to covered medical care for members in Caldwell, Christian, Crittenden, Hopkins, Livingston, Lyon, Muhlenberg, Todd, Trigg counties.",
+  "next_step": "Call 1-800-467-4601 72 hours before (weekends and holidays count); scheduling Monday to Friday 8 a.m. to 4:30 p.m. and Saturday 8 a.m. to 1 p.m.; urgent care any time and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Caldwell",
+   "Christian",
+   "Crittenden",
+   "Hopkins",
+   "Livingston",
+   "Lyon",
+   "Muhlenberg",
+   "Todd",
+   "Trigg"
+  ],
+  "phone": "1-800-467-4601",
+  "url": "https://transportation.ky.gov/TransportationDelivery/Pages/Human-Services-Transportation.aspx",
+  "sources": [
+   "https://transportation.ky.gov/TransportationDelivery/Pages/Human-Services-Transportation.aspx",
+   "https://transportation.ky.gov/TransportationDelivery/Pages/How-to-Schedule-Non-Emergency-Medical-Transportation-(NEMT).aspx"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Kentucky Transportation Cabinet, Office of Transportation Delivery, How to Schedule Non-Emergency Medical Transportation, and the Human Service Transportation Delivery broker list (no date shown) lists 1-800-467-4601 for Caldwell, Christian, Crittenden, Hopkins, Livingston, Lyon, Muhlenberg, Todd, Trigg."
+ },
+ {
+  "place": "KY",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Audubon Area Community Services (GRITS): Medicaid rides",
+  "org": "Audubon Area Community Services",
+  "what": "Books Medicaid rides to covered medical care for members in Daviess, Hancock, Henderson, McLean, Ohio, Union, Webster counties.",
+  "next_step": "Call 1-800-816-3511 72 hours before (weekends and holidays count); scheduling Monday to Friday 8 a.m. to 4:30 p.m. and Saturday 8 a.m. to 1 p.m.; urgent care any time and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Daviess",
+   "Hancock",
+   "Henderson",
+   "McLean",
+   "Ohio",
+   "Union",
+   "Webster"
+  ],
+  "phone": "1-800-816-3511",
+  "url": "https://transportation.ky.gov/TransportationDelivery/Pages/Human-Services-Transportation.aspx",
+  "sources": [
+   "https://transportation.ky.gov/TransportationDelivery/Pages/Human-Services-Transportation.aspx",
+   "https://transportation.ky.gov/TransportationDelivery/Pages/How-to-Schedule-Non-Emergency-Medical-Transportation-(NEMT).aspx"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Kentucky Transportation Cabinet, Office of Transportation Delivery, How to Schedule Non-Emergency Medical Transportation, and the Human Service Transportation Delivery broker list (no date shown) lists 1-800-816-3511 for Daviess, Hancock, Henderson, McLean, Ohio, Union, Webster."
+ },
+ {
+  "place": "KY",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Audubon Area Community Services (GRITS): Medicaid rides",
+  "org": "Audubon Area Community Services",
+  "what": "Books Medicaid rides to covered medical care for members in Breckinridge, Grayson, Hardin, Larue, Marion, Meade, Nelson counties.",
+  "next_step": "Call 1-844-870-4646 72 hours before (weekends and holidays count); scheduling Monday to Friday 8 a.m. to 4:30 p.m. and Saturday 8 a.m. to 1 p.m.; urgent care any time and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Breckinridge",
+   "Grayson",
+   "Hardin",
+   "Larue",
+   "Marion",
+   "Meade",
+   "Nelson"
+  ],
+  "phone": "1-844-870-4646",
+  "url": "https://transportation.ky.gov/TransportationDelivery/Pages/Human-Services-Transportation.aspx",
+  "sources": [
+   "https://transportation.ky.gov/TransportationDelivery/Pages/Human-Services-Transportation.aspx",
+   "https://transportation.ky.gov/TransportationDelivery/Pages/How-to-Schedule-Non-Emergency-Medical-Transportation-(NEMT).aspx"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Kentucky Transportation Cabinet, Office of Transportation Delivery, How to Schedule Non-Emergency Medical Transportation, and the Human Service Transportation Delivery broker list (no date shown) lists 1-844-870-4646 for Breckinridge, Grayson, Hardin, Larue, Marion, Meade, Nelson."
+ },
+ {
+  "place": "KY",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "LKLP Community Action Council: Medicaid rides",
+  "org": "LKLP Community Action Council",
+  "what": "Books Medicaid rides to covered medical care for members in Adair, Allen, Barren, Butler, Edmonson, Green, Hart, Logan, Metcalfe, Simpson, Taylor, Warren, Breathitt, Clay, Harlan, Jackson, Knott, Lee, Leslie, Letcher, Owsley, Perry, Wolfe, Bath, Boyd, Carter, Elliott, Greenup, Lawrence, Menifee, Morgan, Rowan counties.",
+  "next_step": "Call 1-800-245-2826 72 hours before (weekends and holidays count); scheduling Monday to Friday 8 a.m. to 4:30 p.m. and Saturday 8 a.m. to 1 p.m.; urgent care any time and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Adair",
+   "Allen",
+   "Barren",
+   "Butler",
+   "Edmonson",
+   "Green",
+   "Hart",
+   "Logan",
+   "Metcalfe",
+   "Simpson",
+   "Taylor",
+   "Warren",
+   "Breathitt",
+   "Clay",
+   "Harlan",
+   "Jackson",
+   "Knott",
+   "Lee",
+   "Leslie",
+   "Letcher",
+   "Owsley",
+   "Perry",
+   "Wolfe",
+   "Bath",
+   "Boyd",
+   "Carter",
+   "Elliott",
+   "Greenup",
+   "Lawrence",
+   "Menifee",
+   "Morgan",
+   "Rowan"
+  ],
+  "phone": "1-800-245-2826",
+  "url": "https://transportation.ky.gov/TransportationDelivery/Pages/Human-Services-Transportation.aspx",
+  "sources": [
+   "https://transportation.ky.gov/TransportationDelivery/Pages/Human-Services-Transportation.aspx",
+   "https://transportation.ky.gov/TransportationDelivery/Pages/How-to-Schedule-Non-Emergency-Medical-Transportation-(NEMT).aspx"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Kentucky Transportation Cabinet, Office of Transportation Delivery, How to Schedule Non-Emergency Medical Transportation, and the Human Service Transportation Delivery broker list (no date shown) lists 1-800-245-2826 for Adair, Allen, Barren, Butler, Edmonson, Green, Hart, Logan, Metcalfe, Simpson, Taylor, Warren, Breathitt, Clay, Harlan, Jackson, Knott, Lee, Leslie, Letcher, Owsley, Perry, Wolfe, Bath, Boyd, Carter, Elliott, Greenup, Lawrence, Menifee, Morgan, Rowan."
+ },
+ {
+  "place": "KY",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Federated Transportation Services of the Bluegrass (FTSB): Medicaid rides",
+  "org": "Federated Transportation Services of the Bluegrass",
+  "what": "Books Medicaid rides to covered medical care for members in Bullitt, Henry, Jefferson, Oldham, Shelby, Spencer, Trimble, Boone, Campbell, Carroll, Gallatin, Grant, Kenton, Owen, Pendleton, Fayette, Bourbon, Clark, Estill, Harrison, Madison, Montgomery, Nicholas, Powell counties.",
+  "next_step": "Call 1-888-848-0989 72 hours before (weekends and holidays count); scheduling Monday to Friday 8 a.m. to 4:30 p.m. and Saturday 8 a.m. to 1 p.m.; urgent care any time and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Bullitt",
+   "Henry",
+   "Jefferson",
+   "Oldham",
+   "Shelby",
+   "Spencer",
+   "Trimble",
+   "Boone",
+   "Campbell",
+   "Carroll",
+   "Gallatin",
+   "Grant",
+   "Kenton",
+   "Owen",
+   "Pendleton",
+   "Fayette",
+   "Bourbon",
+   "Clark",
+   "Estill",
+   "Harrison",
+   "Madison",
+   "Montgomery",
+   "Nicholas",
+   "Powell"
+  ],
+  "phone": "1-888-848-0989",
+  "url": "https://transportation.ky.gov/TransportationDelivery/Pages/Human-Services-Transportation.aspx",
+  "sources": [
+   "https://transportation.ky.gov/TransportationDelivery/Pages/Human-Services-Transportation.aspx",
+   "https://transportation.ky.gov/TransportationDelivery/Pages/How-to-Schedule-Non-Emergency-Medical-Transportation-(NEMT).aspx"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Kentucky Transportation Cabinet, Office of Transportation Delivery, How to Schedule Non-Emergency Medical Transportation, and the Human Service Transportation Delivery broker list (no date shown) lists 1-888-848-0989 for Bullitt, Henry, Jefferson, Oldham, Shelby, Spencer, Trimble, Boone, Campbell, Carroll, Gallatin, Grant, Kenton, Owen, Pendleton, Fayette, Bourbon, Clark, Estill, Harrison, Madison, Montgomery, Nicholas, Powell."
+ },
+ {
+  "place": "KY",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Bluegrass Community Action Partnership: Medicaid rides",
+  "org": "Bluegrass Community Action Partnership",
+  "what": "Books Medicaid rides to covered medical care for members in Anderson, Boyle, Casey, Franklin, Garrard, Jessamine, Lincoln, Mercer, Scott, Washington, Woodford counties.",
+  "next_step": "Call 1-800-456-6588 72 hours before (weekends and holidays count); scheduling Monday to Friday 8 a.m. to 4:30 p.m. and Saturday 8 a.m. to 1 p.m.; urgent care any time and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Anderson",
+   "Boyle",
+   "Casey",
+   "Franklin",
+   "Garrard",
+   "Jessamine",
+   "Lincoln",
+   "Mercer",
+   "Scott",
+   "Washington",
+   "Woodford"
+  ],
+  "phone": "1-800-456-6588",
+  "url": "https://transportation.ky.gov/TransportationDelivery/Pages/Human-Services-Transportation.aspx",
+  "sources": [
+   "https://transportation.ky.gov/TransportationDelivery/Pages/Human-Services-Transportation.aspx",
+   "https://transportation.ky.gov/TransportationDelivery/Pages/How-to-Schedule-Non-Emergency-Medical-Transportation-(NEMT).aspx"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Kentucky Transportation Cabinet, Office of Transportation Delivery, How to Schedule Non-Emergency Medical Transportation, and the Human Service Transportation Delivery broker list (no date shown) lists 1-800-456-6588 for Anderson, Boyle, Casey, Franklin, Garrard, Jessamine, Lincoln, Mercer, Scott, Washington, Woodford."
+ },
+ {
+  "place": "KY",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Rural Transit Enterprises Coordinated (RTEC): Medicaid rides",
+  "org": "Rural Transit Enterprises Coordinated",
+  "what": "Books Medicaid rides to covered medical care for members in Bell, Clinton, Cumberland, Knox, Laurel, McCreary, Monroe, Pulaski, Rockcastle, Russell, Wayne, Whitley counties.",
+  "next_step": "Call 1-800-321-7832 72 hours before (weekends and holidays count); scheduling Monday to Friday 8 a.m. to 4:30 p.m. and Saturday 8 a.m. to 1 p.m.; urgent care any time and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Bell",
+   "Clinton",
+   "Cumberland",
+   "Knox",
+   "Laurel",
+   "McCreary",
+   "Monroe",
+   "Pulaski",
+   "Rockcastle",
+   "Russell",
+   "Wayne",
+   "Whitley"
+  ],
+  "phone": "1-800-321-7832",
+  "url": "https://transportation.ky.gov/TransportationDelivery/Pages/Human-Services-Transportation.aspx",
+  "sources": [
+   "https://transportation.ky.gov/TransportationDelivery/Pages/Human-Services-Transportation.aspx",
+   "https://transportation.ky.gov/TransportationDelivery/Pages/How-to-Schedule-Non-Emergency-Medical-Transportation-(NEMT).aspx"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Kentucky Transportation Cabinet, Office of Transportation Delivery, How to Schedule Non-Emergency Medical Transportation, and the Human Service Transportation Delivery broker list (no date shown) lists 1-800-321-7832 for Bell, Clinton, Cumberland, Knox, Laurel, McCreary, Monroe, Pulaski, Rockcastle, Russell, Wayne, Whitley."
+ },
+ {
+  "place": "KY",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Sandy Valley Transportation Services: Medicaid rides",
+  "org": "Sandy Valley Transportation Services",
+  "what": "Books Medicaid rides to covered medical care for members in Floyd, Johnson, Magoffin, Martin, Pike counties.",
+  "next_step": "Call 1-800-444-7433 72 hours before (weekends and holidays count); scheduling Monday to Friday 8 a.m. to 4:30 p.m. and Saturday 8 a.m. to 1 p.m.; urgent care any time and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Floyd",
+   "Johnson",
+   "Magoffin",
+   "Martin",
+   "Pike"
+  ],
+  "phone": "1-800-444-7433",
+  "url": "https://transportation.ky.gov/TransportationDelivery/Pages/Human-Services-Transportation.aspx",
+  "sources": [
+   "https://transportation.ky.gov/TransportationDelivery/Pages/Human-Services-Transportation.aspx",
+   "https://transportation.ky.gov/TransportationDelivery/Pages/How-to-Schedule-Non-Emergency-Medical-Transportation-(NEMT).aspx"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Kentucky Transportation Cabinet, Office of Transportation Delivery, How to Schedule Non-Emergency Medical Transportation, and the Human Service Transportation Delivery broker list (no date shown) lists 1-800-444-7433 for Floyd, Johnson, Magoffin, Martin, Pike."
+ },
+ {
+  "place": "KY",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Licking Valley Community Action Program: Medicaid rides",
+  "org": "Licking Valley Community Action Program",
+  "what": "Books Medicaid rides to covered medical care for members in Bracken, Robertson, Mason, Fleming, Lewis counties.",
+  "next_step": "Call 1-800-327-5196 72 hours before (weekends and holidays count); scheduling Monday to Friday 8 a.m. to 4:30 p.m. and Saturday 8 a.m. to 1 p.m.; urgent care any time and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Bracken",
+   "Robertson",
+   "Mason",
+   "Fleming",
+   "Lewis"
+  ],
+  "phone": "1-800-327-5196",
+  "url": "https://transportation.ky.gov/TransportationDelivery/Pages/Human-Services-Transportation.aspx",
+  "sources": [
+   "https://transportation.ky.gov/TransportationDelivery/Pages/Human-Services-Transportation.aspx",
+   "https://transportation.ky.gov/TransportationDelivery/Pages/How-to-Schedule-Non-Emergency-Medical-Transportation-(NEMT).aspx"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Kentucky Transportation Cabinet, Office of Transportation Delivery, How to Schedule Non-Emergency Medical Transportation, and the Human Service Transportation Delivery broker list (no date shown) lists 1-800-327-5196 for Bracken, Robertson, Mason, Fleming, Lewis."
+ },
+ {
+  "place": "MD",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Allegany County transportation office: Medicaid rides",
+  "org": "Maryland Department of Health, local transportation office",
+  "what": "Books Medicaid rides to covered medical care for members in Allegany County.",
+  "next_step": "Call 301-759-5123 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Allegany"
+  ],
+  "phone": "301-759-5123",
+  "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+  "sources": [
+   "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Maryland Department of Health, NEMT local jurisdictions contact list, business and after hours (revised September 9, 2022) lists 301-759-5123 for Allegany."
+ },
+ {
+  "place": "MD",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Anne Arundel County transportation office: Medicaid rides",
+  "org": "Maryland Department of Health, local transportation office",
+  "what": "Books Medicaid rides to covered medical care for members in Anne Arundel County.",
+  "next_step": "Call 410-222-7152 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Anne Arundel"
+  ],
+  "phone": "410-222-7152",
+  "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+  "sources": [
+   "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Maryland Department of Health, NEMT local jurisdictions contact list, business and after hours (revised September 9, 2022) lists 410-222-7152 for Anne Arundel."
+ },
+ {
+  "place": "MD",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Baltimore City transportation office: Medicaid rides",
+  "org": "Maryland Department of Health, local transportation office",
+  "what": "Books Medicaid rides to covered medical care for members in Baltimore City County.",
+  "next_step": "Call 410-396-7433 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Baltimore City"
+  ],
+  "phone": "410-396-7433",
+  "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+  "sources": [
+   "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Maryland Department of Health, NEMT local jurisdictions contact list, business and after hours (revised September 9, 2022) lists 410-396-7433 for Baltimore City."
+ },
+ {
+  "place": "MD",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Baltimore County transportation office: Medicaid rides",
+  "org": "Maryland Department of Health, local transportation office",
+  "what": "Books Medicaid rides to covered medical care for members in Baltimore County.",
+  "next_step": "Call 410-887-2828 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Baltimore"
+  ],
+  "phone": "410-887-2828",
+  "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+  "sources": [
+   "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Maryland Department of Health, NEMT local jurisdictions contact list, business and after hours (revised September 9, 2022) lists 410-887-2828 for Baltimore."
+ },
+ {
+  "place": "MD",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Calvert County transportation office: Medicaid rides",
+  "org": "Maryland Department of Health, local transportation office",
+  "what": "Books Medicaid rides to covered medical care for members in Calvert County.",
+  "next_step": "Call 410-414-2489 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Calvert"
+  ],
+  "phone": "410-414-2489",
+  "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+  "sources": [
+   "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Maryland Department of Health, NEMT local jurisdictions contact list, business and after hours (revised September 9, 2022) lists 410-414-2489 for Calvert."
+ },
+ {
+  "place": "MD",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Caroline County transportation office: Medicaid rides",
+  "org": "Maryland Department of Health, local transportation office",
+  "what": "Books Medicaid rides to covered medical care for members in Caroline County.",
+  "next_step": "Call 410-479-8014 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Caroline"
+  ],
+  "phone": "410-479-8014",
+  "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+  "sources": [
+   "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Maryland Department of Health, NEMT local jurisdictions contact list, business and after hours (revised September 9, 2022) lists 410-479-8014 for Caroline."
+ },
+ {
+  "place": "MD",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Carroll County transportation office: Medicaid rides",
+  "org": "Maryland Department of Health, local transportation office",
+  "what": "Books Medicaid rides to covered medical care for members in Carroll County.",
+  "next_step": "Call 410-876-4813 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Carroll"
+  ],
+  "phone": "410-876-4813",
+  "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+  "sources": [
+   "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Maryland Department of Health, NEMT local jurisdictions contact list, business and after hours (revised September 9, 2022) lists 410-876-4813 for Carroll."
+ },
+ {
+  "place": "MD",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Cecil County transportation office: Medicaid rides",
+  "org": "Maryland Department of Health, local transportation office",
+  "what": "Books Medicaid rides to covered medical care for members in Cecil County.",
+  "next_step": "Call 410-996-5171 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Cecil"
+  ],
+  "phone": "410-996-5171",
+  "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+  "sources": [
+   "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Maryland Department of Health, NEMT local jurisdictions contact list, business and after hours (revised September 9, 2022) lists 410-996-5171 for Cecil."
+ },
+ {
+  "place": "MD",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Charles County transportation office: Medicaid rides",
+  "org": "Maryland Department of Health, local transportation office",
+  "what": "Books Medicaid rides to covered medical care for members in Charles County.",
+  "next_step": "Call 301-609-6923 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Charles"
+  ],
+  "phone": "301-609-6923",
+  "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+  "sources": [
+   "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Maryland Department of Health, NEMT local jurisdictions contact list, business and after hours (revised September 9, 2022) lists 301-609-6923 for Charles."
+ },
+ {
+  "place": "MD",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Dorchester County transportation office: Medicaid rides",
+  "org": "Maryland Department of Health, local transportation office",
+  "what": "Books Medicaid rides to covered medical care for members in Dorchester County.",
+  "next_step": "Call 410-901-2426 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Dorchester"
+  ],
+  "phone": "410-901-2426",
+  "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+  "sources": [
+   "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Maryland Department of Health, NEMT local jurisdictions contact list, business and after hours (revised September 9, 2022) lists 410-901-2426 for Dorchester."
+ },
+ {
+  "place": "MD",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Frederick County transportation office: Medicaid rides",
+  "org": "Maryland Department of Health, local transportation office",
+  "what": "Books Medicaid rides to covered medical care for members in Frederick County.",
+  "next_step": "Call 301-600-3124 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Frederick"
+  ],
+  "phone": "301-600-3124",
+  "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+  "sources": [
+   "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Maryland Department of Health, NEMT local jurisdictions contact list, business and after hours (revised September 9, 2022) lists 301-600-3124 for Frederick."
+ },
+ {
+  "place": "MD",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Garrett County transportation office: Medicaid rides",
+  "org": "Maryland Department of Health, local transportation office",
+  "what": "Books Medicaid rides to covered medical care for members in Garrett County.",
+  "next_step": "Call 301-334-7727 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Garrett"
+  ],
+  "phone": "301-334-7727",
+  "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+  "sources": [
+   "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Maryland Department of Health, NEMT local jurisdictions contact list, business and after hours (revised September 9, 2022) lists 301-334-7727 for Garrett."
+ },
+ {
+  "place": "MD",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Harford County transportation office: Medicaid rides",
+  "org": "Maryland Department of Health, local transportation office",
+  "what": "Books Medicaid rides to covered medical care for members in Harford County.",
+  "next_step": "Call 410-638-1671 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Harford"
+  ],
+  "phone": "410-638-1671",
+  "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+  "sources": [
+   "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Maryland Department of Health, NEMT local jurisdictions contact list, business and after hours (revised September 9, 2022) lists 410-638-1671 for Harford."
+ },
+ {
+  "place": "MD",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Howard County transportation office: Medicaid rides",
+  "org": "Maryland Department of Health, local transportation office",
+  "what": "Books Medicaid rides to covered medical care for members in Howard County.",
+  "next_step": "Call 1-877-312-6571 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Howard"
+  ],
+  "phone": "1-877-312-6571",
+  "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+  "sources": [
+   "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Maryland Department of Health, NEMT local jurisdictions contact list, business and after hours (revised September 9, 2022) lists 1-877-312-6571 for Howard."
+ },
+ {
+  "place": "MD",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Kent County transportation office: Medicaid rides",
+  "org": "Maryland Department of Health, local transportation office",
+  "what": "Books Medicaid rides to covered medical care for members in Kent County.",
+  "next_step": "Call 410-778-7025 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Kent"
+  ],
+  "phone": "410-778-7025",
+  "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+  "sources": [
+   "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Maryland Department of Health, NEMT local jurisdictions contact list, business and after hours (revised September 9, 2022) lists 410-778-7025 for Kent."
+ },
+ {
+  "place": "MD",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Montgomery County transportation office: Medicaid rides",
+  "org": "Maryland Department of Health, local transportation office",
+  "what": "Books Medicaid rides to covered medical care for members in Montgomery County.",
+  "next_step": "Call 240-777-5890 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Montgomery"
+  ],
+  "phone": "240-777-5890",
+  "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+  "sources": [
+   "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Maryland Department of Health, NEMT local jurisdictions contact list, business and after hours (revised September 9, 2022) lists 240-777-5890 for Montgomery."
+ },
+ {
+  "place": "MD",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Prince George's County transportation office: Medicaid rides",
+  "org": "Maryland Department of Health, local transportation office",
+  "what": "Books Medicaid rides to covered medical care for members in Prince George's County.",
+  "next_step": "Call 301-856-9555 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Prince George's"
+  ],
+  "phone": "301-856-9555",
+  "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+  "sources": [
+   "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Maryland Department of Health, NEMT local jurisdictions contact list, business and after hours (revised September 9, 2022) lists 301-856-9555 for Prince George's."
+ },
+ {
+  "place": "MD",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Queen Anne's County transportation office: Medicaid rides",
+  "org": "Maryland Department of Health, local transportation office",
+  "what": "Books Medicaid rides to covered medical care for members in Queen Anne's County.",
+  "next_step": "Call 443-226-4462 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Queen Anne's"
+  ],
+  "phone": "443-226-4462",
+  "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+  "sources": [
+   "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Maryland Department of Health, NEMT local jurisdictions contact list, business and after hours (revised September 9, 2022) lists 443-226-4462 for Queen Anne's."
+ },
+ {
+  "place": "MD",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "St. Mary's County transportation office: Medicaid rides",
+  "org": "Maryland Department of Health, local transportation office",
+  "what": "Books Medicaid rides to covered medical care for members in St. Mary's County.",
+  "next_step": "Call 301-475-4296 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "St. Mary's"
+  ],
+  "phone": "301-475-4296",
+  "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+  "sources": [
+   "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Maryland Department of Health, NEMT local jurisdictions contact list, business and after hours (revised September 9, 2022) lists 301-475-4296 for St. Mary's."
+ },
+ {
+  "place": "MD",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Somerset County transportation office: Medicaid rides",
+  "org": "Maryland Department of Health, local transportation office",
+  "what": "Books Medicaid rides to covered medical care for members in Somerset County.",
+  "next_step": "Call 443-523-1722 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Somerset"
+  ],
+  "phone": "443-523-1722",
+  "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+  "sources": [
+   "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Maryland Department of Health, NEMT local jurisdictions contact list, business and after hours (revised September 9, 2022) lists 443-523-1722 for Somerset."
+ },
+ {
+  "place": "MD",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Talbot County transportation office: Medicaid rides",
+  "org": "Maryland Department of Health, local transportation office",
+  "what": "Books Medicaid rides to covered medical care for members in Talbot County.",
+  "next_step": "Call 410-819-5648 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Talbot"
+  ],
+  "phone": "410-819-5648",
+  "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+  "sources": [
+   "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Maryland Department of Health, NEMT local jurisdictions contact list, business and after hours (revised September 9, 2022) lists 410-819-5648 for Talbot."
+ },
+ {
+  "place": "MD",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Washington County transportation office: Medicaid rides",
+  "org": "Maryland Department of Health, local transportation office",
+  "what": "Books Medicaid rides to covered medical care for members in Washington County.",
+  "next_step": "Call 240-313-3264 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Washington"
+  ],
+  "phone": "240-313-3264",
+  "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+  "sources": [
+   "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Maryland Department of Health, NEMT local jurisdictions contact list, business and after hours (revised September 9, 2022) lists 240-313-3264 for Washington."
+ },
+ {
+  "place": "MD",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Wicomico County transportation office: Medicaid rides",
+  "org": "Maryland Department of Health, local transportation office",
+  "what": "Books Medicaid rides to covered medical care for members in Wicomico County.",
+  "next_step": "Call 410-548-5142 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Wicomico"
+  ],
+  "phone": "410-548-5142",
+  "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+  "sources": [
+   "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Maryland Department of Health, NEMT local jurisdictions contact list, business and after hours (revised September 9, 2022) lists 410-548-5142 for Wicomico."
+ },
+ {
+  "place": "MD",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Worcester County transportation office: Medicaid rides",
+  "org": "Maryland Department of Health, local transportation office",
+  "what": "Books Medicaid rides to covered medical care for members in Worcester County.",
+  "next_step": "Call 410-632-0092 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Worcester"
+  ],
+  "phone": "410-632-0092",
+  "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+  "sources": [
+   "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Maryland Department of Health, NEMT local jurisdictions contact list, business and after hours (revised September 9, 2022) lists 410-632-0092 for Worcester."
+ },
+ {
+  "place": "MI",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "ModivCare, no health plan, Wayne, Oakland and Macomb counties: Medicaid rides",
+  "org": "ModivCare",
+  "what": "Books Medicaid rides to covered medical care for members in Wayne, Oakland, Macomb counties. If you are in a health plan, call your plan. If you are not, and you live in Wayne, Oakland or Macomb County, call ModivCare; elsewhere, call your local MDHHS office. Rides must be approved before the visit.",
+  "next_step": "Call (866) 569-1902 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Wayne",
+   "Oakland",
+   "Macomb"
+  ],
+  "phone": "(866) 569-1902",
+  "url": "https://www.michigan.gov/documents/mdch/Healthy_Michigan_Handbook_Final_447363_7.pdf",
+  "sources": [
+   "https://www.michigan.gov/documents/mdch/Healthy_Michigan_Handbook_Final_447363_7.pdf"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Michigan Department of Health and Human Services, Healthy Michigan Plan handbook (MDHHS PUB-669), non-emergency medical transportation (February 2024) lists (866) 569-1902 for Wayne, Oakland, Macomb."
+ },
+ {
+  "place": "MN",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "MTM-MNET (fee-for-service): Medicaid rides",
+  "org": "MTM-MNET",
+  "what": "Books Medicaid rides to covered medical care for members in Anoka, Benton, Chisago, Dakota, Hennepin, Isanti, Mille Lacs, Pine, Ramsey, Sherburne, Stearns, Washington, Wright counties. Health plan members get rides through their plan. Fee-for-service members in these counties call the line below; in any other county, call your county or tribal agency.",
+  "next_step": "Call 866-467-1724 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Anoka",
+   "Benton",
+   "Chisago",
+   "Dakota",
+   "Hennepin",
+   "Isanti",
+   "Mille Lacs",
+   "Pine",
+   "Ramsey",
+   "Sherburne",
+   "Stearns",
+   "Washington",
+   "Wright"
+  ],
+  "phone": "866-467-1724",
+  "url": "https://www.dhs.state.mn.us/dhs16_141019",
+  "sources": [
+   "https://www.dhs.state.mn.us/dhs16_141019"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Minnesota Department of Human Services, Nonemergency medical transportation (NEMT) services (revised July 7, 2025) lists 866-467-1724 for Anoka, Benton, Chisago, Dakota, Hennepin, Isanti, Mille Lacs, Pine, Ramsey, Sherburne, Stearns, Washington, Wright."
+ },
+ {
+  "place": "MN",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "MTM-MNET (fee-for-service): Medicaid rides",
+  "org": "MTM-MNET",
+  "what": "Books Medicaid rides to covered medical care for members in Aitkin, Carlton, Lake, St. Louis counties. Health plan members get rides through their plan. Fee-for-service members in these counties call the line below; in any other county, call your county or tribal agency.",
+  "next_step": "Call 844-399-9466 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Aitkin",
+   "Carlton",
+   "Lake",
+   "St. Louis"
+  ],
+  "phone": "844-399-9466",
+  "url": "https://www.dhs.state.mn.us/dhs16_141019",
+  "sources": [
+   "https://www.dhs.state.mn.us/dhs16_141019"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Minnesota Department of Human Services, Nonemergency medical transportation (NEMT) services (revised July 7, 2025) lists 844-399-9466 for Aitkin, Carlton, Lake, St. Louis."
+ },
+ {
+  "place": "MN",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "SmartLink: Medicaid rides",
+  "org": "SmartLink",
+  "what": "Books Medicaid rides to covered medical care for members in Carver, Scott counties. Health plan members get rides through their plan. Fee-for-service members in these counties call the line below; in any other county, call your county or tribal agency.",
+  "next_step": "Call 952-496-8341 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Carver",
+   "Scott"
+  ],
+  "phone": "952-496-8341",
+  "url": "https://www.dhs.state.mn.us/dhs16_141019",
+  "sources": [
+   "https://www.dhs.state.mn.us/dhs16_141019"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Minnesota Department of Human Services, Nonemergency medical transportation (NEMT) services (revised July 7, 2025) lists 952-496-8341 for Carver, Scott."
+ },
+ {
+  "place": "NY",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Downstate: the five New York City boroughs, Nassau, Suffolk, Westchester and Putnam: Medicaid rides",
+  "org": "Downstate: the five New York City boroughs",
+  "what": "Books Medicaid rides to covered medical care for members in Bronx, Kings, New York, Queens, Richmond, Nassau, Suffolk, Westchester, Putnam counties.",
+  "next_step": "Call 844-666-6270 at least 72 hours before and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Bronx",
+   "Kings",
+   "New York",
+   "Queens",
+   "Richmond",
+   "Nassau",
+   "Suffolk",
+   "Westchester",
+   "Putnam"
+  ],
+  "phone": "844-666-6270",
+  "url": "https://healthweb-back.health.ny.gov/health_care/medicaid/members/medtrans_overview.htm",
+  "sources": [
+   "https://healthweb-back.health.ny.gov/health_care/medicaid/members/medtrans_overview.htm"
+  ],
+  "reviewed_on": "2026-12-10",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "New York State Department of Health, Medicaid Transportation (revised February 2026) lists 844-666-6270 for Bronx, Kings, New York, Queens, Richmond, Nassau, Suffolk, Westchester, Putnam."
+ },
+ {
+  "place": "SC",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Region 1: Medicaid rides",
+  "org": "Region 1",
+  "what": "Books Medicaid rides to covered medical care for members in Abbeville, Anderson, Cherokee, Edgefield, Greenville, Greenwood, Laurens, McCormick, Oconee, Pickens, Saluda, Spartanburg counties.",
+  "next_step": "Call (866) 910-7688 at least three business days and no more than 30 days before; change or cancel at least 24 hours ahead and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Abbeville",
+   "Anderson",
+   "Cherokee",
+   "Edgefield",
+   "Greenville",
+   "Greenwood",
+   "Laurens",
+   "McCormick",
+   "Oconee",
+   "Pickens",
+   "Saluda",
+   "Spartanburg"
+  ],
+  "phone": "(866) 910-7688",
+  "url": "https://scdhhs.gov/sites/dhhs/files/Medicaid%20Handbook%209.3.24%20Final.pdf",
+  "sources": [
+   "https://scdhhs.gov/sites/dhhs/files/Medicaid%20Handbook%209.3.24%20Final.pdf"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "South Carolina Department of Health and Human Services, Healthy Connections Medicaid member handbook (September 2024) lists (866) 910-7688 for Abbeville, Anderson, Cherokee, Edgefield, Greenville, Greenwood, Laurens, McCormick, Oconee, Pickens, Saluda, Spartanburg."
+ },
+ {
+  "place": "SC",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Region 2: Medicaid rides",
+  "org": "Region 2",
+  "what": "Books Medicaid rides to covered medical care for members in Aiken, Allendale, Bamberg, Barnwell, Calhoun, Chester, Clarendon, Fairfield, Kershaw, Lancaster, Lee, Lexington, Newberry, Orangeburg, Richland, Sumter, Union, York counties.",
+  "next_step": "Call (866) 445-6860 at least three business days and no more than 30 days before; change or cancel at least 24 hours ahead and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Aiken",
+   "Allendale",
+   "Bamberg",
+   "Barnwell",
+   "Calhoun",
+   "Chester",
+   "Clarendon",
+   "Fairfield",
+   "Kershaw",
+   "Lancaster",
+   "Lee",
+   "Lexington",
+   "Newberry",
+   "Orangeburg",
+   "Richland",
+   "Sumter",
+   "Union",
+   "York"
+  ],
+  "phone": "(866) 445-6860",
+  "url": "https://scdhhs.gov/sites/dhhs/files/Medicaid%20Handbook%209.3.24%20Final.pdf",
+  "sources": [
+   "https://scdhhs.gov/sites/dhhs/files/Medicaid%20Handbook%209.3.24%20Final.pdf"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "South Carolina Department of Health and Human Services, Healthy Connections Medicaid member handbook (September 2024) lists (866) 445-6860 for Aiken, Allendale, Bamberg, Barnwell, Calhoun, Chester, Clarendon, Fairfield, Kershaw, Lancaster, Lee, Lexington, Newberry, Orangeburg, Richland, Sumter, Union, York."
+ },
+ {
+  "place": "SC",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Region 3: Medicaid rides",
+  "org": "Region 3",
+  "what": "Books Medicaid rides to covered medical care for members in Beaufort, Berkeley, Charleston, Chesterfield, Colleton, Darlington, Dillon, Dorchester, Florence, Georgetown, Hampton, Horry, Jasper, Marion, Marlboro, Williamsburg counties.",
+  "next_step": "Call (866) 445-9954 at least three business days and no more than 30 days before; change or cancel at least 24 hours ahead and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Beaufort",
+   "Berkeley",
+   "Charleston",
+   "Chesterfield",
+   "Colleton",
+   "Darlington",
+   "Dillon",
+   "Dorchester",
+   "Florence",
+   "Georgetown",
+   "Hampton",
+   "Horry",
+   "Jasper",
+   "Marion",
+   "Marlboro",
+   "Williamsburg"
+  ],
+  "phone": "(866) 445-9954",
+  "url": "https://scdhhs.gov/sites/dhhs/files/Medicaid%20Handbook%209.3.24%20Final.pdf",
+  "sources": [
+   "https://scdhhs.gov/sites/dhhs/files/Medicaid%20Handbook%209.3.24%20Final.pdf"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "South Carolina Department of Health and Human Services, Healthy Connections Medicaid member handbook (September 2024) lists (866) 445-9954 for Beaufort, Berkeley, Charleston, Chesterfield, Colleton, Darlington, Dillon, Dorchester, Florence, Georgetown, Hampton, Horry, Jasper, Marion, Marlboro, Williamsburg."
+ },
+ {
+  "place": "WA",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Special Mobility Services: Medicaid rides",
+  "org": "Special Mobility Services",
+  "what": "Books Medicaid rides to covered medical care for members in Adams, Asotin, Ferry, Garfield, Grant, Lincoln, Pend Oreille, Spokane, Stevens, Whitman counties.",
+  "next_step": "Call 1-800-892-4817 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Adams",
+   "Asotin",
+   "Ferry",
+   "Garfield",
+   "Grant",
+   "Lincoln",
+   "Pend Oreille",
+   "Spokane",
+   "Stevens",
+   "Whitman"
+  ],
+  "phone": "1-800-892-4817",
+  "url": "https://hca.wa.gov/assets/billers-and-providers/non_emergency_medical_transportation_regional_broker_phone_list.pdf",
+  "sources": [
+   "https://hca.wa.gov/assets/billers-and-providers/non_emergency_medical_transportation_regional_broker_phone_list.pdf"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Washington State Health Care Authority, Non-emergency medical transportation regional broker phone list (no date shown) lists 1-800-892-4817 for Adams, Asotin, Ferry, Garfield, Grant, Lincoln, Pend Oreille, Spokane, Stevens, Whitman."
+ },
+ {
+  "place": "WA",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "People for People: Medicaid rides",
+  "org": "People for People",
+  "what": "Books Medicaid rides to covered medical care for members in Benton, Chelan, Columbia, Douglas, Franklin, Kittitas, Okanogan, Walla Walla, Yakima counties.",
+  "next_step": "Call 1-800-233-1624 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Benton",
+   "Chelan",
+   "Columbia",
+   "Douglas",
+   "Franklin",
+   "Kittitas",
+   "Okanogan",
+   "Walla Walla",
+   "Yakima"
+  ],
+  "phone": "1-800-233-1624",
+  "url": "https://hca.wa.gov/assets/billers-and-providers/non_emergency_medical_transportation_regional_broker_phone_list.pdf",
+  "sources": [
+   "https://hca.wa.gov/assets/billers-and-providers/non_emergency_medical_transportation_regional_broker_phone_list.pdf"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Washington State Health Care Authority, Non-emergency medical transportation regional broker phone list (no date shown) lists 1-800-233-1624 for Benton, Chelan, Columbia, Douglas, Franklin, Kittitas, Okanogan, Walla Walla, Yakima."
+ },
+ {
+  "place": "WA",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Paratransit Services (north Mason County uses this line): Medicaid rides",
+  "org": "Paratransit Services",
+  "what": "Books Medicaid rides to covered medical care for members in Clallam, Jefferson, Kitsap, Mason counties.",
+  "next_step": "Call 1-800-756-5438 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Clallam",
+   "Jefferson",
+   "Kitsap",
+   "Mason"
+  ],
+  "phone": "1-800-756-5438",
+  "url": "https://hca.wa.gov/assets/billers-and-providers/non_emergency_medical_transportation_regional_broker_phone_list.pdf",
+  "sources": [
+   "https://hca.wa.gov/assets/billers-and-providers/non_emergency_medical_transportation_regional_broker_phone_list.pdf"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Washington State Health Care Authority, Non-emergency medical transportation regional broker phone list (no date shown) lists 1-800-756-5438 for Clallam, Jefferson, Kitsap, Mason."
+ },
+ {
+  "place": "WA",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Paratransit Services (south Mason County uses this line): Medicaid rides",
+  "org": "Paratransit Services",
+  "what": "Books Medicaid rides to covered medical care for members in Grays Harbor, Lewis, Mason, Pacific, Thurston counties.",
+  "next_step": "Call 1-800-846-5438 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Grays Harbor",
+   "Lewis",
+   "Mason",
+   "Pacific",
+   "Thurston"
+  ],
+  "phone": "1-800-846-5438",
+  "url": "https://hca.wa.gov/assets/billers-and-providers/non_emergency_medical_transportation_regional_broker_phone_list.pdf",
+  "sources": [
+   "https://hca.wa.gov/assets/billers-and-providers/non_emergency_medical_transportation_regional_broker_phone_list.pdf"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Washington State Health Care Authority, Non-emergency medical transportation regional broker phone list (no date shown) lists 1-800-846-5438 for Grays Harbor, Lewis, Mason, Pacific, Thurston."
+ },
+ {
+  "place": "WA",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Paratransit Services: Medicaid rides",
+  "org": "Paratransit Services",
+  "what": "Books Medicaid rides to covered medical care for members in Pierce County.",
+  "next_step": "Call 1-800-925-5438 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Pierce"
+  ],
+  "phone": "1-800-925-5438",
+  "url": "https://hca.wa.gov/assets/billers-and-providers/non_emergency_medical_transportation_regional_broker_phone_list.pdf",
+  "sources": [
+   "https://hca.wa.gov/assets/billers-and-providers/non_emergency_medical_transportation_regional_broker_phone_list.pdf"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Washington State Health Care Authority, Non-emergency medical transportation regional broker phone list (no date shown) lists 1-800-925-5438 for Pierce."
+ },
+ {
+  "place": "WA",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Human Services Council (option 2): Medicaid rides",
+  "org": "Human Services Council",
+  "what": "Books Medicaid rides to covered medical care for members in Clark, Cowlitz, Klickitat, Skamania, Wahkiakum counties.",
+  "next_step": "Call 1-800-752-9422 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Clark",
+   "Cowlitz",
+   "Klickitat",
+   "Skamania",
+   "Wahkiakum"
+  ],
+  "phone": "1-800-752-9422",
+  "url": "https://hca.wa.gov/assets/billers-and-providers/non_emergency_medical_transportation_regional_broker_phone_list.pdf",
+  "sources": [
+   "https://hca.wa.gov/assets/billers-and-providers/non_emergency_medical_transportation_regional_broker_phone_list.pdf"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Washington State Health Care Authority, Non-emergency medical transportation regional broker phone list (no date shown) lists 1-800-752-9422 for Clark, Cowlitz, Klickitat, Skamania, Wahkiakum."
+ },
+ {
+  "place": "WA",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Northwest Regional Council: Medicaid rides",
+  "org": "Northwest Regional Council",
+  "what": "Books Medicaid rides to covered medical care for members in Island, San Juan, Skagit, Whatcom counties.",
+  "next_step": "Call 1-800-860-6812 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Island",
+   "San Juan",
+   "Skagit",
+   "Whatcom"
+  ],
+  "phone": "1-800-860-6812",
+  "url": "https://hca.wa.gov/assets/billers-and-providers/non_emergency_medical_transportation_regional_broker_phone_list.pdf",
+  "sources": [
+   "https://hca.wa.gov/assets/billers-and-providers/non_emergency_medical_transportation_regional_broker_phone_list.pdf"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Washington State Health Care Authority, Non-emergency medical transportation regional broker phone list (no date shown) lists 1-800-860-6812 for Island, San Juan, Skagit, Whatcom."
+ },
+ {
+  "place": "WA",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Hopelink, King County: Medicaid rides",
+  "org": "Hopelink",
+  "what": "Books Medicaid rides to covered medical care for members in King County.",
+  "next_step": "Call 1-800-923-7433 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "King"
+  ],
+  "phone": "1-800-923-7433",
+  "url": "https://hca.wa.gov/assets/billers-and-providers/non_emergency_medical_transportation_regional_broker_phone_list.pdf",
+  "sources": [
+   "https://hca.wa.gov/assets/billers-and-providers/non_emergency_medical_transportation_regional_broker_phone_list.pdf"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Washington State Health Care Authority, Non-emergency medical transportation regional broker phone list (no date shown) lists 1-800-923-7433 for King."
+ },
+ {
+  "place": "WA",
+  "family": "nemt",
+  "category": "transportation",
+  "name": "Hopelink, Snohomish County: Medicaid rides",
+  "org": "Hopelink",
+  "what": "Books Medicaid rides to covered medical care for members in Snohomish County.",
+  "next_step": "Call 1-855-766-7433 a few business days before your appointment and say if you need a wheelchair van or an escort.",
+  "counties": [
+   "Snohomish"
+  ],
+  "phone": "1-855-766-7433",
+  "url": "https://hca.wa.gov/assets/billers-and-providers/non_emergency_medical_transportation_regional_broker_phone_list.pdf",
+  "sources": [
+   "https://hca.wa.gov/assets/billers-and-providers/non_emergency_medical_transportation_regional_broker_phone_list.pdf"
+  ],
+  "reviewed_on": "2026-12-20",
+  "record_status": "official_source_reviewed",
+  "evidence_note": "Washington State Health Care Authority, Non-emergency medical transportation regional broker phone list (no date shown) lists 1-855-766-7433 for Snohomish."
+ },
+ {
+  "skipped": [
+   {
+    "place": "ME",
+    "what": "MaineCare regional broker list (Transportation-Document-A-Brokers.pdf)",
+    "why": "the PDF would not load for the reader (robots rule); used MaineCare Member Services instead"
+   },
+   {
+    "place": "PA",
+    "what": "MATP county contact list (matp.pa.gov/CountyContact.aspx)",
+    "why": "the page would not load (site did not answer); PA.gov says to call the county MATP office"
+   },
+   {
+    "place": "NH",
+    "what": "NH Medicaid NEMT quick summary guide",
+    "why": "the PDF returned an error"
+   },
+   {
+    "place": "GA",
+    "what": "Verida booking numbers",
+    "why": "shown only as a picture on the state page"
+   },
+   {
+    "place": "NE",
+    "what": "Heritage Health ride lines",
+    "why": "the state flyer gives only QR codes, no numbers"
+   },
+   {
+    "place": "KS",
+    "what": "KanCare plan ride lines",
+    "why": "the state contact sheet still names a plan that has left KanCare and the old broker name; not used"
+   },
+   {
+    "place": "WV",
+    "what": "Modivcare member line",
+    "why": "the state page names Modivcare but prints no number"
+   },
+   {
+    "place": "AZ",
+    "what": "AHCCCS ride line",
+    "why": "members call the member services number on their plan card; no number printed"
+   },
+   {
+    "place": "CA",
+    "what": "Medi-Cal ride line",
+    "why": "plan members call their plan; fee-for-service members use a DHCS request button; no member number printed"
+   },
+   {
+    "place": "FL",
+    "what": "Florida Medicaid ride lines",
+    "why": "the AHCA page gives no numbers"
+   },
+   {
+    "place": "SD",
+    "what": "South Dakota Medicaid ride line",
+    "why": "the page lists provider lists only"
+   },
+   {
+    "place": "VT",
+    "what": "Vermont Medicaid ride line",
+    "why": "the DVHA document gives no numbers"
+   },
+   {
+    "place": "OR",
+    "what": "OHP ride services by county",
+    "why": "the page uses a search box and map; not read yet"
+   }
+  ]
+ }
+]

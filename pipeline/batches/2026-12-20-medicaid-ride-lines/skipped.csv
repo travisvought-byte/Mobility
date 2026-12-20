@@ -1,0 +1,16 @@
+place,what,why
+ME,MaineCare regional broker list (Transportation-Document-A-Brokers.pdf),the PDF would not load for the reader (robots rule); used MaineCare Member Services instead
+PA,MATP county contact list (matp.pa.gov/CountyContact.aspx),the page would not load (site did not answer); PA.gov says to call the county MATP office
+NH,NH Medicaid NEMT quick summary guide,the PDF returned an error
+GA,Verida booking numbers,shown only as a picture on the state page
+NE,Heritage Health ride lines,"the state flyer gives only QR codes, no numbers"
+KS,KanCare plan ride lines,the state contact sheet still names a plan that has left KanCare and the old broker name; not used
+WV,Modivcare member line,the state page names Modivcare but prints no number
+AZ,AHCCCS ride line,members call the member services number on their plan card; no number printed
+CA,Medi-Cal ride line,plan members call their plan; fee-for-service members use a DHCS request button; no member number printed
+FL,Florida Medicaid ride lines,the AHCA page gives no numbers
+SD,South Dakota Medicaid ride line,the page lists provider lists only
+VT,Vermont Medicaid ride line,the DVHA document gives no numbers
+OR,OHP ride services by county,the page uses a search box and map; not read yet
+OH,"county transit or dial-a-ride for 52 counties with no ride listing yet: Adams, Ashtabula, Athens, Auglaize, Belmont, Brown, Carroll, Clark, Clinton, Columbiana, Coshocton, Crawford, Darke, Defiance, Erie, Fulton, Gallia, Geauga, Guernsey, Hancock, Hardin, Harrison, Henry, Highland, Hocking, Holmes, Huron, Jackson, Knox, Logan, Madison, Medina, Meigs, Mercer, Morrow, Noble, Paulding, Perry, Pickaway, Preble, Putnam, Ross, Sandusky, Scioto, Shelby, Tuscarawas, Union, Van Wert, Vinton, Wayne, Williams, Wyandot","not read this batch (the reader hit its hourly page limit). Leads: ODOT county coordinated plans on dam.assets.ohio.gov (for example Knox2026Coordinated.pdf), Morrow County JFS non-emergency transportation page, UCATS (Union), Chillicothe Transit (Ross)"
+US,"ADA paratransit pages of the largest transit agencies (who qualifies, applying, booking line, fare)",not read this batch (hourly page limit); next batch

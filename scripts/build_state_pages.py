@@ -222,6 +222,8 @@ def state_page(code,name,recs,national):
         if k=='daily_living':s+='<p class="meta">Caring for a family member or a veteran? Respite, VA caregiver programs and paid family care: <a href="../caregiver-respite.html">Caregiver and respite help</a> · Medicaid self-directed care, the VA stipend, leave and taxes: <a href="../paid-family-caregiver.html">Getting paid to care for a family member</a></p>'
         # national how-to guides for the same need (added November 27, 2026)
         if k=='equipment':s+='<p class="meta">Borrow or reuse equipment, and what Medicare, Medicaid and the VA pay, including repairs: <a href="../free-medical-equipment.html">Free and low-cost wheelchairs and equipment</a></p>'
+        # rides to medical care (December 20, 2026): the state's Medicaid ride lines on the rides page, opened at this state
+        if k=='transportation':s+=f'<p class="meta">Medicaid rides to medical appointments: the line to call, when to book and what to have ready: <a href="../rides.html?state={code}#find">Rides to medical appointments</a></p>'
         if k=='transportation':s+='<p class="meta">Who helps pay for a wheelchair van, hand controls or a lift: <a href="../accessible-vehicles.html">Help paying for an accessible vehicle</a></p>'
         # disability parking (added November 27, 2026): the state's own placard page where it was opened and confirmed, and the national guide
         if k=='transportation':

@@ -20,6 +20,14 @@ Security guide's appeal section instead of a page of their own:
   paratransit.html                 data/paratransit.json                ADA paratransit: what it must provide, eligibility, applying, fares, complaints
   voting-disability.html           data/voting-disability.json          accessible voting, help at the polls, voting by mail, reporting problems
   dental-coverage.html             data/dental-coverage.json            when Medicare pays for dental work, Medicare Advantage, Medicaid, nursing homes (December 11, 2026)
+  rides.html                       data/rides.json                      rides to medical care: each state's Medicaid ride lines, booking, paratransit, Medicare (December 20, 2026)
+
+A section may carry "ride_lines" (December 20, 2026): one block per state or territory with the line or lines its Medicaid
+agency's own page gives for booking rides, each line's counties where the page names them, a how-to sentence and the
+page's booking notice, each block citing its source. A block may also be built from a directory record ("record"),
+taking the record's phone, page and review date. Where a block names a directory record (the state's statewide Medicaid
+rides record), the build stops unless that record's phone is one of the block's lines. assets/rides.js then lets a
+visitor pick a state or type a ZIP code and shows that state's block, with the lines for their county first.
 
 A section may list one line per state from the directory's own records ("directory_list": a record id pattern, the state
 page group to link and the link's words), so a by-state list never repeats or contradicts the state pages.
@@ -85,7 +93,7 @@ STATE_NAMES=dict(s.split(':',1) for s in ('AL:Alabama|AK:Alaska|AS:American Samo
   'WV:West Virginia|WI:Wisconsin|WY:Wyoming').split('|'))
 GUIDES=['accessible-vehicles','free-medical-equipment','social-security-disability','accessible-travel','paid-family-caregiver','home-modifications',
         'disability-housing','disability-jobs','disability-parking',
-        'medicaid-waivers','special-education','able-accounts','paratransit','voting-disability','dental-coverage']
+        'medicaid-waivers','special-education','able-accounts','paratransit','voting-disability','dental-coverage','rides']
 ES_GUIDES=['vehiculos-adaptados','equipo-medico-gratis','incapacidad-seguro-social','cuidador-familiar-pagado','modificaciones-hogar',
            'vivienda-discapacidad','empleo-discapacidad','estacionamiento-discapacidad',
            'exenciones-medicaid','educacion-especial','cuentas-able','paratransito','votar-discapacidad','cobertura-dental','viajes-accesibles']
@@ -285,6 +293,8 @@ def build(slug):
             # on a Spanish page the label is in Spanish and the state's page, which is in English, is marked as English
             body+=('<div class="statelinks"><ul>'+''.join(f'<li><strong>{E(x["state"])}:</strong> {link(x["url"],x["title"]+", "+x["agency"],lang,"en" if lang=="es" else None)}</li>'
                    for x in s['state_links'])+'</ul></div>')
+        if s.get('ride_lines'):
+            body+=ride_lines(s['ride_lines'],recs,cite)
         if s.get('directory_list'):
             # one line per state from the site's own directory records (for example every state's Parent Center), each
             # linking that state's page at the matching group, where the same records are listed with their contacts
@@ -365,8 +375,45 @@ def build(slug):
       +f'<section id="related" aria-labelledby="related-h"><h2 id="related-h" class="cat-h">{icon("link","hic")}{U["more"]}</h2><ul class="iconlist">{related}</ul></section>'
       +f'<section id="sources" class="panel" aria-labelledby="sources-h"><h2 id="sources-h">{U["sources"]}</h2><p>{U["sources_p"].format(d=E(checked))}</p>{srcs}</section>'
       +f'<section><p>{U["missing"].format(s=E(U["corr"]+d["correction_subject"]))}</p></section>'
-      f'</main>{foot(d["footer_note"],lang)}</body></html>\n')
+      f'</main>{foot(d["footer_note"],lang)}'
+      +('<script src="assets/zip-lookup.js"></script><script src="assets/rides.js"></script>' if any(x.get('ride_lines') for x in d['sections']) else '')
+      +'</body></html>\n')
     return page,out
+def ride_lines(rl,recs,cite):
+    """Each state's Medicaid ride lines, one card per state, with a state and ZIP code picker that assets/rides.js runs.
+    Without JavaScript every state's card is shown, in alphabetical order, with the jump list of states above them."""
+    blocks=[];seen=set()
+    for b in sorted(rl['states'],key=lambda x:STATE_NAMES[x['code']]):
+        code=b['code'];assert code in STATE_NAMES and code not in seen,code;seen.add(code)
+        assert b['lines'],code
+        if b.get('record') and recs[b['record']].get('phone'):
+            r=recs[b['record']];assert r['state']==code,b['record']
+            assert any(digits(l['phone'])==digits(r['phone']) for l in b['lines']),f'{code}: directory record {b["record"]} has {r["phone"]}, not one of the lines'
+        lis=''
+        for l in b['lines']:
+            t=tel(l['phone']);assert t and len(digits(l['phone']))==10,f'{code}: phone {l["phone"]}'
+            cs=l.get('counties') or []
+            where=(f'<p class="meta rl-where">{"County" if len(cs)==1 else "Counties"}: {E(", ".join(cs))}</p>' if cs else '')
+            lis+=(f'<li data-counties="{E("|".join(cs))}"><p class="rl-label"><strong>{E(l["label"])}</strong></p>{where}'
+                  f'<div class="contact"><a href="{E(t)}">Call {E(l["phone"])}</a></div></li>')
+        extra=''
+        if b.get('ahead'):extra+=f'<p><strong>When to book:</strong> {E(b["ahead"])}.</p>'
+        if b.get('ready'):extra+=f'<p><strong>Have ready:</strong> {E(b["ready"])}.</p>'
+        blocks.append(f'<article class="card ride-state" id="ride-{code.lower()}" data-state="{code}" aria-labelledby="ride-{code.lower()}-h">'
+                      f'<h3 id="ride-{code.lower()}-h">{E(STATE_NAMES[code])}</h3><p>{E(b["how"])}{cite(b["src"])}</p>{extra}'
+                      f'<ul class="ridelines">{lis}</ul>'
+                      f'<p class="meta">More rides near you: <a href="local-help.html?state={code}&amp;category=transportation">{E(STATE_NAMES[code])} rides and transportation in the directory</a>.</p></article>')
+    opts=''.join(f'<option value="{c}">{E(STATE_NAMES[c])}</option>' for c in sorted(STATE_NAMES,key=lambda c:STATE_NAMES[c]))
+    jump=' · '.join(f'<a href="#ride-{c.lower()}">{E(STATE_NAMES[c])}</a>' for c in sorted(seen,key=lambda c:STATE_NAMES[c]))
+    # the picker is hidden until the script runs; the fallback text is for a state with no confirmed line yet
+    return (f'<form class="ridefind panel" id="ridefind" role="search" aria-label="Find your ride line" hidden>'
+            f'<div class="filters"><div class="zipfield"><label for="ride-zip">ZIP code</label><div class="zipbox"><input id="ride-zip" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="10" aria-describedby="ride-zip-help"><button type="submit">Find my line</button></div>'
+            f'<p class="meta" id="ride-zip-help">Your ZIP code is looked up on this page and is not sent anywhere.</p></div>'
+            f'<div><label for="ride-state">Or choose your state</label><select id="ride-state"><option value="">Choose your state</option>{opts}</select></div></div>'
+            f'<p id="ride-status" class="meta" role="status" aria-live="polite"></p></form>'
+            f'<div id="ride-none" class="card ride-none" hidden><h3 id="ride-none-h"></h3><p>{E(rl["fallback"])}</p><p class="contact"><a id="ride-none-dir" href="local-help.html?category=transportation">Rides and transportation in the directory</a></p></div>'
+            f'<p class="meta ride-jump" id="ride-jump">States with a ride line confirmed on the state’s own Medicaid page: {jump}.</p>'
+            f'<div class="ride-states" id="ride-states">{"".join(blocks)}</div>')
 def outputs():return dict(build(g) for g in GUIDES+ES_GUIDES)
 if __name__=='__main__':
     for p,t in outputs().items():(ROOT/p).write_text(t)

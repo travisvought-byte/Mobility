@@ -251,6 +251,15 @@
         {"label": "Nursing homes", "href": "#nursing-homes"}
       ]
     },
+    "rides.html": {
+      "audience": "A person with Medicaid, a person with a disability or an older adult, or a family member, who needs a ride to a doctor, dialysis, therapy or the pharmacy and does not drive.",
+      "intro": "Need a ride to a medical appointment? Medicaid arranges rides to covered care when you have no other way there. Pick your state or type your ZIP code for the line to call, then see how to book, what to have ready, and other options like paratransit. Each number comes from the state Medicaid agency’s own page.",
+      "actions": [
+        {"label": "Find my ride line", "href": "#find"},
+        {"label": "How to book", "href": "#book"},
+        {"label": "Other ways to get a ride", "href": "#other"}
+      ]
+    },
     "voting-disability.html": {
       "audience": "A voter with a disability, or someone helping them, who wants to know what the polling place must provide, who can help them vote, how to vote by mail, and who to call about a problem.",
       "intro": "Voting with a disability? Here is what every polling place must have, who you can bring to help you vote, curbside voting, accessible ways to vote by mail, registering, and who to call if something goes wrong. Each statement links to the Vote.gov, ADA.gov or Election Assistance Commission page it comes from.",

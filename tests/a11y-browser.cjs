@@ -10,7 +10,7 @@ const AXE=fs.readFileSync(require.resolve('axe-core/axe.min.js'),'utf8');
 const TAGS=['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa','best-practice'];
 const PAGES=['index.html','local-help.html?state=OH','local-help.html?state=OH&county=Franklin&category=ramps_home','mobility-rights.html?state=OH',
  'disability-advocacy.html','mobility-independence.html','know-your-rights.html','ramps-home-access.html','blind-low-vision.html',
- 'deaf-hard-of-hearing.html','service-animals.html','caregiver-respite.html','paratransit.html','able-accounts.html','handout.html?state=OH',
+ 'deaf-hard-of-hearing.html','service-animals.html','caregiver-respite.html','paratransit.html','rides.html?state=KY','rides.html?zip=40202','able-accounts.html','handout.html?state=OH',
  'partner.html','about.html','privacy.html','espanol.html','equipo-medico-gratis.html','discapacidad-puerto-rico.html','world.html',
  'states/index.html','states/ohio.html','states/puerto-rico.html','countries/canada.html','countries/japan.html','404.html',
  'lite/index.html','lite/kenya.html','lite/es/mexico.html','lite/ar/egypt.html',

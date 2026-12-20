@@ -1,0 +1,2080 @@
+{
+ "note": "Rides to medical care, national, with each state's Medicaid ride lines. Every state block cites the state Medicaid agency's own page (or, for a territory, the directory record read on its official page), read on the date in its source. Phone numbers are copied as each page prints them. States whose own page did not give a ride line to the reader are left out of the list and get the directory link instead. General information, not legal or medical advice.",
+ "page": "rides.html",
+ "title": "Rides to medical appointments: Medicaid ride lines by state",
+ "h1": "Get a ride to medical appointments",
+ "description": "Medicaid ride lines for your state, how to book, what to have ready, and other options: ADA paratransit, Medicare ambulance rules and local rides.",
+ "eyebrow": "MEDICAID RIDES · NEMT · PARATRANSIT · WHEELCHAIR VANS · LOCAL RIDES",
+ "correction_subject": "Rides to medical appointments page",
+ "footer_note": "This is general information, not legal or medical advice.",
+ "checked_on": "2026-11-30",
+ "checked_label": "November 30, 2026",
+ "start": "If you have Medicaid and no other way to get to a covered visit, Medicaid can arrange the ride. Find your state’s ride line below, then call two or three business days ahead.",
+ "start_paths": [
+  {
+   "icon": "phone",
+   "who": "Need the number to call?",
+   "text": "pick your state or type your ZIP code.",
+   "href": "#find"
+  },
+  {
+   "icon": "document",
+   "who": "Calling for the first time?",
+   "text": "the steps, in order.",
+   "href": "#book"
+  },
+  {
+   "icon": "yes",
+   "who": "Not sure you qualify?",
+   "text": "who these rides are for.",
+   "href": "#who"
+  },
+  {
+   "icon": "transportation",
+   "who": "No Medicaid, or need a ride somewhere else?",
+   "text": "paratransit, Medicare and local rides.",
+   "href": "#other"
+  }
+ ],
+ "sources": {
+  "al": {
+   "title": "Non-Emergency Transportation (NET) program",
+   "publisher": "Alabama Medicaid Agency",
+   "url": "https://medicaid.alabama.gov/content/4.0_Programs/4.5_Transportation.aspx",
+   "page_date": "no date shown; procedures dated July 10, 2025",
+   "checked": "2026-12-20"
+  },
+  "ak": {
+   "title": "Medicaid transportation",
+   "publisher": "Alaska Department of Health",
+   "url": "https://health.alaska.gov/en/services/medicaid-transportation/",
+   "page_date": "no date shown",
+   "checked": "2026-12-20"
+  },
+  "ar": {
+   "title": "NET (Non-Emergency Transportation) and NET regions map flyer",
+   "publisher": "Arkansas Department of Human Services",
+   "url": "https://humanservices.arkansas.gov/divisions-shared-services/medical-services/healthcare-programs/net-non-emergency-transportation/",
+   "page_date": "page modified December 18, 2026; map flyer revised December 2025",
+   "checked": "2026-12-19"
+  },
+  "co": {
+   "title": "Non-Emergent Medical Transportation",
+   "publisher": "Colorado Department of Health Care Policy and Financing",
+   "url": "https://hcpf.colorado.gov/non-emergent-medical-transportation",
+   "page_date": "no date shown",
+   "checked": "2026-12-20"
+  },
+  "ct": {
+   "title": "Non-Emergency Medical Transportation (NEMT)",
+   "publisher": "Connecticut Department of Social Services",
+   "url": "https://portal.ct.gov/dss/health-and-home-care/non-emergency-medical-transportation",
+   "page_date": "no date shown",
+   "checked": "2026-12-20"
+  },
+  "de": {
+   "title": "Medical transportation",
+   "publisher": "Delaware Health and Social Services, Division of Medicaid and Medical Assistance",
+   "url": "https://dhss.delaware.gov/dmma/home/medical-transportation/",
+   "page_date": "no date shown",
+   "checked": "2026-12-20"
+  },
+  "dc": {
+   "title": "Fee-for-service Medicaid member handbook",
+   "publisher": "DC Department of Health Care Finance",
+   "url": "https://dhcf.dc.gov/sites/default/files/dc/sites/dhcf/page_content/attachments/FFS%20Handbook%20vs%202025%20%282%29.pdf",
+   "page_date": "no date shown (2025 handbook)",
+   "checked": "2026-12-20"
+  },
+  "ga": {
+   "title": "Non-Emergency Medical Transportation",
+   "publisher": "Georgia Department of Community Health",
+   "url": "https://medicaid.georgia.gov/node/1386",
+   "page_date": "no date shown; Verida serves all five regions from April 1, 2026",
+   "checked": "2026-12-20"
+  },
+  "in": {
+   "title": "Changes to non-emergency transportation (Traditional Medicaid)",
+   "publisher": "Indiana Medicaid (FSSA)",
+   "url": "https://www.in.gov/medicaid/members/member-programs/traditional-medicaid/changes-to-non-emergency-transportation/",
+   "page_date": "August 26, 2026",
+   "checked": "2026-12-20"
+  },
+  "ia": {
+   "title": "Non-Emergency Medical Transportation",
+   "publisher": "Iowa Department of Health and Human Services",
+   "url": "https://hhs.iowa.gov/programs/welcome-iowa-medicaid/iowa-medicaid-programs/non-emergency-medical-transportation",
+   "page_date": "November 2, 2026",
+   "checked": "2026-12-20"
+  },
+  "ky": {
+   "title": "How to Schedule Non-Emergency Medical Transportation, and the Human Service Transportation Delivery broker list",
+   "publisher": "Kentucky Transportation Cabinet, Office of Transportation Delivery",
+   "url": "https://transportation.ky.gov/TransportationDelivery/Pages/Human-Services-Transportation.aspx",
+   "page_date": "no date shown",
+   "checked": "2026-12-20"
+  },
+  "la": {
+   "title": "Medical Transportation",
+   "publisher": "Louisiana Department of Health",
+   "url": "https://ldh.la.gov/medicaid/medical-transportation",
+   "page_date": "no date shown",
+   "checked": "2026-12-20"
+  },
+  "me": {
+   "title": "Non-Emergency Transportation",
+   "publisher": "Maine Department of Health and Human Services, Office of MaineCare Services",
+   "url": "https://www.maine.gov/dhhs/oms/member-resources/transportation",
+   "page_date": "no date shown",
+   "checked": "2026-12-20"
+  },
+  "md": {
+   "title": "NEMT local jurisdictions contact list, business and after hours",
+   "publisher": "Maryland Department of Health",
+   "url": "https://dhmh.maryland.gov/mmcp/communitysupport/Documents/NEMT/Local%20Jurisdictions%20Contact%20List%20-%20Business%20and%20After%20Hours.pdf",
+   "page_date": "revised September 9, 2022",
+   "checked": "2026-12-20"
+  },
+  "ma": {
+   "title": "Learn about non-emergency medical transportation for MassHealth members",
+   "publisher": "Massachusetts Executive Office of Health and Human Services",
+   "url": "https://www.mass.gov/info-details/learn-about-non-emergency-medical-transportation-for-masshealth-members",
+   "page_date": "no date shown",
+   "checked": "2026-12-20"
+  },
+  "mi": {
+   "title": "Healthy Michigan Plan handbook (MDHHS PUB-669), non-emergency medical transportation",
+   "publisher": "Michigan Department of Health and Human Services",
+   "url": "https://www.michigan.gov/documents/mdch/Healthy_Michigan_Handbook_Final_447363_7.pdf",
+   "page_date": "February 2024",
+   "checked": "2026-12-20"
+  },
+  "mn": {
+   "title": "Nonemergency medical transportation (NEMT) services",
+   "publisher": "Minnesota Department of Human Services",
+   "url": "https://www.dhs.state.mn.us/dhs16_141019",
+   "page_date": "revised July 7, 2025",
+   "checked": "2026-12-20"
+  },
+  "ms": {
+   "title": "Modivcare to replace MTM as the new Non-Emergency Transportation (NET) broker",
+   "publisher": "Mississippi Division of Medicaid",
+   "url": "https://medicaid.ms.gov/modivcare-to-replace-mtm-as-the-new-non-emergency-transportation-net-broker/",
+   "page_date": "no date shown; Modivcare began June 8, 2024",
+   "checked": "2026-12-20"
+  },
+  "mo": {
+   "title": "Non-Emergency Medical Transportation (NEMT) FAQs for participants",
+   "publisher": "Missouri Department of Social Services, MO HealthNet Division",
+   "url": "https://dss.mo.gov/mhd/nemt-faqs",
+   "page_date": "revised October 2024",
+   "checked": "2026-12-18"
+  },
+  "mt": {
+   "title": "Medicaid Transportation Services",
+   "publisher": "Montana Department of Public Health and Human Services",
+   "url": "https://dphhs.mt.gov/MontanaHealthcarePrograms/Medicaid/montanahealthcaretransportation",
+   "page_date": "no date shown",
+   "checked": "2026-12-20"
+  },
+  "nv": {
+   "title": "Non-emergency transportation fact sheet",
+   "publisher": "Nevada Division of Health Care Financing and Policy",
+   "url": "https://dhcfp.nv.gov/uploadedFiles/dhcfpnvgov/content/Resources/NEMTFactSheet.pdf",
+   "page_date": "July 2021",
+   "checked": "2026-12-20"
+  },
+  "nj": {
+   "title": "Transportation",
+   "publisher": "New Jersey Department of Human Services, Division of Medical Assistance and Health Services",
+   "url": "https://nj.gov/humanservices/dmahs/individuals-families/transportation",
+   "page_date": "last modified February 19, 2026",
+   "checked": "2026-12-20"
+  },
+  "ny": {
+   "title": "Medicaid Transportation",
+   "publisher": "New York State Department of Health",
+   "url": "https://healthweb-back.health.ny.gov/health_care/medicaid/members/medtrans_overview.htm",
+   "page_date": "revised February 2026",
+   "checked": "2026-12-10"
+  },
+  "nc": {
+   "title": "NEMT contact numbers",
+   "publisher": "North Carolina Medicaid",
+   "url": "https://medicaid.ncdhhs.gov/nemt-contact-numberspdf/open",
+   "page_date": "no date shown",
+   "checked": "2026-12-20"
+  },
+  "oh": {
+   "title": "Transportation card",
+   "publisher": "Ohio Department of Medicaid",
+   "url": "https://dam.assets.ohio.gov/image/upload/medicaid.ohio.gov/Families,%20Individuals/Programs/Transportation-Card.pdf",
+   "page_date": "revised February 2024",
+   "checked": "2026-11-30"
+  },
+  "ok": {
+   "title": "SoonerRide",
+   "publisher": "Oklahoma Health Care Authority",
+   "url": "https://oklahoma.gov/ohca/individuals/soonerride.html",
+   "page_date": "no date shown",
+   "checked": "2026-12-19"
+  },
+  "ri": {
+   "title": "Transportation Services",
+   "publisher": "Rhode Island Executive Office of Health and Human Services",
+   "url": "https://eohhs.ri.gov/Consumer/TransportationServices.aspx",
+   "page_date": "last updated August 22, 2023",
+   "checked": "2026-12-20"
+  },
+  "sc": {
+   "title": "Healthy Connections Medicaid member handbook",
+   "publisher": "South Carolina Department of Health and Human Services",
+   "url": "https://scdhhs.gov/sites/dhhs/files/Medicaid%20Handbook%209.3.24%20Final.pdf",
+   "page_date": "September 2024",
+   "checked": "2026-12-20"
+  },
+  "tn": {
+   "title": "How to schedule a ride (NEMT)",
+   "publisher": "TennCare",
+   "url": "https://www.tn.gov/content/dam/tn/tenncare/documents/NEMTHowToScheduleARide.pdf",
+   "page_date": "revised June 2026",
+   "checked": "2026-12-20"
+  },
+  "tx": {
+   "title": "Health plan transportation contacts",
+   "publisher": "Texas Health and Human Services",
+   "url": "https://www.hhs.texas.gov/node/284096",
+   "page_date": "no date shown",
+   "checked": "2026-12-12"
+  },
+  "ut": {
+   "title": "Non-Emergency Medical Transportation",
+   "publisher": "Utah Department of Health and Human Services, Medicaid",
+   "url": "https://medicaid.utah.gov/non-emergency-transportation",
+   "page_date": "last modified November 24, 2026",
+   "checked": "2026-12-09"
+  },
+  "va": {
+   "title": "Transportation contacts for reservation and Ride Assist",
+   "publisher": "Virginia Department of Medical Assistance Services",
+   "url": "https://dmas.virginia.gov/media/k3gh142n/transporatation-contacts-for-reservation-and-ride-assist-english.pdf",
+   "page_date": "updated October 17, 2025",
+   "checked": "2026-12-19"
+  },
+  "wa": {
+   "title": "Non-emergency medical transportation regional broker phone list",
+   "publisher": "Washington State Health Care Authority",
+   "url": "https://hca.wa.gov/assets/billers-and-providers/non_emergency_medical_transportation_regional_broker_phone_list.pdf",
+   "page_date": "no date shown",
+   "checked": "2026-12-20"
+  },
+  "wi": {
+   "title": "Medicaid: Non-Emergency Medical Transportation",
+   "publisher": "Wisconsin Department of Health Services",
+   "url": "https://www.dhs.wisconsin.gov/nemt/index.htm",
+   "page_date": "last revised February 24, 2026",
+   "checked": "2026-12-20"
+  },
+  "wy": {
+   "title": "Wyoming Medicaid member travel assistance guide",
+   "publisher": "Wyoming Department of Health",
+   "url": "https://health.wyo.gov/wp-content/uploads/2022/03/WY_Medicaid_Member_Travel_Assistance_Guide-1.pdf",
+   "page_date": "effective October 25, 2021",
+   "checked": "2026-12-19"
+  },
+  "fta-faq": {
+   "title": "Frequently Asked Questions",
+   "publisher": "Federal Transit Administration, Office of Civil Rights",
+   "url": "https://www.transit.dot.gov/regulations-and-guidance/civil-rights-ada/frequently-asked-questions",
+   "page_date": "page last updated August 21, 2015",
+   "checked": "2026-11-30"
+  },
+  "fta-circular": {
+   "title": "ADA Paratransit Service and Eligibility Requirements: FTA Circular 4710.1 (training slides on chapters 8 and 9)",
+   "publisher": "Federal Transit Administration, Office of Civil Rights",
+   "url": "https://www.transit.dot.gov/sites/fta.dot.gov/files/docs/ADA_Circular_webinar_series_2_(Ch._8_9)_0.pdf",
+   "page_date": "dated February 3, 2016",
+   "checked": "2026-11-30"
+  },
+  "medicaid-assurance": {
+   "title": "Assurance of Transportation",
+   "publisher": "Centers for Medicare & Medicaid Services (Medicaid.gov)",
+   "url": "https://www.medicaid.gov/medicaid/benefits/assurance-of-transportation/index.html",
+   "page_date": "no date shown",
+   "checked": "2026-12-20"
+  },
+  "medicare-ambulance": {
+   "title": "Ambulance services",
+   "publisher": "Centers for Medicare & Medicaid Services (Medicare.gov)",
+   "url": "https://www.medicare.gov/coverage/ambulance-services",
+   "page_date": "no date shown",
+   "checked": "2026-12-20"
+  },
+  "eldercare": {
+   "title": "Transportation",
+   "publisher": "Eldercare Locator, U.S. Administration for Community Living",
+   "url": "https://eldercare.acl.gov/Public/Resources/LearnMoreAbout/Transportation.aspx",
+   "page_date": "no date shown",
+   "checked": "2026-12-20"
+  },
+  "pr-record": {
+   "title": "Medicaid rides to medical appointments in Puerto Rico (Plan Vital)",
+   "publisher": "Administración de Seguros de Salud (ASES) and the Puerto Rico Medicaid Program",
+   "url": "https://www.medicaid.gov/medicaid-spa/2024-11-22/173001",
+   "page_date": "see the page",
+   "checked": "2026-12-13"
+  },
+  "gu-record": {
+   "title": "Medicaid medical transportation in Guam, including off-island travel",
+   "publisher": "Guam Department of Public Health and Social Services, Bureau of Health Care Financing Administration",
+   "url": "https://www.bhcfguam.com/notices/Public_Health_Benefits_Plans_Benefits_and_Limitations_2025.04.24.pdf",
+   "page_date": "see the page",
+   "checked": "2026-12-13"
+  },
+  "mp-record": {
+   "title": "Medicaid rides and off-island medical travel in the Northern Mariana Islands",
+   "publisher": "CNMI State Medicaid Agency (Medicaid Office)",
+   "url": "https://www.medicaid.gov/medicaid/spa/downloads/MP-24-0004.pdf",
+   "page_date": "see the page",
+   "checked": "2026-12-13"
+  },
+  "vi-record": {
+   "title": "Medicaid medical travel in the U.S. Virgin Islands: ask the Office of Medicaid",
+   "publisher": "Virgin Islands Department of Human Services, Office of Medicaid",
+   "url": "https://dhs.vi.gov/office-of-medicaid/",
+   "page_date": "see the page",
+   "checked": "2026-12-13"
+  },
+  "as-record": {
+   "title": "Off-Island Medicaid Referral (OMR): Medicaid-paid travel for care outside American Samoa",
+   "publisher": "American Samoa Medicaid State Agency",
+   "url": "https://www.asmsa.gov/programsandservices/omr",
+   "page_date": "see the page",
+   "checked": "2026-12-13"
+  }
+ },
+ "sections": [
+  {
+   "id": "find",
+   "title": "Your state’s Medicaid ride line",
+   "icon": "phone",
+   "lead": "Every state Medicaid agency must say in its state plan how it will make sure members have the rides they need to covered care. Here is the line each state’s own page gives.",
+   "lead_src": [
+    "medicaid-assurance"
+   ],
+   "ride_lines": {
+    "states": [
+     {
+      "code": "AL",
+      "how": "The NET program helps pay for rides to doctors, dentists, hospitals and other medical facilities when Medicaid covers the visit. Local NET coordinators arrange rides; the NET program line helps with rides to dialysis, radiation and other treatments.",
+      "lines": [
+       {
+        "label": "Alabama Medicaid NET program (rides to dialysis, radiation and other treatments)",
+        "phone": "1-800-362-1504"
+       }
+      ],
+      "src": [
+       "al"
+      ],
+      "record": "al-nemt-medicaid-rides"
+     },
+     {
+      "code": "AK",
+      "how": "Your health care provider asks Conduent or the Alaska Native Tribal health organization to authorize local rides or travel outside your community. Medicaid covers the least expensive option that fits your health, and one escort if needed.",
+      "lines": [
+       {
+        "label": "Early Screening (EPSDT) travel help for children, Anchorage",
+        "phone": "907-269-4575"
+       },
+       {
+        "label": "Early Screening (EPSDT) travel help, outside Anchorage",
+        "phone": "888-276-0606"
+       }
+      ],
+      "src": [
+       "ak"
+      ],
+      "record": "ak-nemt-medicaid-rides"
+     },
+     {
+      "code": "AR",
+      "how": "Arkansas has seven NET regions, each with its own ride line. The state’s NET map shows which region your county is in; Pulaski County is in Region G.",
+      "lines": [
+       {
+        "label": "Region A (Verida)",
+        "phone": "1-888-833-4136"
+       },
+       {
+        "label": "Region B (Verida)",
+        "phone": "1-888-833-4128"
+       },
+       {
+        "label": "Region C (Verida)",
+        "phone": "1-888-833-4130"
+       },
+       {
+        "label": "Region D (Verida)",
+        "phone": "1-888-822-6155"
+       },
+       {
+        "label": "Region E (Central Arkansas Development Council)",
+        "phone": "1-800-385-9992"
+       },
+       {
+        "label": "Region F (Area Agency on Aging of Southeast Arkansas)",
+        "phone": "1-844-683-2300"
+       },
+       {
+        "label": "Region G: Pulaski, Faulkner and Lonoke counties (Verida from January 2, 2027)",
+        "phone": "1-888-833-4135",
+        "counties": [
+         "Pulaski",
+         "Faulkner",
+         "Lonoke"
+        ]
+       }
+      ],
+      "src": [
+       "ar"
+      ],
+      "record": "ar-nemt-medicaid-rides"
+     },
+     {
+      "code": "CO",
+      "how": "In the nine-county Denver metro area, Health Solutions by Transdev schedules rides; elsewhere you call a local provider from the state’s NEMT provider list. Trips over 25 miles one way need a form from your medical provider.",
+      "lines": [
+       {
+        "label": "Health Solutions by Transdev, Denver metro area",
+        "phone": "303-398-2155"
+       },
+       {
+        "label": "Health Solutions by Transdev, toll-free",
+        "phone": "855-489-4999"
+       }
+      ],
+      "src": [
+       "co"
+      ],
+      "ahead": "at least 48 hours before (Denver metro); two business days (other areas)",
+      "ready": "your state ID, name and address, where you are going and the Medicaid service",
+      "record": "co-nemt-medicaid-rides"
+     },
+     {
+      "code": "CT",
+      "how": "Medical Transportation Management (MTM) arranges rides for Medicaid members and Covered CT enrollees.",
+      "lines": [
+       {
+        "label": "MTM ride line",
+        "phone": "1-855-478-7350"
+       }
+      ],
+      "src": [
+       "ct"
+      ],
+      "record": "ct-nemt-medicaid-rides"
+     },
+     {
+      "code": "DE",
+      "how": "Modivcare, the state’s ride broker, serves all fully eligible Medicaid and Delaware Healthy Children Program clients and checks that the trip is to a covered service.",
+      "lines": [
+       {
+        "label": "Modivcare reservations",
+        "phone": "1-866-412-3778"
+       }
+      ],
+      "src": [
+       "de"
+      ],
+      "ahead": "at least three days before",
+      "record": "de-nemt-medicaid-rides"
+     },
+     {
+      "code": "DC",
+      "how": "Fee-for-service Medicaid members call the transportation broker, open 24 hours, 7 days a week. For an urgent visit you can call the day before.",
+      "lines": [
+       {
+        "label": "Transportation broker (fee-for-service Medicaid)",
+        "phone": "(866) 796-0601"
+       }
+      ],
+      "src": [
+       "dc"
+      ],
+      "ahead": "at least 3 weekdays before",
+      "ready": "your Medicaid ID number, phone number, pickup address, and the name, address and phone of the doctor or clinic",
+      "record": "dc-nemt-medicaid-rides"
+     },
+     {
+      "code": "GA",
+      "how": "Verida is the ride broker for all five Georgia regions. Book online at member.verida.com or by phone (the state’s page shows Verida’s numbers as a picture), Monday to Friday, 7 a.m. to 6 p.m.",
+      "lines": [
+       {
+        "label": "Georgia Medicaid member contact center (questions and complaints, not booking)",
+        "phone": "1-866-211-0950"
+       }
+      ],
+      "src": [
+       "ga"
+      ],
+      "ahead": "at least three business days before",
+      "ready": "your Medicaid ID, the appointment date, time and place, and the kind of ride and help you need",
+      "record": "ga-nemt-medicaid-rides"
+     },
+     {
+      "code": "IN",
+      "how": "Verida books rides for Traditional Medicaid. Hoosier Healthwise, Hoosier Care Connect and Healthy Indiana Plan members call their health plan. Medicaid covers 20 one-way trips a year unless more are approved.",
+      "lines": [
+       {
+        "label": "Verida trip reservations (Traditional Medicaid); press 2 for Where’s my ride",
+        "phone": "855-325-7586"
+       }
+      ],
+      "src": [
+       "in"
+      ],
+      "ahead": "at least two business days before; Monday to Friday, 8 a.m. to 6 p.m.",
+      "ready": "your member ID, name, date of birth and phone, pickup address with ZIP code, the doctor’s name, address and phone, the appointment time, special needs and an emergency contact",
+      "record": "in-nemt-medicaid-rides"
+     },
+     {
+      "code": "IA",
+      "how": "Iowa Medicaid members with full benefits and Iowa Health and Wellness Plan members may get free rides to routine medical appointments or be paid back for travel. Ask Member Services who books your ride.",
+      "lines": [
+       {
+        "label": "Iowa Medicaid Member Services",
+        "phone": "1-800-338-8366"
+       },
+       {
+        "label": "Iowa Medicaid Member Services, Des Moines",
+        "phone": "515-256-4606"
+       }
+      ],
+      "src": [
+       "ia"
+      ],
+      "record": "ia-nemt-medicaid-rides"
+     },
+     {
+      "code": "KY",
+      "how": "Kentucky arranges Medicaid rides through regional brokers. Call the broker for your county. Rides go to Medicaid-covered services when no free ride that suits your medical needs is available.",
+      "lines": [
+       {
+        "label": "Audubon Area Community Services (GRITS)",
+        "phone": "1-844-575-9676",
+        "counties": [
+         "Ballard",
+         "Calloway",
+         "Carlisle",
+         "Fulton",
+         "Graves",
+         "Hickman",
+         "Marshall",
+         "McCracken"
+        ]
+       },
+       {
+        "label": "Pennyrile Allied Community Services (PACS)",
+        "phone": "1-800-467-4601",
+        "counties": [
+         "Caldwell",
+         "Christian",
+         "Crittenden",
+         "Hopkins",
+         "Livingston",
+         "Lyon",
+         "Muhlenberg",
+         "Todd",
+         "Trigg"
+        ]
+       },
+       {
+        "label": "Audubon Area Community Services (GRITS)",
+        "phone": "1-800-816-3511",
+        "counties": [
+         "Daviess",
+         "Hancock",
+         "Henderson",
+         "McLean",
+         "Ohio",
+         "Union",
+         "Webster"
+        ]
+       },
+       {
+        "label": "Audubon Area Community Services (GRITS)",
+        "phone": "1-844-870-4646",
+        "counties": [
+         "Breckinridge",
+         "Grayson",
+         "Hardin",
+         "Larue",
+         "Marion",
+         "Meade",
+         "Nelson"
+        ]
+       },
+       {
+        "label": "LKLP Community Action Council",
+        "phone": "1-800-245-2826",
+        "counties": [
+         "Adair",
+         "Allen",
+         "Barren",
+         "Butler",
+         "Edmonson",
+         "Green",
+         "Hart",
+         "Logan",
+         "Metcalfe",
+         "Simpson",
+         "Taylor",
+         "Warren",
+         "Breathitt",
+         "Clay",
+         "Harlan",
+         "Jackson",
+         "Knott",
+         "Lee",
+         "Leslie",
+         "Letcher",
+         "Owsley",
+         "Perry",
+         "Wolfe",
+         "Bath",
+         "Boyd",
+         "Carter",
+         "Elliott",
+         "Greenup",
+         "Lawrence",
+         "Menifee",
+         "Morgan",
+         "Rowan"
+        ]
+       },
+       {
+        "label": "Federated Transportation Services of the Bluegrass (FTSB)",
+        "phone": "1-888-848-0989",
+        "counties": [
+         "Bullitt",
+         "Henry",
+         "Jefferson",
+         "Oldham",
+         "Shelby",
+         "Spencer",
+         "Trimble",
+         "Boone",
+         "Campbell",
+         "Carroll",
+         "Gallatin",
+         "Grant",
+         "Kenton",
+         "Owen",
+         "Pendleton",
+         "Fayette",
+         "Bourbon",
+         "Clark",
+         "Estill",
+         "Harrison",
+         "Madison",
+         "Montgomery",
+         "Nicholas",
+         "Powell"
+        ]
+       },
+       {
+        "label": "Bluegrass Community Action Partnership",
+        "phone": "1-800-456-6588",
+        "counties": [
+         "Anderson",
+         "Boyle",
+         "Casey",
+         "Franklin",
+         "Garrard",
+         "Jessamine",
+         "Lincoln",
+         "Mercer",
+         "Scott",
+         "Washington",
+         "Woodford"
+        ]
+       },
+       {
+        "label": "Rural Transit Enterprises Coordinated (RTEC)",
+        "phone": "1-800-321-7832",
+        "counties": [
+         "Bell",
+         "Clinton",
+         "Cumberland",
+         "Knox",
+         "Laurel",
+         "McCreary",
+         "Monroe",
+         "Pulaski",
+         "Rockcastle",
+         "Russell",
+         "Wayne",
+         "Whitley"
+        ]
+       },
+       {
+        "label": "Sandy Valley Transportation Services",
+        "phone": "1-800-444-7433",
+        "counties": [
+         "Floyd",
+         "Johnson",
+         "Magoffin",
+         "Martin",
+         "Pike"
+        ]
+       },
+       {
+        "label": "Licking Valley Community Action Program",
+        "phone": "1-800-327-5196",
+        "counties": [
+         "Bracken",
+         "Robertson",
+         "Mason",
+         "Fleming",
+         "Lewis"
+        ]
+       },
+       {
+        "label": "Office of Transportation Delivery (complaints and denials)",
+        "phone": "1-888-941-7433"
+       }
+      ],
+      "src": [
+       "ky"
+      ],
+      "ahead": "72 hours before (weekends and holidays count); scheduling Monday to Friday 8 a.m. to 4:30 p.m. and Saturday 8 a.m. to 1 p.m.; urgent care any time",
+      "record": "ky-nemt-medicaid-rides"
+     },
+     {
+      "code": "LA",
+      "how": "If you have a Medicaid health plan, call your plan’s ride line. If you do not get Medicaid through a health plan, call the fee-for-service line.",
+      "lines": [
+       {
+        "label": "Fee-for-service Medicaid (Verida)",
+        "phone": "1(855) 325-7626"
+       },
+       {
+        "label": "Aetna Better Health (MediTrans)",
+        "phone": "1(877) 917-4150"
+       },
+       {
+        "label": "AmeriHealth Caritas (Verida)",
+        "phone": "1(888) 913-0364"
+       },
+       {
+        "label": "Healthy Blue (MediTrans)",
+        "phone": "1(866) 430-1101"
+       },
+       {
+        "label": "Humana Healthy Horizons (MediTrans)",
+        "phone": "1(844) 613-1638"
+       },
+       {
+        "label": "Louisiana Healthcare Connections (MTM)",
+        "phone": "1(855) 369-3723"
+       },
+       {
+        "label": "UnitedHealthcare Community Plan (ModivCare)",
+        "phone": "1(866) 726-1472"
+       }
+      ],
+      "src": [
+       "la"
+      ],
+      "ahead": "at least 48 hours before (weekends do not count)",
+      "record": "la-nemt-medicaid-rides"
+     },
+     {
+      "code": "ME",
+      "how": "Regional brokers book MaineCare rides; the state’s Transportation Broker List shows which broker serves your town. MaineCare Member Services can tell you which broker to call.",
+      "lines": [
+       {
+        "label": "MaineCare Member Services (TTY 711)",
+        "phone": "1-800-977-6740"
+       }
+      ],
+      "src": [
+       "me"
+      ],
+      "ahead": "at least two business days before",
+      "record": "me-nemt-medicaid-rides"
+     },
+     {
+      "code": "MD",
+      "how": "Each county’s transportation office (most are run by the local health department) books Medicaid rides. The state’s list, revised in 2022, gives these business-hours numbers.",
+      "lines": [
+       {
+        "label": "Allegany County transportation office",
+        "phone": "301-759-5123",
+        "counties": [
+         "Allegany"
+        ]
+       },
+       {
+        "label": "Anne Arundel County transportation office",
+        "phone": "410-222-7152",
+        "counties": [
+         "Anne Arundel"
+        ]
+       },
+       {
+        "label": "Baltimore City transportation office",
+        "phone": "410-396-7433",
+        "counties": [
+         "Baltimore City"
+        ]
+       },
+       {
+        "label": "Baltimore County transportation office",
+        "phone": "410-887-2828",
+        "counties": [
+         "Baltimore"
+        ]
+       },
+       {
+        "label": "Calvert County transportation office",
+        "phone": "410-414-2489",
+        "counties": [
+         "Calvert"
+        ]
+       },
+       {
+        "label": "Caroline County transportation office",
+        "phone": "410-479-8014",
+        "counties": [
+         "Caroline"
+        ]
+       },
+       {
+        "label": "Carroll County transportation office",
+        "phone": "410-876-4813",
+        "counties": [
+         "Carroll"
+        ]
+       },
+       {
+        "label": "Cecil County transportation office",
+        "phone": "410-996-5171",
+        "counties": [
+         "Cecil"
+        ]
+       },
+       {
+        "label": "Charles County transportation office",
+        "phone": "301-609-6923",
+        "counties": [
+         "Charles"
+        ]
+       },
+       {
+        "label": "Dorchester County transportation office",
+        "phone": "410-901-2426",
+        "counties": [
+         "Dorchester"
+        ]
+       },
+       {
+        "label": "Frederick County transportation office",
+        "phone": "301-600-3124",
+        "counties": [
+         "Frederick"
+        ]
+       },
+       {
+        "label": "Garrett County transportation office",
+        "phone": "301-334-7727",
+        "counties": [
+         "Garrett"
+        ]
+       },
+       {
+        "label": "Harford County transportation office",
+        "phone": "410-638-1671",
+        "counties": [
+         "Harford"
+        ]
+       },
+       {
+        "label": "Howard County transportation office",
+        "phone": "1-877-312-6571",
+        "counties": [
+         "Howard"
+        ]
+       },
+       {
+        "label": "Kent County transportation office",
+        "phone": "410-778-7025",
+        "counties": [
+         "Kent"
+        ]
+       },
+       {
+        "label": "Montgomery County transportation office",
+        "phone": "240-777-5890",
+        "counties": [
+         "Montgomery"
+        ]
+       },
+       {
+        "label": "Prince George's County transportation office",
+        "phone": "301-856-9555",
+        "counties": [
+         "Prince George's"
+        ]
+       },
+       {
+        "label": "Queen Anne's County transportation office",
+        "phone": "443-226-4462",
+        "counties": [
+         "Queen Anne's"
+        ]
+       },
+       {
+        "label": "St. Mary's County transportation office",
+        "phone": "301-475-4296",
+        "counties": [
+         "St. Mary's"
+        ]
+       },
+       {
+        "label": "Somerset County transportation office",
+        "phone": "443-523-1722",
+        "counties": [
+         "Somerset"
+        ]
+       },
+       {
+        "label": "Talbot County transportation office",
+        "phone": "410-819-5648",
+        "counties": [
+         "Talbot"
+        ]
+       },
+       {
+        "label": "Washington County transportation office",
+        "phone": "240-313-3264",
+        "counties": [
+         "Washington"
+        ]
+       },
+       {
+        "label": "Wicomico County transportation office",
+        "phone": "410-548-5142",
+        "counties": [
+         "Wicomico"
+        ]
+       },
+       {
+        "label": "Worcester County transportation office",
+        "phone": "410-632-0092",
+        "counties": [
+         "Worcester"
+        ]
+       }
+      ],
+      "src": [
+       "md"
+      ],
+      "record": "md-nemt-medicaid-rides"
+     },
+     {
+      "code": "MA",
+      "how": "Your MassHealth medical provider fills out a PT-1 form online. Once it is approved, your broker (MART or GATRA, by city or town) books your rides; only your broker can arrange them. A PT-1 usually takes one business day.",
+      "lines": [
+       {
+        "label": "MART broker (7 a.m. to 7 p.m.)",
+        "phone": "(866) 834-9991"
+       },
+       {
+        "label": "GATRA broker (7 a.m. to 6 p.m.)",
+        "phone": "(800) 431-1713"
+       },
+       {
+        "label": "Human Service Transportation Office",
+        "phone": "(617) 847-3427"
+       },
+       {
+        "label": "MassHealth Customer Service (TTY 800-497-4648)",
+        "phone": "(800) 841-2900"
+       }
+      ],
+      "src": [
+       "ma"
+      ],
+      "ahead": "at least three days before when you can",
+      "record": "ma-nemt-medicaid-rides"
+     },
+     {
+      "code": "MI",
+      "how": "If you are in a health plan, call your plan. If you are not, and you live in Wayne, Oakland or Macomb County, call ModivCare; elsewhere, call your local MDHHS office. Rides must be approved before the visit.",
+      "lines": [
+       {
+        "label": "ModivCare, no health plan, Wayne, Oakland and Macomb counties",
+        "phone": "(866) 569-1902",
+        "counties": [
+         "Wayne",
+         "Oakland",
+         "Macomb"
+        ]
+       }
+      ],
+      "src": [
+       "mi"
+      ],
+      "record": "mi-nemt-medicaid-rides"
+     },
+     {
+      "code": "MN",
+      "how": "Health plan members get rides through their plan. Fee-for-service members in these counties call the line below; in any other county, call your county or tribal agency.",
+      "lines": [
+       {
+        "label": "MTM-MNET, Hennepin host county area (fee-for-service)",
+        "phone": "866-467-1724",
+        "counties": [
+         "Anoka",
+         "Benton",
+         "Chisago",
+         "Dakota",
+         "Hennepin",
+         "Isanti",
+         "Mille Lacs",
+         "Pine",
+         "Ramsey",
+         "Sherburne",
+         "Stearns",
+         "Washington",
+         "Wright"
+        ]
+       },
+       {
+        "label": "MTM-MNET, St. Louis host county area (fee-for-service)",
+        "phone": "844-399-9466",
+        "counties": [
+         "Aitkin",
+         "Carlton",
+         "Lake",
+         "St. Louis"
+        ]
+       },
+       {
+        "label": "SmartLink",
+        "phone": "952-496-8341",
+        "counties": [
+         "Carver",
+         "Scott"
+        ]
+       }
+      ],
+      "src": [
+       "mn"
+      ],
+      "record": "mn-nemt-medicaid-rides"
+     },
+     {
+      "code": "MS",
+      "how": "Modivcare handles all fee-for-service (traditional) Medicaid rides. The member reservation and ride assist numbers stayed the same when Modivcare took over.",
+      "lines": [
+       {
+        "label": "Modivcare member reservations and ride assist",
+        "phone": "866-331-6004"
+       },
+       {
+        "label": "Modivcare member reservations and ride assist (second line)",
+        "phone": "866-334-3794"
+       }
+      ],
+      "src": [
+       "ms"
+      ],
+      "record": "ms-nemt-medicaid-rides"
+     },
+     {
+      "code": "MO",
+      "how": "Fee-for-service MO HealthNet members call the broker; managed care members call the number on their health plan card. Urgent appointments can be booked any time.",
+      "lines": [
+       {
+        "label": "Where’s My Ride line: book, change or cancel (fee-for-service)",
+        "phone": "(866) 269-5927"
+       },
+       {
+        "label": "Ride more than 15 minutes late",
+        "phone": "(866) 269-5944"
+       }
+      ],
+      "src": [
+       "mo"
+      ],
+      "ahead": "at least three calendar days before; Monday to Friday, 8 a.m. to 6 p.m.",
+      "ready": "your name, date of birth, address, phone and ID number, the provider’s name, address and phone, the appointment date and time, the medical reason, and any walker, cane or wheelchair",
+      "record": "mo-nemt-medicaid-rides"
+     },
+     {
+      "code": "MT",
+      "how": "Modivcare books rides for members with HMK Plus or Standard Medicaid, by phone, online or in its app. Wheelchair riders bring their own wheelchair.",
+      "lines": [
+       {
+        "label": "Member Reservation Line (24/7)",
+        "phone": "(800) 292-7114"
+       }
+      ],
+      "src": [
+       "mt"
+      ],
+      "ahead": "at least three business days before for rides that are not urgent",
+      "record": "mt-nemt-medicaid-rides"
+     },
+     {
+      "code": "NV",
+      "how": "Medicaid Transportation Management (MTM) schedules and approves all non-emergency rides for Nevada Medicaid. Nevada Check Up does not include these rides. Urgent and same-day trips can be arranged.",
+      "lines": [
+       {
+        "label": "MTM Customer Care Center",
+        "phone": "1-844-879-7341"
+       }
+      ],
+      "src": [
+       "nv"
+      ],
+      "ahead": "up to 3 business days for routine visits; 14 days for trips of 101 miles or more",
+      "record": "nv-nemt-medicaid-rides"
+     },
+     {
+      "code": "NJ",
+      "how": "Modivcare books rides statewide for NJ FamilyCare members.",
+      "lines": [
+       {
+        "label": "Make an appointment for a ride",
+        "phone": "1-866-527-9933"
+       },
+       {
+        "label": "Where’s my ride (return trips and late rides)",
+        "phone": "1-866-527-9934"
+       }
+      ],
+      "src": [
+       "nj"
+      ],
+      "ahead": "two days before; by phone up to a month ahead",
+      "ready": "your NJ FamilyCare ID number, pickup address and ZIP code, the provider’s name, phone and address, the appointment date and time, and any special needs",
+      "record": "nj-nemt-medicaid-rides"
+     },
+     {
+      "code": "NY",
+      "how": "Medical Answering Services (MAS) approves and books Medicaid rides. Call the downstate line in New York City, Nassau, Suffolk, Westchester and Putnam counties, and the upstate line everywhere else. You can also book at medanswering.com.",
+      "lines": [
+       {
+        "label": "Downstate: the five New York City boroughs, Nassau, Suffolk, Westchester and Putnam",
+        "phone": "844-666-6270",
+        "counties": [
+         "Bronx",
+         "Kings",
+         "New York",
+         "Queens",
+         "Richmond",
+         "Nassau",
+         "Suffolk",
+         "Westchester",
+         "Putnam"
+        ]
+       },
+       {
+        "label": "Upstate: every other county",
+        "phone": "866-932-7740"
+       }
+      ],
+      "src": [
+       "ny"
+      ],
+      "ahead": "at least 72 hours before",
+      "record": "ny-nemt-medicaid-rides"
+     },
+     {
+      "code": "NC",
+      "how": "Health plan members call their plan’s ride line. NC Medicaid Direct and EBCI Tribal Option members contact their county department of social services.",
+      "lines": [
+       {
+        "label": "AmeriHealth Caritas",
+        "phone": "833-498-2262"
+       },
+       {
+        "label": "Carolina Complete Health",
+        "phone": "855-397-3601"
+       },
+       {
+        "label": "Healthy Blue",
+        "phone": "855-397-3602"
+       },
+       {
+        "label": "UnitedHealthcare Community Plan",
+        "phone": "800-349-1855"
+       },
+       {
+        "label": "WellCare",
+        "phone": "877-598-7602"
+       }
+      ],
+      "src": [
+       "nc"
+      ],
+      "record": "nc-nemt-medicaid-rides"
+     },
+     {
+      "code": "OH",
+      "how": "Managed care and MyCare Ohio members call their plan or the Ohio Medicaid Hotline. Members not in a plan, or who want another option, call the Medicaid transportation coordinator at their county Job and Family Services office. Where a plan lists two numbers, one is for managed care and one for MyCare Ohio.",
+      "lines": [
+       {
+        "label": "Ohio Medicaid Hotline",
+        "phone": "1-800-324-8680"
+       },
+       {
+        "label": "Aetna Better Health",
+        "phone": "1-833-711-0773"
+       },
+       {
+        "label": "AmeriHealth Caritas",
+        "phone": "1-833-764-7700"
+       },
+       {
+        "label": "Anthem Blue Cross and Blue Shield",
+        "phone": "1-844-912-0938"
+       },
+       {
+        "label": "Buckeye Health Plan",
+        "phone": "1-866-246-4358"
+       },
+       {
+        "label": "Buckeye Health Plan (second line)",
+        "phone": "1-866-549-8289"
+       },
+       {
+        "label": "CareSource",
+        "phone": "1-800-488-0134"
+       },
+       {
+        "label": "CareSource (second line)",
+        "phone": "1-855-475-3163"
+       },
+       {
+        "label": "Humana Healthy Horizons",
+        "phone": "1-877-856-5702"
+       },
+       {
+        "label": "Molina HealthCare",
+        "phone": "1-800-642-4168"
+       },
+       {
+        "label": "Molina HealthCare (second line)",
+        "phone": "1-855-665-4623"
+       },
+       {
+        "label": "UnitedHealthcare Community Plan",
+        "phone": "1-800-895-2017"
+       },
+       {
+        "label": "UnitedHealthcare Community Plan (second line)",
+        "phone": "1-877-542-9236"
+       },
+       {
+        "label": "OhioRISE",
+        "phone": "1-855-364-0974"
+       }
+      ],
+      "src": [
+       "oh"
+      ],
+      "record": "oh-nemt-medicaid-rides"
+     },
+     {
+      "code": "OK",
+      "how": "SoonerRide serves SoonerCare Traditional and SoonerCare Choice members. Write down your confirmation number. Gas or mileage payback needs a trip number you get ahead of time.",
+      "lines": [
+       {
+        "label": "SoonerRide reservations (TDD 800-722-0353)",
+        "phone": "877-404-4500"
+       },
+       {
+        "label": "Where’s My Ride (15 minutes late)",
+        "phone": "800-435-1034"
+       }
+      ],
+      "src": [
+       "ok"
+      ],
+      "ahead": "at least three business days before; 7 a.m. to 6 p.m., Monday to Saturday",
+      "ready": "your SoonerCare ID number, the appointment day and time, the facility’s address and phone, and the reason for the visit",
+      "record": "ok-nemt-medicaid-rides"
+     },
+     {
+      "code": "RI",
+      "how": "MTM arranges rides for Medicaid members who have no other way to a covered service, and for residents 60 and older who lack a ride to medical appointments. Urgent same-day rides can be booked any time.",
+      "lines": [
+       {
+        "label": "MTM (TTY 711)",
+        "phone": "1-855-330-9131"
+       },
+       {
+        "label": "MTM complaints",
+        "phone": "1-866-436-0457"
+       }
+      ],
+      "src": [
+       "ri"
+      ],
+      "ahead": "at least 48 hours (two business days) before; Monday to Friday, 8 a.m. to 5 p.m.",
+      "record": "ri-nemt-medicaid-rides"
+     },
+     {
+      "code": "SC",
+      "how": "Call the ride line for your region to schedule, change or cancel a ride, Monday to Friday, 8 a.m. to 5 p.m.",
+      "lines": [
+       {
+        "label": "Region 1",
+        "phone": "(866) 910-7688",
+        "counties": [
+         "Abbeville",
+         "Anderson",
+         "Cherokee",
+         "Edgefield",
+         "Greenville",
+         "Greenwood",
+         "Laurens",
+         "McCormick",
+         "Oconee",
+         "Pickens",
+         "Saluda",
+         "Spartanburg"
+        ]
+       },
+       {
+        "label": "Region 2",
+        "phone": "(866) 445-6860",
+        "counties": [
+         "Aiken",
+         "Allendale",
+         "Bamberg",
+         "Barnwell",
+         "Calhoun",
+         "Chester",
+         "Clarendon",
+         "Fairfield",
+         "Kershaw",
+         "Lancaster",
+         "Lee",
+         "Lexington",
+         "Newberry",
+         "Orangeburg",
+         "Richland",
+         "Sumter",
+         "Union",
+         "York"
+        ]
+       },
+       {
+        "label": "Region 3",
+        "phone": "(866) 445-9954",
+        "counties": [
+         "Beaufort",
+         "Berkeley",
+         "Charleston",
+         "Chesterfield",
+         "Colleton",
+         "Darlington",
+         "Dillon",
+         "Dorchester",
+         "Florence",
+         "Georgetown",
+         "Hampton",
+         "Horry",
+         "Jasper",
+         "Marion",
+         "Marlboro",
+         "Williamsburg"
+        ]
+       }
+      ],
+      "src": [
+       "sc"
+      ],
+      "ahead": "at least three business days and no more than 30 days before; change or cancel at least 24 hours ahead",
+      "ready": "your Medicaid ID number, the provider’s name, ZIP code and phone, the appointment date and time, the reason for the visit and any special needs",
+      "record": "sc-nemt-medicaid-rides"
+     },
+     {
+      "code": "TN",
+      "how": "Call the ride line for your TennCare health plan. Tell the call center about mobility needs, extra riders or escorts, children coming along and pharmacy stops.",
+      "lines": [
+       {
+        "label": "BlueCare (Verida)",
+        "phone": "1-855-735-4660"
+       },
+       {
+        "label": "TennCare Select (Verida)",
+        "phone": "1-866-473-7565"
+       },
+       {
+        "label": "UnitedHealthcare (Tennessee Carriers)",
+        "phone": "1-866-405-0238"
+       },
+       {
+        "label": "Wellpoint (Tennessee Carriers)",
+        "phone": "1-866-680-0633"
+       }
+      ],
+      "src": [
+       "tn"
+      ],
+      "ahead": "at least two business days before",
+      "record": "tn-nemt-medicaid-rides"
+     },
+     {
+      "code": "TX",
+      "how": "Texas Medicaid health plans arrange rides through their transportation companies. Call the line for your plan.",
+      "lines": [
+       {
+        "label": "Aetna (MTM)",
+        "phone": "1-866-411-8920"
+       },
+       {
+        "label": "Blue Cross Blue Shield of Texas (MTM)",
+        "phone": "1-866-824-1565"
+       },
+       {
+        "label": "Community First Health Plans (SafeRide)",
+        "phone": "1-855-932-2335"
+       },
+       {
+        "label": "Community Health Choice (MTM)",
+        "phone": "1-844-572-8194"
+       },
+       {
+        "label": "Cook Children’s Health Plan (MTM)",
+        "phone": "1-844-572-8195"
+       },
+       {
+        "label": "Dell Children’s Health Plan (MTM)",
+        "phone": "1-844-867-2742"
+       },
+       {
+        "label": "Driscoll Health Plan (SafeRide)",
+        "phone": "1-833-694-5881"
+       },
+       {
+        "label": "El Paso Health and Parkland Community Health Plan (MTM)",
+        "phone": "1-833-931-3844"
+       },
+       {
+        "label": "Molina Healthcare of Texas (Safe Ride)",
+        "phone": "1-866-462-4857"
+       },
+       {
+        "label": "Superior (SafeRide) to schedule",
+        "phone": "1-855-932-2318"
+       },
+       {
+        "label": "Superior (SafeRide) return rides and status",
+        "phone": "1-855-932-2319"
+       },
+       {
+        "label": "Texas Children’s Health Plan (SafeRide)",
+        "phone": "1-888-583-0110"
+       },
+       {
+        "label": "UnitedHealthcare STAR, STAR+PLUS and STAR Kids (SafeRide)",
+        "phone": "1-888-462-6050"
+       },
+       {
+        "label": "Wellpoint STAR (MTM)",
+        "phone": "1-833-721-8184"
+       },
+       {
+        "label": "Wellpoint STAR+PLUS (MTM)",
+        "phone": "1-844-867-2837"
+       },
+       {
+        "label": "Wellpoint STAR Kids (MTM)",
+        "phone": "1-844-864-2443"
+       }
+      ],
+      "src": [
+       "tx"
+      ],
+      "record": "tx-nemt-medicaid-rides"
+     },
+     {
+      "code": "UT",
+      "how": "ModivCare books rides for Traditional Medicaid members who have no other way to care. CHIP, QMB, SLMB, QI and Emergency Medicaid do not include these rides. Saturday and holiday slots go first to dialysis and recurring care.",
+      "lines": [
+       {
+        "label": "ModivCare (book weekdays 8:30 a.m. to 5:30 p.m.)",
+        "phone": "1-855-563-4403"
+       },
+       {
+        "label": "Eligibility questions (DWS)",
+        "phone": "1-866-435-7414"
+       }
+      ],
+      "src": [
+       "ut"
+      ],
+      "ahead": "at least 3 business days before",
+      "record": "ut-nemt-medicaid-rides"
+     },
+     {
+      "code": "VA",
+      "how": "Call the reservation line for your plan; Ride Assist helps when a ride is late or you need help on the day.",
+      "lines": [
+       {
+        "label": "Fee-for-service Medicaid reservations",
+        "phone": "(866) 386-8331"
+       },
+       {
+        "label": "Fee-for-service Ride Assist",
+        "phone": "(866) 246-9979"
+       },
+       {
+        "label": "Aetna Better Health of Virginia",
+        "phone": "(800) 734-0430"
+       },
+       {
+        "label": "Anthem HealthKeepers Plus",
+        "phone": "(877) 892-3988"
+       },
+       {
+        "label": "Humana Healthy Horizons of Virginia",
+        "phone": "(877) 718-4215"
+       },
+       {
+        "label": "Sentara Health Plans",
+        "phone": "(877) 892-3986"
+       },
+       {
+        "label": "UnitedHealthcare of the Mid-Atlantic reservations",
+        "phone": "(833) 215-3884"
+       },
+       {
+        "label": "UnitedHealthcare of the Mid-Atlantic Ride Assist",
+        "phone": "(833) 215-3885"
+       }
+      ],
+      "src": [
+       "va"
+      ],
+      "record": "va-nemt-medicaid-rides"
+     },
+     {
+      "code": "WA",
+      "how": "Apple Health rides are booked through regional brokers. Call the broker for your county.",
+      "lines": [
+       {
+        "label": "Special Mobility Services",
+        "phone": "1-800-892-4817",
+        "counties": [
+         "Adams",
+         "Asotin",
+         "Ferry",
+         "Garfield",
+         "Grant",
+         "Lincoln",
+         "Pend Oreille",
+         "Spokane",
+         "Stevens",
+         "Whitman"
+        ]
+       },
+       {
+        "label": "People for People",
+        "phone": "1-800-233-1624",
+        "counties": [
+         "Benton",
+         "Chelan",
+         "Columbia",
+         "Douglas",
+         "Franklin",
+         "Kittitas",
+         "Okanogan",
+         "Walla Walla",
+         "Yakima"
+        ]
+       },
+       {
+        "label": "Paratransit Services (north Mason County uses this line)",
+        "phone": "1-800-756-5438",
+        "counties": [
+         "Clallam",
+         "Jefferson",
+         "Kitsap",
+         "Mason"
+        ]
+       },
+       {
+        "label": "Paratransit Services (south Mason County uses this line)",
+        "phone": "1-800-846-5438",
+        "counties": [
+         "Grays Harbor",
+         "Lewis",
+         "Mason",
+         "Pacific",
+         "Thurston"
+        ]
+       },
+       {
+        "label": "Paratransit Services",
+        "phone": "1-800-925-5438",
+        "counties": [
+         "Pierce"
+        ]
+       },
+       {
+        "label": "Human Services Council (option 2)",
+        "phone": "1-800-752-9422",
+        "counties": [
+         "Clark",
+         "Cowlitz",
+         "Klickitat",
+         "Skamania",
+         "Wahkiakum"
+        ]
+       },
+       {
+        "label": "Northwest Regional Council",
+        "phone": "1-800-860-6812",
+        "counties": [
+         "Island",
+         "San Juan",
+         "Skagit",
+         "Whatcom"
+        ]
+       },
+       {
+        "label": "Hopelink, King County",
+        "phone": "1-800-923-7433",
+        "counties": [
+         "King"
+        ]
+       },
+       {
+        "label": "Hopelink, Snohomish County",
+        "phone": "1-855-766-7433",
+        "counties": [
+         "Snohomish"
+        ]
+       }
+      ],
+      "src": [
+       "wa"
+      ],
+      "record": "wa-nemt-medicaid-rides"
+     },
+     {
+      "code": "WI",
+      "how": "MTM, the state’s ride manager, books free rides for BadgerCare Plus and Wisconsin Medicaid members who have no other way to an appointment. Book online at least two business days ahead; first rides and new addresses must be booked by phone.",
+      "lines": [
+       {
+        "label": "MTM: book, change or cancel trips (TTY 711)",
+        "phone": "866-907-1493"
+       }
+      ],
+      "src": [
+       "wi"
+      ],
+      "ready": "your name, date of birth, address and phone, your ForwardHealth member ID, the pickup address, the provider’s name, phone and address, the appointment time and any special needs",
+      "record": "wi-nemt-medicaid-rides"
+     },
+     {
+      "code": "WY",
+      "how": "Wyoming Medicaid pays members back for mileage to out-of-town and out-of-state appointments, and can buy bus tickets or pay for lodging for a child and one parent. Ask within 30 days of the appointment, with the provider’s signed proof you attended.",
+      "lines": [
+       {
+        "label": "Customer Service Center (Monday to Friday, 7 a.m. to 6 p.m.)",
+        "phone": "1-855-294-2127"
+       }
+      ],
+      "src": [
+       "wy"
+      ],
+      "record": "wy-nemt-medicaid-rides"
+     },
+     {
+      "code": "PR",
+      "how": "Call your Plan Vital health plan (the number is on your card) or the Plan Vital line, and ask how to book a ride to a covered appointment and how far ahead to call.",
+      "lines": [
+       {
+        "label": "Administración de Seguros de Salud (ASES) and the Puerto Rico Medicaid Program",
+        "phone": "1-800-981-2737"
+       }
+      ],
+      "src": [
+       "pr-record"
+      ],
+      "record": "pr-nemt-plan-vital"
+     },
+     {
+      "code": "GU",
+      "how": "Call the Bureau of Economic Security at (671) 300-8853 or email, and ask how to arrange medical transportation or an off-island referral under your plan.",
+      "lines": [
+       {
+        "label": "Guam Department of Public Health and Social Services, Bureau of Health Care Financing Administration",
+        "phone": "(671) 300-8853"
+       }
+      ],
+      "src": [
+       "gu-record"
+      ],
+      "record": "gu-nemt-medicaid-transportation"
+     },
+     {
+      "code": "MP",
+      "how": "Call the Medicaid Office before the appointment to get the ride or off-island travel prior-authorized.",
+      "lines": [
+       {
+        "label": "CNMI State Medicaid Agency (Medicaid Office)",
+        "phone": "670-664-4890"
+       }
+      ],
+      "src": [
+       "mp-record"
+      ],
+      "record": "mp-nemt-medicaid-transportation"
+     },
+     {
+      "code": "VI",
+      "how": "Call the Office of Medicaid call center and ask what travel help is covered for your appointment and how to get it authorized.",
+      "lines": [
+       {
+        "label": "Virgin Islands Department of Human Services, Office of Medicaid",
+        "phone": "(340) 715-6929"
+       }
+      ],
+      "src": [
+       "vi-record"
+      ],
+      "record": "vi-nemt-medicaid-travel"
+     },
+     {
+      "code": "AS",
+      "how": "Ask your LBJ doctor to request an off-island referral, then call the Medicaid office to check eligibility and what travel is covered.",
+      "lines": [
+       {
+        "label": "American Samoa Medicaid State Agency",
+        "phone": "(684) 699-4777"
+       }
+      ],
+      "src": [
+       "as-record"
+      ],
+      "record": "as-nemt-off-island-medicaid-referral"
+     }
+    ],
+    "fallback": "This state’s own Medicaid page did not give us a ride line we could confirm yet. Call the member services number on your Medicaid card or health plan card and ask how to book a ride. The directory below lists local ride programs and transit agencies."
+   }
+  },
+  {
+   "id": "book",
+   "title": "How to book a Medicaid ride",
+   "icon": "document",
+   "lead": "The steps are much the same everywhere, though each state sets its own notice and rules.",
+   "lead_src": [
+    "mo",
+    "nj",
+    "ok"
+   ],
+   "steps_title": "From the first call to the ride home",
+   "steps": [
+    {
+     "text": "Find out who books for you. If you are in a Medicaid health plan, call your plan’s ride line; if you are not, call the state’s ride line. In Ohio and Louisiana the state lists each plan’s line.",
+     "src": [
+      "mo",
+      "la",
+      "oh"
+     ]
+    },
+    {
+     "text": "Call ahead. Missouri, Oklahoma, South Carolina and Utah ask for at least three days’ notice; Indiana, New Jersey and Tennessee ask for two; New York asks for 72 hours.",
+     "src": [
+      "mo",
+      "ok",
+      "sc",
+      "ut",
+      "in",
+      "nj",
+      "tn",
+      "ny"
+     ]
+    },
+    {
+     "text": "Say what help you need: a wheelchair, walker or cane, an escort, children riding with you, or a pharmacy stop on the way home.",
+     "src": [
+      "mo",
+      "in",
+      "tn",
+      "wi"
+     ]
+    },
+    {
+     "text": "Write down the confirmation number. Missouri’s broker must give you the trip details at least 24 hours before the ride.",
+     "src": [
+      "ok",
+      "mo"
+     ]
+    },
+    {
+     "text": "Urgent visit? Say so. Missouri, Rhode Island, Nevada and Utah can arrange urgent or same-day rides.",
+     "src": [
+      "mo",
+      "ri",
+      "nv",
+      "ut"
+     ]
+    },
+    {
+     "text": "Ride late or not there? Call the late-ride line, often called Where’s my ride, and call when you are ready to go home if the ride home was not set.",
+     "src": [
+      "mo",
+      "nj",
+      "ok",
+      "in"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ready",
+   "title": "What to have ready when you call",
+   "icon": "chat_q",
+   "lead": "The ride line asks the same few things. Having them in front of you makes the call short.",
+   "lead_src": [
+    "mo",
+    "nj",
+    "wi"
+   ],
+   "points": [
+    {
+     "text": "Your Medicaid ID number (or health plan member ID).",
+     "src": [
+      "mo",
+      "nj",
+      "ok",
+      "sc",
+      "wi",
+      "dc",
+      "in"
+     ]
+    },
+    {
+     "text": "The appointment date and time, and the general reason for the visit.",
+     "src": [
+      "mo",
+      "ok",
+      "sc",
+      "wi"
+     ]
+    },
+    {
+     "text": "The doctor’s or clinic’s name, address and phone number.",
+     "src": [
+      "mo",
+      "nj",
+      "ok",
+      "sc",
+      "wi",
+      "dc",
+      "in"
+     ]
+    },
+    {
+     "text": "Your pickup address with ZIP code, and a phone number where the driver can reach you.",
+     "src": [
+      "nj",
+      "in",
+      "dc",
+      "wi"
+     ]
+    },
+    {
+     "text": "Any special needs: a wheelchair, walker or cane, an escort, or children riding with you.",
+     "src": [
+      "mo",
+      "nj",
+      "sc",
+      "wi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "who",
+   "title": "Who these rides are for",
+   "icon": "yes",
+   "lead": "Medicaid rides take you to Medicaid-covered care when you have no other way to get there.",
+   "lead_src": [
+    "wi",
+    "ri",
+    "ut",
+    "ky"
+   ],
+   "points": [
+    {
+     "text": "Not every Medicaid program includes rides. In Utah, CHIP, QMB, SLMB, QI and Emergency Medicaid do not; in Nevada, Nevada Check Up does not.",
+     "src": [
+      "ut",
+      "nv"
+     ]
+    },
+    {
+     "text": "A friend or family member who drives you may be paid mileage if it is set up first: Indiana enrolls family drivers, and Oklahoma pays gas or mileage only with a trip number from SoonerRide.",
+     "src": [
+      "in",
+      "ok"
+     ]
+    },
+    {
+     "text": "Long trips often need approval first. Colorado asks your provider for a form for trips over 25 miles one way; Montana needs prior approval for trips over 100 miles one way or out of state.",
+     "src": [
+      "co",
+      "mt"
+     ]
+    },
+    {
+     "text": "Rides are in a car, van or other vehicle for people who can walk or use a wheelchair. Louisiana’s non-emergency ambulance is for people who are bed-confined, with a form signed by a provider.",
+     "src": [
+      "la"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "other",
+   "title": "Other ways to get a ride",
+   "icon": "transportation",
+   "lead": "No Medicaid, or going somewhere that is not a medical visit? These are the main other routes.",
+   "lead_src": [
+    "fta-faq",
+    "medicare-ambulance"
+   ],
+   "points": [
+    {
+     "text": "ADA paratransit runs alongside a city’s buses and trains, for any trip purpose. Having a disability does not by itself make you eligible: the question is whether your disability keeps you from using the bus or train.",
+     "src": [
+      "fta-faq",
+      "fta-circular"
+     ]
+    },
+    {
+     "text": "A paratransit fare can be no more than twice the full bus or train fare for a similar trip.",
+     "src": [
+      "fta-faq"
+     ]
+    },
+    {
+     "text": "Original Medicare (Part B) covers ground ambulance when traveling in any other vehicle could endanger your health. A non-emergency ambulance, such as to dialysis, needs a written order from your doctor.",
+     "src": [
+      "medicare-ambulance"
+     ]
+    },
+    {
+     "text": "With Medicare ambulance, after the Part B deductible you pay 20% of the Medicare-approved amount.",
+     "src": [
+      "medicare-ambulance"
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "id": "eldercare-card",
+     "name": "Eldercare Locator",
+     "org": "U.S. Administration for Community Living",
+     "text": "Finds your local Area Agency on Aging by ZIP code or city. Ask it about senior and disability ride programs near you.",
+     "next": "Call and say you need rides to medical appointments.",
+     "phone": "1-800-677-1116",
+     "phone_on_source": "1-800-677-1116",
+     "phone_src": "eldercare",
+     "record": "us-eldercare-locator",
+     "links": [],
+     "src": [
+      "eldercare"
+     ]
+    }
+   ],
+   "after": "<p class=\"meta\">More on this site: <a href=\"paratransit.html\">ADA paratransit rights, applying and appeals</a> · <a href=\"local-help.html?category=transportation\">local rides, transit agencies and volunteer drivers in the directory</a> · <a href=\"accessible-travel.html\">Amtrak, intercity buses and flying</a> · <a href=\"accessible-vehicles.html\">paying for an accessible vehicle</a>. Veterans: the <a href=\"https://guide.vethomeguard.org/\">Veteran Resource Guide</a> covers VA benefits and local veteran help.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Does Medicaid pay for rides to the doctor?",
+   "a": "Yes, when you have no other way to a Medicaid-covered visit. Every state must say in its Medicaid plan how it will provide needed rides; call your health plan or your state’s ride line.",
+   "src": [
+    "medicaid-assurance",
+    "wi"
+   ]
+  },
+  {
+   "q": "How far ahead do I have to book a Medicaid ride?",
+   "a": "Usually two or three business days. Missouri, Oklahoma, South Carolina and Utah ask for at least three days, Indiana, New Jersey and Tennessee for two, and New York for 72 hours. Urgent rides can often be booked sooner.",
+   "src": [
+    "mo",
+    "ok",
+    "sc",
+    "ut",
+    "in",
+    "nj",
+    "tn",
+    "ny"
+   ]
+  },
+  {
+   "q": "Can I get a wheelchair van?",
+   "a": "Say you use a wheelchair when you book. Montana asks wheelchair riders to bring their own wheelchair, and Louisiana’s rides are for people who can walk or use a wheelchair, with a non-emergency ambulance for people who are bed-confined.",
+   "src": [
+    "mo",
+    "mt",
+    "la"
+   ]
+  },
+  {
+   "q": "What if my ride is late or does not come?",
+   "a": "Call the late-ride line. Missouri’s is for a ride more than 15 minutes late, Oklahoma’s Where’s My Ride line is for a ride 15 minutes late, and New Jersey’s covers return trips and late rides.",
+   "src": [
+    "mo",
+    "ok",
+    "nj"
+   ]
+  },
+  {
+   "q": "Does Medicare pay for rides to appointments?",
+   "a": "Original Medicare Part B covers ground ambulance when any other vehicle could endanger your health, and non-emergency ambulance with a written order from your doctor, such as to dialysis.",
+   "src": [
+    "medicare-ambulance"
+   ]
+  }
+ ],
+ "related": [
+  {
+   "icon": "transportation",
+   "href": "paratransit.html",
+   "label": "ADA paratransit",
+   "text": "who qualifies, applying, the 21-day decision rule, fares and complaints"
+  },
+  {
+   "icon": "map_pin",
+   "href": "local-help.html?category=transportation",
+   "label": "Rides and transportation near you",
+   "text": "transit agencies, senior and disability ride programs by county"
+  },
+  {
+   "icon": "funding",
+   "href": "medicaid-waivers.html",
+   "label": "Medicaid waivers",
+   "text": "care at home paid for by Medicaid, waiting lists and applying"
+  },
+  {
+   "icon": "transportation",
+   "href": "accessible-travel.html",
+   "label": "Accessible travel",
+   "text": "Amtrak, intercity buses, flying and rental cars"
+  }
+ ]
+}

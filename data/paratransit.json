@@ -62,7 +62,7 @@
     {"text": "You have 60 days to ask for an appeal. You have the right to be heard in person, and the agency cannot require the appeal in writing.", "src": ["fta-circular", "fta-faq"]},
     {"text": "If the appeal is not decided within 30 days, you are treated as eligible until it is.", "src": ["fta-circular"]}
    ],
-   "after": "<p class=\"meta\">Paratransit and other ride services near you, with phone numbers: <a href=\"local-help.html?category=transportation\">rides and transportation in the directory</a>, or the transportation group on <a href=\"states/index.html\">your state’s page</a>. Traveling farther? <a href=\"accessible-travel.html\">Amtrak, intercity buses and air travel</a>.</p>"
+   "after": "<p class=\"meta\">Paratransit and other ride services near you, with phone numbers: <a href=\"local-help.html?category=transportation\">rides and transportation in the directory</a>, or the transportation group on <a href=\"states/index.html\">your state’s page</a>. Traveling farther? <a href=\"accessible-travel.html\">Amtrak, intercity buses and air travel</a>. Medicaid rides to medical appointments, state by state: <a href=\"rides.html\">rides to medical appointments</a>.</p>"
   },
   {
    "id": "fares",
