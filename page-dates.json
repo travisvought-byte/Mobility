@@ -812,7 +812,7 @@
 "date":"2026-12-08"
 },
 "rides.html":{
-"sha256":"af10267383e430a0fe2f1be272b19ff936ee26e22768c46148ec3069aaea5209",
+"sha256":"683a74978e067f9265a5cca8d82f00f65c64d19fc1d89155bf51a551ea7523cf",
 "date":"2026-12-20"
 },
 "send.html":{
@@ -852,7 +852,7 @@
 "date":"2026-12-20"
 },
 "states/california.html":{
-"sha256":"0a0d4f910d7b4b8ce932ac35067728faaaf7dd001b0f8f151cf413d6a5e34d5a",
+"sha256":"2adca831ced44e812abd35ec99503df72085c6fddabb88749bfae2f9b263e62b",
 "date":"2026-12-20"
 },
 "states/colorado.html":{
@@ -872,7 +872,7 @@
 "date":"2026-12-20"
 },
 "states/florida.html":{
-"sha256":"c0b8ef6ac3222ce73dcbb02c120293469749eb8fa4a53f39723ec9f998a5f577",
+"sha256":"d6bf1aad0fb289c3309d92bd13e174999497f4038e9e4b3d1fcf573df2a779bc",
 "date":"2026-12-20"
 },
 "states/georgia.html":{
@@ -908,15 +908,15 @@
 "date":"2026-12-20"
 },
 "states/kansas.html":{
-"sha256":"474076b9db948618641396b41b14bc1dbb263c41393081d3692940a9f013e22b",
+"sha256":"121621e9a7afb4f50d8bf9a8beb8772cbe478e9469ae823526aebdbf929dc07d",
 "date":"2026-12-20"
 },
 "states/kentucky.html":{
-"sha256":"63ecc1e2352ae1fb5bb9a82fda98d7b1825b0d8ccbf8a67aca2945e7c9654c3b",
+"sha256":"e6a2b7664e9e50c32aafe563ed71037a5564a7270aada1307f7869aa73e4117c",
 "date":"2026-12-20"
 },
 "states/louisiana.html":{
-"sha256":"2509b351b74a9f9810ec03da37e741920ef3a9aac1a9cfd52ef10fdd844ccabb",
+"sha256":"35508186c92a57764e36285566630e7dc208affd153349deb3baf1246c2fd3b0",
 "date":"2026-12-20"
 },
 "states/maine.html":{
@@ -972,7 +972,7 @@
 "date":"2026-12-20"
 },
 "states/new-york.html":{
-"sha256":"5a7bea2578c3a4802c48c8bb10bde4417ad7604e20c1f6363513ffbd81e9b10b",
+"sha256":"e147900b0955cf26ec7015c84ce385cde861e00855a3f1ceb26c5f4ad0cfdfa0",
 "date":"2026-12-20"
 },
 "states/north-carolina.html":{
@@ -1000,7 +1000,7 @@
 "date":"2026-12-20"
 },
 "states/pennsylvania.html":{
-"sha256":"e27a620be8c0d9c8497c3eef7a83aeb30adbaa17023efe88f0b9add8b719f512",
+"sha256":"6ef7ccbca55dc144a62df6d1a5697cac0e7ecfbd16007253e2caf071abb309f2",
 "date":"2026-12-20"
 },
 "states/puerto-rico.html":{
@@ -1020,11 +1020,11 @@
 "date":"2026-12-20"
 },
 "states/tennessee.html":{
-"sha256":"bd4476596306e1fef3aa1596392b35917c3d884f8277df1f8181ec12852278fb",
+"sha256":"d4e3fd4fe951df430137be92b71bc596a03cc251fb74736ad885641ea01028d3",
 "date":"2026-12-20"
 },
 "states/texas.html":{
-"sha256":"8fb7b41ea10766fc0fb5cdcf92f3ba04fdbc73a33e2e581ae881bc8fb48ef7c2",
+"sha256":"a25207bef0f0df994a6de0a83aaf25380dbe6b968d43eaf0d22230f1541baec8",
 "date":"2026-12-20"
 },
 "states/u-s-virgin-islands.html":{
@@ -1032,7 +1032,7 @@
 "date":"2026-12-20"
 },
 "states/utah.html":{
-"sha256":"42038a40711f456c8486080c8e77dbf9cbfdc8245286abaa4f09580a30b83ede",
+"sha256":"6e5fa680e68840fe1e9f0cf434132701c7d7a2f86f61460d95e773f46990ff85",
 "date":"2026-12-20"
 },
 "states/vermont.html":{
@@ -1040,7 +1040,7 @@
 "date":"2026-12-20"
 },
 "states/virginia.html":{
-"sha256":"b981e0c2e345568bfd4c201777614574182dbf98e02f230d3d86232e2fb2a9c5",
+"sha256":"00b1cd9724782f8d6e5f8046f01c2f374f901d1120cad424fd4ff8146cab7b1b",
 "date":"2026-12-20"
 },
 "states/washington.html":{
@@ -1052,7 +1052,7 @@
 "date":"2026-12-20"
 },
 "states/wisconsin.html":{
-"sha256":"91054f8601fe9ae3c1b0e30f9a6bd757275dd0b2d5bb5b6b795f745f43accf51",
+"sha256":"a1efa4322bf231b24d2c5eaed3691d3386837b4c6a6734fd71d2184b6a374e72",
 "date":"2026-12-20"
 },
 "states/wyoming.html":{

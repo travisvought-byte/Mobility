@@ -61,9 +61,9 @@ function serve(w){w.fetch=async u=>{const f=String(u).replace(/^.*?(data\/)/,'$1
   assert(c.querySelectorAll('.ridelines > li[hidden]').length>0,'other counties\u2019 lines fold away');
   assert(!c.querySelector('.ridelines > li[data-counties=""]').hidden,'the statewide line stays');
   c.querySelector('.ride-more button').click();assert.equal(c.querySelectorAll('.ridelines > li[hidden]').length,0,'one tap shows every county');}
- {const w=await load(''),s=w.document.getElementById('ride-state');s.value='PA';s.dispatchEvent(new w.Event('change'));
+ {const w=await load(''),s=w.document.getElementById('ride-state');s.value='IL';s.dispatchEvent(new w.Event('change'));
   assert.deepEqual(shown(w),[],'a state with no confirmed line shows no card');const n=w.document.getElementById('ride-none');
-  assert(!n.hidden&&/Pennsylvania/.test(n.textContent)&&w.document.getElementById('ride-none-dir').getAttribute('href')==='local-help.html?state=PA&category=transportation','and the fallback names the state and links its directory rides');}
+  assert(!n.hidden&&/Illinois/.test(n.textContent)&&w.document.getElementById('ride-none-dir').getAttribute('href')==='local-help.html?state=IL&category=transportation','and the fallback names the state and links its directory rides');}
  {const w=await load(''),z=w.document.getElementById('ride-zip');z.value='12';w.document.getElementById('ridefind').dispatchEvent(new w.Event('submit',{cancelable:true}));await tick();
   assert(/5-digit ZIP/.test(w.document.getElementById('ride-status').textContent),'a short ZIP code gets a plain message');}
  console.log(`rides.html: ${blocks.length} states and territories, ${blocks.reduce((n,b)=>n+b.lines.length,0)} ride lines, picker by state and ZIP code`);

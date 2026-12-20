@@ -39543,27 +39543,28 @@
   {
    "id": "ks-nemt-medicaid-rides",
    "name": "Medicaid rides to medical appointments (KS)",
-   "org": "State Medicaid agency and its ride contractors",
+   "org": "KanCare (Kansas Medicaid) health plans and their ride vendors",
    "state": "KS",
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. KanCare members book through their health plan. Sunflower Health Plan members call SafeRide Health, which has run Sunflower's ride benefit since November 1, 2024, at 1-877-917-8162 at least three days before an in-network appointment; Sunflower also pays $0.30 a mile when you, a friend, relative or neighbor drive. Aetna Better Health of Kansas stopped serving KanCare members on January 1, 2025. A 2024 report from the federal transportation coordination council says Kansas plans use regional ride brokers (Access2Care and ModivCare at the time).",
-   "next_step": "Sunflower members: call SafeRide Health at 1-877-917-8162 at least three days ahead. Members of other KanCare plans: call the member services number on your plan card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
+   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. KanCare members book through their health plan’s ride vendor: Healthy Blue uses MTM, Sunflower Health Plan and UnitedHealthcare Community Plan use SafeRide Health. Sunflower members call SafeRide at least three days before an in-network appointment, and Sunflower pays $0.30 a mile when you, a friend, relative or neighbor drive. Aetna Better Health of Kansas stopped serving KanCare members on January 1, 2025.",
+   "next_step": "Call your plan’s ride line (TTY 711): Healthy Blue members call MTM at (866) 252-5634; Sunflower members call SafeRide Health at (877) 917-8162; UnitedHealthcare members call (877) 542-9238. Ask how far ahead to book and whether a wheelchair-accessible vehicle is available.",
    "constraints": [
-    "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
-    "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
+    "Healthy Blue (MTM): (866) 252-5634, TTY 711",
+    "UnitedHealthcare Community Plan (SafeRide Health): (877) 542-9238",
+    "Rides are for Medicaid-covered services."
    ],
-   "phone": null,
-   "phone_note": "The state's KanCare site could not be read to confirm each plan's ride line; Sunflower's line is from Sunflower's own page. Other plans: the member services number on your card.",
+   "phone": "(877) 917-8162",
+   "phone_note": "Sunflower Health Plan (SafeRide Health); TTY 711.",
    "email": null,
    "web": null,
-   "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
+   "url": "https://www.kancare.ks.gov/home/showpublisheddocument/3676/639129750949370000",
    "reviewed_on": "2026-12-20",
-   "record_status": "official_search_extract_only",
+   "record_status": "official_source_reviewed",
    "origin": "data/added-programs.json",
    "sources": [
-    "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
+    "https://www.kancare.ks.gov/home/showpublisheddocument/3676/639129750949370000",
     "https://www.sunflowerhealthplan.com/members/medicaid/benefits-services/transportation.html",
     "https://www.aetnabetterhealth.com/kansas/"
    ]
@@ -40131,10 +40132,10 @@
    "counties": [],
    "category": "transportation",
    "description": "MATP gives Medical Assistance members rides to covered medical care, usually shared vans, taxis or accessible vehicles, or bus passes, or mileage, parking and tolls if you drive. Door-to-door service is available when a medically verified limitation keeps you from reaching the curb. Contact your county MATP office; it needs a signed application within 30 days of verifying eligibility, and rides can start while it is processed.",
-   "next_step": "Call your county MATP office with your ACCESS card number and what you need. The state’s county contact directory is at matp.pa.gov.",
+   "next_step": "Call your county MATP office with your ACCESS card number and what you need. The rides page lists the county lines confirmed so far; the state’s full county directory is at matp.pa.gov.",
    "constraints": [],
    "phone": null,
-   "phone_note": "The state page lists no phone; it links the county MATP directory.",
+   "phone_note": "The state page lists no phone; county MATP lines are listed as their own records.",
    "email": null,
    "web": null,
    "url": "https://www.pa.gov/services/dhs/medical-assistance-transportation-program",
@@ -40143,7 +40144,8 @@
    "origin": "data/added-programs.json",
    "sources": [
     "https://www.pa.gov/services/dhs/medical-assistance-transportation-program"
-   ]
+   ],
+   "contact_how": "Call your county’s MATP office; the county lines confirmed so far are listed in this directory and on the rides page. For other counties, use the state’s county list at matp.pa.gov or call the member services number on your card."
   },
   {
    "id": "ri-nemt-medicaid-rides",
@@ -118948,6 +118950,714 @@
    "reviewed_on": "2026-12-20",
    "record_status": "directory_listed",
    "origin": "pipeline/batches/2026-12-20-rides-gaps-3/candidates.csv"
+  },
+  {
+   "id": "ca-local-transit-omnitrans-2",
+   "family": "local-transit",
+   "name": "OmniAccess: ADA paratransit (San Bernardino valley)",
+   "org": "Omnitrans",
+   "state": "CA",
+   "scope": "counties",
+   "counties": [
+    "San Bernardino"
+   ],
+   "category": "transportation",
+   "description": "Curb-to-curb ADA paratransit for people whose physical or cognitive limitations keep them from using Omnitrans buses for some or all trips, within 3/4 mile of a bus route, during the hours buses run. West Valley: Chino, Chino Hills, Montclair, Ontario, Rancho Cucamonga, Upland. East Valley: Bloomington, Colton, Fontana, Grand Terrace, Highland, Loma Linda, Mentone, Muscoy, Redlands, Rialto, San Bernardino, Yucaipa. Fare: $3.75 for 1 to 3 zones, plus $1.00 each added zone; personal care attendants and up to two children under 46 inches ride free.",
+   "next_step": "Request an ADA application at (800) 966-6428. Book 1 to 3 days ahead, daily including holidays 8 a.m. to 5 p.m.: West Valley (800) 990-2404, East Valley (909) 383-1680 (TDD 711).",
+   "constraints": [],
+   "phone": "(909) 383-1680",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://omnitrans.org/services/access-ada/",
+   "sources": [
+    "https://omnitrans.org/services/access-ada/"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps-4/candidates.csv"
+  },
+  {
+   "id": "tx-local-transit-trinity-metro",
+   "family": "local-transit",
+   "name": "Trinity Metro On-Demand Paratransit (Fort Worth)",
+   "org": "Trinity Metro",
+   "state": "TX",
+   "scope": "counties",
+   "counties": [
+    "Tarrant"
+   ],
+   "category": "transportation",
+   "description": "Paratransit for people with a verified disability that keeps them from riding Trinity Metro buses, in the Fort Worth and River Oaks service areas, seven days a week on a schedule comparable to the buses. Fare: $4 one way; personal care attendants ride free; guests pay $4; children 4 and under ride free.",
+   "next_step": "Apply and book at 817-215-8600, 8 a.m. to 5 p.m. daily, up to seven days ahead.",
+   "constraints": [],
+   "phone": "817-215-8600",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://ridetrinitymetro.org/services/access/",
+   "sources": [
+    "https://ridetrinitymetro.org/wp-content/uploads/2025/02/On-Demand-Paratransit_Brochure_2025.pdf",
+    "https://ridetrinitymetro.org/services/access/"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps-4/candidates.csv"
+  },
+  {
+   "id": "ca-local-transit-east-bay-paratransit-ac-transi",
+   "family": "local-transit",
+   "name": "East Bay Paratransit (AC Transit and BART)",
+   "org": "East Bay Paratransit (AC Transit and BART)",
+   "state": "CA",
+   "scope": "counties",
+   "counties": [
+    "Alameda",
+    "Contra Costa"
+   ],
+   "category": "transportation",
+   "description": "ADA paratransit for people whose disability or health condition keeps them from using AC Transit or BART without help, within 3/4 mile of a bus route or BART station, from Richmond and Pinole to Fremont, Castro Valley and San Francisco, during bus and BART hours. Written application and in-person interview. Fares: $4.00 to $7.00 within the East Bay, $6.00 to $10.00 to or from San Francisco, exact change or tickets.",
+   "next_step": "Call (510) 287-5000 (or 1-800-555-8085, press 1; TTY (510) 287-5065) 8 a.m. to 5 p.m. any day. Book up to seven days ahead, by 5 p.m. the day before; no same-day rides. For an application, call (510) 287-5000.",
+   "constraints": [],
+   "phone": "(510) 287-5000",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.actransit.org/paratransit",
+   "sources": [
+    "https://www.actransit.org/paratransit"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps-4/candidates.csv"
+  },
+  {
+   "id": "fl-local-transit-tops-paratransit-broward-count",
+   "family": "local-transit",
+   "name": "TOPS! paratransit (Broward County Transit)",
+   "org": "Broward County Transit",
+   "state": "FL",
+   "scope": "counties",
+   "counties": [
+    "Broward"
+   ],
+   "category": "transportation",
+   "description": "ADA paratransit for people whose disability keeps them from using fixed-route buses all or some of the time, after an in-person functional assessment; Transportation Disadvantaged rides depend on disability and/or income at 225% of the federal poverty level. Runs during BCT bus hours (holidays 6:45 a.m. to 10:15 p.m.). Fare: $3.50 one way, exact fare. Office: 1 N. University Drive, Suite 2400-B, Plantation (Monday to Friday 9 a.m. to 4 p.m.).",
+   "next_step": "Ask about eligibility at BCT Customer Service, 954-357-8400. Book 1 to 3 days ahead at 1-866-682-2258, 8 a.m. to 5 p.m.",
+   "constraints": [],
+   "phone": "1-866-682-2258",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.broward.org/bct/Paratransit",
+   "sources": [
+    "https://www.broward.org/bct/Paratransit"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps-4/candidates.csv"
+  },
+  {
+   "id": "fl-local-transit-palm-tran",
+   "family": "local-transit",
+   "name": "Palm Tran CONNECTION: ADA paratransit (Palm Beach County)",
+   "org": "Palm Tran",
+   "state": "FL",
+   "scope": "counties",
+   "counties": [
+    "Palm Beach"
+   ],
+   "category": "transportation",
+   "description": "Shared-ride paratransit throughout Palm Beach County. Connection ADA covers trips within 3/4 mile of Palm Tran's bus network; riders farther out may qualify for Connection Plus. Reservations are taken 8 a.m. to 5 p.m., Sunday to Saturday.",
+   "next_step": "To apply or learn more, call 561-649-9838, option 7 (toll-free 1-877-870-9849). Reservations can be made up to 3 days ahead.",
+   "constraints": [],
+   "phone": "561-649-9838",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.palmtran.org/connection/",
+   "sources": [
+    "https://www.palmtran.org/connection/"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps-4/candidates.csv"
+  },
+  {
+   "id": "ny-local-transit-nassau-inter-county-express-ni",
+   "family": "local-transit",
+   "name": "NICE Able-Ride: ADA paratransit (Nassau County)",
+   "org": "Nassau Inter-County Express (NICE)",
+   "state": "NY",
+   "scope": "counties",
+   "counties": [
+    "Nassau"
+   ],
+   "category": "transportation",
+   "description": "Paratransit for people with disabilities who cannot use NICE buses, for trips that start and end within 3/4 mile of bus service running at the time, on the same days and hours as the buses, weekends and holidays included. Not served: Syosset, Bayville, Oyster Bay, Lido Beach, Point Lookout, Locust Valley and Sands Point; Valley Stream, Woodmere, Old Bethpage, Hicksville, Long Beach, Glen Cove and Lawrence are partly served.",
+   "next_step": "Book up to seven days ahead at 877-337-2017 or 516-228-4000, every day 8:30 a.m. to 5 p.m. (relay 711). Check whether an address is served at 516-228-4000.",
+   "constraints": [],
+   "phone": "516-228-4000",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://nicebus.com/Able-Ride/How-to-Ride",
+   "sources": [
+    "https://nicebus.com/Able-Ride/How-to-Ride"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps-4/candidates.csv"
+  },
+  {
+   "id": "ca-local-transit-vta-access-paratransit-santa-c",
+   "family": "local-transit",
+   "name": "VTA ACCESS Paratransit (Santa Clara County)",
+   "org": "Santa Clara Valley Transportation Authority (VTA)",
+   "state": "CA",
+   "scope": "counties",
+   "counties": [
+    "Santa Clara"
+   ],
+   "category": "transportation",
+   "description": "Paratransit for people with disabilities who cannot use VTA's accessible buses and light rail, in the same area and hours as VTA bus and light rail; Fremont service was reduced from September 15, 2025. Eligibility is set through a data card and phone interview. Fare: $4 standard one way; $16 premium trip.",
+   "next_step": "Ask about eligibility at (408) 321-2381. Book 1 to 3 days ahead at (408) 321-2380 between 8 a.m. and 5 p.m.; next-day trips by 5 p.m. the day before.",
+   "constraints": [],
+   "phone": "(408) 321-2380",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.vta.gov/access",
+   "sources": [
+    "https://www.vta.gov/access"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps-4/candidates.csv"
+  },
+  {
+   "id": "fl-local-transit-jta-connexion-paratransit-jack",
+   "family": "local-transit",
+   "name": "JTA Connexion paratransit (Jacksonville)",
+   "org": "Jacksonville Transportation Authority (JTA)",
+   "state": "FL",
+   "scope": "counties",
+   "counties": [
+    "Duval"
+   ],
+   "category": "transportation",
+   "description": "Paratransit for people with disabilities who cannot use fixed-route buses (ADA) and for people certified as transportation disadvantaged (TD), during bus service hours. Fares: ADA $3, TD $3.50, out-of-county TD medical trips $6; personal care attendants with ADA riders ride free. From January 1, 2027: ADA $4.00, TD $4.50. Eligibility Center: 100 North Myrtle Avenue, Building 2, Jacksonville.",
+   "next_step": "Book at (904) 265-6999, daily including weekends and holidays, at least one day and up to seven days ahead; no same-day trips. Customer service (904) 265-8928; Florida Relay 711.",
+   "constraints": [],
+   "phone": "(904) 265-6999",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.jtafla.com/connexion",
+   "sources": [
+    "https://www.jtafla.com/connexion"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps-4/candidates.csv"
+  },
+  {
+   "id": "wi-local-transit-milwaukee-county-transit-syste",
+   "family": "local-transit",
+   "name": "Transit Plus: ADA paratransit (Milwaukee County)",
+   "org": "Milwaukee County Transit System (MCTS)",
+   "state": "WI",
+   "scope": "counties",
+   "counties": [
+    "Milwaukee"
+   ],
+   "category": "transportation",
+   "description": "Van rides anywhere in Milwaukee County, for any purpose, 365 days a year, for a person with a disability who cannot independently board, ride or get off a bus, or whose disability or a barrier keeps them from getting to a bus stop. Fare: $4.00 one way. Transit Plus tickets work through December 31, 2026; from January 1, 2027 pay with the WisGo card or cash.",
+   "next_step": "Book with Transdev at 414-817-9860, 8 a.m. to 4:30 p.m. seven days a week, up to 7 days ahead and by 4:30 p.m. the day before. General information 414-343-1700 (711 relay).",
+   "constraints": [],
+   "phone": "414-817-9860",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.ridemcts.com/accessibility/transit-plus",
+   "sources": [
+    "https://www.ridemcts.com/accessibility/transit-plus"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps-4/candidates.csv"
+  },
+  {
+   "id": "ut-local-transit-utah-transit-authority-uta",
+   "family": "local-transit",
+   "name": "UTA Paratransit: ADA paratransit (Wasatch Front)",
+   "org": "Utah Transit Authority (UTA)",
+   "state": "UT",
+   "scope": "counties",
+   "counties": [
+    "Salt Lake",
+    "Weber",
+    "Davis",
+    "Box Elder",
+    "Tooele",
+    "Utah"
+   ],
+   "category": "transportation",
+   "description": "ADA paratransit for people functionally unable to use UTA buses and TRAX on their own, within 3/4 mile of UTA bus routes and TRAX stations in Salt Lake, Weber, Davis, Box Elder, Tooele and Utah counties, on the same days and hours as buses and trains. Fare: $4.00 one way; 10-ride punch card $40; one personal care attendant and children under 6 with a paying adult ride free.",
+   "next_step": "Apply through the ADA Paratransit Evaluation Center, 801-287-2263. Book at 801-BUS-RIDE (801-287-7433), Monday to Saturday 7 a.m. to 3 p.m., from the day before up to 7 days ahead (by 5 p.m. the day before); toll-free after hours 1-877-882-7272. Relay Utah 711.",
+   "constraints": [],
+   "phone": "801-287-7433",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.rideuta.com/-/media/Files/Rider-Info/Accessibility/Accessible-UTA/Paratransit-Services/Paratransit_Riders_Guide_8_2026.pdf",
+   "sources": [
+    "https://www.rideuta.com/-/media/Files/Rider-Info/Accessibility/Accessible-UTA/Paratransit-Services/Paratransit_Riders_Guide_8_2026.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps-4/candidates.csv"
+  },
+  {
+   "id": "ky-local-transit-tarc3-paratransit-louisville",
+   "family": "local-transit",
+   "name": "TARC3 paratransit (Louisville)",
+   "org": "Transit Authority of River City (TARC)",
+   "state": "KY",
+   "scope": "counties",
+   "counties": [
+    "Jefferson"
+   ],
+   "category": "transportation",
+   "description": "ADA paratransit for people whose disability keeps them from riding a regular TARC bus, for trips within 3/4 mile of a regular (non-express) TARC route. Fare: $4.50 one way, $9 round trip.",
+   "next_step": "Apply through ADARide.com at 877-232-7433 (TARC3 Eligibility Office (502) 213-3217). Reservations: (502) 560-0333 (relay 711).",
+   "constraints": [],
+   "phone": "(502) 560-0333",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.ridetarc.org/getting-around/tarc3/",
+   "sources": [
+    "https://www.ridetarc.org/getting-around/tarc3/"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps-4/candidates.csv"
+  },
+  {
+   "id": "tn-local-transit-mataplus-paratransit-memphis",
+   "family": "local-transit",
+   "name": "MATAplus paratransit (Memphis)",
+   "org": "Memphis Area Transit Authority (MATA)",
+   "state": "TN",
+   "scope": "counties",
+   "counties": [
+    "Shelby"
+   ],
+   "category": "transportation",
+   "description": "MATA's ADA paratransit for people with disabilities who cannot use fixed-route buses. The fare page lists a $2.00 base fare in the fixed-route service area and says rides are currently free during a 90-day pilot; ask the fare when you book.",
+   "next_step": "Book 1 to 3 days ahead at (901) 722-7171, every day including holidays 8 a.m. to 5 p.m. (hearing impaired (901) 523-2817). Cancel at least one hour before pick-up.",
+   "constraints": [],
+   "phone": "(901) 722-7171",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.matatransit.com/mataplus/reservations/",
+   "sources": [
+    "https://www.matatransit.com/mataplus/reservations/",
+    "https://matatransit.com/mataplus/fares"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps-4/candidates.csv"
+  },
+  {
+   "id": "va-local-transit-grtc-care-paratransit-richmond",
+   "family": "local-transit",
+   "name": "GRTC CARE paratransit (Richmond area)",
+   "org": "Greater Richmond Transit Company (GRTC)",
+   "state": "VA",
+   "scope": "counties",
+   "counties": [
+    "Richmond City",
+    "Chesterfield",
+    "Henrico"
+   ],
+   "category": "transportation",
+   "description": "Paratransit for people whose disability keeps them from using GRTC buses on their own some or all of the time (riders 80 and older are automatically eligible), up to 3/4 mile from GRTC routes. Hours: Richmond every day 5 a.m. to midnight; Chesterfield weekdays 5 a.m. to 7:30 p.m. and Saturday 7 a.m. to 7 p.m.; Henrico Monday to Saturday 6 a.m. to 11 p.m. and Sunday 7 a.m. to 10 p.m. CARE and CARE Plus have no fare until further notice; CARE On Demand is $7.00 for the first 6 miles plus $1.15 a mile.",
+   "next_step": "Apply through ADAride at (877) 232-7433 (weekdays 11 a.m. to 7 p.m.) or GRTC's eligibility coordinator (804) 358-3871 ext. 434. Book CARE at least a day ahead at (804) 782-CARE (2273), weekdays 7 a.m. to 5 p.m., weekends 8 a.m. to 4:30 p.m.",
+   "constraints": [],
+   "phone": "(804) 782-2273",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.ridegrtc.com/grtc-services/care-paratransit/",
+   "sources": [
+    "https://www.ridegrtc.com/grtc-services/care-paratransit/"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps-4/candidates.csv"
+  },
+  {
+   "id": "ny-local-transit-nfta-pal-paratransit-buffalo",
+   "family": "local-transit",
+   "name": "NFTA PAL paratransit (Buffalo)",
+   "org": "NFTA-Metro",
+   "state": "NY",
+   "scope": "counties",
+   "counties": [
+    "Erie"
+   ],
+   "category": "transportation",
+   "description": "Paratransit Access Line (PAL) rides in Metro's core service area whenever Metro bus or rail runs. Fares: $3.50 with a PAL MetGo account, $4.00 cash (exact fare) or by phone app; 10-trip pass $35.",
+   "next_step": "Book 1 to 14 days ahead at (716) 855-7239, 8 a.m. to 8 p.m. seven days a week, by 4 p.m. the day before; no same-day reservations. Relay 711; customer service (716) 855-7268.",
+   "constraints": [],
+   "phone": "(716) 855-7239",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://metro.nfta.com/paratransit/how-pal-works",
+   "sources": [
+    "https://metro.nfta.com/paratransit/how-pal-works",
+    "https://metro.nfta.com/paratransit/pal-fare-information"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps-4/candidates.csv"
+  },
+  {
+   "id": "va-local-transit-hrt-paratransit-hampton-roads",
+   "family": "local-transit",
+   "name": "HRT Paratransit (Hampton Roads)",
+   "org": "Hampton Roads Transit (HRT)",
+   "state": "VA",
+   "scope": "counties",
+   "counties": [
+    "Chesapeake City",
+    "Hampton City",
+    "Newport News City",
+    "Norfolk City",
+    "Portsmouth City",
+    "Virginia Beach City"
+   ],
+   "category": "transportation",
+   "description": "ADA paratransit for approved riders in Chesapeake, Hampton, Newport News, Norfolk, Portsmouth and Virginia Beach. Fare: $3.50 per trip. Live support for confirmed rides 4 a.m. to midnight.",
+   "next_step": "Apply or recertify through ADARIDE, 1-877-232-7433. Book by phone at the HRT Paratransit Call Center, (757) 455-8010, 8 a.m. to 5 p.m. seven days a week, for the next seven days. Relay 711.",
+   "constraints": [],
+   "phone": "(757) 455-8010",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://gohrt.com/paratransit",
+   "sources": [
+    "https://gohrt.com/paratransit"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps-4/candidates.csv"
+  },
+  {
+   "id": "la-local-transit-rta-paratransit-new-orleans",
+   "family": "local-transit",
+   "name": "RTA Paratransit (New Orleans)",
+   "org": "New Orleans Regional Transit Authority (RTA)",
+   "state": "LA",
+   "scope": "counties",
+   "counties": [
+    "Orleans"
+   ],
+   "category": "transportation",
+   "description": "Paratransit for people with disabilities who cannot use buses or streetcars on their own, need help using the system in some ways, or cannot use particular stops; riders need an RTA Paratransit Card. Service runs 24 hours a day, every day. Fare: $2.00.",
+   "next_step": "Get certified at the ADA Eligibility/ID Center, (504) 827-8345. Book the day before or up to five days ahead at (504) 827-7433, weekdays 8 a.m. to 5 p.m. and weekends 8 a.m. to 4 p.m. (TTY (504) 827-7832).",
+   "constraints": [],
+   "phone": "(504) 827-7433",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://norta.com/ride-with-us/know-before-you-go/transit-accessibility/paratransit-service",
+   "sources": [
+    "https://norta.com/ride-with-us/know-before-you-go/transit-accessibility/paratransit-service"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps-4/candidates.csv"
+  },
+  {
+   "id": "pa-nemt-modivcare-matp-manager-for-phi",
+   "family": "nemt",
+   "name": "Philadelphia MATP (Modivcare): Medical Assistance rides",
+   "org": "Modivcare, MATP manager for Philadelphia County",
+   "state": "PA",
+   "scope": "counties",
+   "counties": [
+    "Philadelphia"
+   ],
+   "category": "transportation",
+   "description": "Free rides to Medical Assistance-covered care for Philadelphia residents with Medical Assistance. Modivcare runs the Medical Assistance Transportation Program (MATP) for Philadelphia; no application is needed in Philadelphia. The office is open Monday to Saturday, 6 a.m. to 8 p.m.",
+   "next_step": "Call 1-877-835-7412 to schedule, at least 3 days before a medical appointment (7 days for SEPTA rides) and up to 30 days ahead; urgent trips can be arranged with less notice during business hours. Ride problems with paratransit pick-up or drop-off: 1-877-835-7420. Complaints: 1-877-835-7428.",
+   "constraints": [],
+   "phone": "1-877-835-7412",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://cbhphilly.org/members/member-resources/transportation-services/",
+   "sources": [
+    "https://cbhphilly.org/members/member-resources/transportation-services/",
+    "https://keystonefirstchc.com/Participants/eng/getting-care/phone-numbers.aspx"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps-4/candidates.csv"
+  },
+  {
+   "id": "pa-nemt-allegheny-county",
+   "family": "nemt",
+   "name": "Allegheny County MATP: Medical Assistance rides",
+   "org": "Allegheny County",
+   "state": "PA",
+   "scope": "counties",
+   "counties": [
+    "Allegheny"
+   ],
+   "category": "transportation",
+   "description": "The Medical Assistance Transportation Program (MATP) gives Allegheny County residents with Medical Assistance rides to Medical Assistance-covered medical care.",
+   "next_step": "Call 1-888-547-MATP (1-888-547-6287), Monday to Friday 8 a.m. to 4 p.m. Have your ACCESS card number and your appointment details ready, and ask how far ahead to book.",
+   "constraints": [],
+   "phone": "1-888-547-6287",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://connect.alleghenycounty.us/food-transportation-and-other-essentials/",
+   "sources": [
+    "https://connect.alleghenycounty.us/food-transportation-and-other-essentials/"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps-4/candidates.csv"
+  },
+  {
+   "id": "pa-nemt-rabbittransit",
+   "family": "nemt",
+   "name": "rabbittransit MATP: Medical Assistance rides (12 central Pennsylvania counties)",
+   "org": "rabbittransit",
+   "state": "PA",
+   "scope": "counties",
+   "counties": [
+    "Adams",
+    "Cambria",
+    "Columbia",
+    "Cumberland",
+    "Dauphin",
+    "Franklin",
+    "Montour",
+    "Northumberland",
+    "Perry",
+    "Snyder",
+    "Union",
+    "York"
+   ],
+   "category": "transportation",
+   "description": "rabbittransit runs the Medical Assistance Transportation Program (MATP) for residents with Medical Assistance (an ACCESS card), including temporary residents, in Adams, Cambria, Columbia, Cumberland, Dauphin, Franklin, Montour, Northumberland, Perry, Snyder, Union and York counties. Rides to Medical Assistance-covered care are free ($0.00 MATP fare); staff pick the least costly mode that fits your needs: a bus pass, mileage reimbursement ($0.25 a mile) or a shared-ride van. A signed MATP application is due within 30 days or service stops.",
+   "next_step": "Call the Call Center at 1-800-632-9063 (711 relay), weekdays 7 a.m. to 7 p.m. and Saturdays 7:45 a.m. to 3 p.m. Book by 1:30 p.m. the business day before; medical trips can be booked up to six months ahead. Cancel at least one hour before pick-up (717-846-7433). Have your ACCESS card number ready.",
+   "constraints": [],
+   "phone": "1-800-632-9063",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://rabbittransit.org/services/shared-ride-paratransit/program-information",
+   "sources": [
+    "https://www.rabbittransit.org/wp-content/uploads/2026/03/Paratransit_English-1-27-26-web.pdf",
+    "https://rabbittransit.org/services/shared-ride-paratransit/program-information",
+    "https://www.rabbittransit.org/dauphin-matp/",
+    "https://www.rabbittransit.org/cambria-matp/"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps-4/candidates.csv"
+  },
+  {
+   "id": "pa-nemt-mifflin-county-matp-call-a-rid",
+   "family": "nemt",
+   "name": "Mifflin County MATP: Call A Ride Service",
+   "org": "Call A Ride Service (Mifflin County MATP provider)",
+   "state": "PA",
+   "scope": "counties",
+   "counties": [
+    "Mifflin"
+   ],
+   "category": "transportation",
+   "description": "Mifflin County's Medical Assistance Transportation Program (MATP) gives residents with Medical Assistance rides to covered medical care. The county lists Call A Ride Service, 249 West Third Street, Lewistown, as its MATP provider.",
+   "next_step": "Call Call A Ride Service at (717) 242-2277 and ask how far ahead to book. Mifflin County Human Services: 717-248-6733, Monday to Friday 8 a.m. to 4 p.m.",
+   "constraints": [],
+   "phone": "(717) 242-2277",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://mifflincountypa.gov/human-services/grant-program-matp",
+   "sources": [
+    "https://mifflincountypa.gov/human-services/grant-program-matp"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps-4/candidates.csv"
+  },
+  {
+   "id": "pa-nemt-potter-county-matp-medical-ass",
+   "family": "nemt",
+   "name": "Potter County MATP: Medical Assistance rides",
+   "org": "Potter County Human Services",
+   "state": "PA",
+   "scope": "counties",
+   "counties": [
+    "Potter"
+   ],
+   "category": "transportation",
+   "description": "Potter County Human Services runs the Medical Assistance Transportation Program (MATP), rides to Medical Assistance-covered care for county residents with Medical Assistance.",
+   "next_step": "Call 814-544-7315. To be guaranteed a ride, call a week in advance.",
+   "constraints": [],
+   "phone": "814-544-7315",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://pottercountypa.gov/wp-content/uploads/2025/06/MATPBrochure.pdf",
+   "sources": [
+    "https://pottercountypa.gov/wp-content/uploads/2025/06/MATPBrochure.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps-4/candidates.csv"
+  },
+  {
+   "id": "pa-nemt-westmoreland-county-transit-au",
+   "family": "nemt",
+   "name": "GO Westmoreland MATP: Medical Assistance rides",
+   "org": "Westmoreland County Transit Authority (GO Westmoreland)",
+   "state": "PA",
+   "scope": "counties",
+   "counties": [
+    "Westmoreland"
+   ],
+   "category": "transportation",
+   "description": "The Medical Assistance Transportation Program (MATP) gives Medical Assistance consumers in Westmoreland County rides to covered medical care. Rides run Monday to Friday 7 a.m. to 7 p.m. and Saturday 7 a.m. to 4 p.m.; the office and urgent care line are staffed Monday to Friday 8 a.m. to 4 p.m.",
+   "next_step": "Call 724-832-2706 to schedule. Book up to two weeks ahead and by noon at least one business day before; for Saturday or Monday trips, call by noon the Friday before.",
+   "constraints": [],
+   "phone": "724-832-2706",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.westmorelandtransit.com/go-westmoreland/medical-assistance-transportation-program/",
+   "sources": [
+    "https://www.westmorelandtransit.com/go-westmoreland/medical-assistance-transportation-program/"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps-4/candidates.csv"
+  },
+  {
+   "id": "pa-nemt-luzerne-county-transportation",
+   "family": "nemt",
+   "name": "LCTA MATP: Medical Assistance rides (Luzerne County)",
+   "org": "Luzerne County Transportation Authority (LCTA)",
+   "state": "PA",
+   "scope": "counties",
+   "counties": [
+    "Luzerne"
+   ],
+   "category": "transportation",
+   "description": "LCTA's Medical Assistance Transportation Program (MATP) gives permanent or temporary Luzerne County residents with a current Medical Assistance card rides to Medicaid-covered care from providers that accept Medicaid. Office: 300 S. Pennsylvania Ave., Wilkes-Barre.",
+   "next_step": "Register with the Shared Ride office at 570-288-8420. Reservations are taken Monday to Friday 9 a.m. to 5 p.m.; book by noon one business day ahead, or two weeks ahead for out-of-county trips.",
+   "constraints": [],
+   "phone": "570-288-8420",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.lctabus.com/paratransit/matp/",
+   "sources": [
+    "https://www.lctabus.com/paratransit/matp/"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps-4/candidates.csv"
+  },
+  {
+   "id": "pa-nemt-erie-metropolitan-transit-auth",
+   "family": "nemt",
+   "name": "EMTA MATP: Medical Assistance rides (Erie County)",
+   "org": "Erie Metropolitan Transit Authority (EMTA)",
+   "state": "PA",
+   "scope": "counties",
+   "counties": [
+    "Erie"
+   ],
+   "category": "transportation",
+   "description": "EMTA's Medical Assistance Transportation Program (MATP) gives Erie County residents with Medical Assistance rides to medical care at no cost. The scheduling office is open Sunday to Friday 8 a.m. to 4:30 p.m. (Sundays for the next day only; holidays 8 a.m. to noon).",
+   "next_step": "Call 814-455-3330 for MATP information. Schedule rides at least one day ahead through the scheduling office (814-456-2299).",
+   "constraints": [],
+   "phone": "814-455-3330",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://ride-the-e.com/paratransit",
+   "sources": [
+    "https://ride-the-e.com/paratransit"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps-4/candidates.csv"
+  },
+  {
+   "id": "pa-nemt-lehigh-and-northampton-transpo",
+   "family": "nemt",
+   "name": "LANtaVan: Medical Assistance rides (Lehigh and Northampton counties)",
+   "org": "Lehigh and Northampton Transportation Authority (LANTA)",
+   "state": "PA",
+   "scope": "counties",
+   "counties": [
+    "Lehigh",
+    "Northampton"
+   ],
+   "category": "transportation",
+   "description": "LANtaVan shared rides serve Lehigh and Northampton counties, including Medical Assistance (ACCESS card) holders traveling to Medical Assistance-reimbursable appointments. No same-day service.",
+   "next_step": "Call LANtaVan scheduling at 610-253-8333, 8 a.m. to 4:30 p.m., up to 14 days ahead and by 4:30 p.m. the day before. Questions: 610-432-3200.",
+   "constraints": [],
+   "phone": "610-253-8333",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://lantabus.com/lantavan/",
+   "sources": [
+    "https://lantabus.com/lantavan/"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps-4/candidates.csv"
+  },
+  {
+   "id": "pa-nemt-county-of-lackawanna-transit-s",
+   "family": "nemt",
+   "name": "COLTS MATP: Medical Assistance rides (Lackawanna County)",
+   "org": "County of Lackawanna Transit System (COLTS)",
+   "state": "PA",
+   "scope": "counties",
+   "counties": [
+    "Lackawanna"
+   ],
+   "category": "transportation",
+   "description": "COLTS runs the Medical Assistance Transportation Program (MATP) in Lackawanna County: Medical Assistance recipients may get help with rides to and from medical appointments, or mileage reimbursement. Office: 800 North South Road, Scranton.",
+   "next_step": "Call COLTS at (570) 346-2061. For mileage reimbursement, call at least one day before the appointment.",
+   "constraints": [],
+   "phone": "(570) 346-2061",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://coltsbus.com/matp/",
+   "sources": [
+    "https://coltsbus.com/matp/"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps-4/candidates.csv"
   }
  ]
 }

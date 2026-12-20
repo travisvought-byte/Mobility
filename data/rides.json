@@ -470,6 +470,90 @@
    "url": "https://dvha.vermont.gov/providers/non-emergency-medical-transportation",
    "page_date": "no date shown (NEMT manual last updated June 18, 2024); read from a stored copy with no retrieval date",
    "checked": "2026-12-20"
+  },
+  "ks": {
+   "title": "2026 KanCare Health Plans’ Subcontractors",
+   "publisher": "KanCare (Kansas Department of Health and Environment)",
+   "url": "https://www.kancare.ks.gov/home/showpublisheddocument/3676/639129750949370000",
+   "page_date": "updated April 27, 2026",
+   "checked": "2026-12-20"
+  },
+  "pa": {
+   "title": "Medical Assistance Transportation Program",
+   "publisher": "Pennsylvania Department of Human Services",
+   "url": "https://www.pa.gov/services/dhs/medical-assistance-transportation-program",
+   "page_date": "no date shown",
+   "checked": "2026-12-20"
+  },
+  "pa-philadelphia": {
+   "title": "Transportation Services (Philadelphia MATP, run by Modivcare)",
+   "publisher": "Community Behavioral Health (Philadelphia)",
+   "url": "https://cbhphilly.org/members/member-resources/transportation-services/",
+   "page_date": "no date shown",
+   "checked": "2026-12-20"
+  },
+  "pa-allegheny": {
+   "title": "Food, Transportation and Other Essentials",
+   "publisher": "Allegheny County",
+   "url": "https://connect.alleghenycounty.us/food-transportation-and-other-essentials/",
+   "page_date": "no date shown",
+   "checked": "2026-12-20"
+  },
+  "pa-rabbittransit": {
+   "title": "Paratransit rider guide and MATP pages",
+   "publisher": "rabbittransit",
+   "url": "https://www.rabbittransit.org/wp-content/uploads/2026/03/Paratransit_English-1-27-26-web.pdf",
+   "page_date": "guide effective February 2026; program page modified September 3, 2026",
+   "checked": "2026-12-20"
+  },
+  "pa-mifflin": {
+   "title": "Medical Assistance Transportation Program (MATP)",
+   "publisher": "Mifflin County",
+   "url": "https://mifflincountypa.gov/human-services/grant-program-matp",
+   "page_date": "no date shown",
+   "checked": "2026-12-20"
+  },
+  "pa-potter": {
+   "title": "MATP brochure",
+   "publisher": "Potter County Human Services",
+   "url": "https://pottercountypa.gov/wp-content/uploads/2025/06/MATPBrochure.pdf",
+   "page_date": "posted June 2025",
+   "checked": "2026-12-20"
+  },
+  "pa-westmoreland": {
+   "title": "Medical Assistance Transportation Program",
+   "publisher": "Westmoreland County Transit Authority (GO Westmoreland)",
+   "url": "https://www.westmorelandtransit.com/go-westmoreland/medical-assistance-transportation-program/",
+   "page_date": "modified September 10, 2026",
+   "checked": "2026-12-20"
+  },
+  "pa-luzerne": {
+   "title": "Medical Assistance (MATP)",
+   "publisher": "Luzerne County Transportation Authority",
+   "url": "https://www.lctabus.com/paratransit/matp/",
+   "page_date": "October 6, 2017",
+   "checked": "2026-12-20"
+  },
+  "pa-erie": {
+   "title": "Paratransit service (The LIFT) and MATP",
+   "publisher": "Erie Metropolitan Transit Authority",
+   "url": "https://ride-the-e.com/paratransit",
+   "page_date": "modified June 29, 2026",
+   "checked": "2026-12-20"
+  },
+  "pa-lanta": {
+   "title": "What is LANtaVan?",
+   "publisher": "Lehigh and Northampton Transportation Authority",
+   "url": "https://lantabus.com/lantavan/",
+   "page_date": "no date shown",
+   "checked": "2026-12-20"
+  },
+  "pa-lackawanna": {
+   "title": "MATP",
+   "publisher": "County of Lackawanna Transit System (COLTS)",
+   "url": "https://coltsbus.com/matp/",
+   "page_date": "modified September 22, 2025",
+   "checked": "2026-12-20"
   }
  },
  "sections": [
@@ -2581,6 +2665,130 @@
        "vt"
       ],
       "record": "vt-nemt-medicaid-rides"
+     },
+     {
+      "code": "KS",
+      "how": "KanCare members book rides to covered care through their health plan’s ride vendor (TTY 711). If you are not sure which plan you have, call the member services number on your card.",
+      "lines": [
+       {
+        "label": "Healthy Blue (MTM)",
+        "phone": "(866) 252-5634"
+       },
+       {
+        "label": "Sunflower Health Plan (SafeRide Health)",
+        "phone": "(877) 917-8162"
+       },
+       {
+        "label": "UnitedHealthcare Community Plan (SafeRide Health, through United member services)",
+        "phone": "(877) 542-9238"
+       }
+      ],
+      "src": [
+       "ks"
+      ],
+      "record": "ks-nemt-medicaid-rides"
+     },
+     {
+      "code": "PA",
+      "how": "Pennsylvania’s Medical Assistance Transportation Program (MATP) is run county by county. Call your county’s MATP office with your ACCESS card number. For a county not listed here, use the state’s county list at matp.pa.gov or call the member services number on your card.",
+      "lines": [
+       {
+        "label": "Philadelphia MATP (Modivcare)",
+        "phone": "1-877-835-7412",
+        "counties": [
+         "Philadelphia"
+        ]
+       },
+       {
+        "label": "Allegheny County MATP",
+        "phone": "1-888-547-6287",
+        "counties": [
+         "Allegheny"
+        ]
+       },
+       {
+        "label": "rabbittransit MATP",
+        "phone": "1-800-632-9063",
+        "counties": [
+         "Adams",
+         "Cambria",
+         "Columbia",
+         "Cumberland",
+         "Dauphin",
+         "Franklin",
+         "Montour",
+         "Northumberland",
+         "Perry",
+         "Snyder",
+         "Union",
+         "York"
+        ]
+       },
+       {
+        "label": "GO Westmoreland MATP",
+        "phone": "724-832-2706",
+        "counties": [
+         "Westmoreland"
+        ]
+       },
+       {
+        "label": "LANtaVan (LANTA)",
+        "phone": "610-253-8333",
+        "counties": [
+         "Lehigh",
+         "Northampton"
+        ]
+       },
+       {
+        "label": "LCTA MATP",
+        "phone": "570-288-8420",
+        "counties": [
+         "Luzerne"
+        ]
+       },
+       {
+        "label": "EMTA MATP",
+        "phone": "814-455-3330",
+        "counties": [
+         "Erie"
+        ]
+       },
+       {
+        "label": "COLTS MATP",
+        "phone": "(570) 346-2061",
+        "counties": [
+         "Lackawanna"
+        ]
+       },
+       {
+        "label": "Call A Ride Service (Mifflin County MATP)",
+        "phone": "(717) 242-2277",
+        "counties": [
+         "Mifflin"
+        ]
+       },
+       {
+        "label": "Potter County Human Services MATP",
+        "phone": "814-544-7315",
+        "counties": [
+         "Potter"
+        ]
+       }
+      ],
+      "src": [
+       "pa",
+       "pa-philadelphia",
+       "pa-allegheny",
+       "pa-rabbittransit",
+       "pa-westmoreland",
+       "pa-lanta",
+       "pa-luzerne",
+       "pa-erie",
+       "pa-lackawanna",
+       "pa-mifflin",
+       "pa-potter"
+      ],
+      "record": "pa-nemt-medicaid-rides"
      }
     ],
     "fallback": "This state’s own Medicaid page did not give us a ride line we could confirm yet. Call the member services number on your Medicaid card or health plan card and ask how to book a ride. The directory below lists local ride programs and transit agencies."

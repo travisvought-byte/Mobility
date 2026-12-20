@@ -67,7 +67,7 @@ async function load(query=''){
   const mo=await load('?state=OH&county=Morrow&category=equipment');const ms=mo.$('status').textContent;assert(/\d+ statewide or national equipment resources; no county-specific equipment programs are listed for Morrow County yet\./.test(ms),ms);
   const fr=await load('?state=OH&county=Franklin&category=ramps_home');assert(/\d+ programs? serves? Franklin County, and \d+ statewide or national/.test(fr.$('status').textContent),fr.$('status').textContent);
   // direct contact first inside a rank; routes without a line say how to reach them
-  const ak=await load('?state=KS&category=transportation');assert(ak.text().includes('How to reach them: Call the member services number'));
+  const ak=await load('?state=ND&category=transportation');assert(ak.text().includes('How to reach them: Call the member services number'));
   const nc=main.records.find(r=>!(r.phone||r.email||r.web||r.contact_how)&&r.link_kind==='gov');const ncl=await load('?state='+nc.state+'&category='+nc.category);assert(ncl.text().includes('No phone, email or website is listed for this program yet.'));
   const kt=await load('?state=OH&county=Montgomery&category=ramps_home');assert(kt.text().includes('Call 937-296-3308'));
   const ordered=await load('?state=OH&category=equipment');const heads=[...ordered.$('results').querySelectorAll('article.card')].map(a=>a.querySelector('.contact')?1:0);assert(heads.length>3);}
