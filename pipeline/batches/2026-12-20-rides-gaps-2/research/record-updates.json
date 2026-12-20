@@ -1,0 +1,7 @@
+{
+ "note": "Existing records updated in place in data/added-programs.json (December 20, 2026), with what each source established.",
+ "updates": {
+  "oh-local-transit-south-east-area-transit": "SEAT home, demand-response (stored copy retrieved 2026-10-03) and fares pages, read 2026-12-20; OMEGA Regional Coordinated Plan 2024 lists SEAT in Guernsey County as open to the public.",
+  "oh-local-transit-seneca-crawford-area-transport": "NCAT about, contact and fares pages and the April 2025 riders guide, read 2026-12-20. The riders guide names Huron County and its office line; the fare sheet gives fares for Crawford and Seneca only. An older SCAT guide printed 419-447-7344 for Seneca; the current contact page prints 419-448-7344."
+ }
+}

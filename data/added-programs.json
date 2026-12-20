@@ -39548,20 +39548,25 @@
    "scope": "statewide",
    "counties": [],
    "category": "transportation",
-   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. A 2024 report from the federal transportation coordination council says Kansas uses regional brokers hired by managed care organizations: Access2Care and ModivCare (information collected Sep 2024).",
-   "next_step": "Call the member services number on your Medicaid card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
+   "description": "Medicaid pays for rides to covered medical appointments for members who have no other way to get there. KanCare members book through their health plan. Sunflower Health Plan members call SafeRide Health, which has run Sunflower's ride benefit since November 1, 2024, at 1-877-917-8162 at least three days before an in-network appointment; Sunflower also pays $0.30 a mile when you, a friend, relative or neighbor drive. Aetna Better Health of Kansas stopped serving KanCare members on January 1, 2025. A 2024 report from the federal transportation coordination council says Kansas plans use regional ride brokers (Access2Care and ModivCare at the time).",
+   "next_step": "Sunflower members: call SafeRide Health at 1-877-917-8162 at least three days ahead. Members of other KanCare plans: call the member services number on your plan card and ask how to schedule a ride, how far ahead to book, and whether wheelchair-accessible vehicles are available.",
    "constraints": [
     "Rides are for Medicaid-covered services; who runs scheduling depends on your health plan and county.",
     "The contractors named were current in 2024 and change often, so confirm with your plan or the state Medicaid office."
    ],
    "phone": null,
-   "phone_note": "No phone is printed in the report; the member services number on your Medicaid card can connect you to ride scheduling.",
+   "phone_note": "The state's KanCare site could not be read to confirm each plan's ride line; Sunflower's line is from Sunflower's own page. Other plans: the member services number on your card.",
    "email": null,
    "web": null,
    "url": "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
-   "reviewed_on": "2026-11-15",
+   "reviewed_on": "2026-12-20",
    "record_status": "official_search_extract_only",
-   "origin": "data/added-programs.json"
+   "origin": "data/added-programs.json",
+   "sources": [
+    "https://www.ccam-tac.org//wp-content/uploads/2024/12/NEMT-State-by-State-Profiles-December-2024-Final-1.pdf",
+    "https://www.sunflowerhealthplan.com/members/medicaid/benefits-services/transportation.html",
+    "https://www.aetnabetterhealth.com/kansas/"
+   ]
   },
   {
    "id": "ky-nemt-medicaid-rides",
@@ -79653,22 +79658,27 @@
    "state": "OH",
    "scope": "counties",
    "counties": [
-    "Muskingum"
+    "Muskingum",
+    "Guernsey",
+    "Noble"
    ],
    "category": "transportation",
-   "description": "Public transit provider in Zanesville listed in the Federal Transit Administration’s National Transit Database.",
-   "next_step": "Call and ask whether it runs door-to-door or ADA paratransit rides in your area, who qualifies and how to apply.",
+   "description": "Public transportation for Muskingum, Guernsey and Noble counties: fixed routes in Zanesville and door-to-door demand-response rides open to everyone in all three counties, Monday to Friday 4 a.m. to 6 p.m. Demand-response rides are $2 one way in the county, $1 for elderly and disabled riders with an approved application, and $10 one way to touching counties. SEAT also runs a complementary paratransit program. Office: 375 Fairbanks Street, Zanesville.",
+   "next_step": "Call the Transit Center at 740-454-8573, option 1, between 8 a.m. and 4 p.m. on weekdays, as far ahead as you can (toll free 833-297-3732; TTY 800-750-0750), or schedule online at seatbus.org. Ask for the Elderly and Disabled application for the $1 fare.",
    "constraints": [],
-   "phone": null,
+   "phone": "740-454-8573",
    "phone_note": null,
    "email": null,
    "web": null,
-   "url": "http://seatbus.org/",
+   "url": "https://www.seatbus.org/Services/Demand-Response-Service/",
    "sources": [
-    "https://data.transportation.gov/d/ccvf-fykn"
+    "https://seatbus.org/",
+    "https://www.seatbus.org/Services/Demand-Response-Service/",
+    "https://www.seatbus.org/Ride/Fares/",
+    "https://omegadistrict.org/wp-content/uploads/2024/10/Regional-Coordinated-Plan-2024_09.18.2024.pdf"
    ],
-   "reviewed_on": "2026-12-01",
-   "record_status": "directory_listed",
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
    "origin": "pipeline/batches/2026-12-01-open-data/candidates.csv"
   },
   {
@@ -81879,27 +81889,32 @@
   {
    "id": "oh-local-transit-seneca-crawford-area-transport",
    "family": "local-transit",
-   "name": "Seneca-Crawford Area Transportation",
-   "org": "Seneca-Crawford Area Transportation",
+   "name": "North Central Area Transit (NCAT, formerly SCAT)",
+   "org": "North Central Area Transit (formerly Seneca-Crawford Area Transportation)",
    "state": "OH",
    "scope": "counties",
    "counties": [
-    "Seneca"
+    "Seneca",
+    "Crawford",
+    "Huron"
    ],
    "category": "transportation",
-   "description": "Public transit provider in Tiffin listed in the Federal Transit Administration’s National Transit Database.",
-   "next_step": "Call and ask whether it runs door-to-door or ADA paratransit rides in your area, who qualifies and how to apply.",
+   "description": "Public transportation throughout Crawford, Huron and Seneca counties: planned curb-to-curb rides open to the public, booked ahead, first come, first served. Drivers help wheelchair riders on and off lift-equipped vehicles. In Crawford and Seneca counties a ride is $2 inside city limits, $3 within 3 miles, $4 within 7 miles and $5 anywhere else in the county; riders who are older or qualify for the disabled program pay half fare within the county (apply for the Elderly and Disabled Pass). Out-of-county trips to neighboring counties are $25 round trip. Offices: 331 E. Railroad St., Galion (Crawford) and 3446 South Township Road 151, Tiffin (Seneca).",
+   "next_step": "Call your county office at least 48 hours ahead: Crawford 419-617-7191, Huron 419-663-2323, Seneca 419-448-7344 or 419-937-2428. Have your name, date of birth, address, phone, destination and mobility device ready, and say if an aide or escort is coming. Cancel at least one hour before pickup.",
    "constraints": [],
-   "phone": null,
-   "phone_note": null,
+   "phone": "419-617-7191",
+   "phone_note": "Crawford County office; Huron 419-663-2323, Seneca 419-448-7344.",
    "email": null,
    "web": null,
-   "url": "http://www.senecascat.org/",
+   "url": "https://ncatohio.org/about-us/",
    "sources": [
-    "https://data.transportation.gov/d/ccvf-fykn"
+    "https://ncatohio.org/about-us/",
+    "https://ncatohio.org/contact-us/",
+    "https://ncatohio.org/mt-content/uploads/2026/11/ncat-fares_65b14bfebb325.pdf",
+    "https://senecascat.org/mt-content/uploads/2025/04/ncat-riders-guide.pdf"
    ],
-   "reviewed_on": "2026-12-01",
-   "record_status": "directory_listed",
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
    "origin": "pipeline/batches/2026-12-01-open-data/candidates.csv"
   },
   {
@@ -118473,6 +118488,359 @@
    "reviewed_on": "2026-12-20",
    "record_status": "official_source_reviewed",
    "origin": "pipeline/batches/2026-12-20-rides-gaps/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-ashtabula-county-transportatio",
+   "family": "local-transit",
+   "name": "Ashtabula County Transportation System (ACTS)",
+   "org": "Ashtabula County Transportation System (Ashtabula County Job and Family Services)",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Ashtabula"
+   ],
+   "category": "transportation",
+   "description": "Public transportation open to everyone in Ashtabula County. Buses run a point-deviation service route Monday to Saturday, 7 a.m. to 5 p.m.: board at a scheduled stop or flag the bus along the route, and it can go up to two blocks off the route. For trips off the route, door-to-door Demand Response rides run Monday to Friday, 7 a.m. to 5 p.m. Closed on major holidays. Office: 425 West 24th St., Ashtabula; routes meet at North Park (Main Avenue and West 44th St.). Medicaid members can also get rides to Medicaid appointments through the county Job and Family Services transportation department.",
+   "next_step": "Call ACTS at (440) 992-4411 or toll free (800) 445-4140 (Ohio Relay 800-750-0750) at least one day ahead for a door-to-door ride; same-day rides only if space allows. For Medicaid rides, call ACJFS Transportation at (440) 994-1220 or (800) 935-0242, option 6, at least 48 hours ahead (after using your health plan's ride benefit).",
+   "constraints": [],
+   "phone": "(440) 992-4411",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.acdjfs.org/copy-of-cash-food-and-medical-assis",
+   "sources": [
+    "https://www.acdjfs.org/copy-of-cash-food-and-medical-assis",
+    "https://www.transit.dot.gov/sites/fta.dot.gov/files/transit_agency_profile_doc/2024/50390.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps-2/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-auglaize-county-council-on-agi",
+   "family": "local-transit",
+   "name": "Auglaize County Council on Aging: senior medical rides",
+   "org": "Auglaize County Council on Aging",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Auglaize"
+   ],
+   "category": "transportation",
+   "description": "Rides for Auglaize County residents 60 and older who have no relative or friend available to drive, to therapy (chemotherapy, radiation, dialysis) and medical appointments in the county and in Lima, Sidney (Wilson Memorial Hospital), Celina and Coldwater (Coldwater Community Hospital), and to adult day care. No fee; donations accepted. Riders must be able to walk or bring a wheelchair (wheelchairs available on request); an escort may come. Appointment times 9 a.m. to 2 p.m. in town and 9:30 a.m. to 1:30 p.m. out of town. A first-time Outreach assessment is required. Office: 610 Indiana Ave., St. Marys.",
+   "next_step": "Call 419-394-8252 (toll free 1-866-244-6401; Ohio Relay 1-800-750-0750), Monday to Friday 8:30 a.m. to 4:30 p.m., or email transportation@auglaizeseniorservices.com. Book at least 24 hours ahead for trips in the county and 48 hours for trips outside it; mention a wheelchair or oxygen.",
+   "constraints": [],
+   "phone": "419-394-8252",
+   "phone_note": null,
+   "email": "transportation@auglaizeseniorservices.com",
+   "web": null,
+   "url": "https://auglaizeseniorservices.com/wp-content/uploads/2025/12/Transportation-Brochure-2.pdf",
+   "sources": [
+    "https://auglaizeseniorservices.com/wp-content/uploads/2025/12/Transportation-Brochure-2.pdf",
+    "https://auglaizeseniorservices.com/category/services/transportation/"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps-2/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-senior-services-of-belmont-cou",
+   "family": "local-transit",
+   "name": "Senior Services of Belmont County: rides for people 60 and older",
+   "org": "Senior Services of Belmont County",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Belmont"
+   ],
+   "category": "transportation",
+   "description": "Door-to-door rides, including non-emergency medical trips, for Belmont County residents 60 and older, 7:30 a.m. to 4 p.m. Mainly paid for by the county senior services levy.",
+   "next_step": "Call (740) 695-4142 and ask to schedule a ride; ask how far ahead to book.",
+   "constraints": [],
+   "phone": "(740) 695-4142",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://belomar.org/wp-content/uploads/2026/06/Belmont-County-Coordinated-Transit-Plan-for-Human-Services-FINAL-ONLINE-DOC.pdf",
+   "sources": [
+    "https://belomar.org/wp-content/uploads/2026/06/Belmont-County-Coordinated-Transit-Plan-for-Human-Services-FINAL-ONLINE-DOC.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps-2/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-fulton-county-senior-center-me",
+   "family": "local-transit",
+   "name": "Fulton County Senior Center: medical rides",
+   "org": "Fulton County Senior Center",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Fulton"
+   ],
+   "category": "transportation",
+   "description": "Rides for eligible Fulton County seniors to medical and dental appointments, weekdays 8 a.m. to 4 p.m., first come, first served. Donations help cover costs. Medicaid members can also get Non-Emergency Transportation from Fulton County Job and Family Services, booked at least three business days ahead.",
+   "next_step": "Call the Senior Center at (419) 337-9299 at least two weeks before the appointment. For Medicaid rides, call Fulton County JFS at (419) 337-0010, option 2 then 4, Monday to Friday 8 a.m. to 4 p.m.",
+   "constraints": [],
+   "phone": "(419) 337-9299",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://fultoncountyoh.com/1353/Senior-Center",
+   "sources": [
+    "https://fultoncountyoh.com/1353/Senior-Center",
+    "https://fultoncountyoh.com/1229/Transportation"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps-2/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-gallia-county-senior-center-ri",
+   "family": "local-transit",
+   "name": "Gallia County Senior Center: rides",
+   "org": "Gallia County Senior Center",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Gallia"
+   ],
+   "category": "transportation",
+   "description": "Door-to-door rides in wheelchair-accessible vehicles, Monday to Friday 8 a.m. to 4 p.m., to medical appointments, physical therapy, dialysis and adult day service, government offices, shopping, the bank and the post office, including appointments outside Gallia County. ODOT's coordinated plan for Gallia County lists the service for people 60 and older and people with disabilities. Center: 1165 St Rt 160, Gallipolis.",
+   "next_step": "Call 740-446-7000 and ask for the Transportation Coordinator.",
+   "constraints": [],
+   "phone": "740-446-7000",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.galliaseniorcenter.com/transportation",
+   "sources": [
+    "https://www.galliaseniorcenter.com/transportation",
+    "https://galliaseniorcenter.com",
+    "https://dam.assets.ohio.gov/image/upload/transportation.ohio.gov/transit/coordinated-plans/Gallia2026.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps-2/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-hardin-county-council-on-aging",
+   "family": "local-transit",
+   "name": "Hardin County Council on Aging: rides",
+   "org": "Hardin County Council on Aging",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Hardin"
+   ],
+   "category": "transportation",
+   "description": "Free rides for Hardin County residents 60 and older (donations welcome): to medical appointments anywhere in Ohio, or anywhere in Hardin County for other reasons. Office: 100 Memorial Avenue, Kenton.",
+   "next_step": "Call the scheduling crew at (419) 675-3610 (main office 419-673-1102).",
+   "constraints": [],
+   "phone": "(419) 675-3610",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://hardincoa.org/services/",
+   "sources": [
+    "https://hardincoa.org/services/",
+    "https://hardincoa.org/contact-us/"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps-2/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-holmes-county-council-on-aging",
+   "family": "local-transit",
+   "name": "Holmes County Council on Aging: rides for people 60 and older",
+   "org": "Holmes County Council on Aging",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Holmes"
+   ],
+   "category": "transportation",
+   "description": "Senior transportation in Holmes County for people 60 and older, Monday to Friday 7 a.m. to 2:30 p.m. Office: 170 Parkview Dr., Millersburg.",
+   "next_step": "Call (330) 674-0580 to schedule a ride; ask about cost and how far ahead to book.",
+   "constraints": [],
+   "phone": "(330) 674-0580",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://omegadistrict.org/wp-content/uploads/2024/10/Regional-Coordinated-Plan-2024_09.18.2024.pdf",
+   "sources": [
+    "https://omegadistrict.org/wp-content/uploads/2024/10/Regional-Coordinated-Plan-2024_09.18.2024.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps-2/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-jackson-vinton-community-actio",
+   "family": "local-transit",
+   "name": "JVCAI Transportation Options call center (Jackson and Vinton counties)",
+   "org": "Jackson-Vinton Community Action (JVCAI) Mobility Management",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Jackson",
+    "Vinton"
+   ],
+   "category": "transportation",
+   "description": "One call to find a ride in Jackson and Vinton counties: JVCAI's transportation call center and mobility management refer callers to local rides, help Medicaid members with rides, and offer free travel training. Athens' GoBus also picks up in Jackson.",
+   "next_step": "Call the Transportation Call Center at 740-395-0260.",
+   "constraints": [],
+   "phone": "740-395-0260",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://transportation.jvcai.org/",
+   "sources": [
+    "https://transportation.jvcai.org/"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps-2/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-mercer-county-council-on-aging",
+   "family": "local-transit",
+   "name": "Mercer County Council on Aging: van rides",
+   "org": "Mercer County Council on Aging",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Mercer"
+   ],
+   "category": "transportation",
+   "description": "Van rides for Mercer County residents 60 and older to medical and dental care, groceries and other shopping, banking and the senior center; adults under 60 with a disability can ride to medical appointments. Vans run Monday to Friday, 8:30 a.m. to 2:30 p.m. in the county and 9 a.m. to 2 p.m. outside it (don't book doctor visits after 2:30). Every van has a wheelchair lift; bring your own wheelchair or borrow one. Office: 217 Riley Street, Celina.",
+   "next_step": "Call 419-586-1644, ideally 48 hours ahead; shorter notice only if a driver and seat are free.",
+   "constraints": [],
+   "phone": "419-586-1644",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://mccoa.net/transportation",
+   "sources": [
+    "https://mccoa.net/transportation",
+    "https://mccoa.net/"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps-2/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-area-agency-on-aging-3",
+   "family": "local-transit",
+   "name": "Area Agency on Aging 3: rides for older adults and people with disabilities",
+   "org": "Area Agency on Aging 3",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Allen",
+    "Auglaize",
+    "Hancock",
+    "Hardin",
+    "Mercer",
+    "Putnam",
+    "Van Wert"
+   ],
+   "category": "transportation",
+   "description": "Rides through contracted transportation companies for people over 60 and people of any age with disabilities in Allen, Auglaize, Hancock, Hardin, Mercer, Putnam and Van Wert counties.",
+   "next_step": "Call 419-222-7723 or 1-800-653-7723, Monday to Friday 8 a.m. to 4:30 p.m., at least 48 hours before the appointment.",
+   "constraints": [],
+   "phone": "1-800-653-7723",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.aaa3.org/transportation",
+   "sources": [
+    "https://www.aaa3.org/transportation"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps-2/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-eastern-ohio-regional-transit",
+   "family": "local-transit",
+   "name": "Ohio Valley Regional Transit (EORTA) buses and AdVANtage paratransit (Belmont County)",
+   "org": "Eastern Ohio Regional Transit Authority / Ohio Valley Regional Transportation Authority",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Belmont"
+   ],
+   "category": "transportation",
+   "description": "Fixed-route buses open to everyone in Belmont County and the Wheeling area, 6 a.m. to 6 p.m., run under an agreement covering both sides of the Ohio River. AdVANtage is the paratransit service for riders whose disability keeps them from using the buses, within 1.5 miles of a route; riders apply and are certified first.",
+   "next_step": "Call (304) 232-2190 for bus routes or to apply for AdVANtage paratransit.",
+   "constraints": [],
+   "phone": "(304) 232-2190",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://belomar.org/wp-content/uploads/2026/06/Belmont-County-Coordinated-Transit-Plan-for-Human-Services-FINAL-ONLINE-DOC.pdf",
+   "sources": [
+    "https://belomar.org/wp-content/uploads/2026/06/Belmont-County-Coordinated-Transit-Plan-for-Human-Services-FINAL-ONLINE-DOC.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps-2/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-defiance-county-senior-service",
+   "family": "local-transit",
+   "name": "Defiance County Senior Services: rides for people 60 and older",
+   "org": "Defiance County Senior Services",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Defiance"
+   ],
+   "category": "transportation",
+   "description": "Rides for Defiance County residents 60 and older to medical appointments, therapy, grocery shopping and more, and to and from the Summit 60 Social Center in Defiance. Summit 60 of Hicksville (708 East High Street) offers the same rides and a shuttle to Defiance by request. Headquarters: 140 East Broadway Street, Defiance; office hours Monday to Friday 7 a.m. to 3 p.m.",
+   "next_step": "Call the Client Concierge at 419-782-3233 (Hicksville: 419-769-8046) to set up a ride.",
+   "constraints": [],
+   "phone": "419-782-3233",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://defiance-county.com/senior-services/index.php",
+   "sources": [
+    "https://defiance-county.com/senior-services/index.php"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps-2/candidates.csv"
+  },
+  {
+   "id": "oh-local-transit-madison-county-senior-center-r",
+   "family": "local-transit",
+   "name": "Madison County Senior Center: rides",
+   "org": "Madison County Senior Center",
+   "state": "OH",
+   "scope": "counties",
+   "counties": [
+    "Madison"
+   ],
+   "category": "transportation",
+   "description": "Rides for Madison County residents 60 and older to medical and dental appointments, the bank and other places important for health or safety; cost varies with income. Center: 280 West High Street, London; open 8 a.m. to 4 p.m.",
+   "next_step": "Call 740-852-3001 to schedule. Veterans can call the Madison County Veterans Services Commission at 740-852-0676 for free rides to VA medical appointments.",
+   "constraints": [],
+   "phone": "740-852-3001",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.mcsenior.org",
+   "sources": [
+    "https://www.mcsenior.org",
+    "https://www.coaaa.org/cdn/Central-Ohio-Transportation-Guide.pdf"
+   ],
+   "reviewed_on": "2026-12-20",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-20-rides-gaps-2/candidates.csv"
   }
  ]
 }
