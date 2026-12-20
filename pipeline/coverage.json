@@ -2,12 +2,12 @@
  "registry_updated_on": "2026-11-23",
  "us_summary": {
   "places": 56,
-  "listings": 5418,
+  "listings": 5422,
   "evidence": {
-   "directory_listed": 2013,
+   "directory_listed": 2015,
    "news_reported": 13,
    "official_search_extract_only": 1462,
-   "official_source_reviewed": 1930
+   "official_source_reviewed": 1932
   },
   "family_gaps": {
    "local-transit": 9,
@@ -1593,8 +1593,8 @@
   },
   "OH": {
    "name": "Ohio",
-   "listings": 271,
-   "county_listings": 232,
+   "listings": 275,
+   "county_listings": 236,
    "by_category": {
     "benefits": 1,
     "children": 3,
@@ -1610,7 +1610,7 @@
     "ramps_home": 12,
     "rights_legal": 3,
     "sensory": 4,
-    "transportation": 92,
+    "transportation": 96,
     "work_school": 1
    },
    "families": {
@@ -1630,7 +1630,7 @@
     "older-blind": 1,
     "section-5310": 1,
     "nemt": 1,
-    "local-transit": 88,
+    "local-transit": 92,
     "parking-placard": 1
    },
    "missing": [],
