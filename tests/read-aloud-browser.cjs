@@ -137,7 +137,13 @@ const FAKE = () => {
       n++;
     }
     assert(n < 400, 'the page scrolls to follow the reading');
-    await p.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
+    // the site sets html{scroll-behavior:smooth}, so scroll the reader away instantly and let any follow-along
+    // scroll finish before reading where they landed; reading scrollY mid-animation made this check flaky
+    await p.evaluate(() => window.scrollTo({ top: document.body.scrollHeight, behavior: 'instant' }));
+    await p.evaluate(async () => {
+      const frame = () => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+      for (let a = -1, i = 0; scrollY !== a && i < 60; i++) { a = scrollY; await frame(); }
+    });
     const yAway = await p.evaluate(() => scrollY);
     for (let k = 0; k < 5; k++) { await p.waitForFunction((m) => window.__said.length === m, n); await p.evaluate(() => window.__endPiece()); n++; }
     assert.equal(await p.evaluate(() => scrollY), yAway, 'no jumping back after the reader scrolled away');
