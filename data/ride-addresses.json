@@ -1,0 +1,375 @@
+{
+  "note": "Street addresses for ride service pages (rides/*.html), each copied from the words of the record's own description or booking step in data/local-programs.json, which were read on the provider's page on the record's checked date. The label says what the address is, as the record says it (an office, a center, where to mail an application). scripts/build_ride_pages.py stops unless the street, the city and any ZIP code appear in that record's text. A record not listed here has no street address in the data, so its page shows no address and no map link. An address with no city in the record text (COTA's assessment site, TriMet's Mobility Center) is left out.",
+  "addresses": {
+    "fl-local-transit-hillsborough-area-regional-tra-2": [
+      {
+        "label": "Mail paper applications to (Marion Transit Center, ATTN: HARTPlus Application)",
+        "street": "1211 N Marion Street",
+        "city": "Tampa",
+        "zip": "33602"
+      }
+    ],
+    "fl-local-transit-jta-connexion-paratransit-jack": [
+      {
+        "label": "Eligibility Center",
+        "street": "100 North Myrtle Avenue, Building 2",
+        "city": "Jacksonville"
+      }
+    ],
+    "fl-local-transit-tops-paratransit-broward-count": [
+      {
+        "label": "Office",
+        "street": "1 N. University Drive, Suite 2400-B",
+        "city": "Plantation"
+      }
+    ],
+    "ks-local-transit-arrowhead-west-inc-transportat": [
+      {
+        "label": "Office",
+        "street": "1100 E. Wyatt Earp Blvd.",
+        "city": "Dodge City",
+        "zip": "67801"
+      }
+    ],
+    "oh-local-transit-access-scioto-county": [
+      {
+        "label": "Office",
+        "street": "601 Eighth Street",
+        "city": "Portsmouth"
+      }
+    ],
+    "oh-local-transit-ashtabula-county-transportatio": [
+      {
+        "label": "Office",
+        "street": "425 West 24th St.",
+        "city": "Ashtabula"
+      }
+    ],
+    "oh-local-transit-auglaize-county-council-on-agi": [
+      {
+        "label": "Office",
+        "street": "610 Indiana Ave.",
+        "city": "St. Marys"
+      }
+    ],
+    "oh-local-transit-carroll-county-transit": [
+      {
+        "label": "Office",
+        "street": "2205 Commerce Drive NW",
+        "city": "Carrollton"
+      }
+    ],
+    "oh-local-transit-city-of-chillicothe-transit-de": [
+      {
+        "label": "Office",
+        "street": "575 E. 7th St.",
+        "city": "Chillicothe"
+      }
+    ],
+    "oh-local-transit-city-of-springfield-ohio": [
+      {
+        "label": "Office",
+        "street": "100 W. Jefferson St.",
+        "city": "Springfield"
+      }
+    ],
+    "oh-local-transit-coshocton-public-transit": [
+      {
+        "label": "Office",
+        "street": "401 Main Street",
+        "city": "Coshocton"
+      }
+    ],
+    "oh-local-transit-defiance-county-senior-service": [
+      {
+        "label": "Headquarters",
+        "street": "140 East Broadway Street",
+        "city": "Defiance"
+      }
+    ],
+    "oh-local-transit-gallia-county-senior-center-ri": [
+      {
+        "label": "Center",
+        "street": "1165 St Rt 160",
+        "city": "Gallipolis"
+      }
+    ],
+    "oh-local-transit-geauga-transit": [
+      {
+        "label": "Office",
+        "street": "12555 Merritt Rd.",
+        "city": "Chardon"
+      }
+    ],
+    "oh-local-transit-greenville-transit-system-gts": [
+      {
+        "label": "Office",
+        "street": "1425 KitchenAid Way",
+        "city": "Greenville"
+      }
+    ],
+    "oh-local-transit-hancock-area-transportation-se": [
+      {
+        "label": "Office",
+        "street": "440 Scott Ave.",
+        "city": "Findlay"
+      }
+    ],
+    "oh-local-transit-hardin-county-council-on-aging": [
+      {
+        "label": "Office",
+        "street": "100 Memorial Avenue",
+        "city": "Kenton"
+      }
+    ],
+    "oh-local-transit-harrison-county-ohio": [
+      {
+        "label": "Office",
+        "street": "536 North Main Street",
+        "city": "Cadiz"
+      }
+    ],
+    "oh-local-transit-henry-county-transportation-ne": [
+      {
+        "label": "Office",
+        "street": "1805 Oakwood Avenue",
+        "city": "Napoleon"
+      }
+    ],
+    "oh-local-transit-holmes-county-council-on-aging": [
+      {
+        "label": "Office",
+        "street": "170 Parkview Dr.",
+        "city": "Millersburg"
+      }
+    ],
+    "oh-local-transit-knox-county-transit-knox-area": [
+      {
+        "label": "Office",
+        "street": "25 Columbus Road",
+        "city": "Mount Vernon"
+      }
+    ],
+    "oh-local-transit-madison-county-senior-center-r": [
+      {
+        "label": "Center",
+        "street": "280 West High Street",
+        "city": "London"
+      }
+    ],
+    "oh-local-transit-meigs-county-public-transit-mc": [
+      {
+        "label": "Office",
+        "street": "117 East Memorial Drive",
+        "city": "Pomeroy"
+      }
+    ],
+    "oh-local-transit-mercer-county-council-on-aging": [
+      {
+        "label": "Office",
+        "street": "217 Riley Street",
+        "city": "Celina"
+      }
+    ],
+    "oh-local-transit-perry-county-transit": [
+      {
+        "label": "Office",
+        "street": "499 North State Street",
+        "city": "New Lexington"
+      }
+    ],
+    "oh-local-transit-picca-transit": [
+      {
+        "label": "Office",
+        "street": "469 E. Ohio St.",
+        "city": "Circleville"
+      }
+    ],
+    "oh-local-transit-preble-transit": [
+      {
+        "label": "Office",
+        "street": "800 East St. Clair Street",
+        "city": "Eaton"
+      }
+    ],
+    "oh-local-transit-rtc-transportation-logan-count": [
+      {
+        "label": "Transportation office",
+        "street": "315 W. Auburn Ave.",
+        "city": "Bellefontaine"
+      }
+    ],
+    "oh-local-transit-seneca-crawford-area-transport": [
+      {
+        "label": "Crawford County office",
+        "street": "331 E. Railroad St.",
+        "city": "Galion"
+      },
+      {
+        "label": "Seneca County office",
+        "street": "3446 South Township Road 151",
+        "city": "Tiffin"
+      }
+    ],
+    "oh-local-transit-shelby-public-transit": [
+      {
+        "label": "Office",
+        "street": "413 S. VanDemark Road",
+        "city": "Sidney"
+      }
+    ],
+    "oh-local-transit-south-east-area-transit": [
+      {
+        "label": "Office",
+        "street": "375 Fairbanks Street",
+        "city": "Zanesville"
+      }
+    ],
+    "oh-local-transit-union-county-ohio": [
+      {
+        "label": "Office",
+        "street": "940 London Avenue, Suite 1800",
+        "city": "Marysville"
+      }
+    ],
+    "oh-local-transit-williams-county-department-of": [
+      {
+        "label": "Department office",
+        "street": "1425 E High Street, Suite 102",
+        "city": "Bryan"
+      }
+    ],
+    "pa-nemt-alliance-for-nonprofit-resourc": [
+      {
+        "label": "Office",
+        "street": "115 S Main Street",
+        "city": "Butler",
+        "zip": "16001"
+      }
+    ],
+    "pa-nemt-armstrong-county-community-act": [
+      {
+        "label": "Office",
+        "street": "326 S. Water St., Suite 1",
+        "city": "Kittanning",
+        "zip": "16201"
+      }
+    ],
+    "pa-nemt-berks-area-regional-transporta": [
+      {
+        "label": "Office",
+        "street": "1700 North Eleventh Street",
+        "city": "Reading",
+        "zip": "19604"
+      }
+    ],
+    "pa-nemt-county-of-lackawanna-transit-s": [
+      {
+        "label": "Office",
+        "street": "800 North South Road",
+        "city": "Scranton"
+      }
+    ],
+    "pa-nemt-crawford-area-transportation-a": [
+      {
+        "label": "Daily operations",
+        "street": "338 Amsler Ave",
+        "city": "Shippenville"
+      }
+    ],
+    "pa-nemt-delgo-community-transit": [
+      {
+        "label": "Office",
+        "street": "2001 Industrial Highway",
+        "city": "Eddystone",
+        "zip": "19022"
+      }
+    ],
+    "pa-nemt-fayette-area-coordinated-trans": [
+      {
+        "label": "Office",
+        "street": "825 Airport Road",
+        "city": "Lemont Furnace",
+        "zip": "15456"
+      }
+    ],
+    "pa-nemt-forest-county-transportation-o": [
+      {
+        "label": "Office",
+        "street": "128 Cherry Street",
+        "city": "Marienville",
+        "zip": "16239"
+      }
+    ],
+    "pa-nemt-freedom-transit-washington-cou": [
+      {
+        "label": "Office",
+        "street": "50 East Chestnut St.",
+        "city": "Washington",
+        "zip": "15301"
+      }
+    ],
+    "pa-nemt-greene-county-transportation-p": [
+      {
+        "label": "Office (Greene County Transportation Building)",
+        "street": "190 Jefferson Road",
+        "city": "Waynesburg",
+        "zip": "15370"
+      }
+    ],
+    "pa-nemt-lebanon-county-matp-medical-as": [
+      {
+        "label": "Community Action Partnership office",
+        "street": "400 South 8th Street",
+        "city": "Lebanon",
+        "zip": "17042"
+      }
+    ],
+    "pa-nemt-luzerne-county-transportation": [
+      {
+        "label": "Office",
+        "street": "300 S. Pennsylvania Ave.",
+        "city": "Wilkes-Barre"
+      }
+    ],
+    "pa-nemt-mifflin-county-matp-call-a-rid": [
+      {
+        "label": "MATP provider (Call A Ride Service)",
+        "street": "249 West Third Street",
+        "city": "Lewistown"
+      }
+    ],
+    "pa-nemt-rabbittransit-matp-administrat": [
+      {
+        "label": "Mail to (rabbittransit, Attention: Mobility Planning)",
+        "street": "415 N Zarfoss Drive",
+        "city": "York",
+        "zip": "17404"
+      }
+    ],
+    "pa-nemt-red-rose-transit-authority-rrt": [
+      {
+        "label": "Office",
+        "street": "45 Erick Road",
+        "city": "Lancaster",
+        "zip": "17601"
+      }
+    ],
+    "pa-nemt-schuylkill-transportation-syst": [
+      {
+        "label": "STS office (Union Station)",
+        "street": "300 S. Centre Street",
+        "city": "Pottsville",
+        "zip": "17901"
+      }
+    ],
+    "pa-nemt-wayne-county-transportation-sy": [
+      {
+        "label": "Office",
+        "street": "323 10th Street",
+        "city": "Honesdale",
+        "zip": "18431"
+      }
+    ]
+  }
+}

@@ -382,6 +382,9 @@ def build(slug):
 def ride_lines(rl,recs,cite):
     """Each state's Medicaid ride lines, one card per state, with a state and ZIP code picker that assets/rides.js runs.
     Without JavaScript every state's card is shown, in alphabetical order, with the jump list of states above them."""
+    # each state's Medicaid rides page and its list of ride services (build_ride_pages.py, December 21, 2026)
+    from build_ride_pages import ride_records,record_href,state_href
+    pages=ride_records()
     blocks=[];seen=set()
     for b in sorted(rl['states'],key=lambda x:STATE_NAMES[x['code']]):
         code=b['code'];assert code in STATE_NAMES and code not in seen,code;seen.add(code)
@@ -402,7 +405,9 @@ def ride_lines(rl,recs,cite):
         blocks.append(f'<article class="card ride-state" id="ride-{code.lower()}" data-state="{code}" aria-labelledby="ride-{code.lower()}-h">'
                       f'<h3 id="ride-{code.lower()}-h">{E(STATE_NAMES[code])}</h3><p>{E(b["how"])}{cite(b["src"])}</p>{extra}'
                       f'<ul class="ridelines">{lis}</ul>'
-                      f'<p class="meta">More rides near you: <a href="local-help.html?state={code}&amp;category=transportation">{E(STATE_NAMES[code])} rides and transportation in the directory</a>.</p></article>')
+                      f'<p class="meta">More rides near you: <a href="local-help.html?state={code}&amp;category=transportation">{E(STATE_NAMES[code])} rides and transportation in the directory</a>.</p>'
+                      +(f'<p class="meta">Each service’s own page: <a href="{record_href(b["record"])}">{E(STATE_NAMES[code])} Medicaid rides in detail</a> · <a href="{state_href(code)}">All ride services in {E(STATE_NAMES[code])}</a>'
+                        +(' · <a href="rides/ohio.html#counties">Ohio rides county by county</a>' if code=='OH' else '')+'</p>' if b['record'] in pages else '')+'</article>')
     opts=''.join(f'<option value="{c}">{E(STATE_NAMES[c])}</option>' for c in sorted(STATE_NAMES,key=lambda c:STATE_NAMES[c]))
     jump=' · '.join(f'<a href="#ride-{c.lower()}">{E(STATE_NAMES[c])}</a>' for c in sorted(seen,key=lambda c:STATE_NAMES[c]))
     # the picker is hidden until the script runs; the fallback text is for a state with no confirmed line yet
@@ -413,7 +418,8 @@ def ride_lines(rl,recs,cite):
             f'<p id="ride-status" class="meta" role="status" aria-live="polite"></p></form>'
             f'<div id="ride-none" class="card ride-none" hidden><h3 id="ride-none-h"></h3><p>{E(rl["fallback"])}</p><p class="contact"><a id="ride-none-dir" href="local-help.html?category=transportation">Rides and transportation in the directory</a></p></div>'
             f'<p class="meta ride-jump" id="ride-jump">States with a ride line confirmed on the state’s own Medicaid page: {jump}.</p>'
-            f'<div class="ride-states" id="ride-states">{"".join(blocks)}</div>')
+            f'<div class="ride-states" id="ride-states">{"".join(blocks)}</div>'
+            f'<p class="meta">Every ride service with a page of its own, state by state, and each of Ohio’s 88 counties: <a href="rides/index.html">Ride services by state</a>.</p>')
 def outputs():return dict(build(g) for g in GUIDES+ES_GUIDES)
 if __name__=='__main__':
     for p,t in outputs().items():(ROOT/p).write_text(t)

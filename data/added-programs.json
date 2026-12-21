@@ -119660,6 +119660,614 @@
    "origin": "pipeline/batches/2026-12-20-rides-gaps-4/candidates.csv"
   },
   {
+   "id": "pa-nemt-red-rose-transit-authority-rrt",
+   "family": "nemt",
+   "name": "Lancaster County MATP (Red Rose Access): Medical Assistance rides",
+   "org": "Red Rose Transit Authority (RRTA)",
+   "state": "PA",
+   "scope": "counties",
+   "counties": [
+    "Lancaster"
+   ],
+   "category": "transportation",
+   "description": "In Lancaster County, Red Rose Transit Authority manages the Medical Assistance Transportation Program (MATP): free rides to medical appointments for county residents with Medical Assistance (an ACCESS card). Up to 30 days of rides can be given before the signed application is in. Office: 45 Erick Road, Lancaster, PA 17601.",
+   "next_step": "Call 717-291-1243 (toll free 1-800-892-1122; PA Relay 711) between 7:30 a.m. and 5:30 p.m., Monday to Friday, at least one day ahead. Out-of-county trips must be booked by 5:30 p.m. at least 2 weekdays before the appointment; call after 3 p.m. the day before to confirm the pick-up time.",
+   "constraints": [],
+   "phone": "717-291-1243",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.redrosetransit.com/wp-content/uploads/2025/08/Red-Rose-Access-Guide-2025.pdf",
+   "sources": [
+    "https://www.redrosetransit.com/wp-content/uploads/2025/08/Red-Rose-Access-Guide-2025.pdf"
+   ],
+   "reviewed_on": "2026-12-21",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-21-pa-matp/candidates.csv"
+  },
+  {
+   "id": "pa-nemt-berks-area-regional-transporta",
+   "family": "nemt",
+   "name": "Berks County MATP (BARTA Special Services): Medical Assistance rides",
+   "org": "Berks Area Regional Transportation Authority (BARTA)",
+   "state": "PA",
+   "scope": "counties",
+   "counties": [
+    "Berks"
+   ],
+   "category": "transportation",
+   "description": "BARTA Special Services runs the Medical Assistance Transportation Program (MATP) for Medical Assistance recipients: rides to medical appointments, or a BARTA bus pass for riders who can use the buses. Office: 1700 North Eleventh Street, Reading, PA 19604.",
+   "next_step": "Call BARTA Special Services at 610-921-2361 (toll free 1-800-892-1122; PA Relay 711) to check eligibility and book. The page also links the MATP application and guidelines.",
+   "constraints": [],
+   "phone": "610-921-2361",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.bartabus.com/barta-special-services/programs-eligibility/medical-assistance-program",
+   "sources": [
+    "https://www.bartabus.com/barta-special-services/programs-eligibility/medical-assistance-program"
+   ],
+   "reviewed_on": "2026-12-21",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-21-pa-matp/candidates.csv"
+  },
+  {
+   "id": "pa-nemt-freedom-transit-washington-cou",
+   "family": "nemt",
+   "name": "Washington County MATP (Freedom Transit): Medical Assistance rides",
+   "org": "Freedom Transit (Washington County Transportation Authority)",
+   "state": "PA",
+   "scope": "counties",
+   "counties": [
+    "Washington"
+   ],
+   "category": "transportation",
+   "description": "Freedom Transit runs the Medical Assistance Transportation Program (MATP) in Washington County: free door-to-door paratransit to Medical Assistance-covered care for county residents with a current Medical Assistance card, or mileage at $0.25 a mile plus parking and tolls. Up to 30 days of rides while the application is processed. Office: 50 East Chestnut St., Washington, PA 15301.",
+   "next_step": "Call (724) 223-8747, Monday to Friday 7:30 a.m. to 5 p.m. Book at least one day ahead and up to 14 days ahead: before noon the business day before for Tuesday to Saturday trips, before 1 p.m. Friday for Monday trips. Cancel at least one hour before.",
+   "constraints": [],
+   "phone": "(724) 223-8747",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://freedom-transit.org/wp-content/uploads/MATP-PROGRAM-INFO-5-20-25.pdf",
+   "sources": [
+    "https://freedom-transit.org/wp-content/uploads/MATP-PROGRAM-INFO-5-20-25.pdf"
+   ],
+   "reviewed_on": "2026-12-21",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-21-pa-matp/candidates.csv"
+  },
+  {
+   "id": "pa-nemt-beaver-county-transit-authorit",
+   "family": "nemt",
+   "name": "Beaver County MATP (BCTA): Medical Assistance rides",
+   "org": "Beaver County Transit Authority (BCTA)",
+   "state": "PA",
+   "scope": "counties",
+   "counties": [
+    "Beaver"
+   ],
+   "category": "transportation",
+   "description": "BCTA is the Beaver County provider for the Medical Assistance Transportation Program (MATP): free non-emergency medical rides for Beaver County residents with a valid Pennsylvania Medical Assistance card, with trips to Beaver, Butler, Allegheny, Lawrence and Washington counties, or mileage at 25 cents a mile.",
+   "next_step": "Call the MATP hotline at (724) 375-2895 or 1-800-262-0343; reservations Monday to Friday 8 a.m. to 3 p.m. (phone help 7 a.m. to 5 p.m.). Call at least 2 to 3 business days ahead; out-of-county trips run Monday, Wednesday and Friday only. Cancel by noon the working day before (press 2).",
+   "constraints": [],
+   "phone": "(724) 375-2895",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://bcta.com/matp/",
+   "sources": [
+    "https://bcta.com/matp/"
+   ],
+   "reviewed_on": "2026-12-21",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-21-pa-matp/candidates.csv"
+  },
+  {
+   "id": "pa-nemt-alliance-for-nonprofit-resourc",
+   "family": "nemt",
+   "name": "Butler County MATP (Alliance for Nonprofit Resources): Medical Assistance rides",
+   "org": "Alliance for Nonprofit Resources (ANR)",
+   "state": "PA",
+   "scope": "counties",
+   "counties": [
+    "Butler"
+   ],
+   "category": "transportation",
+   "description": "Butler County MATP, a service of the Alliance for Nonprofit Resources run with the PA Department of Human Services and the Butler County Commissioners, gives Butler County residents of all ages with a valid Pennsylvania Medical Assistance card free non-emergency medical rides, or mileage at the state rate plus parking and turnpike tolls. Office: 115 S Main Street, Butler, PA 16001.",
+   "next_step": "Call 1-866-638-0598 to register and book (ANR: (724) 431-3663). Call center Monday to Thursday 8 a.m. to 3 p.m., Friday 8 a.m. to 1 p.m.; rides run Monday to Friday 5 a.m. to 7 p.m. and Saturday 5 to 9 a.m.",
+   "constraints": [],
+   "phone": "1-866-638-0598",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.anrinfo.org/anr-transport-matp",
+   "sources": [
+    "https://www.anrinfo.org/anr-transport-matp"
+   ],
+   "reviewed_on": "2026-12-21",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-21-pa-matp/candidates.csv"
+  },
+  {
+   "id": "pa-nemt-lebanon-county-matp-medical-as",
+   "family": "nemt",
+   "name": "Lebanon County MATP: Medical Assistance rides",
+   "org": "Lebanon County Community Action Partnership",
+   "state": "PA",
+   "scope": "counties",
+   "counties": [
+    "Lebanon"
+   ],
+   "category": "transportation",
+   "description": "Lebanon County runs the Medical Assistance Transportation Program (MATP) through its Community Action Partnership department, at 400 South 8th Street, Lebanon, PA 17042.",
+   "next_step": "Call (717) 274-2801 (fax (717) 274-8094) and ask how to apply and how far ahead to book.",
+   "constraints": [],
+   "phone": "(717) 274-2801",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://lebanoncountypa.gov/departments/cap/medical-assistance-transportation-program",
+   "sources": [
+    "https://lebanoncountypa.gov/departments/cap/medical-assistance-transportation-program"
+   ],
+   "reviewed_on": "2026-12-21",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-21-pa-matp/candidates.csv"
+  },
+  {
+   "id": "pa-nemt-monroe-county-transportation-a",
+   "family": "nemt",
+   "name": "Monroe County MATP (MCTA): Medical Assistance rides",
+   "org": "Monroe County Transportation Authority (MCTA)",
+   "state": "PA",
+   "scope": "counties",
+   "counties": [
+    "Monroe"
+   ],
+   "category": "transportation",
+   "description": "Monroe County Transportation Authority runs the Medical Assistance Transportation Program (MATP), funded by the PA Department of Human Services: fixed-route bus, shared ride for people living 3/4 mile or more from a route, or mileage at $0.25 a mile. Riders must register ahead. Mail: MCTA MATP Enrollment, PO Box 339, Scotrun, PA 18355.",
+   "next_step": "Call (570) 839-6282, extension 436, for an application (fax (570) 839-8205); applications are normally processed within 72 hours. MCTA's page also says MA customers are unable to book trips at this time and points to Find My Ride PA for trip status and cancellations, so ask how to book when you call.",
+   "constraints": [],
+   "phone": "(570) 839-6282",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.gomcta.com/sharedRidePrograms.php",
+   "sources": [
+    "https://www.gomcta.com/sharedRidePrograms.php"
+   ],
+   "reviewed_on": "2026-12-21",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-21-pa-matp/candidates.csv"
+  },
+  {
+   "id": "pa-nemt-schuylkill-transportation-syst",
+   "family": "nemt",
+   "name": "Schuylkill County MATP (STS): Medical Assistance rides",
+   "org": "Schuylkill Transportation System (STS)",
+   "state": "PA",
+   "scope": "counties",
+   "counties": [
+    "Schuylkill"
+   ],
+   "category": "transportation",
+   "description": "Medical Assistance recipients in Schuylkill County may be eligible for in-county or out-of-county medical transportation through the Medical Assistance Transportation Program (MATP), coordinated at Schuylkill Transportation System. STS office: Union Station, 300 S. Centre Street, Pottsville, PA 17901.",
+   "next_step": "Call the MATP coordinator at 1-888-656-0700 or 570-628-1425 (PA Relay 711). The STS office is open Monday to Friday 8 a.m. to 4:30 p.m.",
+   "constraints": [],
+   "phone": "570-628-1425",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://go-sts.com/wp-content/uploads/2025/04/sts-updated-service-brochure-0425.pdf",
+   "sources": [
+    "https://go-sts.com/wp-content/uploads/2025/04/sts-updated-service-brochure-0425.pdf"
+   ],
+   "reviewed_on": "2026-12-21",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-21-pa-matp/candidates.csv"
+  },
+  {
+   "id": "pa-nemt-fayette-area-coordinated-trans",
+   "family": "nemt",
+   "name": "Fayette County MATP (FACT): Medical Assistance rides",
+   "org": "Fayette Area Coordinated Transportation (FACT)",
+   "state": "PA",
+   "scope": "counties",
+   "counties": [
+    "Fayette"
+   ],
+   "category": "transportation",
+   "description": "FACT is the transportation provider for Medical Assistance recipients in Fayette County: free curb-to-curb rides to Medical Assistance-covered care for permanent or temporary county residents with a current ACCESS card, or mileage at 12 cents a mile plus parking and tolls. Office: 825 Airport Road, Lemont Furnace, PA 15456.",
+   "next_step": "Call 724-628-7433 (toll free 1-800-321-7433), Monday to Friday 8 a.m. to 4:30 p.m.; an answering service takes calls after hours. Book at least 24 hours ahead, before 2 p.m., and up to a month ahead. Urgent trips need your doctor or plan to call FACT with at least two hours' notice. Cancel at least two hours before.",
+   "constraints": [],
+   "phone": "724-628-7433",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://factbus.com/medical.htm",
+   "sources": [
+    "https://factbus.com/medical.htm",
+    "https://fayettecountypa.org/209/Medical-Assistance-Transportation-Progra"
+   ],
+   "reviewed_on": "2026-12-21",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-21-pa-matp/candidates.csv"
+  },
+  {
+   "id": "pa-nemt-mercer-county-matp-medical-ass",
+   "family": "nemt",
+   "name": "Mercer County MATP: Medical Assistance rides",
+   "org": "Mercer County Area Agency on Aging (with Mercer County Community Transit)",
+   "state": "PA",
+   "scope": "counties",
+   "counties": [
+    "Mercer"
+   ],
+   "category": "transportation",
+   "description": "Mercer County's Medical Assistance Transportation Program (MATP), managed by the Mercer County Area Agency on Aging, gives free rides to people who qualify for Medical Assistance.",
+   "next_step": "Call 724-662-6222 and ask how to apply and how far ahead to book.",
+   "constraints": [],
+   "phone": "724-662-6222",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.mcrcog.com/mcct.php",
+   "sources": [
+    "https://www.mcrcog.com/mcct.php"
+   ],
+   "reviewed_on": "2026-12-21",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-21-pa-matp/candidates.csv"
+  },
+  {
+   "id": "pa-nemt-rabbittransit-matp-administrat",
+   "family": "nemt",
+   "name": "Indiana County MATP (rabbittransit / IndiGO): Medical Assistance rides",
+   "org": "rabbittransit (MATP administrator for Indiana County)",
+   "state": "PA",
+   "scope": "counties",
+   "counties": [
+    "Indiana"
+   ],
+   "category": "transportation",
+   "description": "rabbittransit is the Medical Assistance Transportation Program (MATP) administrator for Indiana County; trips are requested through the IndiGO Call Center.",
+   "next_step": "Call the IndiGO Call Center at (724) 801-8857, Monday to Friday 8 a.m. to 4 p.m. Book by 1:30 p.m. two business days before your appointment. Mileage and fixed-route reimbursement forms go to rabbittransit, Attention: Mobility Planning, 415 N Zarfoss Drive, York, PA 17404.",
+   "constraints": [],
+   "phone": "(724) 801-8857",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://rabbittransit.org/services/shared-ride-paratransit/indiana-county",
+   "sources": [
+    "https://rabbittransit.org/services/shared-ride-paratransit/indiana-county"
+   ],
+   "reviewed_on": "2026-12-21",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-21-pa-matp/candidates.csv"
+  },
+  {
+   "id": "pa-nemt-crawford-area-transportation-a",
+   "family": "nemt",
+   "name": "Clarion County MATP (CATA): Medical Assistance rides",
+   "org": "Crawford Area Transportation Authority (CATA), for Clarion County",
+   "state": "PA",
+   "scope": "counties",
+   "counties": [
+    "Clarion"
+   ],
+   "category": "transportation",
+   "description": "Clarion County contracts with Crawford Area Transportation Authority (CATA) to schedule and provide its shared ride and Medical Assistance transportation programs, for adults with a valid medical card. Daily operations run from 338 Amsler Ave, Shippenville.",
+   "next_step": "Call (814) 226-7012 or toll free 1 (800) 672-7116 to learn if you are eligible and to schedule.",
+   "constraints": [],
+   "phone": "(814) 226-7012",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.catabus.org/clarion-county-shared-ride",
+   "sources": [
+    "https://www.catabus.org/clarion-county-shared-ride",
+    "https://www.catabus.org/Shared-Ride"
+   ],
+   "reviewed_on": "2026-12-21",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-21-pa-matp/candidates.csv"
+  },
+  {
+   "id": "pa-nemt-forest-county-transportation-o",
+   "family": "nemt",
+   "name": "Forest County MATP (Forest County Transportation): Medical Assistance rides",
+   "org": "Forest County Transportation (operated by CATA)",
+   "state": "PA",
+   "scope": "counties",
+   "counties": [
+    "Forest"
+   ],
+   "category": "transportation",
+   "description": "Forest County Transportation, operated by the Crawford Area Transportation Authority, runs the Medical Assistance Transportation Program (MATP): free rides to medical appointments for Forest County residents with an ACCESS card and no registered vehicle in the household. Office: 128 Cherry Street, Marienville, PA 16239 (mail: P.O. Box 452).",
+   "next_step": "Call 814-927-8266 or 1-800-222-1706, office hours Monday to Friday 7:30 a.m. to 4 p.m.; rides run weekdays 5 a.m. to 5 p.m. Call by 2 p.m. the day before; MATP riders can get same-day rides under the urgent care policy.",
+   "constraints": [],
+   "phone": "814-927-8266",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://irp.cdn-website.com/65b36053/files/uploaded/Forest+Count+Brochure+July+2026.pdf",
+   "sources": [
+    "https://irp.cdn-website.com/65b36053/files/uploaded/Forest+Count+Brochure+July+2026.pdf",
+    "https://www.catabus.org/forest-county-transit"
+   ],
+   "reviewed_on": "2026-12-21",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-21-pa-matp/candidates.csv"
+  },
+  {
+   "id": "pa-nemt-armstrong-county-community-act",
+   "family": "nemt",
+   "name": "Armstrong County MATP (ACCAP): Medical Assistance rides",
+   "org": "Armstrong County Community Action Partnership (ACCAP)",
+   "state": "PA",
+   "scope": "counties",
+   "counties": [
+    "Armstrong"
+   ],
+   "category": "transportation",
+   "description": "Armstrong County Community Action Partnership runs the Medical Assistance Transportation Program (MATP) for Armstrong County residents of all ages with a valid Pennsylvania Medical Assistance card and eligible program codes, including mileage reimbursement at the DHS rate plus parking and tolls. Office: 326 S. Water St., Suite 1, Kittanning, PA 16201.",
+   "next_step": "Call (724) 548-3408, option 2, or 800-468-7771, Monday to Friday 8 a.m. to 4 p.m.",
+   "constraints": [],
+   "phone": "(724) 548-3408",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.armstrongcap.com/matp",
+   "sources": [
+    "https://www.armstrongcap.com/matp"
+   ],
+   "reviewed_on": "2026-12-21",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-21-pa-matp/candidates.csv"
+  },
+  {
+   "id": "pa-nemt-carbon-transit-lanta-operated",
+   "family": "nemt",
+   "name": "Carbon County Medical Assistance rides (Carbon Transit CT Shared Ride)",
+   "org": "Carbon Transit (LANTA, operated by Transdev)",
+   "state": "PA",
+   "scope": "counties",
+   "counties": [
+    "Carbon"
+   ],
+   "category": "transportation",
+   "description": "People with a valid Medical Assistance ACCESS card can use Carbon Transit's CT Shared Ride for Medical Assistance reimbursable appointments in Carbon County. CT Shared Ride is run by LANTA under contract with Carbon County and operated by Transdev.",
+   "next_step": "Call 610-253-8333 between 8 a.m. and 4:30 p.m., up to 14 days ahead and by 4:30 p.m. the day before. There is no same-day service.",
+   "constraints": [],
+   "phone": "610-253-8333",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://carbontransit.com/?p=168",
+   "sources": [
+    "https://carbontransit.com/?p=168",
+    "https://www.carboncountypa.gov/services/public_transportation.php"
+   ],
+   "reviewed_on": "2026-12-21",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-21-pa-matp/candidates.csv"
+  },
+  {
+   "id": "pa-nemt-pike-county-transportation-pik",
+   "family": "nemt",
+   "name": "Pike County Transportation: Medical Assistance rides",
+   "org": "Pike County Transportation (Pike County government)",
+   "state": "PA",
+   "scope": "counties",
+   "counties": [
+    "Pike"
+   ],
+   "category": "transportation",
+   "description": "Pike County Transportation serves Medical Assistance recipients, older adults, people with disabilities and the general public, Monday to Friday; the service is funded in part by the Medical Assistance Transportation Program (MATP).",
+   "next_step": "Call (570) 296-3408 or (866) 681-4947, 8 a.m. to 4 p.m., to learn about the services and sign up.",
+   "constraints": [],
+   "phone": "(570) 296-3408",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://cms7files.revize.com/pikecountypa/Document%20Center/Living%20&%20Working/Pike%20County%20Transportation%20Brochure.pdf",
+   "sources": [
+    "https://cms7files.revize.com/pikecountypa/Document%20Center/Living%20&%20Working/Pike%20County%20Transportation%20Brochure.pdf"
+   ],
+   "reviewed_on": "2026-12-21",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-21-pa-matp/candidates.csv"
+  },
+  {
+   "id": "pa-nemt-wayne-county-transportation-sy",
+   "family": "nemt",
+   "name": "Wayne County MATP (Wayne County Transportation System): Medical Assistance rides",
+   "org": "Wayne County Transportation System",
+   "state": "PA",
+   "scope": "counties",
+   "counties": [
+    "Wayne"
+   ],
+   "category": "transportation",
+   "description": "Wayne County Transportation System runs the Medical Assistance Transportation Program (MATP) for Medical Assistance customers in Wayne County, including mileage at 12 cents a mile plus parking and tolls when arranged in advance. Office: 323 10th Street, Honesdale, PA 18431.",
+   "next_step": "Call 570-253-4280 (alternate 800-662-0780), Monday to Friday 8 a.m. to 4 p.m. Tell the office in advance if you want mileage reimbursement.",
+   "constraints": [],
+   "phone": "570-253-4280",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://aging.waynecountypa.gov/567/Medical-Assistance-Policies-Regulations",
+   "sources": [
+    "https://aging.waynecountypa.gov/567/Medical-Assistance-Policies-Regulations",
+    "https://aging.waynecountypa.gov/Directory.aspx?did=11"
+   ],
+   "reviewed_on": "2026-12-21",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-21-pa-matp/candidates.csv"
+  },
+  {
+   "id": "pa-nemt-best-transit-endless-mountains",
+   "family": "nemt",
+   "name": "BeST Transit MATP: Medical Assistance rides (Bradford, Sullivan and Tioga counties)",
+   "org": "BeST Transit (Endless Mountains Transportation Authority)",
+   "state": "PA",
+   "scope": "counties",
+   "counties": [
+    "Bradford",
+    "Sullivan",
+    "Tioga"
+   ],
+   "category": "transportation",
+   "description": "BeST Transit runs a Medical Assistance Transportation Program (MATP) for people with Medical Assistance, for medical appointments and prescription pick-ups, with no co-pay; its services cover Bradford, Sullivan and Tioga counties, Monday to Friday.",
+   "next_step": "Call (570) 888-7330 (Athens office) or (272) 424-4044 (Towanda office) to register and get an application; BeST's main line is 1-800-242-3484. Shared rides can be booked up to 11 a.m. the business day before; cancel between 7 a.m. and 5 p.m.",
+   "constraints": [],
+   "phone": "(570) 888-7330",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://gobesttransit.com/?p=1502",
+   "sources": [
+    "https://gobesttransit.com/?p=1502",
+    "https://gobesttransit.com/?p=460"
+   ],
+   "reviewed_on": "2026-12-21",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-21-pa-matp/candidates.csv"
+  },
+  {
+   "id": "pa-nemt-area-transportation-authority",
+   "family": "nemt",
+   "name": "ATA MATP: Medical Assistance rides (Cameron, Elk and McKean counties)",
+   "org": "Area Transportation Authority of North Central Pennsylvania (ATA)",
+   "state": "PA",
+   "scope": "counties",
+   "counties": [
+    "Cameron",
+    "Elk",
+    "McKean"
+   ],
+   "category": "transportation",
+   "description": "ATA's Medical Assistance Transportation Program (MATP) serves Cameron, Elk and McKean counties: rides to medical care at no cost for people who receive Medical Assistance.",
+   "next_step": "Call 1-866-282-4968 (1-866-ATA-4-YOU) for an MATP application and to book.",
+   "constraints": [],
+   "phone": "1-866-282-4968",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.rideata.net/discounted-free-ride-programs/matp",
+   "sources": [
+    "https://www.rideata.net/discounted-free-ride-programs/matp"
+   ],
+   "reviewed_on": "2026-12-21",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-21-pa-matp/candidates.csv"
+  },
+  {
+   "id": "pa-nemt-greene-county-transportation-p",
+   "family": "nemt",
+   "name": "Greene County Transportation: Medical Assistance rides",
+   "org": "Greene County Transportation Program (Greene County government)",
+   "state": "PA",
+   "scope": "counties",
+   "counties": [
+    "Greene"
+   ],
+   "category": "transportation",
+   "description": "Greene County's Transportation Services program gives pre-registered Greene County residents shared rides in wheelchair-accessible vehicles, with a Medical Assistance application among its programs; the county says the 2026 shared-ride fare increase does not affect Medical Assistance Transportation Program (MATP) riders. Office: Greene County Transportation Building, 190 Jefferson Road, Waynesburg, PA 15370.",
+   "next_step": "Call 724-627-6778 or toll free 1-877-360-7433, Monday to Friday 8:30 a.m. to 4:30 p.m. Register first; advance reservations are required.",
+   "constraints": [],
+   "phone": "724-627-6778",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://greenecountypa.gov/Department-Transportation-Services",
+   "sources": [
+    "https://greenecountypa.gov/Department-Transportation-Services"
+   ],
+   "reviewed_on": "2026-12-21",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-21-pa-matp/candidates.csv"
+  },
+  {
+   "id": "pa-nemt-delgo-community-transit",
+   "family": "nemt",
+   "name": "Delaware County MATP (DELGO Community Transit): Medical Assistance rides",
+   "org": "DELGO Community Transit",
+   "state": "PA",
+   "scope": "counties",
+   "counties": [
+    "Delaware"
+   ],
+   "category": "transportation",
+   "description": "In Delaware County, DELGO operates the Medical Assistance Transportation Program (MATP): public bus, shared van or lift-equipped van rides, SEPTA pass reimbursement, or mileage, to Medical Assistance-covered care. Rides run Monday to Saturday 4 a.m. to 7 p.m. and Sunday 4 a.m. to 1 p.m. Office: 2001 Industrial Highway, Eddystone, PA 19022.",
+   "next_step": "Call 610-490-3960 (TTY 610-490-3990) Monday to Friday 7:30 a.m. to 3:30 p.m., by noon at least one business day before and up to two weeks ahead. Urgent care rides: 610-490-3960, 24 hours a day. Questions and late rides: 610-490-3975. Cancel at least two hours before.",
+   "constraints": [],
+   "phone": "610-490-3960",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.ctdelco.org/medical-assistance",
+   "sources": [
+    "https://www.ctdelco.org/medical-assistance"
+   ],
+   "reviewed_on": "2026-12-21",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-21-pa-matp/candidates.csv"
+  },
+  {
+   "id": "pa-nemt-chesco-connect-chester-county",
+   "family": "nemt",
+   "name": "Chester County MATP (Chesco Connect): Medical Assistance rides",
+   "org": "Chesco Connect (Chester County Community Transit)",
+   "state": "PA",
+   "scope": "counties",
+   "counties": [
+    "Chester"
+   ],
+   "category": "transportation",
+   "description": "Chester County's Community Transit, Chesco Connect, gives people with a current Medical Assistance card rides to and from medical appointments under the Medical Assistance Transportation Program (MATP), including trips to the nearest pharmacy for prescriptions or medical equipment Medical Assistance pays for.",
+   "next_step": "Call 610-344-5545 to find out if you qualify, or apply on PennDOT's Find My Ride website.",
+   "constraints": [],
+   "phone": "610-344-5545",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.chesco.org/5326/Who-Can-Ride",
+   "sources": [
+    "https://www.chesco.org/5326/Who-Can-Ride"
+   ],
+   "reviewed_on": "2026-12-21",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-21-pa-matp/candidates.csv"
+  },
+  {
+   "id": "pa-nemt-bucks-county-transport",
+   "family": "nemt",
+   "name": "Bucks County MATP (Bucks County Transport): Medical Assistance rides",
+   "org": "Bucks County Transport",
+   "state": "PA",
+   "scope": "counties",
+   "counties": [
+    "Bucks"
+   ],
+   "category": "transportation",
+   "description": "Bucks County Transport gives shared-ride transportation to Bucks County residents, including the Medical Assistance Transportation Program (MATP).",
+   "next_step": "Call 1-888-795-0740 for reservations and registration; information: 215-794-5554.",
+   "constraints": [],
+   "phone": "1-888-795-0740",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.buckscounty.gov/1354/Transportation",
+   "sources": [
+    "https://www.buckscounty.gov/1354/Transportation"
+   ],
+   "reviewed_on": "2026-12-21",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-21-pa-matp/candidates.csv"
+  },
+  {
    "id": "ks-local-transit-scott-county-vip-senior-bus",
    "family": "local-transit",
    "name": "Scott County VIP Senior Bus",
