@@ -192,6 +192,7 @@
     {"icon": "wrench", "href": "mobility-independence.html", "label": "Repair and adapt", "text": "getting parts, fixing your own chair and the right to repair"},
     {"icon": "navigation", "href": "mobility-rights.html", "label": "Find your next step", "text": "a short finder for repair, denied coverage and access problems"},
     {"icon": "transportation", "href": "accessible-vehicles.html", "label": "Help paying for an accessible vehicle", "text": "VA grants, vocational rehab, Medicaid waivers and rebates"},
-    {"icon": "ramps_home", "href": "ramps-home-access.html", "label": "Ramps and home access", "text": "who pays for ramps and home changes"}
+    {"icon": "ramps_home", "href": "ramps-home-access.html", "label": "Ramps and home access", "text": "who pays for ramps and home changes"},
+    {"icon": "medical", "href": "diabetes-disability.html", "label": "Diabetes and disability", "text": "diabetic shoes, artificial limbs, glucose monitors and pumps"}
   ]
 }

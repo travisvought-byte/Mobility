@@ -3446,6 +3446,12 @@
    "href": "accessible-travel.html",
    "label": "Accessible travel",
    "text": "Amtrak, intercity buses, flying and rental cars"
+  },
+  {
+   "icon": "medical",
+   "href": "diabetes-disability.html",
+   "label": "Diabetes and disability",
+   "text": "kidney disease, dialysis and Medicare"
   }
  ]
 }

@@ -180,6 +180,7 @@
     {"icon": "benefits", "href": "able-accounts.html", "label": "ABLE accounts", "text": "save money without losing SSI or Medicaid"},
     {"icon": "benefits", "href": "medicaid-waivers.html", "label": "Medicaid waivers", "text": "care at home paid for by Medicaid"},
     {"icon": "chart", "href": "disability-jobs.html", "label": "Jobs and work with a disability", "text": "the trial work period, SSI earnings rules, Ticket to Work and free benefits counseling"},
-    {"icon": "equipment", "href": "free-medical-equipment.html", "label": "Free and low-cost wheelchairs and equipment", "text": "borrow, reuse or get help paying"}
+    {"icon": "equipment", "href": "free-medical-equipment.html", "label": "Free and low-cost wheelchairs and equipment", "text": "borrow, reuse or get help paying"},
+    {"icon": "medical", "href": "diabetes-disability.html", "label": "Diabetes and disability", "text": "how Social Security looks at diabetes complications"}
   ]
 }

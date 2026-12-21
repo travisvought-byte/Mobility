@@ -316,6 +316,12 @@
    "href": "local-help.html?category=benefits",
    "label": "Benefits and health coverage in your state",
    "text": "Medicaid and free benefits counseling"
+  },
+  {
+   "icon": "medical",
+   "href": "diabetes-disability.html",
+   "label": "Diabetes and disability",
+   "text": "dialysis, Medicare and diabetes supplies"
   }
  ]
 }
