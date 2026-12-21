@@ -2,12 +2,12 @@
  "registry_updated_on": "2026-11-23",
  "us_summary": {
   "places": 56,
-  "listings": 5472,
+  "listings": 5476,
   "evidence": {
-   "directory_listed": 2016,
+   "directory_listed": 2019,
    "news_reported": 13,
    "official_search_extract_only": 1461,
-   "official_source_reviewed": 1982
+   "official_source_reviewed": 1983
   },
   "family_gaps": {
    "local-transit": 8,
@@ -745,8 +745,8 @@
   },
   "KS": {
    "name": "Kansas",
-   "listings": 182,
-   "county_listings": 148,
+   "listings": 186,
+   "county_listings": 152,
    "by_category": {
     "benefits": 1,
     "children": 3,
@@ -762,7 +762,7 @@
     "ramps_home": 2,
     "rights_legal": 14,
     "sensory": 6,
-    "transportation": 91,
+    "transportation": 95,
     "work_school": 1
    },
    "families": {
@@ -782,7 +782,7 @@
     "older-blind": 1,
     "section-5310": 1,
     "nemt": 1,
-    "local-transit": 87,
+    "local-transit": 91,
     "parking-placard": 1
    },
    "missing": [],

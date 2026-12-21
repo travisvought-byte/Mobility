@@ -120268,6 +120268,112 @@
    "origin": "pipeline/batches/2026-12-21-pa-matp/candidates.csv"
   },
   {
+   "id": "ks-local-transit-scott-county-vip-senior-bus",
+   "family": "local-transit",
+   "name": "Scott County VIP Senior Bus",
+   "org": "Scott County VIP Senior Bus",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Scott"
+   ],
+   "category": "transportation",
+   "description": "Senior bus for older adults in Scott County, listed by the City of Scott City under medical transport. Office: 302 Church St., Scott City, KS 67871. The city's page does not say who qualifies, where the bus goes or what it costs.",
+   "next_step": "Call 620-872-3501 and ask whether you qualify, whether it can take you to a medical appointment in or out of town, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "620-872-3501",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": null,
+   "sources": [
+    "https://www.scottcityks.org/our-community/medical"
+   ],
+   "reviewed_on": "2026-12-21",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-21-ks-ride-gaps/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-satanta-aging-program-transpor",
+   "family": "local-transit",
+   "name": "Satanta Aging Program transportation",
+   "org": "Satanta Aging Program",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Haskell"
+   ],
+   "category": "transportation",
+   "description": "The aging program in Satanta is the ride resource the state's KanCare Ombudsman lists for Haskell County; it also runs senior meals. The state guide gives only its phone number, not hours, fares or who can ride.",
+   "next_step": "Call 620-649-2304 and ask whether it can give you a ride, who qualifies (most aging programs serve people 60 and over), how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "620-649-2304",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": null,
+   "sources": [
+    "https://kancare.ks.gov/home/showpublisheddocument/418/638474977219700000"
+   ],
+   "reviewed_on": "2026-12-21",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-21-ks-ride-gaps/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-hamilton-county-vip-senior-cen",
+   "family": "local-transit",
+   "name": "Hamilton County VIP Senior Center transportation",
+   "org": "Hamilton County VIP Senior Center",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Hamilton"
+   ],
+   "category": "transportation",
+   "description": "Hamilton County's senior center in Syracuse, which the state's KanCare Ombudsman lists as a ride resource for older adults in this part of southwest Kansas. Office: 805 N. Sumner St., Syracuse, KS 67878. Neither page gives hours, fares or who can ride.",
+   "next_step": "Call 620-384-7871 and ask whether the center can give you a ride, who qualifies, where it goes, how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "620-384-7871",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://syracuseks.gov/senior-citizen-center",
+   "sources": [
+    "https://syracuseks.gov/senior-citizen-center",
+    "https://kancare.ks.gov/home/showpublisheddocument/430/638474977236100000"
+   ],
+   "reviewed_on": "2026-12-21",
+   "record_status": "directory_listed",
+   "origin": "pipeline/batches/2026-12-21-ks-ride-gaps/candidates.csv"
+  },
+  {
+   "id": "ks-local-transit-kearny-county-senior-center-tr",
+   "family": "local-transit",
+   "name": "Kearny County Senior Center transportation",
+   "org": "Kearny County Senior Center",
+   "state": "KS",
+   "scope": "counties",
+   "counties": [
+    "Kearny"
+   ],
+   "category": "transportation",
+   "description": "Kearny County's senior center gives rides and other help to older residents and residents with special needs in Kearny County. Office: 301 N. Kansas, Lakin, KS 67860, open Tuesday to Friday 8:00 a.m. to 5:00 p.m.; Peggy is the director.",
+   "next_step": "Call 620-355-6482 and ask whether you qualify, where the van can take you (in Lakin or out of town), how far ahead to book and what a ride costs.",
+   "constraints": [],
+   "phone": "620-355-6482",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://www.kearnycountykansas.com/senior-center",
+   "sources": [
+    "https://www.kearnycountykansas.com/senior-center",
+    "https://kancare.ks.gov/home/showpublisheddocument/430/638474977236100000"
+   ],
+   "reviewed_on": "2026-12-21",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-21-ks-ride-gaps/candidates.csv"
+  },
+  {
    "id": "as-older-blind-program",
    "family": "older-blind",
    "name": "Older Blind Program: independent living help for older adults who are blind (American Samoa Office of Vocational Rehabilitation)",
