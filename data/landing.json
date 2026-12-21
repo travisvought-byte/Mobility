@@ -413,6 +413,15 @@
         {"label": "Hogares de ancianos", "href": "#nursing-homes"}
       ]
     },
+    "diabetes-discapacidad.html": {
+      "audience": "Una persona cuya diabetes le causó daño en los nervios, una amputación, pérdida de la vista o falla de los riñones, o un familiar o amigo que le ayuda, que prefiere leer en español.",
+      "intro": "¿Vive con complicaciones de la diabetes, o ayuda a alguien que las tiene? Aquí están sus derechos en el trabajo, cómo ve el Seguro Social la diabetes, lo que paga Medicare (zapatos, extremidades, monitores, bombas e insulina), ayuda después de una amputación o de perder la vista, la diálisis, los perros de alerta, manejar y las señales de alerta que debe conocer. Cada afirmación indica la página de la agencia federal u organización de donde proviene.",
+      "actions": [
+        {"label": "Derechos en el trabajo", "href": "#rights"},
+        {"label": "Suministros e insulina", "href": "#supplies"},
+        {"label": "Señales de alerta", "href": "#emergencies"}
+      ]
+    },
     "discapacidad-puerto-rico.html": {
       "audience": "Una persona con discapacidad en Puerto Rico, o su familia, que prefiere leer en español y busca a quién llamar: Medicaid, intervención temprana, educación especial, rehabilitación vocacional, paratránsito, vida independiente o sus derechos.",
       "intro": "¿Vive en Puerto Rico con una discapacidad, o ayuda a alguien que la tiene? Aquí están las agencias públicas que sirven a toda la isla, los servicios de paratránsito por municipio y las líneas nacionales, cada uno con su teléfono, además de las páginas oficiales en español del Departamento de Salud, Educación, la ARV y la Defensoría.",

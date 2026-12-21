@@ -54,6 +54,10 @@ and the Spanish versions of the core topics (November 30, 2026), built the same 
   cobertura-dental.html            data/cobertura-dental.json           (dental-coverage)
   viajes-accesibles.html           data/viajes-accesibles.json          (accessible-travel)
 
+and the Spanish version of the diabetes guide (December 21, 2026):
+
+  diabetes-discapacidad.html       data/diabetes-discapacidad.json      (diabetes-disability)
+
 A by-state directory list on a Spanish page links each state's page marked as English, except Puerto Rico, which links
 the Spanish Puerto Rico page (discapacidad-puerto-rico.html, built by build_puerto_rico_es.py before this script).
 
@@ -76,7 +80,7 @@ the same sections, statements, steps, cards, phone numbers, records, quick answe
 and every number in each statement is the same; a table must have the same sources, columns and rows, with the same
 numbers in its caption, headers and each row; a by-state list must name the same states, each with the English list's
 address (taken from the English file, like the sources) and the same numbers in its Spanish title and agency, and a
-Spanish page marks each of those links as English. An item marked es_note adds a fact read on a Spanish-language page (such
+Spanish page marks each of those links as English. A source's Spanish version may say when it was read ("read"), for a page read from a stored copy. An item marked es_note adds a fact read on a Spanish-language page (such
 as "press 7 for Spanish"); the note says which.
 """
 import html,json,re
@@ -97,7 +101,7 @@ GUIDES=['accessible-vehicles','free-medical-equipment','social-security-disabili
         'medicaid-waivers','special-education','able-accounts','paratransit','voting-disability','dental-coverage','rides','diabetes-disability']
 ES_GUIDES=['vehiculos-adaptados','equipo-medico-gratis','incapacidad-seguro-social','cuidador-familiar-pagado','modificaciones-hogar',
            'vivienda-discapacidad','empleo-discapacidad','estacionamiento-discapacidad',
-           'exenciones-medicaid','educacion-especial','cuentas-able','paratransito','votar-discapacidad','cobertura-dental','viajes-accesibles']
+           'exenciones-medicaid','educacion-especial','cuentas-able','paratransito','votar-discapacidad','cobertura-dental','viajes-accesibles','diabetes-discapacidad']
 # the Spanish Puerto Rico page (build_puerto_rico_es.py), which the Spanish guides and menu link
 PR_ES='discapacidad-puerto-rico.html'
 NAV='<nav aria-label="Main"><a href="./">Home</a><a href="mobility-rights.html">Find your next step</a><a href="local-help.html">Local help &amp; programs</a><a href="know-your-rights.html">Know your rights</a><a href="ramps-home-access.html">Ramps &amp; home access</a><a href="disability-advocacy.html">Advocacy</a><a href="mobility-independence.html">Repair &amp; adapt</a></nav>'
@@ -107,7 +111,7 @@ NAV_ES=[('./','Inicio (en inglés)','en'),('espanol.html','Ayuda en español',No
         ('cuidador-familiar-pagado.html','Pago a cuidadores',None),('modificaciones-hogar.html','Modificaciones del hogar',None),
         ('vivienda-discapacidad.html','Vivienda',None),('empleo-discapacidad.html','Empleo',None),('estacionamiento-discapacidad.html','Estacionamiento',None),
         ('exenciones-medicaid.html','Exenciones de Medicaid',None),('educacion-especial.html','Educación especial',None),('cuentas-able.html','Cuentas ABLE',None),
-        ('paratransito.html','Paratránsito',None),('votar-discapacidad.html','Votar',None),('cobertura-dental.html','Cobertura dental',None),('viajes-accesibles.html','Viajes accesibles',None),('discapacidad-puerto-rico.html','Puerto Rico',None),
+        ('paratransito.html','Paratránsito',None),('votar-discapacidad.html','Votar',None),('cobertura-dental.html','Cobertura dental',None),('viajes-accesibles.html','Viajes accesibles',None),('diabetes-discapacidad.html','Diabetes',None),('discapacidad-puerto-rico.html','Puerto Rico',None),
         ('local-help.html','Directorio de ayuda (en inglés)','en')]
 RELAY_ES=('<p class="relay"><strong>¿Es sordo, tiene dificultad para oír o una discapacidad del habla?</strong> <a href="tel:711">Marque 711</a> '
           'para hacer una llamada gratuita por el servicio de retransmisión a cualquier número de esta página.</p>')
@@ -343,8 +347,9 @@ def build(slug):
              f'{E(date)}; {U["checked_one"].format(d=E(d["checked_label"]))}.')
         if s.get('es'):
             x=s['es']
+            # "read" says when the Spanish page itself was read, where that differs from the guide's checked date (a stored copy)
             out+=(f' {"Página relacionada en español" if x.get("related") else "Versión en español"}: <a href="{E(x["url"])}" hreflang="es" rel="noopener" target="_blank">{E(x["title"])}{U["new"]}</a>, '
-                  f'{E(x["page_date"])}; {U["checked_one"].format(d=E(d["checked_label"]))}.')
+                  f'{E(x["page_date"])}; {E(x["read"]) if x.get("read") else U["checked_one"].format(d=E(d["checked_label"]))}.')
         return out+'</li>'
     srcs='<ol class="sources">'+''.join(src_li(i) for i in order)+'</ol>'
     ld={'@context':'https://schema.org','@type':'FAQPage','inLanguage':lang,'mainEntity':[{'@type':'Question','name':f['q'],'acceptedAnswer':{'@type':'Answer','text':f['a']}} for f in d['faq']]}

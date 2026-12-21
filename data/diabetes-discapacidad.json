@@ -1,0 +1,942 @@
+{
+ "note": "Versión en español de data/diabetes-disability.json (21 de diciembre de 2026). Spanish version: the facts, numbers, citations, phone numbers and directory records are the English guide's; build_topic_guides.py stops the build if any differ, and takes each source's address, title and checked date from the English file. Checked December 21, 2026 (WebFetch): Spanish versions of the same agency pages were found and are listed for EEOC (the EEOC says only its English guidance is official), the Medicare diabetes booklet 11022-S, Medicare.gov's eye exam, artificial limb, surgical dressing and ESRD pages, NIDDK's foot problems and kidney failure pages, NEI's diabetic retinopathy and vision rehabilitation pages, CDC's low blood sugar, low blood sugar treatment and DKA pages, NKF Cares and the American Diabetes Association's Center for Information; the Library of Congress NLS Spanish home page is listed as a related page. Where only a stored copy of a Spanish page could be read, its line says the date of that copy. NIDDK's Spanish diabetic kidney disease page is not listed: it gives a different share of adults (one in four) than the English page the statement was read on. No Spanish version was found for the SSA listings, JAN, ADA.gov's service animal FAQ, NHTSA, the Amputee Coalition, NovoCare or IHS. No medicine or insulin doses. Written in Spanish and not yet reviewed by a fluent speaker.",
+ "lang": "es",
+ "translation_of": "diabetes-disability",
+ "page": "diabetes-discapacidad.html",
+ "title": "Diabetes y discapacidad: derechos, beneficios, equipo y ayuda",
+ "h1": "Diabetes y discapacidad",
+ "description": "Ayuda cuando la diabetes causa daño en los nervios, amputación, pérdida de la vista o falla renal: derechos laborales, Seguro Social, Medicare y cuidado.",
+ "eyebrow": "DIABETES · NEUROPATÍA · PÉRDIDA DE UNA EXTREMIDAD · VISTA · RIÑONES",
+ "correction_subject": "Página de diabetes y discapacidad (español)",
+ "footer_note": "Esta es información general, no asesoría médica ni legal. No da dosis de medicinas ni de insulina; siga el plan de su propio equipo médico.",
+ "checked_on": "2026-12-20",
+ "checked_label": "20 y 21 de diciembre de 2026",
+ "start": "La diabetes puede causar discapacidad por daño en los nervios, amputación, pérdida de la vista y falla de los riñones. Aquí hay ayuda para vivir con esos cambios o para apoyar a alguien que los vive: sus derechos en el trabajo, el Seguro Social, lo que paga Medicare, el equipo, manejar y las señales de alerta que todos a su alrededor deben conocer.",
+ "start_paths": [
+  {
+   "icon": "rights_legal",
+   "who": "¿Tiene problemas en el trabajo?",
+   "text": "lo que dice la ADA.",
+   "href": "#rights"
+  },
+  {
+   "icon": "benefits",
+   "who": "¿Ya no puede trabajar?",
+   "text": "cómo ve el Seguro Social la diabetes.",
+   "href": "#social-security"
+  },
+  {
+   "icon": "medical",
+   "who": "¿Pies adormecidos o una herida que no sana?",
+   "text": "el cuidado de los pies y los zapatos que paga Medicare.",
+   "href": "#feet"
+  },
+  {
+   "icon": "funding",
+   "who": "¿Paga la insulina y los suministros?",
+   "text": "lo que cubre Medicare y dónde conseguir ayuda.",
+   "href": "#supplies"
+  },
+  {
+   "icon": "daily_living",
+   "who": "¿Ayuda a alguien con diabetes?",
+   "text": "lo que debe saber.",
+   "href": "#caregivers"
+  }
+ ],
+ "sources": {
+  "eeoc-diabetes": {
+   "publisher": "Comisión para la Igualdad de Oportunidades en el Empleo de EE. UU. (EEOC)",
+   "page_date": "publicada el 15 de mayo de 2013",
+   "es": {
+    "url": "https://www.eeoc.gov/es/laws/guidance/preguntas-y-respuestas-sobre-la-diabetes-en-el-lugar-de-trabajo-y-la-ley-de",
+    "title": "Preguntas y respuestas sobre la diabetes en el lugar de trabajo y la Ley de Estadounidenses con Discapacidades",
+    "page_date": "fecha de emisión: 15 de mayo de 2013; la EEOC dice que solo la versión en inglés es oficial",
+    "read": "revisada el 21 de diciembre de 2026"
+   }
+  },
+  "jan-diabetes": {
+   "publisher": "Job Accommodation Network (financiada por el Departamento de Trabajo de EE. UU.)",
+   "page_date": "la página no muestra fecha"
+  },
+  "ssa-900": {
+   "publisher": "Administración del Seguro Social",
+   "page_date": "la página no muestra fecha"
+  },
+  "ssa-10900": {
+   "publisher": "Administración del Seguro Social",
+   "page_date": "la página no muestra fecha"
+  },
+  "cms-diabetes": {
+   "publisher": "Centros de Servicios de Medicare y Medicaid (CMS)",
+   "page_date": "con fecha de julio de 2026",
+   "es": {
+    "url": "https://es.medicare.gov/publications/11022-s-medicare-coverage-of-diabetes-supplies-services-prevention-programs.pdf",
+    "title": "Cobertura Medicare de suministros, servicios y programas de prevención de la diabetes",
+    "page_date": "producto de CMS n.º 11022-S, julio de 2026",
+    "read": "revisada el 21 de diciembre de 2026"
+   }
+  },
+  "mcare-eye": {
+   "publisher": "Medicare.gov (Centros de Servicios de Medicare y Medicaid)",
+   "page_date": "la página no muestra fecha",
+   "es": {
+    "url": "https://es.medicare.gov/coverage/eye-exams-for-diabetes",
+    "title": "Examen de ojos (para diabetes)",
+    "page_date": "la página no muestra fecha",
+    "read": "revisada el 21 de diciembre de 2026"
+   }
+  },
+  "mcare-limbs": {
+   "publisher": "Medicare.gov (Centros de Servicios de Medicare y Medicaid)",
+   "page_date": "la página no muestra fecha",
+   "es": {
+    "url": "https://es.medicare.gov/coverage/artificial-eyes-limbs",
+    "title": "Extremidades y ojos artificiales",
+    "page_date": "la página no muestra fecha",
+    "read": "revisada el 21 de diciembre de 2026"
+   }
+  },
+  "mcare-dressings": {
+   "publisher": "Medicare.gov (Centros de Servicios de Medicare y Medicaid)",
+   "page_date": "la página no muestra fecha",
+   "es": {
+    "url": "https://es.medicare.gov/coverage/surgical-dressing-services",
+    "title": "Servicios de vendajes quirúrgicos",
+    "page_date": "la página no muestra fecha",
+    "read": "revisada el 21 de diciembre de 2026"
+   }
+  },
+  "mcare-esrd": {
+   "publisher": "Medicare.gov (Centros de Servicios de Medicare y Medicaid)",
+   "page_date": "la página no muestra fecha",
+   "es": {
+    "url": "https://es.medicare.gov/basics/end-stage-renal-disease",
+    "title": "Enfermedad Renal en Etapa Final (ESRD)",
+    "page_date": "la página no muestra fecha",
+    "read": "revisada el 21 de diciembre de 2026"
+   }
+  },
+  "niddk-feet": {
+   "publisher": "Instituto Nacional de la Diabetes y las Enfermedades Digestivas y Renales (NIDDK, de los NIH)",
+   "page_date": "última revisión en enero de 2017",
+   "es": {
+    "url": "https://www.niddk.nih.gov/health-information/informacion-de-la-salud/diabetes/informacion-general/prevenir-problemas/pies-piel",
+    "title": "La diabetes y los problemas de los pies",
+    "page_date": "última revisión en enero de 2017",
+    "read": "revisada el 21 de diciembre de 2026 en una copia guardada el 11 de diciembre de 2026"
+   }
+  },
+  "niddk-dkd": {
+   "publisher": "Instituto Nacional de la Diabetes y las Enfermedades Digestivas y Renales (NIDDK, de los NIH)",
+   "page_date": "última revisión en febrero de 2017"
+  },
+  "niddk-kf": {
+   "publisher": "Instituto Nacional de la Diabetes y las Enfermedades Digestivas y Renales (NIDDK, de los NIH)",
+   "page_date": "última revisión en octubre de 2017",
+   "es": {
+    "url": "https://www.niddk.nih.gov/health-information/informacion-de-la-salud/enfermedades-rinones/insuficiencia-renal",
+    "title": "Insuficiencia renal",
+    "page_date": "última revisión en enero de 2018",
+    "read": "revisada el 21 de diciembre de 2026 en una copia guardada el 11 de diciembre de 2026"
+   }
+  },
+  "nei-dr": {
+   "publisher": "Instituto Nacional del Ojo (NEI, de los NIH)",
+   "page_date": "actualizada por última vez el 11 de septiembre de 2025",
+   "es": {
+    "url": "https://www.nei.nih.gov/espanol/informacion-sobre-la-salud-ocular/enfermedades-y-afecciones-de-los-ojos/retinopatia-diabetica",
+    "title": "Retinopatía diabética",
+    "page_date": "actualización más reciente: 11 de septiembre de 2025",
+    "read": "revisada el 21 de diciembre de 2026 en una copia guardada el 22 de octubre de 2026"
+   }
+  },
+  "nei-rehab": {
+   "publisher": "Instituto Nacional del Ojo (NEI, de los NIH)",
+   "page_date": "actualizada por última vez el 17 de marzo de 2026",
+   "es": {
+    "url": "https://www.nei.nih.gov/espanol/aprenda-sobre-la-salud-ocular/rehabilitacion-visual",
+    "title": "Rehabilitación visual",
+    "page_date": "actualización más reciente: 25 de junio de 2026",
+    "read": "revisada el 21 de diciembre de 2026 en una copia guardada el 25 de octubre de 2026"
+   }
+  },
+  "nls-faq": {
+   "publisher": "Servicio Nacional de Bibliotecas para Personas Ciegas y con Discapacidades de Lectura (NLS), Biblioteca del Congreso",
+   "page_date": "la página no muestra fecha",
+   "es": {
+    "url": "https://www.loc.gov/nls/es/",
+    "title": "NLS en la Biblioteca del Congreso",
+    "page_date": "la página no muestra fecha",
+    "related": true,
+    "read": "revisada el 21 de diciembre de 2026 en una copia guardada el 1 de octubre de 2026"
+   }
+  },
+  "amputee-support": {
+   "publisher": "Amputee Coalition",
+   "page_date": "la página no muestra fecha"
+  },
+  "nkf-cares": {
+   "publisher": "National Kidney Foundation (Fundación Nacional del Riñón)",
+   "page_date": "la página no muestra fecha",
+   "es": {
+    "url": "https://www.kidney.org/es/tratamiento-apoyo/cares",
+    "title": "NKF Cares: Línea de ayuda con información para pacientes",
+    "page_date": "la página no muestra fecha",
+    "read": "revisada el 21 de diciembre de 2026"
+   }
+  },
+  "ada-sa-faq": {
+   "publisher": "Departamento de Justicia de EE. UU., División de Derechos Civiles (ADA.gov)",
+   "page_date": "actualizada por última vez el 28 de febrero de 2020"
+  },
+  "nhtsa-drive": {
+   "publisher": "Administración Nacional de Seguridad del Tráfico en las Carreteras (NHTSA)",
+   "page_date": "la página no muestra fecha"
+  },
+  "cdc-low": {
+   "publisher": "Centros para el Control y la Prevención de Enfermedades (CDC)",
+   "page_date": "16 de mayo de 2024",
+   "es": {
+    "url": "https://cdc.gov/diabetes/es/about/acerca-de-los-niveles-bajos-de-azucar-en-la-sangre-hipoglucemia.html",
+    "title": "Acerca de los niveles bajos de azúcar en la sangre (hipoglucemia)",
+    "page_date": "31 de mayo de 2024",
+    "read": "revisada el 21 de diciembre de 2026"
+   }
+  },
+  "cdc-low-tx": {
+   "publisher": "Centros para el Control y la Prevención de Enfermedades (CDC)",
+   "page_date": "15 de mayo de 2024",
+   "es": {
+    "url": "https://www.cdc.gov/diabetes/es/treatment/tratamiento-de-los-niveles-bajos-de-azucar-en-la-sangre-hipoglucemia.html",
+    "title": "Tratamiento de los niveles bajos de azúcar en la sangre (hipoglucemia)",
+    "page_date": "25 de abril de 2024",
+    "read": "revisada el 21 de diciembre de 2026 en una copia guardada el 20 de diciembre de 2026"
+   }
+  },
+  "cdc-dka": {
+   "publisher": "Centros para el Control y la Prevención de Enfermedades (CDC)",
+   "page_date": "15 de mayo de 2024",
+   "es": {
+    "url": "https://www.cdc.gov/diabetes/es/about/acerca-de-la-cetoacidosis-diabetica.html",
+    "title": "Acerca de la cetoacidosis diabética",
+    "page_date": "12 de abril de 2024",
+    "read": "revisada el 21 de diciembre de 2026"
+   }
+  },
+  "ada-cfi": {
+   "publisher": "American Diabetes Association (Asociación Americana de la Diabetes)",
+   "page_date": "la página no muestra fecha",
+   "es": {
+    "url": "https://diabetes.org/es/sobre-nosotros/informaci%C3%B3n-del-centro",
+    "title": "Póngase en contacto con el Centro de Información",
+    "page_date": "la página no muestra fecha",
+    "read": "revisada el 21 de diciembre de 2026"
+   }
+  },
+  "novocare": {
+   "publisher": "Novo Nordisk (NovoCare)",
+   "page_date": "la página no muestra fecha"
+  },
+  "ihs-sdpi": {
+   "publisher": "Servicio de Salud Indígena (IHS)",
+   "page_date": "la página no muestra fecha"
+  }
+ },
+ "sections": [
+  {
+   "id": "rights",
+   "title": "Sus derechos en el trabajo",
+   "icon": "rights_legal",
+   "lead": "Según la Ley de Estadounidenses con Discapacidades (ADA), con los cambios de la Ley de Enmiendas a la ADA, se debe concluir fácilmente que las personas con diabetes tienen una discapacidad, porque la diabetes limita sustancialmente la función endocrina.",
+   "lead_src": [
+    "eeoc-diabetes"
+   ],
+   "points": [
+    {
+     "text": "Un empleador no puede preguntarle a quien solicita un empleo sobre una condición médica, ni exigirle un examen médico, antes de ofrecerle el trabajo.",
+     "src": [
+      "eeoc-diabetes"
+     ]
+    },
+    {
+     "text": "Entre las adaptaciones razonables que menciona la EEOC están un lugar privado para medirse el azúcar en la sangre o ponerse insulina, un lugar para descansar hasta que el azúcar vuelva a lo normal, descansos para comer, beber, tomar medicinas o hacerse la prueba, permiso para recibir tratamiento o capacitación sobre la diabetes, un cambio de horario y un taburete para alguien con neuropatía diabética.",
+     "src": [
+      "eeoc-diabetes"
+     ]
+    },
+    {
+     "text": "Un empleador puede negarse a contratar a alguien, o sacarlo de su puesto, por seguridad solo si la persona representa una amenaza directa: un riesgo importante de daño sustancial que una adaptación razonable no puede eliminar, juzgado con hechos objetivos sobre la capacidad actual de la persona para hacer el trabajo de forma segura.",
+     "src": [
+      "eeoc-diabetes"
+     ]
+    },
+    {
+     "text": "Por lo general, una queja (cargo) por discriminación en el empleo debe presentarse ante la EEOC dentro de los 180 días, o de los 300 días donde una agencia estatal o local también hace cumplir una ley contra esa práctica.",
+     "src": [
+      "eeoc-diabetes"
+     ]
+    },
+    {
+     "text": "La Job Accommodation Network (Red de Adaptaciones en el Trabajo) da asesoría gratuita y confidencial sobre las adaptaciones en el trabajo y la ADA. Sus ideas para la diabetes incluyen descansos para comer, un lugar para medirse el azúcar en la sangre, tapetes antifatiga, espacio para sentarse o estar de pie, y permitir que un animal de servicio vaya al trabajo.",
+     "src": [
+      "jan-diabetes"
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "id": "card-jan",
+     "name": "Job Accommodation Network (JAN)",
+     "org": "Job Accommodation Network",
+     "text": "Asesoría gratuita y confidencial para trabajadores y empleadores sobre las adaptaciones en el trabajo y la ADA, incluidas adaptaciones para la diabetes, la neuropatía y la pérdida de la vista.",
+     "next": "Llame o use el sitio web antes de pedírselo a su empleador, para que pueda nombrar una adaptación específica.",
+     "record": "us-jan",
+     "phone": "800-526-7234",
+     "phone_on_source": "(800) 526-7234",
+     "phone_src": "jan-diabetes",
+     "links": [
+      {
+       "href": "https://askjan.org/disabilities/Diabetes.cfm",
+       "label": "Ideas de adaptaciones para la diabetes de JAN",
+       "lang": "en"
+      }
+     ],
+     "src": [
+      "jan-diabetes"
+     ]
+    },
+    {
+     "id": "card-eeoc",
+     "name": "Comisión para la Igualdad de Oportunidades en el Empleo (EEOC)",
+     "org": "Comisión para la Igualdad de Oportunidades en el Empleo de EE. UU.",
+     "text": "Recibe quejas (cargos) por discriminación en el empleo contra empleadores privados y gobiernos estatales y locales.",
+     "next": "Anote las fechas, los nombres y lo que se dijo, y presente la queja antes de la fecha límite.",
+     "phone": "1-800-669-4000",
+     "phone_on_source": "1-800-669-4000",
+     "phone_src": "eeoc-diabetes",
+     "links": [
+      {
+       "href": "https://www.eeoc.gov/es/laws/guidance/preguntas-y-respuestas-sobre-la-diabetes-en-el-lugar-de-trabajo-y-la-ley-de",
+       "label": "La diabetes en el lugar de trabajo y la ADA, en español"
+      }
+     ],
+     "src": [
+      "eeoc-diabetes"
+     ]
+    }
+   ],
+   "after": "<p class=\"meta\">Ayuda paso a paso con un problema en el trabajo y otras leyes: <a href=\"know-your-rights.html#work\" hreflang=\"en\">Conozca sus derechos en el trabajo</a> (en inglés) · <a href=\"empleo-discapacidad.html#accommodations\">Cómo pedir adaptaciones</a></p>"
+  },
+  {
+   "id": "social-security",
+   "title": "Incapacidad del Seguro Social",
+   "icon": "benefits",
+   "lead": "El Seguro Social no tiene una lista de incapacidad aparte para la diabetes en adultos. Mira lo que la diabetes ha causado en otras partes del cuerpo y cuánto trabajo usted todavía puede hacer.",
+   "lead_src": [
+    "ssa-900"
+   ],
+   "points": [
+    {
+     "text": "El Seguro Social evalúa las complicaciones de la diabetes según las listas del sistema del cuerpo que afectan: la amputación por enfermedad neurovascular diabética y gangrena (1.00), la retinopatía diabética (2.00), la enfermedad de las arterias coronarias y la enfermedad vascular periférica (4.00), la gastroparesia (5.00), la enfermedad renal diabética (6.00), las infecciones de la piel que sanan mal (8.00), la neuropatía diabética (11.00), y los problemas cognitivos, la depresión y la ansiedad (12.00).",
+     "src": [
+      "ssa-900"
+     ]
+    },
+    {
+     "text": "Las convulsiones o la pérdida del conocimiento por un nivel muy bajo de azúcar en la sangre se evalúan según la lista 11.00, y la confusión o los problemas de memoria según la 12.00.",
+     "src": [
+      "ssa-900"
+     ]
+    },
+    {
+     "text": "Si no se cumple ninguna lista, el Seguro Social pasa a decidir si usted todavía puede hacer su trabajo anterior u otro trabajo.",
+     "src": [
+      "ssa-900"
+     ]
+    },
+    {
+     "text": "Un niño menor de 6 años con cualquier tipo de diabetes que necesita insulina todos los días se considera discapacitado según la lista 109.08 hasta cumplir 6 años. Después, la diabetes del niño se juzga con las otras reglas.",
+     "src": [
+      "ssa-10900"
+     ]
+    },
+    {
+     "text": "Para un niño de 6 años o más que necesita la supervisión de un adulto las 24 horas para la insulina, la comida y la actividad para sobrevivir, el Seguro Social determina que la condición equivale funcionalmente a las listas.",
+     "src": [
+      "ssa-10900"
+     ]
+    }
+   ],
+   "after": "<p class=\"meta\">Cómo solicitar, qué enviar y cómo apelar una negación: <a href=\"incapacidad-seguro-social.html\">Guía de incapacidad del Seguro Social</a></p>"
+  },
+  {
+   "id": "feet",
+   "title": "Daño en los nervios y cuidado de los pies",
+   "icon": "medical",
+   "lead": "La diabetes puede dañar los nervios, de modo que usted pierde la sensibilidad en los pies y no nota una cortada o una ampolla, y puede reducir la circulación de la sangre, así que las heridas sanan lentamente. Las úlceras en los pies y la gangrena que no mejoran pueden llevar a la amputación de un dedo del pie, del pie o de parte de la pierna.",
+   "lead_src": [
+    "niddk-feet"
+   ],
+   "steps_title": "El cuidado diario de los pies que recomienda el NIDDK",
+   "steps": [
+    {
+     "text": "Revísese los pies todos los días, también entre los dedos. Use un espejo, o pídale a alguien que los mire si usted no puede verlos.",
+     "src": [
+      "niddk-feet"
+     ]
+    },
+    {
+     "text": "Busque cortadas, llagas, manchas rojas, hinchazón, ampollas, uñas encarnadas, callos, durezas y zonas calientes, y cubra con una venda una ampolla, una cortada o una llaga.",
+     "src": [
+      "niddk-feet"
+     ]
+    },
+    {
+     "text": "Use zapatos y calcetines todo el tiempo, incluso dentro de la casa, y revise el interior de los zapatos antes de ponérselos.",
+     "src": [
+      "niddk-feet"
+     ]
+    },
+    {
+     "text": "Pídale a su equipo de salud que le revise los pies en cada consulta, y hágase un examen completo de los pies por lo menos una vez al año.",
+     "src": [
+      "niddk-feet"
+     ]
+    }
+   ],
+   "points": [
+    {
+     "text": "Llame enseguida a su proveedor de salud si tiene una cortada, una ampolla o un moretón que no empieza a sanar después de unos días, piel que se pone roja, caliente o adolorida, un callo con sangre seca adentro, o una infección que se pone negra y huele mal.",
+     "src": [
+      "niddk-feet"
+     ]
+    },
+    {
+     "text": "Si tiene daño en la parte baja de las piernas relacionado con la diabetes que aumenta el riesgo de perder una extremidad, la Parte B de Medicare cubre un examen de los pies cada 6 meses por un podiatra u otro especialista en el cuidado de los pies.",
+     "src": [
+      "cms-diabetes"
+     ]
+    },
+    {
+     "text": "Con diabetes y una enfermedad grave de los pies relacionada con la diabetes, la Parte B cubre cada año un par de zapatos de profundidad (con plantilla profunda) y 3 pares de plantillas, o un par de zapatos moldeados a la medida con plantillas y 2 pares más de plantillas.",
+     "src": [
+      "cms-diabetes"
+     ]
+    },
+    {
+     "text": "El médico que trata su diabetes debe certificar que usted necesita zapatos terapéuticos, un podiatra u otro proveedor calificado los receta, y un pedortista, un ortesista, un protesista u otra persona calificada se los ajusta.",
+     "src": [
+      "cms-diabetes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limb-loss",
+   "title": "Amputación y pérdida de una extremidad",
+   "icon": "equipment",
+   "lead": "Después de una amputación, la Parte B de Medicare cubre piernas y brazos artificiales necesarios por razones médicas cuando un médico u otro proveedor de salud los ordena. Después del deducible de la Parte B, usted paga el 20% de la cantidad aprobada por Medicare.",
+   "lead_src": [
+    "mcare-limbs"
+   ],
+   "points": [
+    {
+     "text": "La Parte B de Medicare cubre el tratamiento necesario por razones médicas de una herida quirúrgica o tratada quirúrgicamente. Después del deducible, usted paga el 20%, más un copago si lo recibe como paciente ambulatorio en un hospital.",
+     "src": [
+      "mcare-dressings"
+     ]
+    },
+    {
+     "text": "La Amputee Coalition ofrece grupos de apoyo mensuales y gratuitos por Zoom para personas con pérdida o diferencia de una extremidad y sus familias, un grupo para cuidadores y un grupo para adultos jóvenes, y tiene una lista de grupos locales en persona.",
+     "src": [
+      "amputee-support"
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "id": "card-amputee",
+     "name": "Amputee Coalition",
+     "org": "Amputee Coalition",
+     "text": "Grupos de apoyo, apoyo entre pares e información para personas con pérdida de una extremidad, sus familias y sus cuidadores.",
+     "next": "Pregunte por un grupo de apoyo cerca de usted o en línea, y por la posibilidad de hablar con alguien que pasó por la misma amputación.",
+     "record": "us-amputee-coalition-support",
+     "phone": "888-267-5669",
+     "phone_on_source": "+1-888-267-5669",
+     "phone_label": "De lunes a viernes, de 8:00 a 5:00, según la página (en inglés)",
+     "phone_src": "amputee-support",
+     "links": [
+      {
+       "href": "https://amputee-coalition.org/service/find-a-support-group/",
+       "label": "Buscar un grupo de apoyo",
+       "lang": "en"
+      }
+     ],
+     "src": [
+      "amputee-support"
+     ]
+    }
+   ],
+   "after": "<p class=\"meta\">Sillas de ruedas, andadores, rampas y cambios en la casa después de una amputación: <a href=\"equipo-medico-gratis.html\">Equipo gratis o de bajo costo</a> · <a href=\"modificaciones-hogar.html\">Ayuda para pagar modificaciones del hogar</a> · <a href=\"vehiculos-adaptados.html\">Controles manuales y vehículos adaptados</a></p>"
+  },
+  {
+   "id": "vision",
+   "title": "Pérdida de la vista",
+   "icon": "sensory",
+   "lead": "La retinopatía diabética puede causar pérdida de la vista y ceguera, y en sus primeras etapas por lo general no da síntomas. El Instituto Nacional del Ojo (National Eye Institute) dice que las personas con diabetes deben hacerse un examen completo de los ojos con dilatación de las pupilas por lo menos una vez al año.",
+   "lead_src": [
+    "nei-dr"
+   ],
+   "points": [
+    {
+     "text": "Los tratamientos incluyen inyecciones, tratamiento con láser y un tipo de cirugía del ojo llamada vitrectomía. El tratamiento no revierte el daño, pero puede evitar que la vista empeore.",
+     "src": [
+      "nei-dr"
+     ]
+    },
+    {
+     "text": "La Parte B de Medicare cubre un examen de los ojos para la retinopatía diabética una vez al año, hecho por un médico de los ojos legalmente autorizado para hacer la prueba en su estado. Después del deducible, usted paga el 20%.",
+     "src": [
+      "mcare-eye"
+     ]
+    },
+    {
+     "text": "La rehabilitación visual le ayuda a aprovechar al máximo la vista que tiene: capacitación para el empleo, iluminación y ayudas para leer, lupas y lectores de pantalla, destrezas para la vida diaria, consejería y ayuda con el transporte. Puede empezar con su médico de los ojos o buscar los servicios por su cuenta.",
+     "src": [
+      "nei-rehab"
+     ]
+    },
+    {
+     "text": "El Servicio Nacional de Bibliotecas (National Library Service) presta libros en braille y audiolibros gratis, por correo o para descargar, a cualquier persona que no puede leer la letra impresa común por una discapacidad visual o física. Un médico, un médico de los ojos, una enfermera, un terapeuta o un profesional de una agencia certifica que la persona califica.",
+     "src": [
+      "nls-faq"
+     ]
+    }
+   ],
+   "after": "<p class=\"meta\">La agencia de cada estado para residentes ciegos o con baja visión, la biblioteca de libros parlantes y la ayuda para adultos mayores que pierden la vista: <a href=\"blind-low-vision.html\" hreflang=\"en\">Guía para personas ciegas o con baja visión</a> (en inglés)</p>"
+  },
+  {
+   "id": "kidneys",
+   "title": "Enfermedad de los riñones y diálisis",
+   "icon": "medical",
+   "lead": "La diabetes es la causa principal de la enfermedad de los riñones. Alrededor de 1 de cada 3 adultos con diabetes tiene enfermedad de los riñones, y la mayoría no tiene síntomas, así que la única forma de saberlo es hacerse las pruebas.",
+   "lead_src": [
+    "niddk-dkd"
+   ],
+   "points": [
+    {
+     "text": "El NIDDK dice que se haga las pruebas de enfermedad de los riñones cada año si tiene diabetes tipo 2, o si ha tenido diabetes tipo 1 por más de 5 años. Las pruebas son un análisis de orina para buscar albúmina y un análisis de sangre que mide qué tan bien filtran los riñones.",
+     "src": [
+      "niddk-dkd"
+     ]
+    },
+    {
+     "text": "Los tratamientos para la falla de los riñones son la hemodiálisis, la diálisis peritoneal y el trasplante de riñón, o el manejo conservador sin ninguno de los dos. La hemodiálisis en un centro por lo general es tres veces por semana.",
+     "src": [
+      "niddk-kf"
+     ]
+    },
+    {
+     "text": "Puede obtener Medicare a cualquier edad si sus riñones dejaron de funcionar y necesita diálisis con regularidad o tuvo un trasplante, y cumple los requisitos de trabajo o de beneficios. La cobertura por lo general empieza el primer día del cuarto mes de diálisis, o antes con capacitación para hacer la diálisis en casa.",
+     "src": [
+      "mcare-esrd"
+     ]
+    },
+    {
+     "text": "La Parte B de Medicare puede cubrir la terapia de nutrición médica con una referencia del médico si tiene diabetes o enfermedad de los riñones, y usted no paga nada si califica.",
+     "src": [
+      "cms-diabetes"
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "id": "card-nkf",
+     "name": "Línea de ayuda NKF Cares",
+     "org": "National Kidney Foundation (Fundación Nacional del Riñón)",
+     "text": "Ayuda para pacientes, familiares y compañeros de cuidado que enfrentan la enfermedad de los riñones, la diálisis o un trasplante.",
+     "next": "Llame con sus preguntas sobre las opciones de tratamiento, la diálisis o cómo pagar la atención.",
+     "record": "us-nkf-cares",
+     "phone": "855-653-2273",
+     "phone_on_source": "855.653.2273",
+     "phone_label": "De lunes a viernes, de 9 a. m. a 7 p. m., hora del Este, según la página",
+     "phone_src": "nkf-cares",
+     "links": [
+      {
+       "href": "https://www.kidney.org/es/tratamiento-apoyo/cares",
+       "label": "NKF Cares en español"
+      }
+     ],
+     "src": [
+      "nkf-cares"
+     ]
+    }
+   ],
+   "after": "<p class=\"meta\">Cómo llegar a la diálisis: <a href=\"rides.html\" hreflang=\"en\">Transporte de Medicaid a citas médicas, estado por estado</a> (en inglés) · <a href=\"paratransito.html\">El paratránsito de la ADA</a> · <a href=\"local-help.html?category=transportation\" hreflang=\"en\">Transporte cerca de usted en el directorio</a> (en inglés)</p>"
+  },
+  {
+   "id": "supplies",
+   "title": "Suministros, equipo y el costo de la insulina",
+   "icon": "funding",
+   "lead": "La Parte B de Medicare cubre los medidores de azúcar en la sangre para la casa y suministros como tiras reactivas y lancetas. Después del deducible de la Parte B, usted paga el 20% de la cantidad aprobada por Medicare.",
+   "lead_src": [
+    "cms-diabetes"
+   ],
+   "points": [
+    {
+     "text": "La Parte B cubre un monitor continuo de glucosa si usa insulina o ha tenido niveles bajos de azúcar en la sangre, y usted o su cuidador recibieron capacitación para usarlo.",
+     "src": [
+      "cms-diabetes"
+     ]
+    },
+    {
+     "text": "La Parte B puede cubrir una bomba de insulina como equipo médico duradero, y la insulina que se usa con ella.",
+     "src": [
+      "cms-diabetes"
+     ]
+    },
+    {
+     "text": "Con Medicare, usted no paga más de $35 por el suministro de un mes de insulina cubierta por la Parte B o la Parte D, y el deducible no se aplica.",
+     "src": [
+      "cms-diabetes"
+     ]
+    },
+    {
+     "text": "Consiga los suministros en una farmacia o con un proveedor que participe en Medicare y acepte la asignación. Si no acepta la asignación, usted paga el cargo completo en el momento del servicio.",
+     "src": [
+      "cms-diabetes"
+     ]
+    },
+    {
+     "text": "La Parte B cubre la capacitación para el autocontrol de la diabetes con una orden por escrito de su médico.",
+     "src": [
+      "cms-diabetes"
+     ]
+    },
+    {
+     "text": "MyInsulinRx de Novo Nordisk ofrece sus insulinas cubiertas por tan solo $35 al mes a personas con seguro comercial o sin seguro, y su Programa de Asistencia al Paciente (Patient Assistance Program) puede dar medicina para la diabetes gratis a personas sin seguro o con Medicare.",
+     "src": [
+      "novocare"
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "id": "card-medicare",
+     "name": "Medicare",
+     "org": "Centros de Servicios de Medicare y Medicaid (CMS)",
+     "text": "Preguntas sobre lo que Medicare cubre para los suministros de diabetes, los zapatos, los exámenes de los ojos y la capacitación, y cómo encontrar un proveedor que acepte la asignación.",
+     "next": "Antes de hacer un pedido, pregunte si su proveedor participa en Medicare y acepta la asignación.",
+     "phone": "1-800-633-4227",
+     "phone_on_source": "1-800-MEDICARE (1-800-633-4227)",
+     "phone_label": "1-800-MEDICARE. TTY 1-877-486-2048, según la publicación",
+     "phone_src": "cms-diabetes",
+     "links": [
+      {
+       "href": "https://es.medicare.gov/publications/11022-s-medicare-coverage-of-diabetes-supplies-services-prevention-programs.pdf",
+       "label": "Cobertura Medicare de suministros y servicios para la diabetes, en español (PDF)"
+      }
+     ],
+     "src": [
+      "cms-diabetes"
+     ]
+    }
+   ],
+   "after": "<p>Cómo pagar la insulina y los suministros, cada programa de los fabricantes y para quién es, y el límite al precio de la insulina en su estado: <a href=\"https://travisvought.com/ephraimslaw/help.html\" hreflang=\"en\" rel=\"noopener\" target=\"_blank\">Ephraim’s Law: cómo conseguir insulina<span class=\"vh\"> (se abre en otra pestaña)</span></a> (en inglés). Ephraim’s Law también sigue <a href=\"https://travisvought.com/ephraimslaw/\" hreflang=\"en\" rel=\"noopener\" target=\"_blank\">los precios de la insulina, las votaciones y el dinero detrás de ellas<span class=\"vh\"> (se abre en otra pestaña)</span></a> (en inglés).</p><p class=\"meta\">Sillas de ruedas, andadores y otro equipo que pagan Medicare, Medicaid y el VA: <a href=\"equipo-medico-gratis.html\">Equipo gratis o de bajo costo</a></p>"
+  },
+  {
+   "id": "service-dogs",
+   "title": "Perros de alerta para la diabetes",
+   "icon": "service_dog",
+   "lead": "Según la ADA, un perro entrenado para avisarle a una persona con diabetes cuando el azúcar en la sangre llega a niveles altos o bajos es un animal de servicio, porque hace un trabajo o una tarea para una persona con una discapacidad.",
+   "lead_src": [
+    "ada-sa-faq"
+   ],
+   "points": [
+    {
+     "text": "El personal solo puede hacer dos preguntas: si el perro es un animal de servicio que se necesita por una discapacidad, y qué trabajo o tarea ha sido entrenado para hacer. No puede exigir una certificación.",
+     "src": [
+      "ada-sa-faq"
+     ]
+    },
+    {
+     "text": "El perro ya debe estar entrenado antes de poder llevarlo a lugares públicos según la ADA. Algunas leyes estatales o locales cubren a los perros en entrenamiento.",
+     "src": [
+      "ada-sa-faq"
+     ]
+    },
+    {
+     "text": "Por lo general, una tienda espera que un perro de servicio esté en el piso o que lo carguen, pero una persona con diabetes puede llevar a un perro de alerta de glucosa en una mochila sobre el pecho, cerca de la cara, para que pueda percibir los cambios en el aliento.",
+     "src": [
+      "ada-sa-faq"
+     ]
+    }
+   ],
+   "after": "<p class=\"meta\">La vivienda, volar, cuando le piden que se vaya y cómo encontrar un perro entrenado: <a href=\"service-animals.html\" hreflang=\"en\">Guía de animales de servicio</a> (en inglés)</p>"
+  },
+  {
+   "id": "driving",
+   "title": "Manejar con diabetes",
+   "icon": "transportation",
+   "lead": "Un nivel bajo o muy alto de azúcar en la sangre puede darle sueño, mareo, confusión o vista borrosa al manejar, y el daño en los nervios puede hacer difícil sentir el pedal del freno. El primer consejo de la NHTSA (Administración Nacional de Seguridad del Tráfico en las Carreteras) es hablar con su familia y con su proveedor de salud.",
+   "lead_src": [
+    "nhtsa-drive"
+   ],
+   "points": [
+    {
+     "text": "Tenga a la mano su medidor y algo de comer. En cuanto sienta señales de que el azúcar le bajó, oríllese y mídaselo, y no vuelva a manejar hasta que esté otra vez en su rango normal.",
+     "src": [
+      "nhtsa-drive"
+     ]
+    },
+    {
+     "text": "Si el azúcar le baja sin ninguna señal de aviso, no maneje, y hable con su proveedor de salud.",
+     "src": [
+      "nhtsa-drive"
+     ]
+    },
+    {
+     "text": "Un terapeuta ocupacional con capacitación especial en destrezas de manejo puede evaluar cómo maneja. Pregunte en los hospitales y centros de rehabilitación de su zona.",
+     "src": [
+      "nhtsa-drive"
+     ]
+    },
+    {
+     "text": "Si tiene que manejar menos o dejar de manejar, la NHTSA menciona que lo lleven familiares y amigos, los taxis, los vehículos de enlace (shuttles), el transporte público y el paratránsito.",
+     "src": [
+      "nhtsa-drive"
+     ]
+    }
+   ],
+   "after": "<p class=\"meta\">Para las reglas médicas de su estado sobre la licencia de manejar, pregunte a la agencia de vehículos motorizados de su estado. Controles manuales y cambios al vehículo: <a href=\"vehiculos-adaptados.html\">Vehículos adaptados</a> · Permisos de estacionamiento: <a href=\"estacionamiento-discapacidad.html\">Estacionamiento por discapacidad</a></p>"
+  },
+  {
+   "id": "work",
+   "title": "Volver a trabajar: rehabilitación vocacional",
+   "icon": "work_school",
+   "lead": "La agencia de rehabilitación vocacional de cada estado, del directorio de este sitio. Cada programa en las páginas de los estados indica su fuente y la fecha en que se revisó.",
+   "directory_list": {
+    "pattern": "[a-z]{2}-vr-agency",
+    "group": "work_school",
+    "title": "Rehabilitación vocacional por estado",
+    "label": "{state}: rehabilitación vocacional y ayuda para encontrar empleo"
+   },
+   "after": "<p class=\"meta\">Cómo funciona la rehabilitación vocacional, el Boleto para Trabajar y cómo conservar los beneficios mientras trabaja: <a href=\"empleo-discapacidad.html\">Guía de empleo y trabajo</a></p>"
+  },
+  {
+   "id": "emergencies",
+   "title": "Conozca las señales de alerta",
+   "icon": "clock",
+   "lead": "Un nivel bajo de azúcar en la sangre y la cetoacidosis diabética (CAD, o DKA en inglés) pueden convertirse en emergencias. La familia, los amigos y los compañeros de trabajo deben conocer las señales y saber qué hacer.",
+   "lead_src": [
+    "cdc-low-tx"
+   ],
+   "points": [
+    {
+     "text": "Las señales comunes de un nivel bajo de azúcar en la sangre son latidos rápidos del corazón, temblores, sudor, nerviosismo, irritabilidad o confusión, mareo y hambre. Si empeora, la persona puede sentirse débil, tener dificultad para caminar o ver, actuar de forma extraña o tener una convulsión.",
+     "src": [
+      "cdc-low"
+     ]
+    },
+    {
+     "text": "Un nivel muy bajo de azúcar en la sangre puede hacer que la persona se desmaye, y muchas veces necesita que otra persona la trate.",
+     "src": [
+      "cdc-low"
+     ]
+    },
+    {
+     "text": "El glucagón inyectable es la mejor forma de tratar un nivel muy bajo de azúcar en la sangre. Busque atención médica de emergencia justo después de una inyección de glucagón. Si alguien usa glucagón, las personas a su alrededor deben saber cómo y cuándo usarlo y dónde se guarda.",
+     "src": [
+      "cdc-low-tx"
+     ]
+    },
+    {
+     "text": "Las primeras señales de la CAD son tener mucha sed y orinar mucho más de lo normal. Las señales posteriores incluyen respiración rápida y profunda, piel y boca secas, la cara enrojecida, aliento con olor a fruta, dolor de cabeza, dolores musculares, cansancio, náuseas y vómitos, y dolor de estómago.",
+     "src": [
+      "cdc-dka"
+     ]
+    },
+    {
+     "text": "Vaya a la sala de emergencias o llame al 911 de inmediato si el azúcar en la sangre se mantiene en 300 mg/dL o más, el aliento huele a fruta, está vomitando y no puede retener comida ni bebidas, tiene dificultad para respirar o tiene varias señales de CAD.",
+     "src": [
+      "cdc-dka"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "caregivers",
+   "title": "Cómo apoyar a alguien con diabetes",
+   "icon": "daily_living",
+   "lead": "Si ayuda a alguien con diabetes, aprenda las señales de un nivel bajo de azúcar en la sangre, cómo medir el azúcar y qué hacer, y, si usa glucagón, cómo y cuándo dárselo y dónde se guarda.",
+   "lead_src": [
+    "cdc-low-tx"
+   ],
+   "points": [
+    {
+     "text": "Si alguien no puede ver ni alcanzar sus pies, el NIDDK sugiere que otra persona se los revise cada día y que un médico de los pies le corte las uñas gruesas o encarnadas.",
+     "src": [
+      "niddk-feet"
+     ]
+    },
+    {
+     "text": "NKF Cares responde preguntas de familiares y compañeros de cuidado, no solo de pacientes.",
+     "src": [
+      "nkf-cares"
+     ]
+    },
+    {
+     "text": "La Amputee Coalition tiene un grupo de apoyo mensual en línea para cuidadores no pagados, como cónyuges, parejas, familiares y amigos.",
+     "src": [
+      "amputee-support"
+     ]
+    },
+    {
+     "text": "El Centro de Información de la American Diabetes Association (Asociación Americana de la Diabetes) responde preguntas en inglés o en español, con intérpretes para otros idiomas, y puede orientarle sobre educación sobre la diabetes, recursos de ayuda económica y ayuda con la discriminación por diabetes.",
+     "src": [
+      "ada-cfi"
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "id": "card-ada",
+     "name": "Centro de Información de la Asociación Americana de la Diabetes",
+     "org": "American Diabetes Association (Asociación Americana de la Diabetes)",
+     "text": "Especialistas en información que responden preguntas sobre la diabetes y ponen a quien llama en contacto con clases de educación, recursos de ayuda económica y ayuda con la discriminación.",
+     "next": "Llame con su pregunta. Atienden en español, y puede pedir un intérprete para otro idioma.",
+     "record": "us-diabetes-center-for-information",
+     "phone": "800-342-2383",
+     "phone_on_source": "1-800-DIABETES (800-342-2383)",
+     "phone_label": "1-800-DIABETES, de lunes a viernes, de 9:00 a. m. a 5:30 p. m., hora del Este, según la página",
+     "phone_src": "ada-cfi",
+     "links": [
+      {
+       "href": "https://diabetes.org/es/sobre-nosotros/informaci%C3%B3n-del-centro",
+       "label": "Centro de Información, en español"
+      }
+     ],
+     "src": [
+      "ada-cfi"
+     ]
+    }
+   ],
+   "after": "<p class=\"meta\">Descansos para cuidadores y recibir pago por cuidar a un familiar: <a href=\"caregiver-respite.html\" hreflang=\"en\">Ayuda y relevo para cuidadores</a> (en inglés) · <a href=\"cuidador-familiar-pagado.html\">Recibir pago como cuidador familiar</a></p>"
+  },
+  {
+   "id": "more-help",
+   "title": "Más ayuda para usted",
+   "icon": "link",
+   "lead": "Nuestras guías hermanas tienen ayuda con la diabetes para las personas a las que sirven.",
+   "points": [
+    {
+     "text": "El Programa Especial de Diabetes para Indígenas (Special Diabetes Program for Indians) del Servicio de Salud Indígena (Indian Health Service) es un programa de subvenciones de $150 millones al año para la prevención y el tratamiento de la diabetes en los programas de salud del IHS, tribales e indígenas urbanos de todo Estados Unidos.",
+     "src": [
+      "ihs-sdpi"
+     ]
+    }
+   ],
+   "after": "<div class=\"sister-routes\"><ul class=\"iconlist\"><li><span><strong>Personas nativas e indígenas:</strong> <a href=\"https://ninas-map.com/\" hreflang=\"en\" rel=\"noopener\" target=\"_blank\">Nina’s Map<span class=\"vh\"> (se abre en otra pestaña)</span></a> (en inglés) reúne ayuda tribal, del Servicio de Salud Indígena y dirigida por personas nativas.</span></li><li><span><strong>Comunidades negras:</strong> <a href=\"https://afromaps.org/\" hreflang=\"en\" rel=\"noopener\" target=\"_blank\">Afromaps<span class=\"vh\"> (se abre en otra pestaña)</span></a> (en inglés) reúne ayuda de salud y comunitaria cerca de usted.</span></li><li><span><strong>Veteranos:</strong> la <a href=\"https://guide.vethomeguard.org/diabetes.html\" hreflang=\"en\" rel=\"noopener\" target=\"_blank\">Veteran Resource Guide<span class=\"vh\"> (se abre en otra pestaña)</span></a> (en inglés) trata la atención médica del VA, los reclamos por discapacidad y la ayuda en cada estado.</span></li><li><span><strong>Mamás y padres de un niño con diabetes:</strong> <a href=\"https://www.yogamomtalk.com/es/help/diabetes.html\" hreflang=\"es\" rel=\"noopener\" target=\"_blank\">Yoga Mom Talk en español<span class=\"vh\"> (se abre en otra pestaña)</span></a> tiene ayuda para las familias. El plan escolar de un niño: <a href=\"educacion-especial.html\">Educación especial y planes 504</a>.</span></li><li><span><strong>El día a día:</strong> <a href=\"https://earthrules.org/diabetes.html\" hreflang=\"en\" rel=\"noopener\" target=\"_blank\">Earth Rules<span class=\"vh\"> (se abre en otra pestaña)</span></a> (en inglés) trata las destrezas de la vida diaria que la escuela debió enseñar, desde la atención médica hasta el dinero.</span></li><li><span><strong>El precio de la insulina:</strong> <a href=\"https://travisvought.com/ephraimslaw/help.html\" hreflang=\"en\" rel=\"noopener\" target=\"_blank\">Ephraim’s Law: cómo conseguir insulina<span class=\"vh\"> (se abre en otra pestaña)</span></a> (en inglés) sigue lo que cuesta la insulina, cómo votaron los legisladores y cómo conseguirla.</span></li></ul></div>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "¿La diabetes es una discapacidad según la ADA?",
+   "a": "En la mayoría de los casos, sí. La EEOC dice que, según la ADA, con los cambios de la Ley de Enmiendas a la ADA, se debe concluir fácilmente que las personas con diabetes tienen una discapacidad, porque la diabetes limita sustancialmente la función endocrina.",
+   "src": [
+    "eeoc-diabetes"
+   ]
+  },
+  {
+   "q": "¿Puedo recibir beneficios por incapacidad del Seguro Social por la diabetes?",
+   "a": "No hay una lista aparte para la diabetes en adultos. El Seguro Social mira complicaciones como la amputación, la retinopatía diabética, la enfermedad de los riñones, la neuropatía y las enfermedades del corazón o de los vasos sanguíneos según las listas de esos sistemas del cuerpo, y cuánto trabajo usted todavía puede hacer.",
+   "src": [
+    "ssa-900"
+   ]
+  },
+  {
+   "q": "¿Medicare paga los zapatos para diabéticos?",
+   "a": "Sí, si tiene diabetes y una enfermedad grave de los pies relacionada con la diabetes. La Parte B cubre cada año un par de zapatos de profundidad y 3 pares de plantillas, o un par de zapatos moldeados a la medida con plantillas y 2 pares más de plantillas. El médico que trata su diabetes debe certificar que los necesita.",
+   "src": [
+    "cms-diabetes"
+   ]
+  },
+  {
+   "q": "¿Medicare cubre un monitor continuo de glucosa?",
+   "a": "La Parte B cubre uno si usa insulina o ha tenido niveles bajos de azúcar en la sangre, y usted o su cuidador recibieron capacitación para usarlo.",
+   "src": [
+    "cms-diabetes"
+   ]
+  },
+  {
+   "q": "¿Cuánto cuesta la insulina con Medicare?",
+   "a": "No más de $35 por el suministro de un mes de insulina cubierta por la Parte B o la Parte D, y el deducible no se aplica.",
+   "src": [
+    "cms-diabetes"
+   ]
+  },
+  {
+   "q": "¿Un perro de alerta para la diabetes es un animal de servicio?",
+   "a": "Sí. La ADA considera animal de servicio a un perro entrenado para avisarle a una persona con diabetes cuando el azúcar en la sangre llega a niveles altos o bajos. El personal solo puede preguntar si se necesita por una discapacidad y qué tarea está entrenado para hacer.",
+   "src": [
+    "ada-sa-faq"
+   ]
+  },
+  {
+   "q": "¿Cuándo es una emergencia la cetoacidosis diabética?",
+   "a": "Vaya a la sala de emergencias o llame al 911 de inmediato si el azúcar en la sangre se mantiene en 300 mg/dL o más, el aliento huele a fruta, está vomitando y no puede retener comida ni bebidas, tiene dificultad para respirar o tiene varias señales de cetoacidosis diabética.",
+   "src": [
+    "cdc-dka"
+   ]
+  }
+ ],
+ "related": [
+  {
+   "icon": "benefits",
+   "href": "incapacidad-seguro-social.html",
+   "label": "Incapacidad del Seguro Social",
+   "text": "cómo solicitar el SSDI o el SSI y cómo apelar"
+  },
+  {
+   "icon": "equipment",
+   "href": "equipo-medico-gratis.html",
+   "label": "Equipo gratis o de bajo costo",
+   "text": "sillas de ruedas, andadores y reparaciones"
+  },
+  {
+   "icon": "sensory",
+   "href": "blind-low-vision.html",
+   "label": "Ceguera y baja visión",
+   "text": "los programas de cada estado",
+   "lang": "en"
+  },
+  {
+   "icon": "transportation",
+   "href": "rides.html",
+   "label": "Transporte a citas médicas",
+   "text": "las líneas de transporte de Medicaid para la diálisis y las consultas",
+   "lang": "en"
+  },
+  {
+   "icon": "daily_living",
+   "href": "cuidador-familiar-pagado.html",
+   "label": "Recibir pago por cuidar a un familiar",
+   "text": "Medicaid, el VA, licencias del trabajo e impuestos"
+  },
+  {
+   "icon": "daily_living",
+   "href": "caregiver-respite.html",
+   "label": "Ayuda para cuidadores",
+   "text": "descansos y apoyo para cuidadores familiares",
+   "lang": "en"
+  },
+  {
+   "icon": "benefits",
+   "href": "local-help.html?category=benefits",
+   "label": "Beneficios y cobertura de salud en su estado",
+   "text": "Medicaid y asesoría gratis sobre beneficios",
+   "lang": "en"
+  }
+ ]
+}
