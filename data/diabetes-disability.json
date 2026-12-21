@@ -1,0 +1,906 @@
+{
+ "note": "Diabetes and disability, national (December 21, 2026): rights at work, Social Security, nerve damage and feet, limb loss, vision loss, kidney disease, supplies and insulin costs, alert dogs, driving, vocational rehabilitation by state, warning signs and caregivers. Every statement names the federal agency or organization page it comes from (sources below), each read on the date in checked; pages read from a stored copy carry the date that copy was read. No medication or insulin doses. Insulin prices and drugmaker programs are summarized from Medicare and NovoCare and linked to Ephraim’s Law for the full list and each state’s cap; Ephraim’s Law’s state caps come from a secondary list, so they are linked, not repeated here.",
+ "page": "diabetes-disability.html",
+ "title": "Diabetes and disability: rights, benefits, equipment and help",
+ "h1": "Diabetes and disability",
+ "description": "Help when diabetes leads to nerve damage, amputation, vision loss or kidney failure: rights at work, Social Security, Medicare supplies and caregiving.",
+ "eyebrow": "DIABETES · NEUROPATHY · LIMB LOSS · VISION · KIDNEYS",
+ "correction_subject": "Diabetes and disability page",
+ "footer_note": "This is general information, not medical or legal advice. It gives no medicine or insulin doses; follow your own care team’s plan.",
+ "checked_on": "2026-12-20",
+ "checked_label": "December 20 and 21, 2026",
+ "start": "Diabetes can lead to disability through nerve damage, amputation, vision loss and kidney failure. Here is help for living with those changes or supporting someone who is: your rights at work, Social Security, what Medicare pays for, equipment, driving, and the warning signs everyone around you should know.",
+ "start_paths": [
+  {
+   "icon": "rights_legal",
+   "who": "Having trouble at work?",
+   "text": "what the ADA says.",
+   "href": "#rights"
+  },
+  {
+   "icon": "benefits",
+   "who": "Can’t work anymore?",
+   "text": "how Social Security looks at diabetes.",
+   "href": "#social-security"
+  },
+  {
+   "icon": "medical",
+   "who": "Numb feet or a sore that won’t heal?",
+   "text": "foot care and shoes Medicare pays for.",
+   "href": "#feet"
+  },
+  {
+   "icon": "funding",
+   "who": "Paying for insulin and supplies?",
+   "text": "what Medicare covers and where to get help.",
+   "href": "#supplies"
+  },
+  {
+   "icon": "daily_living",
+   "who": "Helping someone with diabetes?",
+   "text": "what to know.",
+   "href": "#caregivers"
+  }
+ ],
+ "sections": [
+  {
+   "id": "rights",
+   "title": "Your rights at work",
+   "icon": "rights_legal",
+   "lead": "Under the Americans with Disabilities Act, as changed by the ADA Amendments Act, people with diabetes should easily be found to have a disability, because diabetes substantially limits endocrine function.",
+   "lead_src": [
+    "eeoc-diabetes"
+   ],
+   "points": [
+    {
+     "text": "An employer may not ask a job applicant about a medical condition, or require a medical exam, before making a job offer.",
+     "src": [
+      "eeoc-diabetes"
+     ]
+    },
+    {
+     "text": "Reasonable accommodations named by the EEOC include a private place to test blood sugar or take insulin, a place to rest until blood sugar is back to normal, breaks to eat, drink, take medicine or test, leave for treatment or diabetes training, a changed schedule, and a stool for someone with diabetic neuropathy.",
+     "src": [
+      "eeoc-diabetes"
+     ]
+    },
+    {
+     "text": "An employer may refuse or remove someone for safety only if the person poses a direct threat: a significant risk of substantial harm that a reasonable accommodation cannot remove, judged on objective facts about the person’s present ability to do the job safely.",
+     "src": [
+      "eeoc-diabetes"
+     ]
+    },
+    {
+     "text": "A charge of job discrimination generally has to be filed with the EEOC within 180 days, or 300 days where a state or local agency also enforces a law against the practice.",
+     "src": [
+      "eeoc-diabetes"
+     ]
+    },
+    {
+     "text": "The Job Accommodation Network gives free, confidential advice on job accommodations and the ADA. Its diabetes ideas include breaks for food, a place to test blood sugar, anti-fatigue mats, room to sit or stand, and letting a service animal come to work.",
+     "src": [
+      "jan-diabetes"
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "id": "card-jan",
+     "name": "Job Accommodation Network (JAN)",
+     "org": "Job Accommodation Network",
+     "text": "Free, confidential advice for workers and employers on job accommodations and the ADA, including accommodations for diabetes, neuropathy and vision loss.",
+     "next": "Call or use the website before you ask your employer, so you can name a specific accommodation.",
+     "record": "us-jan",
+     "phone": "800-526-7234",
+     "phone_on_source": "(800) 526-7234",
+     "phone_src": "jan-diabetes",
+     "links": [
+      {
+       "href": "https://askjan.org/disabilities/Diabetes.cfm",
+       "label": "JAN diabetes accommodation ideas"
+      }
+     ],
+     "src": [
+      "jan-diabetes"
+     ]
+    },
+    {
+     "id": "card-eeoc",
+     "name": "Equal Employment Opportunity Commission",
+     "org": "U.S. Equal Employment Opportunity Commission",
+     "text": "Takes charges of job discrimination against private employers and state and local governments.",
+     "next": "Write down dates, names and what was said, and file before the deadline.",
+     "phone": "1-800-669-4000",
+     "phone_on_source": "1-800-669-4000",
+     "phone_src": "eeoc-diabetes",
+     "links": [
+      {
+       "href": "https://www.eeoc.gov/laws/guidance/diabetes-workplace-and-ada",
+       "label": "Diabetes in the Workplace and the ADA"
+      }
+     ],
+     "src": [
+      "eeoc-diabetes"
+     ]
+    }
+   ],
+   "after": "<p class=\"meta\">Step-by-step help with a work problem, and other laws: <a href=\"know-your-rights.html#work\">Know your rights at work</a> · <a href=\"disability-jobs.html#accommodations\">Asking for accommodations</a></p>"
+  },
+  {
+   "id": "social-security",
+   "title": "Social Security disability",
+   "icon": "benefits",
+   "lead": "Social Security has no separate disability listing for diabetes in adults. It looks at what diabetes has done to other parts of the body, and at how much work you can still do.",
+   "lead_src": [
+    "ssa-900"
+   ],
+   "points": [
+    {
+     "text": "Social Security evaluates diabetes complications under the listings for the body system they affect: amputation after diabetic neurovascular disease and gangrene (1.00), diabetic retinopathy (2.00), coronary artery and peripheral vascular disease (4.00), gastroparesis (5.00), diabetic kidney disease (6.00), poorly healing skin infections (8.00), diabetic neuropathy (11.00), and cognitive problems, depression and anxiety (12.00).",
+     "src": [
+      "ssa-900"
+     ]
+    },
+    {
+     "text": "Seizures or loss of consciousness from severe low blood sugar are evaluated under 11.00, and confusion or memory problems under 12.00.",
+     "src": [
+      "ssa-900"
+     ]
+    },
+    {
+     "text": "If no listing is met, Social Security goes on to decide whether you can still do your past work or other work.",
+     "src": [
+      "ssa-900"
+     ]
+    },
+    {
+     "text": "A child under age 6 with any type of diabetes who needs daily insulin is considered disabled under listing 109.08 until age 6. After that, the child’s diabetes is judged under the other rules.",
+     "src": [
+      "ssa-10900"
+     ]
+    },
+    {
+     "text": "For a child age 6 or older who needs 24-hour adult supervision of insulin, food and activity to survive, Social Security finds that the condition functionally equals the listings.",
+     "src": [
+      "ssa-10900"
+     ]
+    }
+   ],
+   "after": "<p class=\"meta\">How to apply, what to send and how to appeal a denial: <a href=\"social-security-disability.html\">Social Security disability guide</a></p>"
+  },
+  {
+   "id": "feet",
+   "title": "Nerve damage and foot care",
+   "icon": "medical",
+   "lead": "Diabetes can damage nerves so you lose feeling in your feet and do not notice a cut or blister, and it can lower blood flow so sores heal slowly. Foot ulcers and gangrene that do not get better can lead to amputation of a toe, foot or part of the leg.",
+   "lead_src": [
+    "niddk-feet"
+   ],
+   "steps_title": "Daily foot care NIDDK recommends",
+   "steps": [
+    {
+     "text": "Check your feet every day, including between your toes. Use a mirror or ask someone to look if you cannot see them.",
+     "src": [
+      "niddk-feet"
+     ]
+    },
+    {
+     "text": "Look for cuts, sores, red spots, swelling, blisters, ingrown toenails, corns, calluses and warm spots, and cover a blister, cut or sore with a bandage.",
+     "src": [
+      "niddk-feet"
+     ]
+    },
+    {
+     "text": "Wear shoes and socks at all times, even indoors, and check inside your shoes before you put them on.",
+     "src": [
+      "niddk-feet"
+     ]
+    },
+    {
+     "text": "Ask your health care team to check your feet at every visit, and get a thorough foot exam at least once a year.",
+     "src": [
+      "niddk-feet"
+     ]
+    }
+   ],
+   "points": [
+    {
+     "text": "Call your health care provider right away for a cut, blister or bruise that does not start to heal after a few days, skin that turns red, warm or painful, a callus with dried blood inside, or an infection that turns black and smelly.",
+     "src": [
+      "niddk-feet"
+     ]
+    },
+    {
+     "text": "If you have diabetes-related lower leg damage that raises the risk of limb loss, Medicare Part B covers one foot exam every 6 months by a podiatrist or other foot care specialist.",
+     "src": [
+      "cms-diabetes"
+     ]
+    },
+    {
+     "text": "With diabetes and severe diabetes-related foot disease, Part B covers each year either one pair of depth-inlay shoes and 3 pairs of inserts, or one pair of custom-molded shoes with inserts and 2 more pairs of inserts.",
+     "src": [
+      "cms-diabetes"
+     ]
+    },
+    {
+     "text": "The doctor treating your diabetes must certify the need for therapeutic shoes, a podiatrist or other qualified provider prescribes them, and a pedorthist, orthotist, prosthetist or other qualified person fits them.",
+     "src": [
+      "cms-diabetes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limb-loss",
+   "title": "Amputation and limb loss",
+   "icon": "equipment",
+   "lead": "After an amputation, Medicare Part B covers medically necessary artificial legs and arms when a doctor or other health care provider orders them. After the Part B deductible, you pay 20% of the Medicare-approved amount.",
+   "lead_src": [
+    "mcare-limbs"
+   ],
+   "points": [
+    {
+     "text": "Medicare Part B covers medically necessary treatment of a surgical or surgically treated wound. After the deductible you pay 20%, plus a copayment in a hospital outpatient setting.",
+     "src": [
+      "mcare-dressings"
+     ]
+    },
+    {
+     "text": "The Amputee Coalition holds free monthly support groups on Zoom for people with limb loss or limb difference and their families, a caregiver group and a young adult group, and lists local in-person groups.",
+     "src": [
+      "amputee-support"
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "id": "card-amputee",
+     "name": "Amputee Coalition",
+     "org": "Amputee Coalition",
+     "text": "Support groups, peer support and information for people with limb loss, their families and caregivers.",
+     "next": "Ask about a support group near you or online, and about talking with someone who has been through the same amputation.",
+     "record": "us-amputee-coalition-support",
+     "phone": "888-267-5669",
+     "phone_on_source": "+1-888-267-5669",
+     "phone_label": "Weekdays 8:00 to 5:00, as listed on the page",
+     "phone_src": "amputee-support",
+     "links": [
+      {
+       "href": "https://amputee-coalition.org/service/find-a-support-group/",
+       "label": "Find a support group"
+      }
+     ],
+     "src": [
+      "amputee-support"
+     ]
+    }
+   ],
+   "after": "<p class=\"meta\">Wheelchairs, walkers, ramps and home changes after an amputation: <a href=\"free-medical-equipment.html\">Free and low-cost equipment</a> · <a href=\"home-modifications.html\">Paying for home modifications</a> · <a href=\"accessible-vehicles.html\">Hand controls and adapted vehicles</a></p>"
+  },
+  {
+   "id": "vision",
+   "title": "Vision loss",
+   "icon": "sensory",
+   "lead": "Diabetic retinopathy can cause vision loss and blindness, and its early stages usually have no symptoms. The National Eye Institute says people with diabetes should get a comprehensive dilated eye exam at least once a year.",
+   "lead_src": [
+    "nei-dr"
+   ],
+   "points": [
+    {
+     "text": "Treatments include injections, laser treatment and a type of eye surgery called a vitrectomy. Treatment does not undo damage, but it can stop vision from getting worse.",
+     "src": [
+      "nei-dr"
+     ]
+    },
+    {
+     "text": "Medicare Part B covers an eye exam for diabetic retinopathy once a year by an eye doctor who is legally allowed to do the test in your state. After the deductible you pay 20%.",
+     "src": [
+      "mcare-eye"
+     ]
+    },
+    {
+     "text": "Vision rehabilitation helps you make the most of the vision you have: job training, lighting and reading aids, magnifiers and screen readers, daily living skills, counseling and transportation help. You can start with your eye doctor, or find services on your own.",
+     "src": [
+      "nei-rehab"
+     ]
+    },
+    {
+     "text": "The National Library Service lends braille and talking books free, by mail or download, to anyone who cannot read regular print because of a visual or physical disability. A doctor, eye doctor, nurse, therapist or agency professional certifies eligibility.",
+     "src": [
+      "nls-faq"
+     ]
+    }
+   ],
+   "after": "<p class=\"meta\">Every state’s agency for blind and low-vision residents, talking-book library and help for older adults losing sight: <a href=\"blind-low-vision.html\">Blind and low vision guide</a></p>"
+  },
+  {
+   "id": "kidneys",
+   "title": "Kidney disease and dialysis",
+   "icon": "medical",
+   "lead": "Diabetes is the leading cause of kidney disease. About 1 in 3 adults with diabetes has kidney disease, and most people with it have no symptoms, so the only way to know is to get tested.",
+   "lead_src": [
+    "niddk-dkd"
+   ],
+   "points": [
+    {
+     "text": "NIDDK says to get tested for kidney disease every year if you have type 2 diabetes, or have had type 1 diabetes for more than 5 years. The tests are a urine check for albumin and a blood test of how well the kidneys filter.",
+     "src": [
+      "niddk-dkd"
+     ]
+    },
+    {
+     "text": "Kidney failure treatments are hemodialysis, peritoneal dialysis and a kidney transplant, or conservative management without either. In-center hemodialysis is usually three times each week.",
+     "src": [
+      "niddk-kf"
+     ]
+    },
+    {
+     "text": "You can get Medicare at any age if your kidneys have failed and you need regular dialysis or have had a transplant, and you meet the work or benefit requirements. Coverage usually starts the first day of the fourth month of dialysis, or earlier with home dialysis training.",
+     "src": [
+      "mcare-esrd"
+     ]
+    },
+    {
+     "text": "Medicare Part B may cover medical nutrition therapy with a doctor’s referral if you have diabetes or kidney disease, and you pay nothing if you qualify.",
+     "src": [
+      "cms-diabetes"
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "id": "card-nkf",
+     "name": "NKF Cares help line",
+     "org": "National Kidney Foundation",
+     "text": "Help for patients, family members and care partners dealing with kidney disease, dialysis or a transplant.",
+     "next": "Call with questions about treatment choices, dialysis or paying for care.",
+     "record": "us-nkf-cares",
+     "phone": "855-653-2273",
+     "phone_on_source": "855.653.2273",
+     "phone_label": "Monday to Friday, 9 a.m. to 7 p.m. Eastern, as listed on the page",
+     "phone_src": "nkf-cares",
+     "links": [
+      {
+       "href": "https://www.kidney.org/treatment-support/cares",
+       "label": "NKF Cares"
+      }
+     ],
+     "src": [
+      "nkf-cares"
+     ]
+    }
+   ],
+   "after": "<p class=\"meta\">Getting to dialysis: <a href=\"rides.html\">Medicaid rides to medical care, state by state</a> · <a href=\"paratransit.html\">ADA paratransit</a> · <a href=\"local-help.html?category=transportation\">Rides near you in the directory</a></p>"
+  },
+  {
+   "id": "supplies",
+   "title": "Supplies, equipment and insulin costs",
+   "icon": "funding",
+   "lead": "Medicare Part B covers home blood sugar meters and supplies such as test strips and lancets. After the Part B deductible, you pay 20% of the Medicare-approved amount.",
+   "lead_src": [
+    "cms-diabetes"
+   ],
+   "points": [
+    {
+     "text": "Part B covers a continuous glucose monitor if you take insulin or have a history of low blood sugar, and you or your caregiver have been trained to use it.",
+     "src": [
+      "cms-diabetes"
+     ]
+    },
+    {
+     "text": "Part B may cover an insulin pump as durable medical equipment, and the insulin used with it.",
+     "src": [
+      "cms-diabetes"
+     ]
+    },
+    {
+     "text": "With Medicare, you pay no more than $35 for a one-month supply of insulin covered by Part B or Part D, and the deductible does not apply.",
+     "src": [
+      "cms-diabetes"
+     ]
+    },
+    {
+     "text": "Get supplies from a pharmacy or supplier that takes part in Medicare and accepts assignment. If it does not accept assignment, you pay the whole charge at the time of service.",
+     "src": [
+      "cms-diabetes"
+     ]
+    },
+    {
+     "text": "Part B covers diabetes self-management training with a written order from your doctor.",
+     "src": [
+      "cms-diabetes"
+     ]
+    },
+    {
+     "text": "Novo Nordisk’s MyInsulinRx offers its covered insulins for as little as $35 a month to people with commercial insurance or none, and its Patient Assistance Program may give diabetes medicine free to people who are uninsured or have Medicare.",
+     "src": [
+      "novocare"
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "id": "card-medicare",
+     "name": "Medicare",
+     "org": "Centers for Medicare & Medicaid Services",
+     "text": "Questions about what Medicare covers for diabetes supplies, shoes, eye exams and training, and finding a supplier that accepts assignment.",
+     "next": "Ask whether your supplier participates in Medicare and accepts assignment before you order.",
+     "phone": "1-800-633-4227",
+     "phone_on_source": "1-800-MEDICARE (1-800-633-4227)",
+     "phone_label": "1-800-MEDICARE. TTY 1-877-486-2048, as listed in the publication",
+     "phone_src": "cms-diabetes",
+     "links": [
+      {
+       "href": "https://www.medicare.gov/publications/11022-medicare-coverage-of-diabetes-supplies-services-prevention-programs.pdf",
+       "label": "Medicare coverage of diabetes supplies and services"
+      }
+     ],
+     "src": [
+      "cms-diabetes"
+     ]
+    }
+   ],
+   "after": "<p>Paying for insulin and supplies, every drugmaker program and who it is for, and your state’s insulin price cap: <a href=\"https://travisvought.com/ephraimslaw/help.html\" rel=\"noopener\" target=\"_blank\">Ephraim’s Law: getting insulin<span class=\"vh\"> (new tab)</span></a>. Ephraim’s Law also tracks <a href=\"https://travisvought.com/ephraimslaw/\" rel=\"noopener\" target=\"_blank\">insulin prices, votes and the money behind them<span class=\"vh\"> (new tab)</span></a>.</p><p class=\"meta\">Wheelchairs, walkers and other equipment Medicare, Medicaid and the VA pay for: <a href=\"free-medical-equipment.html\">Free and low-cost equipment</a></p>"
+  },
+  {
+   "id": "service-dogs",
+   "title": "Diabetes alert dogs",
+   "icon": "service_dog",
+   "lead": "Under the ADA, a dog trained to alert a person with diabetes when blood sugar reaches high or low levels is a service animal, because it does work or performs a task for a person with a disability.",
+   "lead_src": [
+    "ada-sa-faq"
+   ],
+   "points": [
+    {
+     "text": "Staff may ask only two questions: whether the dog is a service animal required because of a disability, and what work or task it has been trained to perform. They may not require certification.",
+     "src": [
+      "ada-sa-faq"
+     ]
+    },
+    {
+     "text": "A dog must already be trained before it can be taken into public places under the ADA. Some state or local laws cover dogs in training.",
+     "src": [
+      "ada-sa-faq"
+     ]
+    },
+    {
+     "text": "A store generally expects a service dog to stay on the floor or be carried, but a person with diabetes may carry a glucose alert dog in a chest pack close to the face so it can sense changes in breath.",
+     "src": [
+      "ada-sa-faq"
+     ]
+    }
+   ],
+   "after": "<p class=\"meta\">Housing, flying, being asked to leave and finding a trained dog: <a href=\"service-animals.html\">Service animals guide</a></p>"
+  },
+  {
+   "id": "driving",
+   "title": "Driving with diabetes",
+   "icon": "transportation",
+   "lead": "Low or very high blood sugar can make you sleepy, dizzy, confused or blurry-eyed behind the wheel, and nerve damage can make it hard to feel the brake pedal. NHTSA’s first advice is to talk with your family and your health care provider.",
+   "lead_src": [
+    "nhtsa-drive"
+   ],
+   "points": [
+    {
+     "text": "Keep your meter and snacks with you. As soon as you feel signs that your blood sugar has dropped, pull over and check, and do not start driving again until it is back in your normal range.",
+     "src": [
+      "nhtsa-drive"
+     ]
+    },
+    {
+     "text": "If you have low blood sugar without any warning signs, do not drive, and talk with your health care provider.",
+     "src": [
+      "nhtsa-drive"
+     ]
+    },
+    {
+     "text": "An occupational therapist with special training in driving skills can assess your driving. Ask local hospitals and rehabilitation centers.",
+     "src": [
+      "nhtsa-drive"
+     ]
+    },
+    {
+     "text": "If you have to limit or stop driving, NHTSA lists rides from family and friends, taxis, shuttles, public transit and paratransit.",
+     "src": [
+      "nhtsa-drive"
+     ]
+    }
+   ],
+   "after": "<p class=\"meta\">For your state’s medical rules for a driver’s license, ask your state’s motor vehicle agency. Hand controls and vehicle changes: <a href=\"accessible-vehicles.html\">Accessible vehicles</a> · Placards: <a href=\"disability-parking.html\">Disability parking</a></p>"
+  },
+  {
+   "id": "work",
+   "title": "Getting back to work: vocational rehabilitation",
+   "icon": "work_school",
+   "lead": "Every state’s vocational rehabilitation agency, from this site’s directory. Each listing on the state pages names its source and the date it was checked.",
+   "directory_list": {
+    "pattern": "[a-z]{2}-vr-agency",
+    "group": "work_school",
+    "title": "Vocational rehabilitation by state",
+    "label": "{state}: vocational rehabilitation and job help"
+   },
+   "after": "<p class=\"meta\">How vocational rehab works, Ticket to Work and keeping benefits while you work: <a href=\"disability-jobs.html\">Jobs and work guide</a></p>"
+  },
+  {
+   "id": "emergencies",
+   "title": "Know the warning signs",
+   "icon": "clock",
+   "lead": "Low blood sugar and diabetic ketoacidosis (DKA) can become emergencies. Family, friends and coworkers should know the signs and what to do.",
+   "lead_src": [
+    "cdc-low-tx"
+   ],
+   "points": [
+    {
+     "text": "Common signs of low blood sugar are a fast heartbeat, shaking, sweating, nervousness, irritability or confusion, dizziness and hunger. As it gets worse, a person may feel weak, have trouble walking or seeing, act strangely or have a seizure.",
+     "src": [
+      "cdc-low"
+     ]
+    },
+    {
+     "text": "Severe low blood sugar can make a person pass out, and they often need someone else to treat it.",
+     "src": [
+      "cdc-low"
+     ]
+    },
+    {
+     "text": "Injectable glucagon is the best way to treat severely low blood sugar. Get emergency medical care right after a glucagon injection. If someone uses glucagon, the people around them should know how and when to use it and where it is kept.",
+     "src": [
+      "cdc-low-tx"
+     ]
+    },
+    {
+     "text": "Early signs of DKA are being very thirsty and urinating much more than usual. Later signs include fast, deep breathing, dry skin and mouth, a flushed face, fruity-smelling breath, headache, muscle aches, tiredness, nausea and vomiting, and stomach pain.",
+     "src": [
+      "cdc-dka"
+     ]
+    },
+    {
+     "text": "Go to the emergency room or call 911 right away if blood sugar stays at 300 mg/dL or above, breath smells fruity, you are vomiting and cannot keep food or drinks down, you have trouble breathing, or you have several signs of DKA.",
+     "src": [
+      "cdc-dka"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "caregivers",
+   "title": "Supporting someone with diabetes",
+   "icon": "daily_living",
+   "lead": "If you help someone with diabetes, learn the signs of low blood sugar, how to test blood sugar and what to do, and, if they use glucagon, how and when to give it and where it is kept.",
+   "lead_src": [
+    "cdc-low-tx"
+   ],
+   "points": [
+    {
+     "text": "If someone cannot see or reach their feet, NIDDK suggests another person check their feet each day, and a foot doctor trim thick or ingrown toenails.",
+     "src": [
+      "niddk-feet"
+     ]
+    },
+    {
+     "text": "NKF Cares answers questions from family members and care partners, not only patients.",
+     "src": [
+      "nkf-cares"
+     ]
+    },
+    {
+     "text": "The Amputee Coalition runs a monthly online support group for unpaid caregivers such as spouses, partners, family members and friends.",
+     "src": [
+      "amputee-support"
+     ]
+    },
+    {
+     "text": "The American Diabetes Association’s Center for Information answers questions in English or Spanish, with interpreters for other languages, and can point you to diabetes education, financial help resources and help with diabetes discrimination.",
+     "src": [
+      "ada-cfi"
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "id": "card-ada",
+     "name": "American Diabetes Association Center for Information",
+     "org": "American Diabetes Association",
+     "text": "Information specialists who answer diabetes questions and connect callers with education classes, financial aid resources and help with discrimination.",
+     "next": "Call with your question; ask for an interpreter if you need one.",
+     "record": "us-diabetes-center-for-information",
+     "phone": "800-342-2383",
+     "phone_on_source": "1-800-DIABETES (800-342-2383)",
+     "phone_label": "1-800-DIABETES, Monday to Friday, 9:00 a.m. to 5:30 p.m. Eastern, as listed on the page",
+     "phone_src": "ada-cfi",
+     "links": [
+      {
+       "href": "https://diabetes.org/about-us/center-information",
+       "label": "Center for Information"
+      }
+     ],
+     "src": [
+      "ada-cfi"
+     ]
+    }
+   ],
+   "after": "<p class=\"meta\">Breaks for caregivers and getting paid to care for a family member: <a href=\"caregiver-respite.html\">Caregiver help and respite</a> · <a href=\"paid-family-caregiver.html\">Getting paid as a family caregiver</a></p>"
+  },
+  {
+   "id": "more-help",
+   "title": "More help for you",
+   "icon": "link",
+   "lead": "Our sister guides carry diabetes help for the people they serve.",
+   "points": [
+    {
+     "text": "The Indian Health Service’s Special Diabetes Program for Indians is a $150 million yearly grant program for diabetes prevention and treatment at IHS, Tribal and Urban Indian health programs across the United States.",
+     "src": [
+      "ihs-sdpi"
+     ]
+    }
+   ],
+   "after": "<div class=\"sister-routes\"><ul class=\"iconlist\"><li><span><strong>Native and Indigenous people:</strong> <a href=\"https://ninas-map.com/\" rel=\"noopener\" target=\"_blank\">Nina’s Map<span class=\"vh\"> (new tab)</span></a> lists tribal, Indian Health Service and Native-led help.</span></li><li><span><strong>Black communities:</strong> <a href=\"https://afromaps.org/\" rel=\"noopener\" target=\"_blank\">Afromaps<span class=\"vh\"> (new tab)</span></a> lists health and community help near you.</span></li><li><span><strong>Veterans:</strong> the <a href=\"https://guide.vethomeguard.org/\" rel=\"noopener\" target=\"_blank\">Veteran Resource Guide<span class=\"vh\"> (new tab)</span></a> covers VA health care, disability claims and help in every state.</span></li><li><span><strong>Moms and parents of a child with diabetes:</strong> <a href=\"https://www.yogamomtalk.com/\" rel=\"noopener\" target=\"_blank\">Yoga Mom Talk<span class=\"vh\"> (new tab)</span></a> has help for families. A child’s school plan: <a href=\"special-education.html\">Special education and 504 plans</a>.</span></li><li><span><strong>Living with it day to day:</strong> <a href=\"https://earthrules.org/\" rel=\"noopener\" target=\"_blank\">Earth Rules<span class=\"vh\"> (new tab)</span></a> covers the everyday life skills school should have taught, from health care to money.</span></li><li><span><strong>Insulin prices:</strong> <a href=\"https://travisvought.com/ephraimslaw/\" rel=\"noopener\" target=\"_blank\">Ephraim’s Law<span class=\"vh\"> (new tab)</span></a> tracks what insulin costs, how lawmakers voted and how to get it.</span></li></ul></div>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is diabetes a disability under the ADA?",
+   "a": "In most cases, yes. The EEOC says that under the ADA, as changed by the ADA Amendments Act, people with diabetes should easily be found to have a disability, because diabetes substantially limits endocrine function.",
+   "src": [
+    "eeoc-diabetes"
+   ]
+  },
+  {
+   "q": "Can I get Social Security disability for diabetes?",
+   "a": "There is no separate adult listing for diabetes. Social Security looks at complications such as amputation, diabetic retinopathy, kidney disease, neuropathy and heart or blood vessel disease under the listings for those body systems, and at how much work you can still do.",
+   "src": [
+    "ssa-900"
+   ]
+  },
+  {
+   "q": "Does Medicare pay for diabetic shoes?",
+   "a": "Yes, if you have diabetes and severe diabetes-related foot disease. Part B covers each year one pair of depth-inlay shoes and 3 pairs of inserts, or one pair of custom-molded shoes with inserts and 2 more pairs of inserts. The doctor treating your diabetes must certify the need.",
+   "src": [
+    "cms-diabetes"
+   ]
+  },
+  {
+   "q": "Does Medicare cover a continuous glucose monitor?",
+   "a": "Part B covers one if you take insulin or have a history of low blood sugar, and you or your caregiver have been trained to use it.",
+   "src": [
+    "cms-diabetes"
+   ]
+  },
+  {
+   "q": "How much does insulin cost with Medicare?",
+   "a": "No more than $35 for a one-month supply of insulin covered by Part B or Part D, and the deductible does not apply.",
+   "src": [
+    "cms-diabetes"
+   ]
+  },
+  {
+   "q": "Is a diabetes alert dog a service animal?",
+   "a": "Yes. The ADA counts a dog trained to alert a person with diabetes when blood sugar reaches high or low levels as a service animal. Staff may ask only whether it is required because of a disability and what task it is trained to do.",
+   "src": [
+    "ada-sa-faq"
+   ]
+  },
+  {
+   "q": "When is DKA an emergency?",
+   "a": "Go to the emergency room or call 911 right away if blood sugar stays at 300 mg/dL or above, breath smells fruity, you are vomiting and cannot keep food or drinks down, you have trouble breathing, or you have several signs of DKA.",
+   "src": [
+    "cdc-dka"
+   ]
+  }
+ ],
+ "sources": {
+  "eeoc-diabetes": {
+   "title": "Diabetes in the Workplace and the ADA",
+   "publisher": "U.S. Equal Employment Opportunity Commission",
+   "url": "https://www.eeoc.gov/laws/guidance/diabetes-workplace-and-ada",
+   "page_date": "issued May 15, 2013",
+   "checked": "2026-12-21"
+  },
+  "jan-diabetes": {
+   "title": "Diabetes: accommodation ideas",
+   "publisher": "Job Accommodation Network (funded by the U.S. Department of Labor)",
+   "url": "https://askjan.org/disabilities/Diabetes.cfm",
+   "page_date": "no date shown on the page",
+   "checked": "2026-12-21"
+  },
+  "ssa-900": {
+   "title": "9.00 Endocrine Disorders - Adult (Disability Evaluation Under Social Security)",
+   "publisher": "Social Security Administration",
+   "url": "https://www.ssa.gov/disability/professionals/bluebook/9.00-Endocrine-Adult.htm",
+   "page_date": "no date shown on the page",
+   "checked": "2026-12-21"
+  },
+  "ssa-10900": {
+   "title": "109.00 Endocrine Disorders - Childhood (Disability Evaluation Under Social Security)",
+   "publisher": "Social Security Administration",
+   "url": "https://www.ssa.gov/disability/professionals/bluebook/109.00-Endocrine-Childhood.htm",
+   "page_date": "no date shown on the page",
+   "checked": "2026-12-21"
+  },
+  "cms-diabetes": {
+   "title": "Medicare Coverage of Diabetes Supplies, Services & Prevention Programs (publication 11022)",
+   "publisher": "Centers for Medicare & Medicaid Services",
+   "url": "https://www.medicare.gov/publications/11022-medicare-coverage-of-diabetes-supplies-services-prevention-programs.pdf",
+   "page_date": "July 2026",
+   "checked": "2026-12-21"
+  },
+  "mcare-eye": {
+   "title": "Eye exams (for diabetes)",
+   "publisher": "Medicare.gov",
+   "url": "https://www.medicare.gov/coverage/eye-exams-for-diabetes",
+   "page_date": "no date shown on the page",
+   "checked": "2026-12-21"
+  },
+  "mcare-limbs": {
+   "title": "Artificial eyes & limbs",
+   "publisher": "Medicare.gov",
+   "url": "https://www.medicare.gov/coverage/artificial-eyes-limbs",
+   "page_date": "no date shown on the page",
+   "checked": "2026-12-21"
+  },
+  "mcare-dressings": {
+   "title": "Surgical dressing services",
+   "publisher": "Medicare.gov",
+   "url": "https://www.medicare.gov/coverage/surgical-dressing-services",
+   "page_date": "no date shown on the page",
+   "checked": "2026-12-21"
+  },
+  "mcare-esrd": {
+   "title": "End-Stage Renal Disease (ESRD)",
+   "publisher": "Medicare.gov",
+   "url": "https://www.medicare.gov/basics/end-stage-renal-disease",
+   "page_date": "no date shown on the page",
+   "checked": "2026-12-20"
+  },
+  "niddk-feet": {
+   "title": "Diabetes & Foot Problems",
+   "publisher": "National Institute of Diabetes and Digestive and Kidney Diseases (NIH)",
+   "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems",
+   "page_date": "last reviewed January 2017",
+   "checked": "2026-12-21"
+  },
+  "niddk-dkd": {
+   "title": "Diabetic Kidney Disease",
+   "publisher": "National Institute of Diabetes and Digestive and Kidney Diseases (NIH)",
+   "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-kidney-disease",
+   "page_date": "last reviewed February 2017",
+   "checked": "2026-12-21"
+  },
+  "niddk-kf": {
+   "title": "Kidney Failure",
+   "publisher": "National Institute of Diabetes and Digestive and Kidney Diseases (NIH)",
+   "url": "https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure",
+   "page_date": "last reviewed October 2017",
+   "checked": "2026-12-21"
+  },
+  "nei-dr": {
+   "title": "Diabetic Retinopathy",
+   "publisher": "National Eye Institute (NIH)",
+   "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/diabetic-retinopathy",
+   "page_date": "last updated September 11, 2025",
+   "checked": "2026-12-21"
+  },
+  "nei-rehab": {
+   "title": "Vision Rehabilitation",
+   "publisher": "National Eye Institute (NIH)",
+   "url": "https://www.nei.nih.gov/eye-health-information/vision-rehabilitation",
+   "page_date": "last updated March 17, 2026",
+   "checked": "2026-12-21"
+  },
+  "nls-faq": {
+   "title": "Frequently Asked Questions",
+   "publisher": "National Library Service for the Blind and Print Disabled, Library of Congress",
+   "url": "https://www.loc.gov/nls/who-we-are/faq/",
+   "page_date": "no date shown on the page",
+   "checked": "2026-12-21"
+  },
+  "amputee-support": {
+   "title": "Find a Support Group",
+   "publisher": "Amputee Coalition",
+   "url": "https://amputee-coalition.org/service/find-a-support-group/",
+   "page_date": "no date shown on the page",
+   "checked": "2026-12-20"
+  },
+  "nkf-cares": {
+   "title": "NKF Cares",
+   "publisher": "National Kidney Foundation",
+   "url": "https://www.kidney.org/treatment-support/cares",
+   "page_date": "no date shown on the page",
+   "checked": "2026-12-21"
+  },
+  "ada-sa-faq": {
+   "title": "Frequently Asked Questions about Service Animals and the ADA",
+   "publisher": "U.S. Department of Justice, Civil Rights Division (ADA.gov)",
+   "url": "https://www.ada.gov/resources/service-animals-faqs/",
+   "page_date": "last updated February 28, 2020",
+   "checked": "2026-12-20"
+  },
+  "nhtsa-drive": {
+   "title": "Driving When You Have Diabetes (DriveWell handout 10900c)",
+   "publisher": "National Highway Traffic Safety Administration",
+   "url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/10900c-drivewell-handout-diabetes.pdf",
+   "page_date": "no date shown on the page",
+   "checked": "2026-12-21"
+  },
+  "cdc-low": {
+   "title": "Low Blood Sugar (Hypoglycemia)",
+   "publisher": "Centers for Disease Control and Prevention",
+   "url": "https://www.cdc.gov/diabetes/about/low-blood-sugar-hypoglycemia.html",
+   "page_date": "May 16, 2024",
+   "checked": "2026-12-20"
+  },
+  "cdc-low-tx": {
+   "title": "Treatment of Low Blood Sugar (Hypoglycemia)",
+   "publisher": "Centers for Disease Control and Prevention",
+   "url": "https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html",
+   "page_date": "May 15, 2024",
+   "checked": "2026-12-20"
+  },
+  "cdc-dka": {
+   "title": "Diabetic Ketoacidosis",
+   "publisher": "Centers for Disease Control and Prevention",
+   "url": "https://www.cdc.gov/diabetes/about/diabetic-ketoacidosis.html",
+   "page_date": "May 15, 2024",
+   "checked": "2026-12-21"
+  },
+  "ada-cfi": {
+   "title": "Center for Information",
+   "publisher": "American Diabetes Association",
+   "url": "https://diabetes.org/about-us/center-information",
+   "page_date": "no date shown on the page",
+   "checked": "2026-12-21"
+  },
+  "novocare": {
+   "title": "Find help with insulin costs",
+   "publisher": "Novo Nordisk (NovoCare)",
+   "url": "https://www.novocare.com/diabetes/help-with-costs/help-with-insulin-costs.html",
+   "page_date": "no date shown on the page",
+   "checked": "2026-12-21"
+  },
+  "ihs-sdpi": {
+   "title": "Special Diabetes Program for Indians (SDPI)",
+   "publisher": "Indian Health Service",
+   "url": "https://www.ihs.gov/sdpi/",
+   "page_date": "no date shown on the page",
+   "checked": "2026-12-21"
+  }
+ },
+ "related": [
+  {
+   "icon": "benefits",
+   "href": "social-security-disability.html",
+   "label": "Social Security disability",
+   "text": "applying for SSDI or SSI and appealing"
+  },
+  {
+   "icon": "equipment",
+   "href": "free-medical-equipment.html",
+   "label": "Free and low-cost equipment",
+   "text": "wheelchairs, walkers and repairs"
+  },
+  {
+   "icon": "sensory",
+   "href": "blind-low-vision.html",
+   "label": "Blind and low vision",
+   "text": "every state’s programs"
+  },
+  {
+   "icon": "transportation",
+   "href": "rides.html",
+   "label": "Rides to medical appointments",
+   "text": "Medicaid ride lines for dialysis and doctor visits"
+  },
+  {
+   "icon": "daily_living",
+   "href": "caregiver-respite.html",
+   "label": "Caregiver help",
+   "text": "breaks and support for family caregivers"
+  },
+  {
+   "icon": "benefits",
+   "href": "local-help.html?category=benefits",
+   "label": "Benefits and health coverage in your state",
+   "text": "Medicaid and free benefits counseling"
+  }
+ ]
+}

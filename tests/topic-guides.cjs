@@ -16,7 +16,7 @@ const open=[];const doc=f=>{while(open.length)open.pop().close();const w=new JSD
 // linked from the caregiver line under every state page's national lines as well, checked below.)
 const GROUP={'accessible-vehicles':['transportation'],'free-medical-equipment':['equipment'],'social-security-disability':['benefits'],'accessible-travel':['transportation'],
  'paid-family-caregiver':['daily_living'],'home-modifications':['ramps_home','funding'],'disability-housing':['housing'],'disability-jobs':['work_school'],
- 'disability-parking':['transportation']};
+ 'disability-parking':['transportation'],'diabetes-disability':['benefits']};
 const home=doc('index.html'),homeLinks=[...home.querySelectorAll('ul.guidegrid a')].map(a=>a.getAttribute('href'));
 const sitemap=fs.readFileSync('sitemap.xml','utf8');
 const states=fs.readdirSync('states').filter(f=>f.endsWith('.html')&&f!=='index.html');

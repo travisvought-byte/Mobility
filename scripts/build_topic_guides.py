@@ -21,6 +21,7 @@ Security guide's appeal section instead of a page of their own:
   voting-disability.html           data/voting-disability.json          accessible voting, help at the polls, voting by mail, reporting problems
   dental-coverage.html             data/dental-coverage.json            when Medicare pays for dental work, Medicare Advantage, Medicaid, nursing homes (December 11, 2026)
   rides.html                       data/rides.json                      rides to medical care: each state's Medicaid ride lines, booking, paratransit, Medicare (December 20, 2026)
+  diabetes-disability.html         data/diabetes-disability.json        diabetes complications: rights, Social Security, feet, limb loss, vision, kidneys, supplies, alert dogs, driving (December 21, 2026)
 
 A section may carry "ride_lines" (December 20, 2026): one block per state or territory with the line or lines its Medicaid
 agency's own page gives for booking rides, each line's counties where the page names them, a how-to sentence and the
@@ -93,7 +94,7 @@ STATE_NAMES=dict(s.split(':',1) for s in ('AL:Alabama|AK:Alaska|AS:American Samo
   'WV:West Virginia|WI:Wisconsin|WY:Wyoming').split('|'))
 GUIDES=['accessible-vehicles','free-medical-equipment','social-security-disability','accessible-travel','paid-family-caregiver','home-modifications',
         'disability-housing','disability-jobs','disability-parking',
-        'medicaid-waivers','special-education','able-accounts','paratransit','voting-disability','dental-coverage','rides']
+        'medicaid-waivers','special-education','able-accounts','paratransit','voting-disability','dental-coverage','rides','diabetes-disability']
 ES_GUIDES=['vehiculos-adaptados','equipo-medico-gratis','incapacidad-seguro-social','cuidador-familiar-pagado','modificaciones-hogar',
            'vivienda-discapacidad','empleo-discapacidad','estacionamiento-discapacidad',
            'exenciones-medicaid','educacion-especial','cuentas-able','paratransito','votar-discapacidad','cobertura-dental','viajes-accesibles']
