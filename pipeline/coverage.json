@@ -2,12 +2,12 @@
  "registry_updated_on": "2026-11-23",
  "us_summary": {
   "places": 56,
-  "listings": 5449,
+  "listings": 5472,
   "evidence": {
    "directory_listed": 2016,
    "news_reported": 13,
    "official_search_extract_only": 1461,
-   "official_source_reviewed": 1959
+   "official_source_reviewed": 1982
   },
   "family_gaps": {
    "local-transit": 8,
@@ -1724,8 +1724,8 @@
   },
   "PA": {
    "name": "Pennsylvania",
-   "listings": 229,
-   "county_listings": 187,
+   "listings": 252,
+   "county_listings": 210,
    "by_category": {
     "benefits": 1,
     "children": 3,
@@ -1741,7 +1741,7 @@
     "ramps_home": 10,
     "rights_legal": 10,
     "sensory": 7,
-    "transportation": 37,
+    "transportation": 60,
     "work_school": 1
    },
    "families": {
@@ -1760,7 +1760,7 @@
     "phone-equipment": 2,
     "older-blind": 1,
     "section-5310": 1,
-    "nemt": 11,
+    "nemt": 34,
     "local-transit": 23,
     "parking-placard": 1
    },
