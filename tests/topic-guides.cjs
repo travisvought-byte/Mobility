@@ -166,7 +166,7 @@ assert(doc('disability-housing.html').querySelector('#related a[href="disability
 const T={'vehiculos-adaptados':'accessible-vehicles','equipo-medico-gratis':'free-medical-equipment','incapacidad-seguro-social':'social-security-disability',
  'cuidador-familiar-pagado':'paid-family-caregiver','modificaciones-hogar':'home-modifications','vivienda-discapacidad':'disability-housing','empleo-discapacidad':'disability-jobs',
  'estacionamiento-discapacidad':'disability-parking','exenciones-medicaid':'medicaid-waivers','educacion-especial':'special-education','cuentas-able':'able-accounts',
- 'paratransito':'paratransit','votar-discapacidad':'voting-disability','cobertura-dental':'dental-coverage','viajes-accesibles':'accessible-travel'};
+ 'paratransito':'paratransit','votar-discapacidad':'voting-disability','cobertura-dental':'dental-coverage','viajes-accesibles':'accessible-travel','diabetes-discapacidad':'diabetes-disability'};
 const hubLinks=[...doc('espanol.html').querySelectorAll('#guias-h ~ ul a')].map(a=>a.getAttribute('href'));
 const SPANISH=new Set(['espanol.html','discapacidad-puerto-rico.html',...Object.keys(T).map(s=>s+'.html')]);
 for(const [es,en] of Object.entries(T)){

@@ -49,7 +49,7 @@ const EVERY=[...new Set([...PAGES,...walk('')])].filter(f=>!RETIRED.has(f));
  // every svg is hidden from screen readers or is a named image; no emoji or symbol character is read out on its own;
  // headings go down one level at a time.
  const LANG_OF=pg=>{const m=pg.match(/^lite\/(es|fr|pt|ar|sw)\//);if(m)return m[1];
-  return /^(espanol|discapacidad-puerto-rico|paratransito|vehiculos-adaptados|equipo-medico-gratis|incapacidad-seguro-social|cuidador-familiar-pagado|modificaciones-hogar|vivienda-discapacidad|empleo-discapacidad|estacionamiento-discapacidad|exenciones-medicaid|educacion-especial|cuentas-able|votar-discapacidad|cobertura-dental|viajes-accesibles)\.html/.test(pg)?'es':'en';};
+  return /^(espanol|discapacidad-puerto-rico|paratransito|vehiculos-adaptados|equipo-medico-gratis|incapacidad-seguro-social|cuidador-familiar-pagado|modificaciones-hogar|vivienda-discapacidad|empleo-discapacidad|estacionamiento-discapacidad|exenciones-medicaid|educacion-especial|cuentas-able|votar-discapacidad|cobertura-dental|viajes-accesibles|diabetes-discapacidad)\.html/.test(pg)?'es':'en';};
  const SEMANTICS=()=>{const o=[],h=document.documentElement;
   const out=(k,e)=>o.push(k+': '+(e.outerHTML||e.nodeValue||'').slice(0,100));
   document.querySelectorAll('img:not([alt])').forEach(e=>out('img without alt',e));

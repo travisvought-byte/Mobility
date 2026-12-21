@@ -268,7 +268,7 @@
  },
  "guides": {
   "title": "Guías en español",
-  "intro": "Estas guías son la versión en español de trece guías del sitio, con las mismas fuentes oficiales. La página de Puerto Rico tiene los mismos programas que la página en inglés, con las páginas oficiales en español del gobierno de Puerto Rico.",
+  "intro": "Estas guías son la versión en español de dieciséis guías del sitio, con las mismas fuentes oficiales. La página de Puerto Rico tiene los mismos programas que la página en inglés, con las páginas oficiales en español del gobierno de Puerto Rico.",
   "links": [
    {"href": "vehiculos-adaptados.html", "icon": "transportation", "label": "Ayuda para pagar un vehículo adaptado", "text": "el VA, rehabilitación vocacional, Medicaid, reembolsos e impuestos"},
    {"href": "equipo-medico-gratis.html", "icon": "equipment", "label": "Sillas de ruedas y equipo médico gratis o de bajo costo", "text": "pedir prestado, reusar, Medicare, Medicaid, el VA y subvenciones"},
@@ -285,6 +285,7 @@
    {"href": "votar-discapacidad.html", "icon": "rights_legal", "label": "Votar con una discapacidad", "text": "lugares de votación accesibles, ayuda para votar, voto por correo y quejas"},
    {"href": "viajes-accesibles.html", "icon": "plane", "label": "Viajes accesibles: aviones, trenes, autobuses y parques", "text": "sus derechos al volar, la ayuda de TSA Cares, Amtrak, los autobuses y el Access Pass gratis"},
    {"href": "cobertura-dental.html", "icon": "medical", "label": "Atención dental con Medicare o Medicaid", "text": "cuándo Medicare paga trabajo dental, qué cubre Medicaid y lo que deben hacer los hogares de ancianos"},
+   {"href": "diabetes-discapacidad.html", "icon": "medical", "label": "Diabetes y discapacidad", "text": "derechos en el trabajo, el Seguro Social, el cuidado de los pies, la vista, los riñones, la insulina y las señales de alerta"},
    {"href": "discapacidad-puerto-rico.html", "icon": "map_pin", "label": "Recursos de discapacidad y movilidad en Puerto Rico", "text": "Medicaid, intervención temprana, educación especial, rehabilitación vocacional, paratránsito y derechos, con teléfonos"}
   ]
  },
