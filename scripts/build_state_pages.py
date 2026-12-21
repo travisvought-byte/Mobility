@@ -9,6 +9,8 @@ from pathlib import Path
 from build_mobility_routes import STATES,TERRITORIES
 from site_parts import RELAY,ABOUT_LINK,guides,prep_html,tel,icon,LANDING,lede
 from family_states import state_section
+from build_ride_pages import ride_records,state_href
+RIDE_STATES={r['state'] for r in ride_records().values()}
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'states'
 BASE='https://mobilitytalk.org/'
@@ -224,6 +226,9 @@ def state_page(code,name,recs,national):
         if k=='equipment':s+='<p class="meta">Borrow or reuse equipment, and what Medicare, Medicaid and the VA pay, including repairs: <a href="../free-medical-equipment.html">Free and low-cost wheelchairs and equipment</a></p>'
         # rides to medical care (December 20, 2026): the state's Medicaid ride lines on the rides page, opened at this state
         if k=='transportation':s+=f'<p class="meta">Medicaid rides to medical appointments: the line to call, when to book and what to have ready: <a href="../rides.html?state={code}#find">Rides to medical appointments</a></p>'
+        # every ride service with a page of its own (build_ride_pages.py, December 21, 2026), and Ohio's county pages
+        if k=='transportation' and code in RIDE_STATES:s+=(f'<p class="meta">Ride services one by one, with phone, area served and how to book: <a href="../{state_href(code)}">All ride services in {E(name)}</a>'
+                                                         +(' · <a href="../rides/ohio.html#counties">Ohio rides county by county</a>' if code=='OH' else '')+'</p>')
         if k=='transportation':s+='<p class="meta">Who helps pay for a wheelchair van, hand controls or a lift: <a href="../accessible-vehicles.html">Help paying for an accessible vehicle</a></p>'
         # disability parking (added November 27, 2026): the state's own placard page where it was opened and confirmed, and the national guide
         if k=='transportation':

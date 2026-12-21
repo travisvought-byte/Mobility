@@ -174,8 +174,10 @@ for name in PAGES:
     t=t.replace("</head>",block+"</head>",1);p.write_text(t)
 STATE_PAGES=sorted(f'states/{q.name}' for q in (ROOT/'states').glob('*.html') if q.name!='index.html')
 COUNTRY_PAGES=sorted(f'countries/{q.name}' for q in (ROOT/'countries').glob('*.html'))
-ALL=PAGES+['states/index.html']+STATE_PAGES+COUNTRY_PAGES
-SUB=('states/','countries/')
+# ride service and Ohio county pages (build_ride_pages.py, December 21, 2026), one folder down like the state pages
+RIDE_PAGES=['rides/index.html']+sorted(f'rides/{q.name}' for q in (ROOT/'rides').glob('*.html') if q.name!='index.html')
+ALL=PAGES+['states/index.html']+STATE_PAGES+COUNTRY_PAGES+RIDE_PAGES
+SUB=('states/','countries/','rides/')
 # Visit counts: every page reports to the shared GoatCounter dashboard under /mobilitytalk.org/... paths,
 # so this site never mixes with the others there. No cookies; query strings are dropped.
 COUNTER=('<!--gc--><script>window.goatcounter={path:function(){return "/mobilitytalk.org"+location.pathname},'
@@ -284,11 +286,11 @@ for name in ALL+['404.html']+RETIRED_NAMES:
     t=ADS.apply(t,name,AD_LIST,AD_CLIENT)
     assert t.count('</head>')==1,name
     p.write_text(t.replace('</head>',icon(pre)+COUNTER+'</head>',1))
-(ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{BASE if n=="index.html" else (BASE+'states/' if n=='states/index.html' else BASE+n)}</loc></url>\n' for n in ALL)+'</urlset>\n')
+(ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{BASE if n=="index.html" else (BASE+'states/' if n=='states/index.html' else (BASE+'rides/' if n=='rides/index.html' else BASE+n))}</loc></url>\n' for n in ALL)+'</urlset>\n')
 # ads.txt names the AdSense publisher, or is removed when there is none
 if AD_CLIENT:(ROOT/'ads.txt').write_text(ADS.ads_txt(AD_CLIENT))
 else:(ROOT/'ads.txt').unlink(missing_ok=True)
 # the shared icon file that the guide and country pages point to (assets/icons.svg), from the same drawings as the inline icons
 (ROOT/'assets/icons.svg').write_text(sprite())
 (ROOT/'robots.txt').write_text(f'User-agent: *\nAllow: /\nDisallow: /templates/\nSitemap: {BASE}sitemap.xml\n')
-print('Finalized',len(PAGES),'pages,',len(STATE_PAGES),'state pages,',len(COUNTRY_PAGES),'country pages, sitemap.xml and robots.txt.')
+print('Finalized',len(PAGES),'pages,',len(STATE_PAGES),'state pages,',len(COUNTRY_PAGES),'country pages,',len(RIDE_PAGES),'ride pages, sitemap.xml and robots.txt.')
