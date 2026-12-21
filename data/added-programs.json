@@ -120372,6 +120372,31 @@
    "reviewed_on": "2026-12-21",
    "record_status": "official_source_reviewed",
    "origin": "pipeline/batches/2026-12-21-ks-ride-gaps/candidates.csv"
+  },
+  {
+   "id": "as-older-blind-program",
+   "family": "older-blind",
+   "name": "Older Blind Program: independent living help for older adults who are blind (American Samoa Office of Vocational Rehabilitation)",
+   "org": "American Samoa Office of Vocational Rehabilitation",
+   "state": "AS",
+   "scope": "statewide",
+   "counties": [],
+   "category": "sensory",
+   "description": "American Samoa’s Office of Vocational Rehabilitation, the territory’s designated unit for independent living, runs an Older Blind Program funded under Title VII, Chapter 2 of the Rehabilitation Act, with outreach to older people who are blind in the outer islands and rural areas. The territory’s independent living plan also lists the Samoa Center for Independent Living, the only independent living center in the territory, which serves Tutuila, Manu’a and Aunu’u, and cost-sharing for assistive devices with the Territorial Administration on Aging.",
+   "next_step": "Call the Office of Vocational Rehabilitation on 684-699-1371 and ask about the Older Blind Program.",
+   "constraints": [],
+   "phone": "684-699-1371",
+   "phone_note": null,
+   "email": null,
+   "web": null,
+   "url": "https://acl.gov/sites/default/files/programs/2019-03/AS%20SPIL%202017-2019.pdf",
+   "sources": [
+    "https://acl.gov/sites/default/files/programs/2019-03/AS%20SPIL%202017-2019.pdf",
+    "https://rsa.ed.gov/about/states"
+   ],
+   "reviewed_on": "2026-12-21",
+   "record_status": "official_source_reviewed",
+   "origin": "pipeline/batches/2026-12-21-country-gaps-r12/candidates.csv"
   }
  ]
 }
