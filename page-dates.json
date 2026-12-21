@@ -1068,7 +1068,7 @@
 "date":"2026-12-21"
 },
 "rides/index.html":{
-"sha256":"5fa9f8e5fa946377ad4aa1fcd1d6b17ea3584f709bb106d257182fa434868555",
+"sha256":"833e145aac691ab2c54f80c32e35c22b04c7832181d8ff124a1c52372b9abca8",
 "date":"2026-12-21"
 },
 "rides/indiana.html":{
@@ -1080,7 +1080,7 @@
 "date":"2026-12-21"
 },
 "rides/kansas.html":{
-"sha256":"afd597bfcdbb6e49fe857add51962154961c46ef85d46d57c64293509fed577b",
+"sha256":"b44616b4d173f4637b9668e94baf60c2b07cf6b80b042b9d747c9a06eba61fb3",
 "date":"2026-12-21"
 },
 "rides/kentucky.html":{
@@ -1157,6 +1157,10 @@
 },
 "rides/ks-local-transit-hodgeman-county-health-center.html":{
 "sha256":"3437dacd0e54f5301fc756bbd469bea11c0bb33e24bef80bcd2762e15a9399b0",
+"date":"2026-12-21"
+},
+"rides/ks-local-transit-kearny-county-senior-center-tr.html":{
+"sha256":"86376f650fbfa164e5187b9f64beb4dc7a4d54c39dd16938222a4f03507af59f",
 "date":"2026-12-21"
 },
 "rides/ks-local-transit-louisburg-area-senior-citizens.html":{
@@ -3172,7 +3176,7 @@
 "date":"2026-12-21"
 },
 "states/kansas.html":{
-"sha256":"316d019f89b49609890e8be9e16e2e26966fa8065adfa84d03c87f268ae0059b",
+"sha256":"c1e805bdf0ce580b62377499796cafeb3f12f470d0007f56042260ecd79f1c1e",
 "date":"2026-12-21"
 },
 "states/kentucky.html":{
